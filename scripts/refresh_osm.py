@@ -27,21 +27,39 @@ POSTAL_PREFIX_PROV = {
 }
 
 CHAINS = [
-    ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 50),
+    # Grocery
+    ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 40),
     ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 5),
     ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 5),
     ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 3),
-    ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 40),
-    ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 40),
-    ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 25),
-    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 15),
-    ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 40),
-    ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 40),
-    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 15),
-    ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 150),
-    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 30),
+    ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 35),
+    ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 35),
+    ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 20),
+    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 10),
+    ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 35),
+    ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 35),
+    # Department & Dollar
+    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 10),
+    ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 100),
+    # Hardware & Renovation
+    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 25),
+    ("Home Depot", r"^(The\s+)?Home\s*Depot$", "data/hardware/home-depot-businesses.json", 15),
+    ("Rona", r"^Rona(\+)?$", "data/hardware/rona-businesses.json", 15),
+    ("Home Hardware", r"^Home\s*Hardware(\s+Building\s+Centre)?$", "data/hardware/home-hardware-businesses.json", 15),
+    # Electronics & Office
+    ("Best Buy", r"^Best\s*Buy(\s+Express)?$", "data/electronics/best-buy-businesses.json", 10),
+    ("Staples", r"^(Staples|Bureau\s+en\s+Gros)$", "data/office/staples-businesses.json", 15),
+    # Furniture & Appliances
+    ("The Brick", r"^(The\s+)?Brick$", "data/furniture/the-brick-businesses.json", 10),
+    ("Leon's", r"^(Leon's|Meubles\s+Léon)$", "data/furniture/leons-businesses.json", 10),
+    ("IKEA", r"^IKEA$", "data/furniture/ikea-businesses.json", 5),
+    # Sports, Pet & Auto
+    ("Sport Chek", r"^(Sport\s*Chek|Sports\s*Experts)$", "data/sports/sportchek-sports-experts-businesses.json", 10),
+    ("PetSmart", r"^PetSmart$", "data/pet/petsmart-businesses.json", 10),
+    ("Pet Valu", r"^Pet\s*Valu$", "data/pet/pet-valu-businesses.json", 15),
+    ("NAPA Auto Parts", r"^NAPA(\s+(Auto\s+Parts|Pièces\s+d'auto))?$", "data/auto/napa-businesses.json", 10),
+    ("Kal Tire", r"^Kal\s*Tire$", "data/auto/kal-tire-businesses.json", 10),
 ]
-
 
 def fmt_phone(raw):
     d = re.sub(r"\D", "", str(raw or ""))
