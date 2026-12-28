@@ -27,19 +27,19 @@ POSTAL_PREFIX_PROV = {
 }
 
 CHAINS = [
-    ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 180),
-    ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 70),
-    ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 90),
-    ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 10),
-    ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 180),
-    ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 150),
-    ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 100),
-    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 80),
-    ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 250),
-    ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 80),
-    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 150),
-    ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 800),
-    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 350),
+    ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 50),
+    ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 20),
+    ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 20),
+    ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 5),
+    ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 40),
+    ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 40),
+    ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 25),
+    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 25),
+    ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 40),
+    ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 40),
+    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 30),
+    ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 150),
+    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 80),
 ]
 
 def fmt_phone(raw):
@@ -54,6 +54,7 @@ def fetch_chain(label, regex_pattern, out_path, min_count):
     area["ISO3166-1"="CA"][admin_level=2]->.ca;
     (
       nwr["name"~"{regex_pattern}",i]["shop"](area.ca);
+      nwr["brand"~"{regex_pattern}",i]["shop"](area.ca);
     );
     out center tags;
     """
