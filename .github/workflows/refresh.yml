@@ -15,6 +15,8 @@ jobs:
           python-version: '3.12'
       - name: Fetch and validate Loblaw & SDM banners
         run: python scripts/refresh_loblaw.py
+      - name: Fetch Metro, Sobeys & national retail chains
+        run: python scripts/refresh_osm.py
       - name: Commit updated JSON files
         run: |
           git config user.name 'github-actions[bot]'
