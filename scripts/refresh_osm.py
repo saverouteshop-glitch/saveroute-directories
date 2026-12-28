@@ -27,14 +27,45 @@ POSTAL_PREFIX_PROV = {
 }
 
 CHAINS = [
+    # Grocery
+    ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 1),
     ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 1),
     ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 1),
     ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 1),
+    ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 1),
+    ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 1),
+    ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 1),
+    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 1),
+    ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 1),
+    ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 1),
+    # Department & Dollar
     ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 1),
+    ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 1),
+    # Hardware & Renovation
     ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 1),
     ("Home Depot", r"^(The\s+)?Home\s*Depot$", "data/hardware/home-depot-businesses.json", 1),
     ("Rona", r"^Rona(\+)?$", "data/hardware/rona-businesses.json", 1),
+    ("Home Hardware", r"^Home\s*Hardware(\s+Building\s+Centre)?$", "data/hardware/home-hardware-businesses.json", 1),
+    # Electronics & Office
     ("Best Buy", r"^Best\s*Buy(\s+Express)?$", "data/electronics/best-buy-businesses.json", 1),
+    ("Staples", r"^(Staples|Bureau\s+en\s+Gros)$", "data/office/staples-businesses.json", 1),
+    # Furniture & Appliances
+    ("The Brick", r"^(The\s+)?Brick$", "data/furniture/the-brick-businesses.json", 1),
+    ("Leon's", r"^(Leon's|Meubles\s+Léon)$", "data/furniture/leons-businesses.json", 1),
+    ("IKEA", r"^IKEA$", "data/furniture/ikea-businesses.json", 1),
+    ("Structube", r"^Structube$", "data/furniture/structube-businesses.json", 1),
+    ("JYSK", r"^JYSK$", "data/furniture/jysk-businesses.json", 1),
+    ("Ashley HomeStore", r"^Ashley(\s+HomeStore)?$", "data/furniture/ashley-businesses.json", 1),
+    ("Ameublements Tanguay", r"^(Ameublements\s+)?Tanguay$", "data/furniture/tanguay-businesses.json", 1),
+    ("Bouclair", r"^Bouclair$", "data/furniture/bouclair-businesses.json", 1),
+    ("HomeSense", r"^HomeSense$", "data/furniture/homesense-businesses.json", 1),
+    ("Sleep Country", r"^(Sleep\s+Country(\s+Canada)?|Dormez-vous)$", "data/furniture/sleep-country-businesses.json", 1),
+    # Sports, Pet & Auto
+    ("Sport Chek", r"^(Sport\s*Chek|Sports\s*Experts)$", "data/sports/sportchek-sports-experts-businesses.json", 1),
+    ("PetSmart", r"^PetSmart$", "data/pet/petsmart-businesses.json", 1),
+    ("Pet Valu", r"^Pet\s*Valu$", "data/pet/pet-valu-businesses.json", 1),
+    ("NAPA Auto Parts", r"^NAPA(\s+(Auto\s+Parts|Pièces\s+d'auto))?$", "data/auto/napa-businesses.json", 1),
+    ("Kal Tire", r"^Kal\s*Tire$", "data/auto/kal-tire-businesses.json", 1),
 ]
 
 def fmt_phone(raw):
@@ -117,4 +148,4 @@ def fetch_chain(label, regex_pattern, out_path, min_count):
 if __name__ == "__main__":
     for c in CHAINS:
         fetch_chain(*c)
-        time.sleep(3)
+        time.sleep(2)
