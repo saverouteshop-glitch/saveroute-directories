@@ -20,19 +20,19 @@ PROV_MAP = {
 }
 
 BANNERS = [
-    ("maxi", "Maxi", "www.maxi.ca", "data/grocery/maxi-businesses.json", 150),
-    ("provigo", "Provigo", "www.provigo.ca", "data/grocery/provigo-businesses.json", 40),
-    ("loblaw", "Loblaws", "www.loblaws.ca", "data/grocery/loblaws-businesses.json", 40),
-    ("nofrills", "No Frills", "www.nofrills.ca", "data/grocery/nofrills-businesses.json", 150),
-    ("superstore", "Real Canadian Superstore", "www.realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 80),
-    ("zehrs", "Zehrs", "www.zehrs.ca", "data/grocery/zehrs-businesses.json", 25),
-    ("fortinos", "Fortinos", "www.fortinos.ca", "data/grocery/fortinos-businesses.json", 15),
-    ("independent", "Your Independent Grocer", "www.yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 50),
-    ("valumart", "Valu-mart", "www.valumart.ca", "data/grocery/valumart-businesses.json", 15),
-    ("atlanticsuperstore", "Atlantic Superstore", "www.atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 30),
-    ("dominion", "Dominion", "www.dominionstores.ca", "data/grocery/dominion-businesses.json", 8),
-    ("wholesaleclub", "Wholesale Club", "www.wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 20),
-    ("sdm", "Shoppers Drug Mart", "www.shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 500),
+    ("maxi", "Maxi", "www.maxi.ca", "data/grocery/maxi-businesses.json", 100),
+    ("provigo", "Provigo", "www.provigo.ca", "data/grocery/provigo-businesses.json", 30),
+    ("loblaw", "Loblaws", "www.loblaws.ca", "data/grocery/loblaws-businesses.json", 30),
+    ("nofrills", "No Frills", "www.nofrills.ca", "data/grocery/nofrills-businesses.json", 100),
+    ("superstore", "Real Canadian Superstore", "www.realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 60),
+    ("zehrs", "Zehrs", "www.zehrs.ca", "data/grocery/zehrs-businesses.json", 20),
+    ("fortinos", "Fortinos", "www.fortinos.ca", "data/grocery/fortinos-businesses.json", 10),
+    ("independent", "Your Independent Grocer", "www.yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 40),
+    ("valumart", "Valu-mart", "www.valumart.ca", "data/grocery/valumart-businesses.json", 10),
+    ("atlanticsuperstore", "Atlantic Superstore", "www.atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 25),
+    ("dominion", "Dominion", "www.dominionstores.ca", "data/grocery/dominion-businesses.json", 5),
+    ("wholesaleclub", "Wholesale Club", "www.wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 15),
+    ("sdm", "Shoppers Drug Mart", "www.shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 300),
 ]
 
 def fmt_phone(raw):
