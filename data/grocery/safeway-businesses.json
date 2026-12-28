@@ -50,6 +50,30 @@
   {
     "business": "Safeway",
     "branch_name": "Safeway",
+    "city": "Calgary",
+    "province": "AB",
+    "address": "1818 Centre Street N",
+    "postal_code": "",
+    "phone": "403 276-3313",
+    "source_url": "https://www.openstreetmap.org/node/1224822251",
+    "latitude": 51.0684031,
+    "longitude": -114.060757
+  },
+  {
+    "business": "Safeway",
+    "branch_name": "Safeway",
+    "city": "Brooks",
+    "province": "AB",
+    "address": "550 Cassils Road West",
+    "postal_code": "T1R0V4",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/1872933806",
+    "latitude": 50.5726196,
+    "longitude": -111.903031
+  },
+  {
+    "business": "Safeway",
+    "branch_name": "Safeway",
     "city": "Terrace",
     "province": "BC",
     "address": "4655 Lakelse Avenue",
@@ -314,18 +338,6 @@
   {
     "business": "Safeway",
     "branch_name": "Safeway",
-    "city": "Brooks",
-    "province": "AB",
-    "address": "550 Cassils Road West",
-    "postal_code": "T1R0V4",
-    "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/264621963",
-    "latitude": 50.572715,
-    "longitude": -111.9030856
-  },
-  {
-    "business": "Safeway",
-    "branch_name": "Safeway",
     "city": "Vancouver",
     "province": "BC",
     "address": "1780 East Broadway",
@@ -394,18 +406,6 @@
     "source_url": "https://www.openstreetmap.org/way/1215705589",
     "latitude": 53.4545464,
     "longitude": -113.5120734
-  },
-  {
-    "business": "Safeway",
-    "branch_name": "Safeway",
-    "city": "Calgary",
-    "province": "AB",
-    "address": "1818 Centre Street N",
-    "postal_code": "",
-    "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1338787624",
-    "latitude": 51.0683382,
-    "longitude": -114.0609944
   },
   {
     "business": "Safeway",

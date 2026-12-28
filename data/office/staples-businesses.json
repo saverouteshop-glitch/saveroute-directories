@@ -386,6 +386,18 @@
   {
     "business": "Staples",
     "branch_name": "Staples",
+    "city": "Burlington",
+    "province": "ON",
+    "address": "1881 Fairview Street",
+    "postal_code": "L7S2K4",
+    "phone": "",
+    "source_url": "https://stores.staples.ca/on/burlington/office-supplies-ca-14.html",
+    "latitude": 43.3355855,
+    "longitude": -79.8146773
+  },
+  {
+    "business": "Staples",
+    "branch_name": "Staples",
     "city": "Moncton",
     "province": "NB",
     "address": "111 Trinity Drive",
@@ -802,6 +814,18 @@
     "source_url": "https://stores.staples.ca/mb/winnipeg/office-supplies-ca-63.html",
     "latitude": 49.8955241,
     "longitude": -97.0603603
+  },
+  {
+    "business": "Staples",
+    "branch_name": "Staples Home Office",
+    "city": "Richmond Hill",
+    "province": "ON",
+    "address": "6 Staples Avenue",
+    "postal_code": "L4B4W3",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/58936459",
+    "latitude": 43.8743586,
+    "longitude": -79.3890466
   },
   {
     "business": "Staples",

@@ -37,6 +37,18 @@
   },
   {
     "business": "IKEA",
+    "branch_name": "IKEA Restaurant",
+    "city": "Richmond",
+    "province": "BC",
+    "address": "3320 Jacombs Road",
+    "postal_code": "V6V1Z6",
+    "phone": "",
+    "source_url": "https://www.ikea.com/ca/en/stores/richmond/",
+    "latitude": 49.1891582,
+    "longitude": -123.079729
+  },
+  {
+    "business": "IKEA",
     "branch_name": "IKEA",
     "city": "Stratford",
     "province": "PE",
@@ -142,18 +154,6 @@
     "source_url": "https://www.ikea.com/ca/en/stores/ottawa",
     "latitude": 45.3504895,
     "longitude": -75.7837595
-  },
-  {
-    "business": "IKEA",
-    "branch_name": "IKEA",
-    "city": "Richmond",
-    "province": "BC",
-    "address": "3320 Jacombs Road",
-    "postal_code": "V6V1Z6",
-    "phone": "866 866-4532",
-    "source_url": "https://www.ikea.com/ca/en/stores/richmond/",
-    "latitude": 49.1893172,
-    "longitude": -123.0791148
   },
   {
     "business": "IKEA",

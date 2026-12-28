@@ -1,0 +1,50 @@
+[
+  {
+    "business": "NAPA Auto Parts",
+    "branch_name": "NAPA",
+    "city": "Saint-Marc-des-Carrières",
+    "province": "QC",
+    "address": "810 Boulevard Bona-Dussault",
+    "postal_code": "G0A4B0",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/3129204958",
+    "latitude": 46.6791261,
+    "longitude": -72.0452386
+  },
+  {
+    "business": "NAPA Auto Parts",
+    "branch_name": "Napa",
+    "city": "Lévis",
+    "province": "QC",
+    "address": "2166 Route Lagueux",
+    "postal_code": "G7A1A7",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/3931051495",
+    "latitude": 46.6715791,
+    "longitude": -71.339169
+  },
+  {
+    "business": "NAPA Auto Parts",
+    "branch_name": "NAPA",
+    "city": "Lachute",
+    "province": "QC",
+    "address": "440 Rue Principale",
+    "postal_code": "J8H1Y3",
+    "phone": "450 562-2471",
+    "source_url": "https://www.napacanada.com/fr/qc/lachute/store/1006034",
+    "latitude": 45.656322,
+    "longitude": -74.3367926
+  },
+  {
+    "business": "NAPA Auto Parts",
+    "branch_name": "napa",
+    "city": "Sundre",
+    "province": "AB",
+    "address": "605 Main Avenue East",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/1575177021",
+    "latitude": 51.7947011,
+    "longitude": -114.6296193
+  }
+]

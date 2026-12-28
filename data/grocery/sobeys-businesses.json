@@ -253,6 +253,18 @@
   },
   {
     "business": "Sobeys",
+    "branch_name": "Sobeys Pharmacy",
+    "city": "Orléans",
+    "province": "ON",
+    "address": "5150 Innes Road",
+    "postal_code": "K4A0G4",
+    "phone": "613 590-7144",
+    "source_url": "https://www.openstreetmap.org/node/4784909437",
+    "latitude": 45.4693182,
+    "longitude": -75.4559865
+  },
+  {
+    "business": "Sobeys",
     "branch_name": "Sobeys",
     "city": "Dartmouth",
     "province": "NS",
@@ -334,6 +346,30 @@
     "source_url": "https://www.sobeys.com/stores/sobeys-timberlea/",
     "latitude": 44.6370498,
     "longitude": -63.7167492
+  },
+  {
+    "business": "Sobeys",
+    "branch_name": "Sobeys Pharmacy",
+    "city": "Ottawa",
+    "province": "ON",
+    "address": "840 March Road",
+    "postal_code": "K2K1X7",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/7341061352",
+    "latitude": 45.3580929,
+    "longitude": -75.9338473
+  },
+  {
+    "business": "Sobeys",
+    "branch_name": "Sobeys Pharmacy",
+    "city": "Peterborough",
+    "province": "ON",
+    "address": "1200 Landsdowne Street West",
+    "postal_code": "K9J2A1",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/7369433855",
+    "latitude": 44.2828414,
+    "longitude": -78.3504724
   },
   {
     "business": "Sobeys",
@@ -514,18 +550,6 @@
     "source_url": "https://www.sobeys.com/stores/sobeys-highland/",
     "latitude": 43.4397613,
     "longitude": -80.5093524
-  },
-  {
-    "business": "Sobeys",
-    "branch_name": "Sobeys",
-    "city": "Orléans",
-    "province": "ON",
-    "address": "5150 Innes Road",
-    "postal_code": "K4A0G4",
-    "phone": "613 590-2205",
-    "source_url": "https://www.sobeys.com/stores/sobeys-trim-innes",
-    "latitude": 45.469447,
-    "longitude": -75.4560943
   },
   {
     "business": "Sobeys",
@@ -970,6 +994,18 @@
     "source_url": "https://www.openstreetmap.org/way/743345669",
     "latitude": 51.2703736,
     "longitude": -113.995242
+  },
+  {
+    "business": "Sobeys",
+    "branch_name": "Sobeys",
+    "city": "Terrebonne",
+    "province": "QC",
+    "address": "1101 Boulevard de la Pinière",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/951676878",
+    "latitude": 45.7055191,
+    "longitude": -73.7210073
   },
   {
     "business": "Sobeys",

@@ -2726,6 +2726,18 @@
   {
     "business": "Dollarama",
     "branch_name": "Dollarama",
+    "city": "Winkler",
+    "province": "MB",
+    "address": "298 Main Street",
+    "postal_code": "R6W2L8",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/94385463",
+    "latitude": 49.1815072,
+    "longitude": -97.9396923
+  },
+  {
+    "business": "Dollarama",
+    "branch_name": "Dollarama",
     "city": "Brandon",
     "province": "MB",
     "address": "809 18th Street",
@@ -2746,6 +2758,18 @@
     "source_url": "https://www.openstreetmap.org/way/97931944",
     "latitude": 43.2429417,
     "longitude": -79.8226269
+  },
+  {
+    "business": "Dollarama",
+    "branch_name": "Dollarama",
+    "city": "Toronto",
+    "province": "ON",
+    "address": "1337 Queen Street West",
+    "postal_code": "M6K1L8",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/112757728",
+    "latitude": 43.6408727,
+    "longitude": -79.4339274
   },
   {
     "business": "Dollarama",
@@ -2930,6 +2954,18 @@
   {
     "business": "Dollarama",
     "branch_name": "Dollarama",
+    "city": "Mont-Royal",
+    "province": "QC",
+    "address": "5805 Avenue Royalmount",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/365995687",
+    "latitude": 45.4909516,
+    "longitude": -73.6733981
+  },
+  {
+    "business": "Dollarama",
+    "branch_name": "Dollarama",
     "city": "Edmonton",
     "province": "AB",
     "address": "2008 38 Avenue NW",
@@ -3070,6 +3106,18 @@
     "source_url": "https://www.dollarama.com/en-CA/locations/on/ottawa-1777-tenth-line-rd",
     "latitude": 45.4663502,
     "longitude": -75.4893183
+  },
+  {
+    "business": "Dollarama",
+    "branch_name": "Dollarama",
+    "city": "Kelowna",
+    "province": "BC",
+    "address": "171 Hollywood Rd S",
+    "postal_code": "V1X3S8",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/675264018",
+    "latitude": 49.8887235,
+    "longitude": -119.398892
   },
   {
     "business": "Dollarama",
@@ -3226,6 +3274,18 @@
     "source_url": "https://www.openstreetmap.org/way/1298274959",
     "latitude": 51.6687596,
     "longitude": -114.1426723
+  },
+  {
+    "business": "Dollarama",
+    "branch_name": "Dollarama",
+    "city": "Québec",
+    "province": "QC",
+    "address": "350 Rue George-Muir",
+    "postal_code": "G2N1L2",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/1324675546",
+    "latitude": 46.895799,
+    "longitude": -71.3146617
   },
   {
     "business": "Dollarama",

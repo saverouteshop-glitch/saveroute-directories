@@ -1369,6 +1369,18 @@
   },
   {
     "business": "IGA",
+    "branch_name": "IGA",
+    "city": "Trois-Rivières",
+    "province": "QC",
+    "address": "6060 Boulevard Jean-XXIII",
+    "postal_code": "G8Z4B5",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/824573998",
+    "latitude": 46.3315212,
+    "longitude": -72.595725
+  },
+  {
+    "business": "IGA",
     "branch_name": "Freson Bros.",
     "city": "Manning",
     "province": "AB",

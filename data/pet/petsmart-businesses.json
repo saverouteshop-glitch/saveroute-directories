@@ -386,6 +386,18 @@
   {
     "business": "PetSmart",
     "branch_name": "PetSmart",
+    "city": "Orillia",
+    "province": "ON",
+    "address": "115 Murphy Road",
+    "postal_code": "L3V0B5",
+    "phone": "705 298-0137",
+    "source_url": "https://www.petsmart.ca/",
+    "latitude": 44.6126571,
+    "longitude": -79.4481802
+  },
+  {
+    "business": "PetSmart",
+    "branch_name": "PetSmart",
     "city": "Truro",
     "province": "NS",
     "address": "245 Robie Street",
