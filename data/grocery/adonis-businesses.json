@@ -1,0 +1,110 @@
+[
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Mississauga",
+    "province": "ON",
+    "address": "1240 Eglinton Avenue West",
+    "postal_code": "L5V1N3",
+    "phone": "905 363-0707",
+    "source_url": "https://groupeadonis.ca/",
+    "latitude": 43.5796578,
+    "longitude": -79.6816992
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Montréal",
+    "province": "QC",
+    "address": "2173 Rue Sainte-Catherine Ouest",
+    "postal_code": "",
+    "phone": "514 933-4747",
+    "source_url": "https://groupeadonis.ca/",
+    "latitude": 45.4904615,
+    "longitude": -73.5834703
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Scarborough",
+    "province": "ON",
+    "address": "20 Ashtonbee Road",
+    "postal_code": "M1L4R5",
+    "phone": "416 642-1515",
+    "source_url": "https://www.openstreetmap.org/node/2926787703",
+    "latitude": 43.7291495,
+    "longitude": -79.2905685
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Laval",
+    "province": "QC",
+    "address": "2655 Boulevard des aristocrates",
+    "postal_code": "H7E0H3",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/4327631262",
+    "latitude": 45.6128835,
+    "longitude": -73.682933
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Montréal",
+    "province": "QC",
+    "address": "225 Rue Peel",
+    "postal_code": "H3C2G6",
+    "phone": "514 905-6499",
+    "source_url": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-griffintown",
+    "latitude": 45.4941437,
+    "longitude": -73.5589069
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Québec",
+    "province": "QC",
+    "address": "1700 rue Bouvier",
+    "postal_code": "G2K1N8",
+    "phone": "",
+    "source_url": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-ville-de-quebec",
+    "latitude": 46.8279693,
+    "longitude": -71.2958797
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Mississauga",
+    "province": "ON",
+    "address": "2561 Stanfield Road",
+    "postal_code": "L4Y1S4",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/33298476",
+    "latitude": 43.6027888,
+    "longitude": -79.5880909
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Montréal",
+    "province": "QC",
+    "address": "7250 Boulevard des Roseraies",
+    "postal_code": "H1M2T5",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/46842671",
+    "latitude": 45.5991693,
+    "longitude": -73.559755
+  },
+  {
+    "business": "Adonis",
+    "branch_name": "Marché Adonis",
+    "city": "Gatineau",
+    "province": "QC",
+    "address": "920 Boulevard Maloney Ouest",
+    "postal_code": "J8T3R6",
+    "phone": "819 317-1737",
+    "source_url": "https://www.groupeadonis.ca/en/find-us/marche-adonis-gatineau",
+    "latitude": 45.4782453,
+    "longitude": -75.6883445
+  }
+]

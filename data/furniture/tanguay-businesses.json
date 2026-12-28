@@ -1,0 +1,50 @@
+[
+  {
+    "business": "Ameublements Tanguay",
+    "branch_name": "Tanguay",
+    "city": "Lasalle",
+    "province": "QC",
+    "address": "7272 Boulevard Newman",
+    "postal_code": "H8N2X2",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/7410434277",
+    "latitude": 45.4418183,
+    "longitude": -73.6173205
+  },
+  {
+    "business": "Ameublements Tanguay",
+    "branch_name": "Tanguay",
+    "city": "Brossard",
+    "province": "QC",
+    "address": "9500 Boulevard Taschereau",
+    "postal_code": "J4X2W2",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/8176664836",
+    "latitude": 45.4325914,
+    "longitude": -73.4792281
+  },
+  {
+    "business": "Ameublements Tanguay",
+    "branch_name": "Ameublements Tanguay",
+    "city": "Trois-Rivières",
+    "province": "QC",
+    "address": "2200 Rue des Vitrines",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/13808105625",
+    "latitude": 46.3197791,
+    "longitude": -72.5858061
+  },
+  {
+    "business": "Ameublements Tanguay",
+    "branch_name": "Tanguay",
+    "city": "Montréal",
+    "province": "QC",
+    "address": "6700 Rue Jean-Talon Est",
+    "postal_code": "H1S1N1",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/285262569",
+    "latitude": 45.5934957,
+    "longitude": -73.5717002
+  }
+]
