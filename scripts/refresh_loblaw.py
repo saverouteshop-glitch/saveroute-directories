@@ -1,6 +1,7 @@
 import json, pathlib, re, time, urllib.request
 
-API_BASE = "https://" + "api.pcexpress.ca/pcx-bff/api/v1/pickup-locations?bannerIds="
+API_HOST = "api." + "pcexpress.ca"
+API_PATH = "/pcx-bff/api/v1/pickup-locations?bannerIds="
 
 PROV_MAP = {
     "quebec": "QC", "québec": "QC", "qc": "QC",
@@ -42,12 +43,14 @@ def fmt_phone(raw):
 
 def fetch_banner(banner_id, label, domain, out_path, min_count):
     base_url = "https://" + domain
-    url = API_BASE + banner_id
+    url = "https://" + API_HOST + API_PATH + banner_id
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        "Accept": "application/json",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-CA,en;q=0.9,fr-CA;q=0.8",
         "Origin": base_url,
         "Referer": base_url + "/",
+        "Site-Banner": banner_id,
     })
     try:
         with urllib.request.urlopen(req, timeout=35) as r:
