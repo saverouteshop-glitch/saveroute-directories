@@ -28,19 +28,20 @@ POSTAL_PREFIX_PROV = {
 
 CHAINS = [
     ("Metro", r"^Metro(\s+Plus)?$", "data/grocery/metro-businesses.json", 50),
-    ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 20),
-    ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 20),
-    ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 5),
+    ("Super C", r"^Super\s*C$", "data/grocery/superc-businesses.json", 5),
+    ("Food Basics", r"^Food\s*Basics$", "data/grocery/foodbasics-businesses.json", 5),
+    ("Adonis", r"^(Marché\s+)?Adonis$", "data/grocery/adonis-businesses.json", 3),
     ("IGA", r"^IGA(\s+(Extra|Coop|express))?$", "data/grocery/iga-businesses.json", 40),
     ("Sobeys", r"^Sobeys(\s+Extra)?$", "data/grocery/sobeys-businesses.json", 40),
     ("Safeway", r"^Safeway$", "data/grocery/safeway-businesses.json", 25),
-    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 25),
+    ("FreshCo", r"^(Chalo!\s*)?FreshCo$", "data/grocery/freshco-businesses.json", 15),
     ("Walmart", r"^Walmart(\s+Supercentre)?$", "data/grocery/walmart-businesses.json", 40),
     ("Costco", r"^Costco(\s+Wholesale)?$", "data/grocery/costco-businesses.json", 40),
-    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 30),
+    ("Giant Tiger", r"^(Giant\s*Tiger|Tigre\s*Géant)$", "data/department/giant-tiger-businesses.json", 15),
     ("Dollarama", r"^Dollarama$", "data/department/dollarama-businesses.json", 150),
-    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 80),
+    ("Canadian Tire", r"^Canadian\s*Tire$", "data/hardware/canadian-tire-businesses.json", 30),
 ]
+
 
 def fmt_phone(raw):
     d = re.sub(r"\D", "", str(raw or ""))
