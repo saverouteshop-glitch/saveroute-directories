@@ -20,7 +20,7 @@ jobs:
       - name: Commit updated JSON files
         run: |
           git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@https://github.com'
+          git config user.email 'github-actions@saveroute.shop'
           git add data/
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh Canadian store directories'
