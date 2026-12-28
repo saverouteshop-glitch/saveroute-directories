@@ -1,0 +1,111 @@
+import json, pathlib, re, sys, time, urllib.request
+
+PROV_MAP = {
+    "quebec": "QC", "québec": "QC", "qc": "QC",
+    "ontario": "ON", "on": "ON",
+    "british columbia": "BC", "colombie-britannique": "BC", "bc": "BC",
+    "alberta": "AB", "ab": "AB",
+    "saskatchewan": "SK", "sk": "SK",
+    "manitoba": "MB", "mb": "MB",
+    "new brunswick": "NB", "nouveau-brunswick": "NB", "nb": "NB",
+    "nova scotia": "NS", "nouvelle-écosse": "NS", "ns": "NS",
+    "prince edward island": "PE", "île-du-prince-édouard": "PE", "pe": "PE",
+    "newfoundland and labrador": "NL", "terre-neuve-et-labrador": "NL", "nl": "NL",
+    "yukon": "YT", "yt": "YT",
+    "northwest territories": "NT", "territoires du nord-ouest": "NT", "nt": "NT",
+    "nunavut": "NU", "nu": "NU",
+}
+
+BANNERS = [
+    ("maxi", "Maxi", "https://maxi.ca", "data/grocery/maxi-businesses.json", 150),
+    ("provigo", "Provigo", "https://provigo.ca", "data/grocery/provigo-businesses.json", 40),
+    ("loblaw", "Loblaws", "https://loblaws.ca", "data/grocery/loblaws-businesses.json", 40),
+    ("nofrills", "No Frills", "https://nofrills.ca", "data/grocery/nofrills-businesses.json", 150),
+    ("superstore", "Real Canadian Superstore", "https://realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 80),
+    ("zehrs", "Zehrs", "https://zehrs.ca", "data/grocery/zehrs-businesses.json", 25),
+    ("fortinos", "Fortinos", "https://fortinos.ca", "data/grocery/fortinos-businesses.json", 15),
+    ("independent", "Your Independent Grocer", "https://yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 50),
+    ("valumart", "Valu-mart", "https://valumart.ca", "data/grocery/valumart-businesses.json", 15),
+    ("atlanticsuperstore", "Atlantic Superstore", "https://atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 30),
+    ("dominion", "Dominion", "https://dominionstores.ca", "data/grocery/dominion-businesses.json", 8),
+    ("wholesaleclub", "Wholesale Club", "https://wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 20),
+    ("sdm", "Shoppers Drug Mart", "https://shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 500),
+]
+
+def fmt_phone(raw):
+    d = re.sub(r"\D", "", str(raw or ""))
+    if len(d) == 11 and d.startswith("1"):
+        d = d[1:]
+    return f"{d[:3]} {d[3:6]}-{d[6:]}" if len(d) == 10 else str(raw or "").strip()
+
+def fetch_banner(banner_id, label, base_url, out_path, min_count):
+    url = f"https://pcexpress.ca{banner_id}"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "Accept": "application/json",
+        "Origin": base_url,
+        "Referer": base_url + "/",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=35) as r:
+            items = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"[SKIP] {label}: fetch failed ({e})")
+        return
+
+    if not isinstance(items, list):
+        print(f"[SKIP] {label}: unexpected payload")
+        return
+
+    rows = []
+    seen = set()
+    for s in items:
+        if not isinstance(s, dict):
+            continue
+        addr_obj = s.get("address") or {}
+        prov_raw = str(addr_obj.get("region") or "").strip().lower()
+        prov = PROV_MAP.get(prov_raw, prov_raw.upper()[:2])
+        city = str(addr_obj.get("town") or "").strip()
+        line1 = str(addr_obj.get("line1") or "").strip()
+        line2 = str(addr_obj.get("line2") or "").strip()
+        address = f"{line1}, {line2}".strip(", ") if line2 else line1
+        postal = re.sub(r"\s+", "", str(addr_obj.get("postalCode") or "")).upper()
+        store_id = str(s.get("storeId") or s.get("pickupLocationId") or "").strip()
+        if not (city and prov and address):
+            continue
+        biz_name = "Pharmaprix" if (banner_id == "sdm" and prov == "QC") else label
+        source_url = f"{base_url}/store-locator/details/{store_id}" if store_id else base_url
+        if source_url in seen:
+            continue
+        seen.add(source_url)
+        geo = s.get("geoPoint") or {}
+        row = {
+            "business": biz_name,
+            "branch_name": str(s.get("name") or "").strip(),
+            "city": city,
+            "province": prov,
+            "address": address,
+            "postal_code": postal,
+            "phone": fmt_phone(s.get("orderContactNumber")),
+            "source_url": source_url,
+        }
+        if geo.get("latitude") is not None and geo.get("longitude") is not None:
+            row["latitude"] = geo["latitude"]
+            row["longitude"] = geo["longitude"]
+        rows.append(row)
+
+    if len(rows) < min_count:
+        print(f"[SKIP] {label}: only {len(rows)} valid stores (expected >= {min_count}); keeping previous file")
+        return
+
+    p = pathlib.Path(out_path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".tmp")
+    tmp.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(p)
+    print(f"[OK] {label}: saved {len(rows)} stores -> {out_path}")
+
+if __name__ == "__main__":
+    for b in BANNERS:
+        fetch_banner(*b)
+        time.sleep(1.5)
