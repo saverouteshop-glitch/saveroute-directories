@@ -1,0 +1,122 @@
+[
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Barrie",
+    "province": "ON",
+    "address": "81 Bryne Drive",
+    "postal_code": "L4N8V8",
+    "phone": "705 730-1777",
+    "source_url": "https://www.leons.ca/",
+    "latitude": 44.3543255,
+    "longitude": -79.6914766
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Richmond",
+    "province": "BC",
+    "address": "110-2633 Sweden Way",
+    "postal_code": "V6V2Z6",
+    "phone": "604 214-2440",
+    "source_url": "https://www.openstreetmap.org/node/4019024302",
+    "latitude": 49.1937026,
+    "longitude": -123.083109
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Langley",
+    "province": "BC",
+    "address": "20065 Langley Bypass",
+    "postal_code": "V3A8R6",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/node/5532107921",
+    "latitude": 49.1145976,
+    "longitude": -122.666672
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Kelowna",
+    "province": "BC",
+    "address": "2271 Harvey Avenue",
+    "postal_code": "V1Y6H2",
+    "phone": "250 979-1762",
+    "source_url": "https://www.leons.ca/pages/store-kelowna",
+    "latitude": 49.8799702,
+    "longitude": -119.4389193
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Edmonton",
+    "province": "AB",
+    "address": "4939 52 Avenue NW",
+    "postal_code": "T6B3L5",
+    "phone": "780 468-5511",
+    "source_url": "https://www.leons.ca/furniture-store/edmonton-south-alberta-canada",
+    "latitude": 53.4888543,
+    "longitude": -113.4165578
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Whitby",
+    "province": "ON",
+    "address": "1500 Victoria Street East",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.leons.ca/pages/store-whitby",
+    "latitude": 43.8670654,
+    "longitude": -78.9084365
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Newmarket",
+    "province": "ON",
+    "address": "25 Harry Walker Parkway",
+    "postal_code": "",
+    "phone": "",
+    "source_url": "https://www.leons.ca/pages/store-newmarket",
+    "latitude": 44.0685535,
+    "longitude": -79.4251621
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Calgary",
+    "province": "AB",
+    "address": "6825 11 Street SE",
+    "postal_code": "T2H2S1",
+    "phone": "403 253-0191",
+    "source_url": "https://www.leons.ca/",
+    "latitude": 50.9926522,
+    "longitude": -114.0415992
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's",
+    "city": "Happy Valley Goose Bay",
+    "province": "NL",
+    "address": "168 Hamilton River Road",
+    "postal_code": "A0P1E0",
+    "phone": "709 896-5593",
+    "source_url": "https://www.leons.ca/pages/store-happy-valley-goose-bay",
+    "latitude": 53.2983467,
+    "longitude": -60.3186628
+  },
+  {
+    "business": "Leon's",
+    "branch_name": "Leon's Furniture",
+    "city": "Medicine Hat",
+    "province": "AB",
+    "address": "1356 Trans Canada Way Southeast",
+    "postal_code": "T1B3Z9",
+    "phone": "",
+    "source_url": "https://www.openstreetmap.org/way/551368790",
+    "latitude": 50.0050911,
+    "longitude": -110.6581452
+  }
+]
