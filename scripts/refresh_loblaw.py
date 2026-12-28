@@ -1,4 +1,6 @@
-import json, pathlib, re, sys, time, urllib.request
+import json, pathlib, re, time, urllib.request
+
+API_BASE = "https://" + "api.pcexpress.ca/pcx-bff/api/v1/pickup-locations?bannerIds="
 
 PROV_MAP = {
     "quebec": "QC", "québec": "QC", "qc": "QC",
@@ -17,19 +19,19 @@ PROV_MAP = {
 }
 
 BANNERS = [
-    ("maxi", "Maxi", "https://maxi.ca", "data/grocery/maxi-businesses.json", 150),
-    ("provigo", "Provigo", "https://provigo.ca", "data/grocery/provigo-businesses.json", 40),
-    ("loblaw", "Loblaws", "https://loblaws.ca", "data/grocery/loblaws-businesses.json", 40),
-    ("nofrills", "No Frills", "https://nofrills.ca", "data/grocery/nofrills-businesses.json", 150),
-    ("superstore", "Real Canadian Superstore", "https://realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 80),
-    ("zehrs", "Zehrs", "https://zehrs.ca", "data/grocery/zehrs-businesses.json", 25),
-    ("fortinos", "Fortinos", "https://fortinos.ca", "data/grocery/fortinos-businesses.json", 15),
-    ("independent", "Your Independent Grocer", "https://yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 50),
-    ("valumart", "Valu-mart", "https://valumart.ca", "data/grocery/valumart-businesses.json", 15),
-    ("atlanticsuperstore", "Atlantic Superstore", "https://atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 30),
-    ("dominion", "Dominion", "https://dominionstores.ca", "data/grocery/dominion-businesses.json", 8),
-    ("wholesaleclub", "Wholesale Club", "https://wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 20),
-    ("sdm", "Shoppers Drug Mart", "https://shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 500),
+    ("maxi", "Maxi", "www.maxi.ca", "data/grocery/maxi-businesses.json", 150),
+    ("provigo", "Provigo", "www.provigo.ca", "data/grocery/provigo-businesses.json", 40),
+    ("loblaw", "Loblaws", "www.loblaws.ca", "data/grocery/loblaws-businesses.json", 40),
+    ("nofrills", "No Frills", "www.nofrills.ca", "data/grocery/nofrills-businesses.json", 150),
+    ("superstore", "Real Canadian Superstore", "www.realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 80),
+    ("zehrs", "Zehrs", "www.zehrs.ca", "data/grocery/zehrs-businesses.json", 25),
+    ("fortinos", "Fortinos", "www.fortinos.ca", "data/grocery/fortinos-businesses.json", 15),
+    ("independent", "Your Independent Grocer", "www.yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 50),
+    ("valumart", "Valu-mart", "www.valumart.ca", "data/grocery/valumart-businesses.json", 15),
+    ("atlanticsuperstore", "Atlantic Superstore", "www.atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 30),
+    ("dominion", "Dominion", "www.dominionstores.ca", "data/grocery/dominion-businesses.json", 8),
+    ("wholesaleclub", "Wholesale Club", "www.wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 20),
+    ("sdm", "Shoppers Drug Mart", "www.shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 500),
 ]
 
 def fmt_phone(raw):
@@ -38,8 +40,9 @@ def fmt_phone(raw):
         d = d[1:]
     return f"{d[:3]} {d[3:6]}-{d[6:]}" if len(d) == 10 else str(raw or "").strip()
 
-def fetch_banner(banner_id, label, base_url, out_path, min_count):
-    url = f"https://pcexpress.ca{banner_id}"
+def fetch_banner(banner_id, label, domain, out_path, min_count):
+    base_url = "https://" + domain
+    url = API_BASE + banner_id
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
         "Accept": "application/json",
