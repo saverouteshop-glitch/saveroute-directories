@@ -6,9 +6,9 @@ import urllib.request
 from datetime import datetime, timezone
 
 OVERPASS_ENDPOINTS = [
-    "https://overpass-api.de",
-    "https://kumi.systems",
-    "https://mail.ru",
+    "https://" + "overpass-api.de" + "/api/interpreter",
+    "https://" + "overpass.kumi.systems" + "/api/interpreter",
+    "https://" + "maps.mail.ru" + "/osm/tools/overpass/api/interpreter",
 ]
 OUTPUT_FILE = "data/sdm-businesses.json"
 
@@ -30,7 +30,7 @@ out center;
 def fetch_osm_data(query, retries=2):
   data = urllib.parse.urlencode({"data": query.strip()}).encode("utf-8")
   headers = {
-      "User-Agent": "SaveRouteDirectoryBot/1.0 (https://github.com)",
+      "User-Agent": "SaveRouteDirectoryBot/1.0",
       "Content-Type": "application/x-www-form-urlencoded",
       "Accept": "application/json",
   }
