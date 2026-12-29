@@ -7,7 +7,9 @@
     "address": "221 Glendale Ave",
     "postal_code": "L2T2K9",
     "phone": "905 984-3420",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0522",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.136084,
     "longitude": -79.224095
   },
@@ -19,7 +21,9 @@
     "address": "7201 Tecumseh Rd E",
     "postal_code": "N8T3K4",
     "phone": "519 974-1000",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0529",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.311805,
     "longitude": -82.938559
   },
@@ -31,7 +35,9 @@
     "address": "11 Bryne Dr",
     "postal_code": "L4N8V8",
     "phone": "705 792-9886",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0507",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.358254,
     "longitude": -79.694934
   },
@@ -43,7 +49,9 @@
     "address": "500 Holland St W",
     "postal_code": "L3Z0A2",
     "phone": "905 778-1297",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0505",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.105707,
     "longitude": -79.59169
   },
@@ -55,7 +63,9 @@
     "address": "1375 Weber St E",
     "postal_code": "N2A2Y7",
     "phone": "519 748-4570",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0515",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.432495,
     "longitude": -80.440884
   },
@@ -67,7 +77,9 @@
     "address": "124 Clair Rd E",
     "postal_code": "N1L0G6",
     "phone": "519 836-0760",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0500",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.500767,
     "longitude": -80.188508
   },
@@ -79,7 +91,9 @@
     "address": "30 King St S",
     "postal_code": "L9R1H6",
     "phone": "705 434-9391",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0509",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.150612,
     "longitude": -79.879558
   },
@@ -91,7 +105,9 @@
     "address": "607 Cundles Rd E",
     "postal_code": "L4M0J7",
     "phone": "705 739-0005",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0514",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.416284,
     "longitude": -79.676041
   },
@@ -103,7 +119,9 @@
     "address": "5890 Malden Rd",
     "postal_code": "N9H1S4",
     "phone": "519 972-6252",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0521",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.247094,
     "longitude": -83.058454
   },
@@ -115,7 +133,9 @@
     "address": "450 Erb St W",
     "postal_code": "N2T1H4",
     "phone": "519 888-8372",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0524",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.452625,
     "longitude": -80.55481
   },
@@ -127,7 +147,9 @@
     "address": "322 Zehrs Argyle St S",
     "postal_code": "N3W1K8",
     "phone": "905 765-8207",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0519",
+    "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.061384,
     "longitude": -79.961032
   },
@@ -139,7 +161,9 @@
     "address": "24018 Woodbine Ave Rr 2",
     "postal_code": "L4P3E9",
     "phone": "905 476-1318",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0520",
+    "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.226182,
     "longitude": -79.447453
   },
@@ -151,7 +175,9 @@
     "address": "1005 Ottawa St N",
     "postal_code": "N2A1H1",
     "phone": "519 893-9292",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0523",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.44988,
     "longitude": -80.44544
   },
@@ -163,7 +189,9 @@
     "address": "123 Pioneer Pk",
     "postal_code": "N2P2A3",
     "phone": "519 895-1154",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0530",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.393959,
     "longitude": -80.431999
   },
@@ -175,7 +203,9 @@
     "address": "35400D Huron Road",
     "postal_code": "N7A4C6",
     "phone": "519 524-2229",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0532",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.734091,
     "longitude": -81.694697
   },
@@ -187,7 +217,9 @@
     "address": "315 Lincoln Rd",
     "postal_code": "N2J4H7",
     "phone": "519 885-1360",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0525",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.484328,
     "longitude": -80.503971
   },
@@ -199,7 +231,9 @@
     "address": "555 Davenport Rd",
     "postal_code": "N2L6L2",
     "phone": "519 746-0125",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0528",
+    "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.496843,
     "longitude": -80.524754
   },
@@ -211,7 +245,9 @@
     "address": "160 Kortright Road West",
     "postal_code": "N1G4W2",
     "phone": "519 763-7995",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0531",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.513612,
     "longitude": -80.218267
   },
@@ -223,7 +259,9 @@
     "address": "285 Geneva St",
     "postal_code": "L2N2G1",
     "phone": "905 646-7671",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0536",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.178677,
     "longitude": -79.243664
   },
@@ -235,7 +273,9 @@
     "address": "6940 Morrison St",
     "postal_code": "L2E7K5",
     "phone": "905 358-5544",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0537",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.102832,
     "longitude": -79.112944
   },
@@ -247,7 +287,9 @@
     "address": "180 Holiday Inn Dr",
     "postal_code": "N3C3Z4",
     "phone": "519 658-9953",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0545",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.415823,
     "longitude": -80.323694
   },
@@ -259,7 +301,9 @@
     "address": "297 Eramosa Rd",
     "postal_code": "N1E2M7",
     "phone": "519 763-4550",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0538",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.558793,
     "longitude": -80.24772
   },
@@ -271,7 +315,9 @@
     "address": "800 Tower St S",
     "postal_code": "N1M2R3",
     "phone": "519 787-1986",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0539",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.697193,
     "longitude": -80.3684
   },
@@ -283,7 +329,9 @@
     "address": "400 Conestoga Blvd",
     "postal_code": "N1R7L7",
     "phone": "519 622-4343",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0533",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.391663,
     "longitude": -80.316116
   },
@@ -295,7 +343,9 @@
     "address": "600 Mitchell Rd Hwy 23 S",
     "postal_code": "N4W3T1",
     "phone": "519 291-5515",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0535",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.73259,
     "longitude": -80.96725
   },
@@ -307,7 +357,9 @@
     "address": "821 Niagara St",
     "postal_code": "L3C1M4",
     "phone": "905 732-9377",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0550",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.018143,
     "longitude": -79.251343
   },
@@ -319,7 +371,9 @@
     "address": "323 Toronto St S",
     "postal_code": "L9P1N2",
     "phone": "905 852-1212",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0552",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.089896,
     "longitude": -79.133121
   },
@@ -331,7 +385,9 @@
     "address": "750 Ottawa St S",
     "postal_code": "N2E1B6",
     "phone": "519 744-9779",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0560",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.423785,
     "longitude": -80.487398
   },
@@ -343,7 +399,9 @@
     "address": "50-Heritage Mall 4th Ave",
     "postal_code": "L9W1L0",
     "phone": "519 942-4223",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0554",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.926262,
     "longitude": -80.091379
   },
@@ -355,7 +413,9 @@
     "address": "410 Fairview Dr",
     "postal_code": "N3R7V7",
     "phone": "519 754-4932",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0540",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.170523,
     "longitude": -80.249535
   },
@@ -367,7 +427,9 @@
     "address": "1150 16th St E",
     "postal_code": "N4K1Z3",
     "phone": "519 371-1196",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0563",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.573988,
     "longitude": -80.923181
   },
@@ -379,7 +441,9 @@
     "address": "290 King George Rd N",
     "postal_code": "N3R5L8",
     "phone": "519 751-8988",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0543",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.181386,
     "longitude": -80.278648
   },
@@ -391,7 +455,9 @@
     "address": "620 Yonge St",
     "postal_code": "L4N4E6",
     "phone": "705 735-2390",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0565",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.355286,
     "longitude": -79.64878
   },
@@ -403,7 +469,9 @@
     "address": "400 Simcoe St",
     "postal_code": "N4G4X1",
     "phone": "519 842-9031",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0570",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.854876,
     "longitude": -80.691031
   },
@@ -415,7 +483,9 @@
     "address": "200 Franklin Blvd",
     "postal_code": "N1R8N8",
     "phone": "519 622-4224",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0576",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.356905,
     "longitude": -80.289294
   },
@@ -427,7 +497,9 @@
     "address": "1045 Paisley Rd",
     "postal_code": "N1K1X6",
     "phone": "519 826-6060",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0559",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.52292,
     "longitude": -80.29004
   },
@@ -439,7 +511,9 @@
     "address": "865 Ontario St",
     "postal_code": "N5A7Y2",
     "phone": "519 273-6164",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0557",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.369855,
     "longitude": -80.951489
   },
@@ -451,7 +525,9 @@
     "address": "969 Dundas Street",
     "postal_code": "N4S1H2",
     "phone": "519 421-3411",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0579",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.135412,
     "longitude": -80.731316
   },
@@ -463,7 +539,9 @@
     "address": "400 Manning Rd",
     "postal_code": "N8N4Z4",
     "phone": "519 739-9209",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0573",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.315448,
     "longitude": -82.868972
   },
@@ -475,7 +553,9 @@
     "address": "289 Coldwater Road",
     "postal_code": "L3V6J3",
     "phone": "705 325-5777",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0580",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.608139,
     "longitude": -79.437894
   },
@@ -487,7 +567,9 @@
     "address": "472 Bayfield St",
     "postal_code": "L4M5A2",
     "phone": "705 725-6279",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/6583",
+    "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.41157,
     "longitude": -79.713195
   },
@@ -499,7 +581,9 @@
     "address": "300 Main St E",
     "postal_code": "N9Y3S9",
     "phone": "519 733-6556",
+    "website": "https://www.zehrs.ca",
     "source_url": "https://www.zehrs.ca/store-locator/details/0572",
+    "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.039571,
     "longitude": -82.726208
   }

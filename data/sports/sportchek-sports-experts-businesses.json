@@ -7,7 +7,9 @@
     "address": "788 Robson Street",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/638771019",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Su-Tu 10:00-19:00; We-Fr 10:00-21:00; Sa 10:00-20:00",
     "latitude": 49.2817537,
     "longitude": -123.120863
   },
@@ -19,7 +21,9 @@
     "address": "2271 Harvey Avenue",
     "postal_code": "V1Y6H2",
     "phone": "250 860-7669",
+    "website": "https://www.sportchek.ca/en/store-details/bc/kelowna-sport-chek-335.html",
     "source_url": "https://www.sportchek.ca/en/store-details/bc/kelowna-sport-chek-335.html",
+    "hours": "Sa-We 10:00-18:00; Th-Fr 10:00-20:00",
     "latitude": 49.8788442,
     "longitude": -119.4416094
   },
@@ -31,7 +35,8 @@
     "address": "1380 Mountain Road",
     "postal_code": "E1C2T8",
     "phone": "506 382-9302",
-    "source_url": "https://www.openstreetmap.org/node/1352175477",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 46.1088139,
     "longitude": -64.8313711
   },
@@ -43,7 +48,8 @@
     "address": "2445 Appleby Line",
     "postal_code": "L7L0B6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/1540281370",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 43.4055075,
     "longitude": -79.8034727
   },
@@ -55,7 +61,9 @@
     "address": "3401 Dufferin Street",
     "postal_code": "M6A2T9",
     "phone": "416 787-1641",
+    "website": "https://www.sportchek.ca/",
     "source_url": "https://www.sportchek.ca/",
+    "hours": "Mo 11:00-18:00; Tu-Su 11:00-19:00",
     "latitude": 43.7268932,
     "longitude": -79.4511562
   },
@@ -67,7 +75,8 @@
     "address": "162 North Queen Street",
     "postal_code": "M9C1A8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2112411261",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 43.6200761,
     "longitude": -79.5573552
   },
@@ -79,7 +88,8 @@
     "address": "25 Lemlair Row",
     "postal_code": "B3B0C6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2611354633",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 44.6996309,
     "longitude": -63.5661612
   },
@@ -91,7 +101,8 @@
     "address": "19800 Lougheed Highway",
     "postal_code": "V3Y2W1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2637913432",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 49.222714,
     "longitude": -122.672921
   },
@@ -103,7 +114,9 @@
     "address": "930 Rue Sainte-Catherine Ouest",
     "postal_code": "H3B1E2",
     "phone": "514 866-1914",
+    "website": "https://sportsexperts.ca/",
     "source_url": "https://sportsexperts.ca/",
+    "hours": "Mo-Fr 10:00-21:00; Sa-Su 10:00-18:00",
     "latitude": 45.5013782,
     "longitude": -73.5713666
   },
@@ -115,7 +128,9 @@
     "address": "430 Topsail Road",
     "postal_code": "A1E4N1",
     "phone": "709 364-7068",
+    "website": "https://www.sportchek.ca/en/store-details/nl/sc-st-john-s-the-village-centre-371.html",
     "source_url": "https://www.sportchek.ca/en/store-details/nl/sc-st-john-s-the-village-centre-371.html",
+    "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-17:00",
     "latitude": 47.5348005,
     "longitude": -52.7518153
   },
@@ -127,7 +142,9 @@
     "address": "181 Damascus Road",
     "postal_code": "B4A0C2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4695721109",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Fr 09:30-21:00; Sa 09:30-19:00; Su 11:00-17:00",
     "latitude": 44.7508959,
     "longitude": -63.6477443
   },
@@ -139,7 +156,8 @@
     "address": "35 Montée de Sandy Beach",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/5043075507",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 48.8244022,
     "longitude": -64.4736833
   },
@@ -151,6 +169,7 @@
     "address": "7001 Mumford Road",
     "postal_code": "B3L2H8",
     "phone": "",
+    "website": "https://www.sportchek.ca/",
     "source_url": "https://www.sportchek.ca/",
     "latitude": 44.6485897,
     "longitude": -63.6201417
@@ -163,7 +182,9 @@
     "address": "454 Rd 17 #110",
     "postal_code": "K6A2R2",
     "phone": "613 632-0793",
+    "website": "http://intersport.ca",
     "source_url": "http://intersport.ca",
+    "hours": "Mo-We 09:00-17:30, Th-Fr 09:00-21:00, Sa 09:00-17:00, Su 10:00-16:00",
     "latitude": 45.5913959,
     "longitude": -74.5947177
   },
@@ -175,7 +196,9 @@
     "address": "48 Crowfoot Terrace NW",
     "postal_code": "T3G4J8",
     "phone": "403 241-4803",
-    "source_url": "https://www.openstreetmap.org/node/5217307231",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
     "latitude": 51.1279757,
     "longitude": -114.200058
   },
@@ -187,7 +210,9 @@
     "address": "130 Young Street",
     "postal_code": "L9R1P8",
     "phone": "705 434-0041",
-    "source_url": "https://www.openstreetmap.org/node/5341720454",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Fr 10:00-21:00, Sa 10:00-18:00, Su 11:00-17:00",
     "latitude": 44.148891,
     "longitude": -79.8858756
   },
@@ -199,7 +224,9 @@
     "address": "151 Century Road",
     "postal_code": "T7X0C8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/5371816762",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Sa 09:00-21:00; Su 10:00-18:00",
     "latitude": 53.5424825,
     "longitude": -113.8779032
   },
@@ -211,7 +238,9 @@
     "address": "7501 Ray Nelson Drive",
     "postal_code": "T9V0X9",
     "phone": "780 872-5246",
-    "source_url": "https://www.openstreetmap.org/node/5732923109",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Su 11:00-18:00; Mo 10:00-20:00; Tu 10:00-19:00; We 10:00-19:00; Th 10:00-19:00; Fr 10:00-19:00; Sa 10:00-18:00",
     "latitude": 53.2760722,
     "longitude": -110.056098
   },
@@ -223,7 +252,9 @@
     "address": "19705 Fraser Highway",
     "postal_code": "V3A7E9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/6071509297",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-We 09:30-18:00; Th-Fr 08:00-21:00; Sa 09:30-18:00; Su 11:00-18:00",
     "latitude": 49.1139631,
     "longitude": -122.6771271
   },
@@ -235,7 +266,8 @@
     "address": "100 Southbank Boulevard",
     "postal_code": "T1S0G1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/6816916990",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 50.7053402,
     "longitude": -113.9488224
   },
@@ -247,7 +279,8 @@
     "address": "2929 Barnet Hwy",
     "postal_code": "V3B5R5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7165939641",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 49.2798702,
     "longitude": -122.798543
   },
@@ -259,7 +292,8 @@
     "address": "3035 Boulevard Le Carrefour",
     "postal_code": "H7T1C8",
     "phone": "450 682-0032",
-    "source_url": "https://www.openstreetmap.org/node/8132706718",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 45.5699747,
     "longitude": -73.7533419
   },
@@ -271,7 +305,9 @@
     "address": "400 King Street",
     "postal_code": "S4A2B4",
     "phone": "306 636-6930",
+    "website": "https://www.sportchek.ca/stores/estevan.html",
     "source_url": "https://www.sportchek.ca/stores/estevan.html",
+    "hours": "Mo-Sa 09:00-18:00; Su 12:00-17:00",
     "latitude": 49.1452738,
     "longitude": -102.97834
   },
@@ -283,7 +319,9 @@
     "address": "421 LaHave Street",
     "postal_code": "B4V3A2",
     "phone": "902 527-0281",
-    "source_url": "https://www.openstreetmap.org/node/11162087326",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-17:00",
     "latitude": 44.3783523,
     "longitude": -64.5165393
   },
@@ -295,7 +333,8 @@
     "address": "825 Rue Saint-Charles Ouest",
     "postal_code": "J4K2V1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/11215559359",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 45.5287732,
     "longitude": -73.515817
   },
@@ -307,7 +346,9 @@
     "address": "1017 Brodie Drive",
     "postal_code": "L3V7X6",
     "phone": "705 326-4411",
+    "website": "https://www.sportchek.ca",
     "source_url": "https://www.sportchek.ca",
+    "hours": "Mo-Fr 10:00-21:00; Sa 09:30-18:00,11:00-17:00",
     "latitude": 44.6308775,
     "longitude": -79.4367855
   },
@@ -319,7 +360,8 @@
     "address": "8125 Ontario Street",
     "postal_code": "V5X0A7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/13117165682",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 49.2111376,
     "longitude": -123.1076813
   },
@@ -331,7 +373,9 @@
     "address": "2700 Boulevard Laurier",
     "postal_code": "G1V3M7",
     "phone": "418 659-4547",
+    "website": "https://www.sportsexperts.ca/",
     "source_url": "https://www.sportsexperts.ca/",
+    "hours": "Mo-Fr 09:30-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 46.7711993,
     "longitude": -71.2863261
   },
@@ -343,7 +387,9 @@
     "address": "9255 Woodbine Avenue",
     "postal_code": "L6C1Y9",
     "phone": "",
+    "website": "http://www.sportchek.ca/",
     "source_url": "http://www.sportchek.ca/",
+    "hours": "Mo-Fr 10:00-21:00; Sa 09:30-18:00; Su 11:00-18:00",
     "latitude": 43.8696259,
     "longitude": -79.3626031
   },
@@ -355,7 +401,9 @@
     "address": "1320 99 Street NW",
     "postal_code": "T6N0A8",
     "phone": "780 435-8488",
+    "website": "https://www.sportchek.ca/en/store-details/ab/south-edmonton-common-sport-chek-308.html",
     "source_url": "https://www.sportchek.ca/en/store-details/ab/south-edmonton-common-sport-chek-308.html",
+    "hours": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 53.4418381,
     "longitude": -113.484623
   },
@@ -367,7 +415,9 @@
     "address": "207 Boulevard des Grives",
     "postal_code": "J9A0C7",
     "phone": "819 777-2222",
+    "website": "https://www.sportsexperts.ca/en-CA/stores/s-sports-experts-atmosphere-carrefour-du-plateau-des-grives/755",
     "source_url": "https://www.sportsexperts.ca/en-CA/stores/s-sports-experts-atmosphere-carrefour-du-plateau-des-grives/755",
+    "hours": "Mo-Tu 10:00-18:00; We 10:00-20:00; Th-Fr 10:00-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4315157,
     "longitude": -75.78061
   },
@@ -379,7 +429,9 @@
     "address": "3737 17 Street NW",
     "postal_code": "T6T1A7",
     "phone": "587 463-4437",
+    "website": "https://www.sportchek.ca/stores/tamarack.html",
     "source_url": "https://www.sportchek.ca/stores/tamarack.html",
+    "hours": "Mo-Fr 09:30-21:00; Sa 09:30-19:00; Su 11:00-18:00",
     "latitude": 53.4753004,
     "longitude": -113.3668809
   },
@@ -391,7 +443,9 @@
     "address": "550 King Street North",
     "postal_code": "N2L5W6",
     "phone": "519 886-6336",
+    "website": "https://www.sportchek.ca/stores/sc-waterloo-conestoga-mall.html",
     "source_url": "https://www.sportchek.ca/stores/sc-waterloo-conestoga-mall.html",
+    "hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 11:00-17:00",
     "latitude": 43.4997187,
     "longitude": -80.5274017
   },
@@ -403,7 +457,9 @@
     "address": "689 Westville Road",
     "postal_code": "B2H2J6",
     "phone": "902 755-6139",
+    "website": "https://www.sportchek.ca/",
     "source_url": "https://www.sportchek.ca/",
+    "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-17:00",
     "latitude": 45.5803281,
     "longitude": -62.6663173
   },
@@ -415,7 +471,8 @@
     "address": "245 Robie Street",
     "postal_code": "B2N5N6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1341973550",
+    "website": "https://www.sportchek.ca",
+    "source_url": "https://www.sportchek.ca",
     "latitude": 45.3707738,
     "longitude": -63.3028283
   },
@@ -427,7 +484,9 @@
     "address": "3625 Shaganappi Trail NW",
     "postal_code": "T3A0E2",
     "phone": "403 286-3375",
+    "website": "https://www.sportchek.ca/en/store-details/ab/sc-calgary-market-mall-309.html",
     "source_url": "https://www.sportchek.ca/en/store-details/ab/sc-calgary-market-mall-309.html",
+    "hours": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 10:00-18:00",
     "latitude": 51.0829248,
     "longitude": -114.1556211
   }

@@ -7,6 +7,7 @@
     "address": "385 Fairway Road South",
     "postal_code": "N2C2N9",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/kitchener-south-on-53.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/kitchener-south-on-53.html",
     "latitude": 43.4197225,
     "longitude": -80.4411304
@@ -19,7 +20,9 @@
     "address": "700 Lawrence Avenue West",
     "postal_code": "M6A3B4",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/lawrence-allen-expwy-on-19.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/lawrence-allen-expwy-on-19.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-20:00",
     "latitude": 43.7160888,
     "longitude": -79.4481097
   },
@@ -31,7 +34,9 @@
     "address": "2290 Cambie Street",
     "postal_code": "",
     "phone": "604 707-2290",
+    "website": "https://www.canadiantire.ca/en/store-details/bc/cambie-7th-bc-389.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/bc/cambie-7th-bc-389.html",
+    "hours": "08:00-22:00",
     "latitude": 49.2651323,
     "longitude": -123.114299
   },
@@ -43,7 +48,9 @@
     "address": "7200 Market Crossing",
     "postal_code": "V5J0A2",
     "phone": "604 451-5888",
+    "website": "https://www.canadiantire.ca/en/store-details/bc/burnaby-south-bc-603.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/bc/burnaby-south-bc-603.html",
+    "hours": "Mo-Su 08:00-21:00",
     "latitude": 49.2004663,
     "longitude": -122.9825612
   },
@@ -55,7 +62,9 @@
     "address": "1500 Rue Sainte-Catherine Ouest",
     "postal_code": "H3Z1X5",
     "phone": "514 939-1820",
+    "website": "https://www.canadiantire.ca/en/store-locator/qc/montreal-downtown-qc.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/qc/montreal-downtown-qc.store.html",
+    "hours": "Mo-Fr 08:00-21:00, Sa 08:00-17:00, Su 09:00-17:00",
     "latitude": 45.4886681,
     "longitude": -73.5865853
   },
@@ -67,7 +76,9 @@
     "address": "1380 Mountain Road",
     "postal_code": "E1C2T8",
     "phone": "506 852-2970",
+    "website": "https://www.canadiantire.ca/en/store-details/nb/moncton-mountain-rd-nb-249.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/nb/moncton-mountain-rd-nb-249.html",
+    "hours": "Mo-Sa 08:00-21:00, Su 09:00-18:00",
     "latitude": 46.1102129,
     "longitude": -64.8339357
   },
@@ -79,6 +90,7 @@
     "address": "705 Rue Clemenceau",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/beauport-qc-184.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/beauport-qc-184.html",
     "latitude": 46.8728627,
     "longitude": -71.2017315
@@ -91,7 +103,8 @@
     "address": "3516 8 Avenue NE",
     "postal_code": "T2A6K5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/1364140193",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 51.0600734,
     "longitude": -113.9844478
   },
@@ -103,7 +116,8 @@
     "address": "Boulevard Saint-Luc",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/1843301182",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 48.5336359,
     "longitude": -71.6495258
   },
@@ -115,7 +129,9 @@
     "address": "92 Water Street",
     "postal_code": "K0M2K0",
     "phone": "705 286-4400",
+    "website": "https://www.canadiantire.ca/en/store-details/on/minden-on-682.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/minden-on-682.html",
+    "hours": "Su 09:00-17:00; Mo-Sa 08:00-18:00",
     "latitude": 44.9297202,
     "longitude": -78.7177115
   },
@@ -127,7 +143,9 @@
     "address": "50 Boulevard de la Gare",
     "postal_code": "J7V9L5",
     "phone": "450 424-0234",
-    "source_url": "https://www.openstreetmap.org/node/2105804628",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-17:00; Su off",
     "latitude": 45.406939,
     "longitude": -74.0400801
   },
@@ -139,7 +157,9 @@
     "address": "1257 Boulevard Talbot",
     "postal_code": "G7H4C1",
     "phone": "418 549-8863",
-    "source_url": "https://www.openstreetmap.org/node/2399839560",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-We 08:00-17:30, Th-Fr 08:00-21:00,Sa 08:00-17:00",
     "latitude": 48.4072751,
     "longitude": -71.0545526
   },
@@ -151,7 +171,8 @@
     "address": "630 Boulevard Wilfrid-Hamel",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2522705995",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 46.8172704,
     "longitude": -71.2523806
   },
@@ -163,6 +184,7 @@
     "address": "2129 St. Clair Avenue West",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/west-toronto-(stockyards)-on-182.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/west-toronto-(stockyards)-on-182.html",
     "latitude": 43.6711608,
     "longitude": -79.4720674
@@ -175,7 +197,9 @@
     "address": "6203 Quinpool Road",
     "postal_code": "B3L4P6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2713240190",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-17:00",
     "latitude": 44.6461253,
     "longitude": -63.5962851
   },
@@ -187,7 +211,8 @@
     "address": "2000 Columbia Avenue",
     "postal_code": "V1N2W7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/3154598314",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 49.2942175,
     "longitude": -117.6541846
   },
@@ -199,6 +224,7 @@
     "address": "280 Boulevard Fiset",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/sorel-tracy-qc-148.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/sorel-tracy-qc-148.html",
     "latitude": 46.0378711,
     "longitude": -73.098539
@@ -211,6 +237,7 @@
     "address": "269 Highway 214",
     "postal_code": "B2S1K1",
     "phone": "902 883-1771",
+    "website": "https://www.canadiantire.ca/en/store-details/ns/elmsdale-ns.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ns/elmsdale-ns.store.html",
     "latitude": 44.9783188,
     "longitude": -63.5046369
@@ -223,7 +250,8 @@
     "address": "101 Boulevard Cardinal-Léger",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4254979814",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.3848839,
     "longitude": -73.9963953
   },
@@ -235,7 +263,9 @@
     "address": "320 Bayfield Street",
     "postal_code": "L4M3C1",
     "phone": "705 726-6418",
+    "website": "https://www.canadiantire.ca/en/store-details/on/barrie-on.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/barrie-on.store.html",
+    "hours": "Mo-Fr 07:30-21:00; Sa 08:00-18:00; Su 08:00-17:00",
     "latitude": 44.3999355,
     "longitude": -79.7022295
   },
@@ -247,7 +277,8 @@
     "address": "50 Boulevard Norbert-Morin",
     "postal_code": "J8C2V6",
     "phone": "819 326-8900",
-    "source_url": "https://www.openstreetmap.org/node/4401485858",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 46.0483754,
     "longitude": -74.278892
   },
@@ -259,7 +290,8 @@
     "address": "8081 Dufferin Street",
     "postal_code": "L4J8R9",
     "phone": "905 889-9138",
-    "source_url": "https://www.openstreetmap.org/node/5048231322",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 43.8142013,
     "longitude": -79.4754895
   },
@@ -271,7 +303,8 @@
     "address": "16 Dentith Road",
     "postal_code": "B3R2H9",
     "phone": "902 477-5608",
-    "source_url": "https://www.openstreetmap.org/node/5159678121",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.6123835,
     "longitude": -63.6185203
   },
@@ -283,6 +316,7 @@
     "address": "571 Boulevard Jutras Est",
     "postal_code": "G6P7H4",
     "phone": "819 758-1585",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/victoriaville-qc-243.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/victoriaville-qc-243.html",
     "latitude": 46.057468,
     "longitude": -71.9394383
@@ -295,7 +329,8 @@
     "address": "185 Boulevard Norbert-Morin",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/6612276495",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 46.0611267,
     "longitude": -74.2902064
   },
@@ -307,7 +342,9 @@
     "address": "1485 Lasalle Boulevard",
     "postal_code": "P3A5H7",
     "phone": "705 566-9700",
-    "source_url": "https://www.openstreetmap.org/node/7083137407",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 08:00-18:00",
     "latitude": 46.5202694,
     "longitude": -80.9418346
   },
@@ -319,6 +356,7 @@
     "address": "4909 Boulevard Taschereau",
     "postal_code": "J4V3K3",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/greenfield-park-qc-190.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/greenfield-park-qc-190.html",
     "latitude": 45.4831642,
     "longitude": -73.4637591
@@ -331,7 +369,9 @@
     "address": "906 16 Avenue SW",
     "postal_code": "T2R1C1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7576466275",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 51.0384459,
     "longitude": -114.082275
   },
@@ -343,7 +383,8 @@
     "address": "115 Boulevard Brien",
     "postal_code": "J6A8J3",
     "phone": "450 585-9840",
-    "source_url": "https://www.openstreetmap.org/node/7584940062",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.7462459,
     "longitude": -73.4552208
   },
@@ -355,7 +396,8 @@
     "address": "715 Boulevard Saint-Joseph",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7693169939",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.8898199,
     "longitude": -72.512745
   },
@@ -367,7 +409,8 @@
     "address": "140 Boulevard d'Anjou",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/8109323280",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.359305,
     "longitude": -73.7307776
   },
@@ -379,7 +422,9 @@
     "address": "2225 Boulevard Crémazie Est",
     "postal_code": "H1Z4N4",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-locator/qc/montreal-qc.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/qc/montreal-qc.store.html",
+    "hours": "Mo-Fr 08:00-21:00, Sa-Su 08:00-17:00",
     "latitude": 45.5570144,
     "longitude": -73.6199184
   },
@@ -391,7 +436,8 @@
     "address": "1441 Hillside Drive",
     "postal_code": "V2E1A9",
     "phone": "250 374-3115",
-    "source_url": "https://www.openstreetmap.org/node/9234239323",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 50.6542145,
     "longitude": -120.3800889
   },
@@ -403,7 +449,9 @@
     "address": "145 Piuze",
     "postal_code": "G4W0H7",
     "phone": "418 562-5144",
+    "website": "https://www.canadiantire.ca/en/store-locator/qc/matane-qc.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/qc/matane-qc.store.html",
+    "hours": "Mo-Fr 08:00-21:00, Sa-Su 08:00-17:00",
     "latitude": 48.8426115,
     "longitude": -67.5580059
   },
@@ -415,6 +463,7 @@
     "address": "2000 Boulevard Louis-Fréchette",
     "postal_code": "J3T1M9",
     "phone": "819 293-4040",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/nicolet-qc-686.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/nicolet-qc-686.html",
     "latitude": 46.2396212,
     "longitude": -72.5975456
@@ -427,6 +476,7 @@
     "address": "1525 Cameron Street",
     "postal_code": "K6A3R3",
     "phone": "613 632-2255",
+    "website": "https://www.canadiantire.ca/en/store-details/on/hawkesbury-on-157.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/hawkesbury-on-157.html",
     "latitude": 45.5926501,
     "longitude": -74.5988993
@@ -439,7 +489,9 @@
     "address": "228 Route 117",
     "postal_code": "J8E2X1",
     "phone": "819 425-1110",
-    "source_url": "https://www.openstreetmap.org/node/11848722386",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 46.1187803,
     "longitude": -74.557326
   },
@@ -451,6 +503,7 @@
     "address": "505 Avenue Bethany",
     "postal_code": "J8H4A6",
     "phone": "450 562-8536",
+    "website": "https://www.canadiantire.ca",
     "source_url": "https://www.canadiantire.ca",
     "latitude": 45.6377423,
     "longitude": -74.3255428
@@ -463,7 +516,9 @@
     "address": "1055 Boulevard De Montarville",
     "postal_code": "J4B6P5",
     "phone": "450 655-6950",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/boucherville-qc-332.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/boucherville-qc-332.html",
+    "hours": "Sa-Su 08:00-17:00; Mo-Fr 08:00-21:00",
     "latitude": 45.5895556,
     "longitude": -73.4317163
   },
@@ -475,6 +530,7 @@
     "address": "4100 Boulevard Josaphat-Rancourt",
     "postal_code": "J1L3C6",
     "phone": "819 566-0303",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/sherbrooke-qc-96.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/sherbrooke-qc-96.html",
     "latitude": 45.4195074,
     "longitude": -71.9662636
@@ -487,7 +543,9 @@
     "address": "7275 Rue Sherbrooke Est",
     "postal_code": "H1N1E9",
     "phone": "514 352-0928",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/place-versailles-qc-928.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/place-versailles-qc-928.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 45.5924124,
     "longitude": -73.5417244
   },
@@ -499,7 +557,9 @@
     "address": "350 Rue Barkoff",
     "postal_code": "G8T9P5",
     "phone": "819 376-9646",
-    "source_url": "https://www.openstreetmap.org/node/13983509131",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "08:00-21:00",
     "latitude": 46.3740695,
     "longitude": -72.5570565
   },
@@ -511,7 +571,9 @@
     "address": "5404 Dalton Drive NW",
     "postal_code": "T3A2C3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/18999287",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 51.1008457,
     "longitude": -114.1487049
   },
@@ -523,7 +585,8 @@
     "address": "796 Sackville Drive",
     "postal_code": "B4E1R7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/20623901",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.7727847,
     "longitude": -63.6963712
   },
@@ -535,7 +598,9 @@
     "address": "2681 Danforth Avenue",
     "postal_code": "M4C1L4",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/toronto-main-danforth-on-273.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/toronto-main-danforth-on-273.html",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 43.688276,
     "longitude": -79.2981003
   },
@@ -547,6 +612,7 @@
     "address": "111 Rylander Boulevard",
     "postal_code": "M1B0A3",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/scarborough-east-on-427.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/scarborough-east-on-427.html",
     "latitude": 43.797088,
     "longitude": -79.153917
@@ -559,7 +625,8 @@
     "address": "2360 Eglinton Avenue West",
     "postal_code": "M6M1S6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/32120076",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 43.6935622,
     "longitude": -79.4672143
   },
@@ -571,6 +638,7 @@
     "address": "1608 The Queensway",
     "postal_code": "M8Z1V4",
     "phone": "416 255-5531",
+    "website": "https://www.canadiantire.ca/en/store-details/on/the-queensway-on-70.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/the-queensway-on-70.html",
     "latitude": 43.6180719,
     "longitude": -79.5461875
@@ -583,6 +651,7 @@
     "address": "3050 Mavis Road",
     "postal_code": "L5C1T8",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/miss-mavis-dundas-on-346.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/miss-mavis-dundas-on-346.html",
     "latitude": 43.5660239,
     "longitude": -79.6354708
@@ -595,6 +664,7 @@
     "address": "1156 Dundas Street East",
     "postal_code": "L4Y2C2",
     "phone": "905 272-4800",
+    "website": "https://www.canadiantire.ca/en/store-details/on/miss-dixie-dundas-on-152.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/miss-dixie-dundas-on-152.html",
     "latitude": 43.603667,
     "longitude": -79.5870575
@@ -607,7 +677,9 @@
     "address": "900 Southdown Road",
     "postal_code": "L5J2Y4",
     "phone": "+1-905-822-6234;+1-905-822-7180",
+    "website": "https://www.canadiantire.ca/en/store-locator/on/mississauga-southdown-on.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/on/mississauga-southdown-on.store.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-18:00",
     "latitude": 43.5088517,
     "longitude": -79.6289419
   },
@@ -619,6 +691,7 @@
     "address": "2850 Kingston Road",
     "postal_code": "M1M1M7",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/kingston-rd-on-209.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/kingston-rd-on-209.html",
     "latitude": 43.7209085,
     "longitude": -79.238309
@@ -631,7 +704,9 @@
     "address": "355 Boulevard de la Carrière",
     "postal_code": "J8Y6W4",
     "phone": "819 777-4381",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/hull-qc-176.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/hull-qc-176.html",
+    "hours": "Sa-Su 08:00-20:00; Mo-Fr 08:00-21:00",
     "latitude": 45.4429517,
     "longitude": -75.7299204
   },
@@ -643,7 +718,9 @@
     "address": "441 Gibb Street",
     "postal_code": "L1J1Z4",
     "phone": "905 728-6272",
+    "website": "https://www.canadiantire.ca/en/store-details/on/oshawa-mid-on-75.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/oshawa-mid-on-75.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-18:00",
     "latitude": 43.885513,
     "longitude": -78.8759531
   },
@@ -655,7 +732,9 @@
     "address": "1711 Kenaston Boulevard",
     "postal_code": "R3Y1V5",
     "phone": "204 269-9630",
-    "source_url": "https://www.openstreetmap.org/way/40838095",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 07:00-21:00; Su 12:00-17:00",
     "latitude": 49.8219027,
     "longitude": -97.196241
   },
@@ -667,7 +746,8 @@
     "address": "703 King Street East",
     "postal_code": "K7G1H4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/42395062",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.3362882,
     "longitude": -76.1501287
   },
@@ -679,7 +759,9 @@
     "address": "1019 Sheppard Avenue East",
     "postal_code": "M2K1C2",
     "phone": "416 226-4411",
+    "website": "https://www.canadiantire.ca/en/store-details/on/sheppard-ave-on-192.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/sheppard-ave-on-192.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-19:00",
     "latitude": 43.7693371,
     "longitude": -79.3715679
   },
@@ -691,7 +773,8 @@
     "address": "900 Rue Claude-Jutra",
     "postal_code": "J3V6K8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/48009675",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.5076188,
     "longitude": -73.3848807
   },
@@ -703,6 +786,7 @@
     "address": "3200 Rutherford Road",
     "postal_code": "L4K5R3",
     "phone": "905 417-0125",
+    "website": "https://www.canadiantire.ca/en/store-details/on/maple-on-653.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/maple-on-653.html",
     "latitude": 43.8306963,
     "longitude": -79.5375097
@@ -715,7 +799,9 @@
     "address": "3850 Highway 7 West",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/woodbridge-on-237.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/woodbridge-on-237.html",
+    "hours": "Mo-Fr 08:30-21:00; Sa 09:00-19:00; Su 09:00-18:00",
     "latitude": 43.7899032,
     "longitude": -79.5504178
   },
@@ -727,7 +813,8 @@
     "address": "1040 Division Street",
     "postal_code": "K7K0C3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/59304948",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.26253,
     "longitude": -76.4999645
   },
@@ -739,7 +826,8 @@
     "address": "77 King William Street",
     "postal_code": "P1H1E5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/70653449",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.3340919,
     "longitude": -79.2040333
   },
@@ -751,7 +839,9 @@
     "address": "1200 Seguin Drive",
     "postal_code": "V3K6W8",
     "phone": "604 527-8828",
+    "website": "https://www.canadiantire.ca/en/store-details/bc/coquitlam-bc0.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/bc/coquitlam-bc0.store.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-19:00",
     "latitude": 49.235196,
     "longitude": -122.8603607
   },
@@ -763,7 +853,8 @@
     "address": "170 Avenue Lépine",
     "postal_code": "J8L4M4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/95561893",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.5742612,
     "longitude": -75.4016393
   },
@@ -775,7 +866,9 @@
     "address": "1555 Rue Trudel",
     "postal_code": "G9N8K8",
     "phone": "819 537-3888",
-    "source_url": "https://www.openstreetmap.org/way/101755921",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 46.5551465,
     "longitude": -72.7509685
   },
@@ -787,7 +880,9 @@
     "address": "101 Bell Boulevard",
     "postal_code": "K8P4V2",
     "phone": "613 968-6701",
+    "website": "https://www.canadiantire.ca/en/store-details/on/belleville-on-7.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/belleville-on-7.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00",
     "latitude": 44.1858838,
     "longitude": -77.3996992
   },
@@ -799,7 +894,9 @@
     "address": "1333 Wilson Road North",
     "postal_code": "L1K2B8",
     "phone": "905 433-5575",
+    "website": "https://www.canadiantire.ca/en/store-details/on/oshawa-north-on-336.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/oshawa-north-on-336.html",
+    "hours": "Mo-Fr 08:30-21:00; Sa 08:30-18:00; Su 09:00-18:00",
     "latitude": 43.9365128,
     "longitude": -78.8574258
   },
@@ -811,7 +908,9 @@
     "address": "202 Veterans Boulevard NE",
     "postal_code": "T4B3P2",
     "phone": "403 948-3993",
-    "source_url": "https://www.openstreetmap.org/way/115940311",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-20:00",
     "latitude": 51.3024572,
     "longitude": -114.0060559
   },
@@ -823,7 +922,9 @@
     "address": "127 Stone Road West",
     "postal_code": "N1G5G4",
     "phone": "519 822-9520",
+    "website": "https://www.canadiantire.ca/en/store-details/on/guelph-stone-rd-on.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/guelph-stone-rd-on.store.html",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 43.5235008,
     "longitude": -80.2305016
   },
@@ -835,7 +936,8 @@
     "address": "250 Shawville Way SE",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/124068758",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 50.9024831,
     "longitude": -114.0681306
   },
@@ -847,7 +949,8 @@
     "address": "944 8th Street",
     "postal_code": "V2B2X5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/125445099",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 50.7027418,
     "longitude": -120.3625864
   },
@@ -859,7 +962,8 @@
     "address": "1283 Barton Street East",
     "postal_code": "L8H2V4",
     "phone": "905 549-1336",
-    "source_url": "https://www.openstreetmap.org/way/141500533",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 43.252073,
     "longitude": -79.8065305
   },
@@ -871,7 +975,9 @@
     "address": "10 Woodlawn Road East",
     "postal_code": "N1H1G7",
     "phone": "519 821-3414",
+    "website": "https://www.canadiantire.ca/en/store-details/on/guelph-north-on-1679.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/guelph-north-on-1679.html",
+    "hours": "Mo-Sa 08:00-19:00; Su 09:00-18:00",
     "latitude": 43.5670887,
     "longitude": -80.2772432
   },
@@ -883,6 +989,7 @@
     "address": "4630 Sheppard Avenue East",
     "postal_code": "M1S3V5",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/on/agincourt-on-264.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/agincourt-on-264.html",
     "latitude": 43.7901989,
     "longitude": -79.2612395
@@ -895,6 +1002,7 @@
     "address": "24 Forest Hills Parkway",
     "postal_code": "B2W6E4",
     "phone": "902 462-6100",
+    "website": "https://www.canadiantire.ca/en/store-details/ns/halifax-cole-harbour-ns-436.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ns/halifax-cole-harbour-ns-436.html",
     "latitude": 44.674993,
     "longitude": -63.4926505
@@ -907,7 +1015,9 @@
     "address": "656 Erb Street West",
     "postal_code": "N2T2Z7",
     "phone": "519 884-1255",
+    "website": "https://www.canadiantire.ca/en.html",
     "source_url": "https://www.canadiantire.ca/en.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-18:00",
     "latitude": 43.4478149,
     "longitude": -80.5737894
   },
@@ -919,7 +1029,9 @@
     "address": "1233 Autoroute Duplessis",
     "postal_code": "G2G2B4",
     "phone": "418 864-0321",
-    "source_url": "https://www.openstreetmap.org/way/163330536",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 46.7882033,
     "longitude": -71.3503353
   },
@@ -931,6 +1043,7 @@
     "address": "99 McEwan Drive East",
     "postal_code": "L7E2Z7",
     "phone": "905 857-5425",
+    "website": "https://www.canadiantire.ca/en/store-details/on/bolton-on-197.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/bolton-on-197.html",
     "latitude": 43.8618145,
     "longitude": -79.709829
@@ -943,6 +1056,7 @@
     "address": "194 Chain Lake Drive",
     "postal_code": "B3S1C5",
     "phone": "902 457-1001",
+    "website": "https://www.canadiantire.ca/en/store-locator/ns/halifax-bayers-lake-ns.mystore.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/ns/halifax-bayers-lake-ns.mystore.html",
     "latitude": 44.6511134,
     "longitude": -63.6726468
@@ -955,7 +1069,9 @@
     "address": "2900 Major MacKenzie Drive East",
     "postal_code": "L6C0G6",
     "phone": "416 907-8237",
+    "website": "https://www.canadiantire.ca/en/store-details/on/markham-on-164.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/markham-on-164.html",
+    "hours": "Mo-Sa 08:00-21:00; Su 08:00-20:00",
     "latitude": 43.8865995,
     "longitude": -79.3714428
   },
@@ -967,6 +1083,7 @@
     "address": "525 Pinewood Road",
     "postal_code": "E1B0K3",
     "phone": "",
+    "website": "https://canadiantire.ca",
     "source_url": "https://canadiantire.ca",
     "latitude": 46.0510237,
     "longitude": -64.7952655
@@ -979,7 +1096,9 @@
     "address": "686 Queenston Road",
     "postal_code": "L8G1A3",
     "phone": "905 560-1601",
-    "source_url": "https://www.openstreetmap.org/way/183855790",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-18:00",
     "latitude": 43.2275612,
     "longitude": -79.7736917
   },
@@ -991,7 +1110,8 @@
     "address": "215 Highway 11 West",
     "postal_code": "P0L1C0",
     "phone": "705 272-4850",
-    "source_url": "https://www.openstreetmap.org/way/189162473",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 49.0600324,
     "longitude": -81.0449257
   },
@@ -1003,7 +1123,9 @@
     "address": "700 Rue de la Concorde",
     "postal_code": "G6W8A8",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/st-romuald-qc-624.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/st-romuald-qc-624.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 46.7288952,
     "longitude": -71.2765988
   },
@@ -1015,7 +1137,9 @@
     "address": "500 107e Rue",
     "postal_code": "G5Y8K1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/198623714",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-20:00; Sa, Su 08:00-17:00",
     "latitude": 46.1271005,
     "longitude": -70.6813878
   },
@@ -1027,7 +1151,8 @@
     "address": "201 Southridge Drive",
     "postal_code": "T1S2E1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/211760602",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 50.7065775,
     "longitude": -113.9736272
   },
@@ -1039,7 +1164,8 @@
     "address": "152 South Albion Street",
     "postal_code": "B4H4H4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/239783896",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.8095136,
     "longitude": -64.2003319
   },
@@ -1051,7 +1177,9 @@
     "address": "145 Rue de Salaberry",
     "postal_code": "J2K5G9",
     "phone": "450 263-4232",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/cowansville-qc-274.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/cowansville-qc-274.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-17:00",
     "latitude": 45.1908843,
     "longitude": -72.7601648
   },
@@ -1063,7 +1191,9 @@
     "address": "75 45th Street South",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/248101032",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00",
     "latitude": 44.4719366,
     "longitude": -80.0737931
   },
@@ -1075,7 +1205,8 @@
     "address": "5008 Domano Boulevard",
     "postal_code": "V2N4V8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/251999318",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 53.8674029,
     "longitude": -122.7795188
   },
@@ -1087,6 +1218,7 @@
     "address": "146 Government Road West",
     "postal_code": "",
     "phone": "705 567-9281",
+    "website": "https://www.canadiantire.ca/en/store-details/on/kirkland-lake-on-52.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/kirkland-lake-on-52.html",
     "latitude": 48.1481265,
     "longitude": -80.0432269
@@ -1099,7 +1231,9 @@
     "address": "2510 Gaetz Avenue Southwest",
     "postal_code": "T4R1M3",
     "phone": "403 342-2222",
-    "source_url": "https://www.openstreetmap.org/way/258839929",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00, Su 09:00-20:00",
     "latitude": 52.2435691,
     "longitude": -113.8171612
   },
@@ -1111,7 +1245,8 @@
     "address": "3851 56 Street",
     "postal_code": "T9A2B1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/263285238",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 52.9574522,
     "longitude": -113.3884701
   },
@@ -1123,7 +1258,9 @@
     "address": "404 Cassils Road West",
     "postal_code": "T1R0W3",
     "phone": "403 362-4222",
+    "website": "https://www.canadiantire.ca",
     "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-20:00",
     "latitude": 50.5728709,
     "longitude": -111.899383
   },
@@ -1135,7 +1272,9 @@
     "address": "24270 Woodbine Avenue",
     "postal_code": "L4P0L3",
     "phone": "905 476-0353",
+    "website": "https://www.canadiantire.ca/en/store-details/on/keswick-on-134.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/keswick-on-134.html",
+    "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:00-18:00",
     "latitude": 44.2358371,
     "longitude": -79.4510877
   },
@@ -1147,6 +1286,7 @@
     "address": "24268 Woodbine Avenue",
     "postal_code": "L4P3E9",
     "phone": "905 476-0353",
+    "website": "https://www.canadiantire.ca/en/store-details/on/keswick-on-134.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/keswick-on-134.html",
     "latitude": 44.2358782,
     "longitude": -79.4497105
@@ -1159,6 +1299,7 @@
     "address": "7713 100 Avenue",
     "postal_code": "T8S1Y1",
     "phone": "780 624-9429",
+    "website": "https://www.canadiantire.ca/en/store-locator/ab/peace-river-ab.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-locator/ab/peace-river-ab.store.html",
     "latitude": 56.2318065,
     "longitude": -117.3388055
@@ -1171,7 +1312,8 @@
     "address": "980 Boulevard Vachon Nord",
     "postal_code": "G6E1M2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/288524294",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 46.4497509,
     "longitude": -71.0291557
   },
@@ -1183,7 +1325,8 @@
     "address": "6380 50 Avenue",
     "postal_code": "T4N4C7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/298840179",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 52.2877881,
     "longitude": -113.8162194
   },
@@ -1195,7 +1338,8 @@
     "address": "95 Columbus Drive",
     "postal_code": "A1Y1A6",
     "phone": "709 596-5103",
-    "source_url": "https://www.openstreetmap.org/way/304034006",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 47.7228984,
     "longitude": -53.2405385
   },
@@ -1207,6 +1351,7 @@
     "address": "245 Boulevard Rideau",
     "postal_code": "J9X5Y6",
     "phone": "819 762-4375",
+    "website": "https://www.canadiantire.ca/en/store-details/qc/rouyn-qc-89.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/qc/rouyn-qc-89.html",
     "latitude": 48.2423748,
     "longitude": -79.0407403
@@ -1219,7 +1364,9 @@
     "address": "900 Pine Road",
     "postal_code": "T1P0A2",
     "phone": "403 934-9733",
-    "source_url": "https://www.openstreetmap.org/way/309337061",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:00-18:00",
     "latitude": 51.0360688,
     "longitude": -113.3892615
   },
@@ -1231,7 +1378,9 @@
     "address": "950 Tower Street South",
     "postal_code": "N1M37N",
     "phone": "519 843-3680",
+    "website": "https://www.canadiantire.ca/en/store-details/on/centre-wellington-on-31.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/centre-wellington-on-31.html",
+    "hours": "Mo-Sa 08:00-20:00, Su 09:00-18:00",
     "latitude": 43.6956285,
     "longitude": -80.3634391
   },
@@ -1243,7 +1392,9 @@
     "address": "2331 66 Street NW",
     "postal_code": "T6K4B5",
     "phone": "+1-780-450-1800;+1-780-450-1900",
+    "website": "https://www.canadiantire.ca/en/store-details/ab/edmonton-millwoods-ab.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ab/edmonton-millwoods-ab.store.html",
+    "hours": "07:30-22:00",
     "latitude": 53.4551659,
     "longitude": -113.4269841
   },
@@ -1255,7 +1406,9 @@
     "address": "801 Centre Street",
     "postal_code": "P5E1N2",
     "phone": "705 869-3807",
-    "source_url": "https://www.openstreetmap.org/way/333932113",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Su 09:00-17:00; Mo-We 08:00-18:00; Th-Fr 08:00-21:00; Sa 09:00-17:00",
     "latitude": 46.2463628,
     "longitude": -81.7580619
   },
@@ -1267,7 +1420,9 @@
     "address": "2110 101 Street NW",
     "postal_code": "T6N1J2",
     "phone": "780 438-4921",
+    "website": "https://www.canadiantire.ca/en/store-details/ab/edmonton-south-ab0.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ab/edmonton-south-ab0.store.html",
+    "hours": "Mo-Sa 07:00-22:00; Su 08:00-19:00",
     "latitude": 53.4517965,
     "longitude": -113.4895418
   },
@@ -1279,6 +1434,7 @@
     "address": "730 Central Avenue",
     "postal_code": "B0P1N0",
     "phone": "902 765-6338",
+    "website": "https://www.canadiantire.ca/en/store-details/ns/greenwood-ns.store.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ns/greenwood-ns.store.html",
     "latitude": 44.967293,
     "longitude": -64.9363135
@@ -1291,7 +1447,8 @@
     "address": "5130 St Margarets Bay Road",
     "postal_code": "B3Z1E2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/358581468",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.6858919,
     "longitude": -63.8771331
   },
@@ -1303,7 +1460,8 @@
     "address": "1100 Gateway Avenue",
     "postal_code": "T1W1P4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/362089383",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 51.0927079,
     "longitude": -115.3551545
   },
@@ -1315,7 +1473,9 @@
     "address": "1221 Arthur Street West",
     "postal_code": "P7K1A7",
     "phone": "807 475-4235",
+    "website": "https://www.canadiantire.ca/en/store-details/on/thunder-bay-south-on-34.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/thunder-bay-south-on-34.html",
+    "hours": "Mo-Fr 08:30-21:30; Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 48.3818854,
     "longitude": -89.3129149
   },
@@ -1327,6 +1487,7 @@
     "address": "30 Lamont Terrace",
     "postal_code": "B3B0B5",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/ns/dartmouth-crossing-ns-41.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ns/dartmouth-crossing-ns-41.html",
     "latitude": 44.6996274,
     "longitude": -63.5693861
@@ -1339,7 +1500,8 @@
     "address": "213 Boulevard des Grives",
     "postal_code": "J9A0C7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/369947362",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.4318312,
     "longitude": -75.7826989
   },
@@ -1351,6 +1513,7 @@
     "address": "16 Pine Grove Road",
     "postal_code": "B4V7P7",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/ns/bridgewater-ns-13.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ns/bridgewater-ns-13.html",
     "latitude": 44.3988199,
     "longitude": -64.533965
@@ -1363,7 +1526,9 @@
     "address": "110 Young Street",
     "postal_code": "L9R1P8",
     "phone": "705 435-5551",
-    "source_url": "https://www.openstreetmap.org/way/385503463",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00, Su 09:00-18:00",
     "latitude": 44.1494703,
     "longitude": -79.8841709
   },
@@ -1375,7 +1540,8 @@
     "address": "44 Livingston Avenue",
     "postal_code": "L3M1L1",
     "phone": "905 945-5441",
-    "source_url": "https://www.openstreetmap.org/way/428676996",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 43.197781,
     "longitude": -79.5696454
   },
@@ -1387,7 +1553,8 @@
     "address": "150 Damascus Road",
     "postal_code": "B4A0C1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/447708640",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 44.749602,
     "longitude": -63.6440214
   },
@@ -1399,7 +1566,8 @@
     "address": "1519 Admirals Road",
     "postal_code": "V9A2P8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/463109378",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 48.4508505,
     "longitude": -123.426322
   },
@@ -1411,6 +1579,7 @@
     "address": "5919 2 Avenue",
     "postal_code": "T7E1L8",
     "phone": "",
+    "website": "https://www.canadiantire.ca/en/store-details/ab/edson-ab-477.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ab/edson-ab-477.html",
     "latitude": 53.5742429,
     "longitude": -116.451657
@@ -1423,7 +1592,9 @@
     "address": "2204 101 Street NW",
     "postal_code": "T6N1J2",
     "phone": "780 485-0662",
-    "source_url": "https://www.openstreetmap.org/way/504883686",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Su 06:00-23:00",
     "latitude": 53.4526344,
     "longitude": -113.4891247
   },
@@ -1435,7 +1606,9 @@
     "address": "910 57 Avenue NE",
     "postal_code": "T2E9B7",
     "phone": "403 295-2800",
-    "source_url": "https://www.openstreetmap.org/way/536728230",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 07:30-21:00; Sa 08:00-18:00; Su 09:00-18:00",
     "latitude": 51.1061969,
     "longitude": -114.0423193
   },
@@ -1447,7 +1620,8 @@
     "address": "54 Prince Rupert Drive",
     "postal_code": "A2N1H3",
     "phone": "709 643-2427",
-    "source_url": "https://www.openstreetmap.org/way/546884239",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 48.5463222,
     "longitude": -58.5777635
   },
@@ -1459,7 +1633,8 @@
     "address": "570 Newman Road",
     "postal_code": "V2J6Z8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/633129285",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 52.9705908,
     "longitude": -122.4395911
   },
@@ -1471,6 +1646,7 @@
     "address": "6310 Yonge Street",
     "postal_code": "M2M3X4",
     "phone": "416 222-2511",
+    "website": "https://www.canadiantire.ca/en/store-details/on/yonge-steeles-on-126.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/yonge-steeles-on-126.html",
     "latitude": 43.7956229,
     "longitude": -79.4237012
@@ -1483,7 +1659,9 @@
     "address": "4150 Walker Road",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/712141247",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00; PH off",
     "latitude": 42.259653,
     "longitude": -82.9641534
   },
@@ -1495,7 +1673,9 @@
     "address": "38 McLeod Avenue",
     "postal_code": "T7X3Y2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/729783101",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-21:00; Su 08:00-06:00",
     "latitude": 53.5423371,
     "longitude": -113.9198966
   },
@@ -1507,7 +1687,9 @@
     "address": "Grand Avenue West",
     "postal_code": "N7L1C5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/750228159",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Sa 08:00-20:00",
     "latitude": 42.3996343,
     "longitude": -82.2096624
   },
@@ -1519,7 +1701,8 @@
     "address": "281 Route 111 Est",
     "postal_code": "J9T3A2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/818155341",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 48.5591665,
     "longitude": -78.1240309
   },
@@ -1531,7 +1714,9 @@
     "address": "3000 Emerald Drive",
     "postal_code": "T8H0P4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/839493223",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 53.5690785,
     "longitude": -113.2903072
   },
@@ -1543,7 +1728,9 @@
     "address": "11200 Boulevard Cavendish",
     "postal_code": "H4R2J7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/857909835",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-18:00",
     "latitude": 45.5006196,
     "longitude": -73.7066406
   },
@@ -1555,7 +1742,9 @@
     "address": "100 Route du Président-Kennedy",
     "postal_code": "G6V6C9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/884833195",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 46.7897712,
     "longitude": -71.1709728
   },
@@ -1567,7 +1756,8 @@
     "address": "822 West Island Highway",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/970717030",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 49.3305486,
     "longitude": -124.3456747
   },
@@ -1579,7 +1769,9 @@
     "address": "54 Broadway Avenue",
     "postal_code": "P0S1K0",
     "phone": "705 856-2285",
+    "website": "https://www.canadiantire.ca/en/store-details/on/wawa-on-279.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/wawa-on-279.html",
+    "hours": "Mo-Fr 08:00-18:00; Sa-Su 09:00-17:00",
     "latitude": 47.9954913,
     "longitude": -84.7713921
   },
@@ -1591,7 +1783,9 @@
     "address": "9716 Old Fort Road",
     "postal_code": "V1J0S6",
     "phone": "250 787-1142",
+    "website": "https://www.canadiantire.ca/en/store-details/bc/fort-st-john-bc-363.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/bc/fort-st-john-bc-363.html",
+    "hours": "Mo-Sa 08:00-21:00, Su 09:00-21:00",
     "latitude": 56.2440668,
     "longitude": -120.877545
   },
@@ -1603,7 +1797,9 @@
     "address": "4104 80 Avenue",
     "postal_code": "T9V0X9",
     "phone": "780 875-1558",
+    "website": "https://www.canadiantire.ca/en/store-details/ab/lloydminster-ab-341.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/ab/lloydminster-ab-341.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00",
     "latitude": 53.2758812,
     "longitude": -110.0651622
   },
@@ -1615,7 +1811,9 @@
     "address": "1029 Brodie Drive",
     "postal_code": "L3V0V2",
     "phone": "705 325-7414",
+    "website": "https://www.canadiantire.ca/en/store-details/on/orillia-on-74.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/orillia-on-74.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00",
     "latitude": 44.6315346,
     "longitude": -79.4359442
   },
@@ -1627,7 +1825,9 @@
     "address": "151 Bath Road",
     "postal_code": "K7L1H2",
     "phone": "613 549-4200",
+    "website": "https://www.canadiantire.ca/en/store-details/on/kingston-on-195.html",
     "source_url": "https://www.canadiantire.ca/en/store-details/on/kingston-on-195.html",
+    "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00, Su 09:00-18:00",
     "latitude": 44.2413676,
     "longitude": -76.518096
   },
@@ -1639,7 +1839,9 @@
     "address": "2479 Highway 97 North",
     "postal_code": "V1X4J2",
     "phone": "250 860-5744",
-    "source_url": "https://www.openstreetmap.org/way/1289186160",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Su 07:00-22:00; Mo-Su 07:00-19:00 \"Auto centre\"",
     "latitude": 49.8878155,
     "longitude": -119.4188494
   },
@@ -1651,7 +1853,9 @@
     "address": "1610 Hillside Avenue",
     "postal_code": "V8T2C5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1316654824",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
+    "hours": "Mo-Su 09:00-20:00",
     "latitude": 48.4454346,
     "longitude": -123.3376067
   },
@@ -1663,7 +1867,8 @@
     "address": "175 Vetiver Drive",
     "postal_code": "",
     "phone": "416 247-2196",
-    "source_url": "https://www.openstreetmap.org/way/1326383437",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 43.7111987,
     "longitude": -79.5587175
   },
@@ -1675,7 +1880,8 @@
     "address": "68 Robie Street",
     "postal_code": "B2N1L1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1342232478",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.3666899,
     "longitude": -63.3107479
   },
@@ -1687,7 +1893,8 @@
     "address": "9212 Commercial Street",
     "postal_code": "B4N5J5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1343096404",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 45.0659201,
     "longitude": -64.4458075
   },
@@ -1699,7 +1906,8 @@
     "address": "1 Cohen Place",
     "postal_code": "A2A0E7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/1431178065",
+    "website": "https://www.canadiantire.ca",
+    "source_url": "https://www.canadiantire.ca",
     "latitude": 48.9410324,
     "longitude": -55.6536539
   }

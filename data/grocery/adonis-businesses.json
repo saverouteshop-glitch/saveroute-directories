@@ -7,6 +7,7 @@
     "address": "1240 Eglinton Avenue West",
     "postal_code": "L5V1N3",
     "phone": "905 363-0707",
+    "website": "https://groupeadonis.ca/",
     "source_url": "https://groupeadonis.ca/",
     "latitude": 43.5796578,
     "longitude": -79.6816992
@@ -19,7 +20,9 @@
     "address": "2173 Rue Sainte-Catherine Ouest",
     "postal_code": "",
     "phone": "514 933-4747",
+    "website": "https://groupeadonis.ca/",
     "source_url": "https://groupeadonis.ca/",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4904615,
     "longitude": -73.5834703
   },
@@ -31,7 +34,9 @@
     "address": "20 Ashtonbee Road",
     "postal_code": "M1L4R5",
     "phone": "416 642-1515",
-    "source_url": "https://www.openstreetmap.org/node/2926787703",
+    "website": "https://www.groupeadonis.ca",
+    "source_url": "https://www.groupeadonis.ca",
+    "hours": "Mo-Sa 08:00-21:00, Su 08:00-20:00",
     "latitude": 43.7291495,
     "longitude": -79.2905685
   },
@@ -43,7 +48,8 @@
     "address": "2655 Boulevard des aristocrates",
     "postal_code": "H7E0H3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4327631262",
+    "website": "https://www.groupeadonis.ca",
+    "source_url": "https://www.groupeadonis.ca",
     "latitude": 45.6128835,
     "longitude": -73.682933
   },
@@ -55,7 +61,9 @@
     "address": "225 Rue Peel",
     "postal_code": "H3C2G6",
     "phone": "514 905-6499",
+    "website": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-griffintown",
     "source_url": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-griffintown",
+    "hours": "Mo-Fr 08:00-22:00; Sa-Su 08:00-21:00",
     "latitude": 45.4941437,
     "longitude": -73.5589069
   },
@@ -67,7 +75,9 @@
     "address": "1700 rue Bouvier",
     "postal_code": "G2K1N8",
     "phone": "",
+    "website": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-ville-de-quebec",
     "source_url": "https://www.groupeadonis.ca/nous-trouver/marche-adonis-ville-de-quebec",
+    "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-20:00",
     "latitude": 46.8279693,
     "longitude": -71.2958797
   },
@@ -79,7 +89,8 @@
     "address": "2561 Stanfield Road",
     "postal_code": "L4Y1S4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/33298476",
+    "website": "https://www.groupeadonis.ca",
+    "source_url": "https://www.groupeadonis.ca",
     "latitude": 43.6027888,
     "longitude": -79.5880909
   },
@@ -91,7 +102,8 @@
     "address": "7250 Boulevard des Roseraies",
     "postal_code": "H1M2T5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/46842671",
+    "website": "https://www.groupeadonis.ca",
+    "source_url": "https://www.groupeadonis.ca",
     "latitude": 45.5991693,
     "longitude": -73.559755
   },
@@ -103,7 +115,9 @@
     "address": "920 Boulevard Maloney Ouest",
     "postal_code": "J8T3R6",
     "phone": "819 317-1737",
+    "website": "https://www.groupeadonis.ca/en/find-us/marche-adonis-gatineau",
     "source_url": "https://www.groupeadonis.ca/en/find-us/marche-adonis-gatineau",
+    "hours": "Sa-We 08:00-20:00; Th-Fr 08:00-21:00",
     "latitude": 45.4782453,
     "longitude": -75.6883445
   }

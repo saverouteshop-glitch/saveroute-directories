@@ -7,7 +7,9 @@
     "address": "3100 Dixie Road",
     "postal_code": "",
     "phone": "905 279-8840",
+    "website": "https://freshco.com/",
     "source_url": "https://freshco.com/",
+    "hours": "Mo-Su 07:00-21:00",
     "latitude": 43.6092143,
     "longitude": -79.5858112
   },
@@ -19,7 +21,9 @@
     "address": "1111 Weber Street East",
     "postal_code": "N2A2Y2",
     "phone": "519 893-8003",
+    "website": "https://www.freshco.com/",
     "source_url": "https://www.freshco.com/",
+    "hours": "Mo-Su 07:00-24:00",
     "latitude": 43.4345305,
     "longitude": -80.4491321
   },
@@ -31,6 +35,7 @@
     "address": "157 Cobequid Road",
     "postal_code": "B4C2N1",
     "phone": "",
+    "website": "https://www.freshco.com/stores/freshco-cobequid",
     "source_url": "https://www.freshco.com/stores/freshco-cobequid",
     "latitude": 44.7572291,
     "longitude": -63.6604745
@@ -43,7 +48,9 @@
     "address": "700 Queenston Road",
     "postal_code": "L8G1A3",
     "phone": "",
+    "website": "https://www.freshco.com/stores/freshco-queenston-nash?utm_source=openstreetmaps",
     "source_url": "https://www.freshco.com/stores/freshco-queenston-nash?utm_source=openstreetmaps",
+    "hours": "Mo-Su 07:00-21:00",
     "latitude": 43.2284758,
     "longitude": -79.7717729
   },
@@ -55,7 +62,8 @@
     "address": "10970 Airport Road",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2966219958",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 43.7815809,
     "longitude": -79.7493346
   },
@@ -67,7 +75,9 @@
     "address": "905 Rymal Road East",
     "postal_code": "L8W3M2",
     "phone": "905 383-9930",
+    "website": "https://freshco.com/stores/freshco-rymal-upper-gage/",
     "source_url": "https://freshco.com/stores/freshco-rymal-upper-gage/",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.1930934,
     "longitude": -79.8522329
   },
@@ -79,7 +89,8 @@
     "address": "630 Peter Robertson Boulevard",
     "postal_code": "L6R1T4",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4317701158",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 43.7404903,
     "longitude": -79.7601568
   },
@@ -91,7 +102,8 @@
     "address": "2060 Symons Valley Parkway NW",
     "postal_code": "T3P0M9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4453726865",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 51.1755949,
     "longitude": -114.109711
   },
@@ -103,7 +115,8 @@
     "address": "500 Highway 97 North",
     "postal_code": "V1X4H9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4503669293",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 49.8827439,
     "longitude": -119.429301
   },
@@ -115,7 +128,8 @@
     "address": "875 St. David Street North",
     "postal_code": "N1M2W3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/6765486476",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 43.7135822,
     "longitude": -80.3922531
   },
@@ -127,7 +141,9 @@
     "address": "981 Wonderland Road South",
     "postal_code": "N6K4L3",
     "phone": "519 649-4584",
+    "website": "https://freshco.com/",
     "source_url": "https://freshco.com/",
+    "hours": "Mo-Su 07:00-22:00; PH off",
     "latitude": 42.9416451,
     "longitude": -81.2844847
   },
@@ -139,6 +155,7 @@
     "address": "350 Spence Avenue",
     "postal_code": "K6A2Z6",
     "phone": "613 632-3454",
+    "website": "https://freshco.com/e-flyer-signup/",
     "source_url": "https://freshco.com/e-flyer-signup/",
     "latitude": 45.5980867,
     "longitude": -74.612731
@@ -151,6 +168,7 @@
     "address": "1658 Bedford Highway",
     "postal_code": "B4A2X9",
     "phone": "",
+    "website": "https://www.freshco.com/stores/freshco-bedford",
     "source_url": "https://www.freshco.com/stores/freshco-bedford",
     "latitude": 44.7371948,
     "longitude": -63.656304
@@ -163,7 +181,9 @@
     "address": "1565 Barton Street East",
     "postal_code": "L8H2Y3",
     "phone": "905 545-5826",
+    "website": "https://www.freshco.com",
     "source_url": "https://www.freshco.com",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.2477378,
     "longitude": -79.7953432
   },
@@ -175,7 +195,8 @@
     "address": "10151 Number 3 Road",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/12554850267",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 49.1394317,
     "longitude": -123.1381215
   },
@@ -187,7 +208,9 @@
     "address": "20141 Lessard Road NW",
     "postal_code": "T6M1L9",
     "phone": "825 394-6729",
+    "website": "https://www.freshco.com/stores/freshco-edgemont",
     "source_url": "https://www.freshco.com/stores/freshco-edgemont",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.47727,
     "longitude": -113.67389
   },
@@ -199,7 +222,9 @@
     "address": "16705 Rabbit Hill Road SW",
     "postal_code": "T6W5P4",
     "phone": "825 394-6741",
+    "website": "https://www.freshco.com/stores/freshco-glenridding",
     "source_url": "https://www.freshco.com/stores/freshco-glenridding",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.4090892,
     "longitude": -113.6117707
   },
@@ -211,7 +236,9 @@
     "address": "8118 118 Avenue NW",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/46889745",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.5715642,
     "longitude": -113.4662726
   },
@@ -223,7 +250,9 @@
     "address": "920 Jefferson Avenue",
     "postal_code": "R2P1W1",
     "phone": "204 694-4125",
-    "source_url": "https://www.openstreetmap.org/way/71798503",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Sa 07:00-22:00,Su 09:00-22:00",
     "latitude": 49.9449952,
     "longitude": -97.1576817
   },
@@ -235,7 +264,9 @@
     "address": "70 Court Street North",
     "postal_code": "P7A4T8",
     "phone": "807 345-2651",
-    "source_url": "https://www.openstreetmap.org/way/75162775",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 48.4387183,
     "longitude": -89.219566
   },
@@ -247,7 +278,9 @@
     "address": "720 Westmount Road East",
     "postal_code": "N2E2M6",
     "phone": "519 578-7851",
+    "website": "https://www.freshco.com/",
     "source_url": "https://www.freshco.com/",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.4185873,
     "longitude": -80.5003249
   },
@@ -259,7 +292,9 @@
     "address": "9580 McCowan Road",
     "postal_code": "L3P3J3",
     "phone": "905 887-4366",
-    "source_url": "https://www.openstreetmap.org/way/163041199",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.8925677,
     "longitude": -79.2930829
   },
@@ -271,7 +306,8 @@
     "address": "731 Eastern Avenue",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/182090184",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 43.659267,
     "longitude": -79.3302594
   },
@@ -283,7 +319,9 @@
     "address": "50 Market Street South",
     "postal_code": "N3S2E3",
     "phone": "519 759-7952",
+    "website": "http://freshco.com",
     "source_url": "http://freshco.com",
+    "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.1354633,
     "longitude": -80.2610723
   },
@@ -295,7 +333,9 @@
     "address": "2440 Dundas Street West",
     "postal_code": "M6P4A9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/219669957",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 43.6581155,
     "longitude": -79.452437
   },
@@ -307,7 +347,8 @@
     "address": "20201 Lougheed Highway",
     "postal_code": "V2X2P6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/257068234",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 49.2208469,
     "longitude": -122.6598698
   },
@@ -319,7 +360,9 @@
     "address": "302 33rd Street W",
     "postal_code": "S7L0T2",
     "phone": "306 244-2250",
-    "source_url": "https://www.openstreetmap.org/way/267280860",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 08:00-21:00",
     "latitude": 52.1443571,
     "longitude": -106.6738187
   },
@@ -331,7 +374,8 @@
     "address": "181 Brock Street",
     "postal_code": "K9H2P6",
     "phone": "705 745-1113",
-    "source_url": "https://www.openstreetmap.org/way/272476628",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 44.3067318,
     "longitude": -78.3213329
   },
@@ -343,7 +387,9 @@
     "address": "2011 111 St NW",
     "postal_code": "T6J4V9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/321178533",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.4522446,
     "longitude": -113.5151515
   },
@@ -355,7 +401,8 @@
     "address": "7205 Goreway Drive",
     "postal_code": "",
     "phone": "905 677-0239",
-    "source_url": "https://www.openstreetmap.org/way/697173971",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 43.718526,
     "longitude": -79.6352568
   },
@@ -367,7 +414,9 @@
     "address": "2650 Simcoe Street North",
     "postal_code": "L1L0R1",
     "phone": "905 436-9851",
+    "website": "https://freshco.com/stores/freshco-simcoe-winchester/",
     "source_url": "https://freshco.com/stores/freshco-simcoe-winchester/",
+    "hours": "07:00-22:00",
     "latitude": 43.963917,
     "longitude": -78.9062902
   },
@@ -379,7 +428,9 @@
     "address": "2355 17 Street NW",
     "postal_code": "T6T0A5",
     "phone": "780 395-2700",
+    "website": "https://freshco.com/stores/chalo-freshco-tamarack/",
     "source_url": "https://freshco.com/stores/chalo-freshco-tamarack/",
+    "hours": "08:00-22:00",
     "latitude": 53.4545744,
     "longitude": -113.3675827
   },
@@ -391,7 +442,9 @@
     "address": "920 Watters Road",
     "postal_code": "K4A0B4",
     "phone": "613 841-9454",
+    "website": "https://www.freshco.com/stores/freshco-orleans",
     "source_url": "https://www.freshco.com/stores/freshco-orleans",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4829149,
     "longitude": -75.4748729
   },
@@ -403,7 +456,8 @@
     "address": "100 38 Avenue NW",
     "postal_code": "T6K3L6",
     "phone": "780 462-4424",
-    "source_url": "https://www.openstreetmap.org/way/1386298051",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
     "latitude": 53.4714319,
     "longitude": -113.4516877
   },
@@ -415,7 +469,9 @@
     "address": "3630 Brentwood Road NW",
     "postal_code": "T2L1K8",
     "phone": "403 289-1424",
+    "website": "https://freshco.com/stores/freshco-brentwood/",
     "source_url": "https://freshco.com/stores/freshco-brentwood/",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 51.0853349,
     "longitude": -114.1241555
   },
@@ -427,7 +483,9 @@
     "address": "182 Merganser Drive West",
     "postal_code": "T1X3G9",
     "phone": "587 864-5142",
-    "source_url": "https://www.openstreetmap.org/way/1523071562",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 51.0372,
     "longitude": -113.8472419
   },
@@ -439,7 +497,9 @@
     "address": "19 Hanes Road",
     "postal_code": "P1H0K3",
     "phone": "705 789-5881",
-    "source_url": "https://www.openstreetmap.org/way/1555242269",
+    "website": "https://https://freshco.com",
+    "source_url": "https://https://freshco.com",
+    "hours": "Mo-Su 07:00-21:00",
     "latitude": 45.3380922,
     "longitude": -79.2206694
   }

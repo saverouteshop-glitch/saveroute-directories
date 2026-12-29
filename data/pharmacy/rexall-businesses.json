@@ -7,7 +7,9 @@
     "address": "11625 Elbow Drive SW",
     "postal_code": "T2W1G8",
     "phone": "403 281-7333",
+    "website": "https://www.rexall.ca/storelocator/store/7282",
     "source_url": "https://www.rexall.ca/storelocator/store/7282",
+    "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 50.9491876,
     "longitude": -114.0859971
   },
@@ -19,7 +21,9 @@
     "address": "250 Wincott Drive",
     "postal_code": "M9R2R5",
     "phone": "416 248-1735",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "Mo-Fr 08:00-22:00; Sa 09:00-22:00; Su 10:00-22:00",
     "latitude": 43.6797074,
     "longitude": -79.5463636
   },
@@ -31,7 +35,9 @@
     "address": "539 Parliament Street",
     "postal_code": "M4X1P7",
     "phone": "416 926-1658",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "08:00-22:00",
     "latitude": 43.6660203,
     "longitude": -79.3684761
   },
@@ -43,7 +49,9 @@
     "address": "3402 Yonge Street",
     "postal_code": "M4N2M9",
     "phone": "416 544-0746",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "Mo-Fr 08:00-21:00; Sa 09:00-18:00",
     "latitude": 43.7330121,
     "longitude": -79.4044708
   },
@@ -55,7 +63,8 @@
     "address": "1822 Whites Road",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/582930393",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.8314407,
     "longitude": -79.1218079
   },
@@ -67,7 +76,8 @@
     "address": "505 Queen Street",
     "postal_code": "T7X2V2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/589379021",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 53.5447817,
     "longitude": -113.9067221
   },
@@ -79,7 +89,9 @@
     "address": "350 Conestoga Boulevard",
     "postal_code": "N1R7L7",
     "phone": "519 620-8228",
-    "source_url": "https://www.openstreetmap.org/node/681798193",
+    "website": "https://www.rexall.ca/storelocator/store/8169",
+    "source_url": "https://www.rexall.ca/storelocator/store/8169",
+    "hours": "Mo-Th 08:00-20:00; Fr 08:00-17:00; Sa 09:00-17:00; Su 09:00-15:00",
     "latitude": 43.3902983,
     "longitude": -80.3150226
   },
@@ -91,7 +103,8 @@
     "address": "63 Wellesley Street East",
     "postal_code": "",
     "phone": "416 924-7760",
-    "source_url": "https://www.openstreetmap.org/node/699225120",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.6655689,
     "longitude": -79.3811759
   },
@@ -103,7 +116,8 @@
     "address": "9540 163 Street NW",
     "postal_code": "T5P3M7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/761709917",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 53.5325073,
     "longitude": -113.60386
   },
@@ -115,7 +129,8 @@
     "address": "545 Steeles Avenue West",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/1036697771",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.6547729,
     "longitude": -79.7442004
   },
@@ -127,6 +142,7 @@
     "address": "15966 108 Avenue",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 49.1982409,
     "longitude": -122.779802
@@ -139,6 +155,7 @@
     "address": "447 Main St. E.",
     "postal_code": "L8N1K1",
     "phone": "905 522-3078",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.2510408,
     "longitude": -79.8522118
@@ -151,7 +168,9 @@
     "address": "Birch Street",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2611839799",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Sa 09:00-18:00; Su 09:00-16:00",
     "latitude": 50.322369,
     "longitude": -122.806458
   },
@@ -163,6 +182,7 @@
     "address": "250 University Avenue",
     "postal_code": "",
     "phone": "",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.650622,
     "longitude": -79.3870133
@@ -175,6 +195,7 @@
     "address": "234 Parkdale Avenue North",
     "postal_code": "L8H5X5",
     "phone": "905 547-2174",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.2429818,
     "longitude": -79.7889588
@@ -187,7 +208,9 @@
     "address": "13610 Victoria Trail NW",
     "postal_code": "T5A5C9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/2993459758",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "08:00-22:00",
     "latitude": 53.5985231,
     "longitude": -113.3870924
   },
@@ -199,7 +222,8 @@
     "address": "9650 Harvest Hills Boulevard N",
     "postal_code": "T3K0B3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/3344066454",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 51.1413364,
     "longitude": -114.067829
   },
@@ -211,7 +235,8 @@
     "address": "120 Adelaide Street West",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/3570691993",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.6496473,
     "longitude": -79.3832647
   },
@@ -223,7 +248,9 @@
     "address": "499 Granville Street",
     "postal_code": "V6C1T1",
     "phone": "604 801-6991",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "Mo-Fr 07:00-21:00; Sa,Su 09:00-20:00",
     "latitude": 49.2848663,
     "longitude": -123.114852
   },
@@ -235,7 +262,9 @@
     "address": "10818 Jasper Avenue NW",
     "postal_code": "T5J2B3",
     "phone": "",
+    "website": "https://www.rexall.ca/storelocator/store/7265/",
     "source_url": "https://www.rexall.ca/storelocator/store/7265/",
+    "hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-18:00",
     "latitude": 53.5410768,
     "longitude": -113.507023
   },
@@ -247,7 +276,8 @@
     "address": "6104 90 Avenue North-west",
     "postal_code": "T6B0P2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/3823817680",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 53.5247204,
     "longitude": -113.426873
   },
@@ -259,7 +289,8 @@
     "address": "106 Main Street",
     "postal_code": "E4L4A7",
     "phone": "506 536-2255",
-    "source_url": "https://www.openstreetmap.org/node/4015509388",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 45.8976908,
     "longitude": -64.3685828
   },
@@ -271,7 +302,9 @@
     "address": "640 Mohawk Road West",
     "postal_code": "L9C1X6",
     "phone": "905 389-6211",
+    "website": "https://www.rexall.ca/storelocator/store/1743",
     "source_url": "https://www.rexall.ca/storelocator/store/1743",
+    "hours": "Mo-Sa 09:00-21:00; Su 09:00-18:00",
     "latitude": 43.2334662,
     "longitude": -79.9086134
   },
@@ -283,7 +316,9 @@
     "address": "666 Woolwich Street",
     "postal_code": "N1H7G0",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/4696572601",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 09:00-20:00; Sa-Su 11:00-17:00",
     "latitude": 43.5583772,
     "longitude": -80.2694215
   },
@@ -295,7 +330,9 @@
     "address": "4890 Dundas Street West",
     "postal_code": "M9A1B5",
     "phone": "416 239-4567",
-    "source_url": "https://www.openstreetmap.org/node/5159436051",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 43.6494215,
     "longitude": -79.5284106
   },
@@ -307,7 +344,9 @@
     "address": "2400 Guelph Line",
     "postal_code": "L7P4M7",
     "phone": "905 335-5622",
-    "source_url": "https://www.openstreetmap.org/node/6173884604",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 43.3740438,
     "longitude": -79.8356792
   },
@@ -319,7 +358,8 @@
     "address": "109 Dundas Street East",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7057096010",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.1045549,
     "longitude": -77.5689277
   },
@@ -331,7 +371,8 @@
     "address": "91 Cornelia Street West",
     "postal_code": "K7A5L3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7341658233",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.9055595,
     "longitude": -76.0297539
   },
@@ -343,7 +384,9 @@
     "address": "1036 Princess Street",
     "postal_code": "K7L1H2",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7343462836",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Su 08:00-21:00",
     "latitude": 44.2422688,
     "longitude": -76.5157421
   },
@@ -355,7 +398,8 @@
     "address": "240 Montreal Street",
     "postal_code": "K7K3G8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7343462851",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.2385337,
     "longitude": -76.4857482
   },
@@ -367,7 +411,8 @@
     "address": "210 Dundas Street East",
     "postal_code": "K8N5G8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347700434",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.1631099,
     "longitude": -77.369259
   },
@@ -379,7 +424,8 @@
     "address": "86 Angeline Street South",
     "postal_code": "K9V3L5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347754892",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.3456325,
     "longitude": -78.7479885
   },
@@ -391,7 +437,8 @@
     "address": "65 Angeline Street North",
     "postal_code": "K9V5N7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347754894",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.3563632,
     "longitude": -78.7541048
   },
@@ -403,7 +450,8 @@
     "address": "36 Macdonald Street",
     "postal_code": "P1L1R7",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347775384",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 45.0465753,
     "longitude": -79.3177618
   },
@@ -415,7 +463,8 @@
     "address": "7975 Yonge Street",
     "postal_code": "L9S1A8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347830785",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.3277437,
     "longitude": -79.6195972
   },
@@ -427,7 +476,8 @@
     "address": "68 Maple Avenue",
     "postal_code": "L4N1R8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347830786",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.3900602,
     "longitude": -79.6927412
   },
@@ -439,7 +489,8 @@
     "address": "121 Wellington Street West",
     "postal_code": "L4N1L3",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347830787",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.3890422,
     "longitude": -79.7028992
   },
@@ -451,7 +502,8 @@
     "address": "320 Bayfield Street",
     "postal_code": "L4M3B9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347830788",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.4013108,
     "longitude": -79.7034036
   },
@@ -463,7 +515,8 @@
     "address": "100 Colborne Street West",
     "postal_code": "L3V2Y9",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7347830789",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.6053397,
     "longitude": -79.4235542
   },
@@ -475,7 +528,9 @@
     "address": "1032 17 Avenue SW",
     "postal_code": "T2T0A5",
     "phone": "",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "Mo-Fr 09:00-19:00; Sa,Su 09:00-17:00",
     "latitude": 51.0380066,
     "longitude": -114.085899
   },
@@ -487,7 +542,9 @@
     "address": "177 Pembina Avenue",
     "postal_code": "T7V2B2",
     "phone": "780 865-2880",
-    "source_url": "https://www.openstreetmap.org/node/8946033810",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 53.398793,
     "longitude": -117.5887899
   },
@@ -499,7 +556,9 @@
     "address": "13655 Fraser Highway",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/10588691009",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "09:00-21:00",
     "latitude": 49.1808183,
     "longitude": -122.8438494
   },
@@ -511,7 +570,9 @@
     "address": "10425 Kennedy Road",
     "postal_code": "",
     "phone": "905 846-2828",
+    "website": "https://www.rexall.ca/storelocator/store/8177",
     "source_url": "https://www.rexall.ca/storelocator/store/8177",
+    "hours": "Mo-Th 09:00-20:00; Fr 09:00-18:00; Sa 09:00-15:00",
     "latitude": 43.7245646,
     "longitude": -79.7875222
   },
@@ -523,7 +584,8 @@
     "address": "6541 Derry Road",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/11257716685",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.4920497,
     "longitude": -79.8779423
   },
@@ -535,7 +597,8 @@
     "address": "1490 Plessis Road",
     "postal_code": "R2C5R5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/12660131993",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 49.899195,
     "longitude": -97.0275972
   },
@@ -547,7 +610,8 @@
     "address": "676 Portage Avenue",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/14523664330",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 49.887639,
     "longitude": -97.1600988
   },
@@ -559,7 +623,9 @@
     "address": "11300 Tuscany Boulevard NW",
     "postal_code": "T3L2V7",
     "phone": "403 208-1704",
-    "source_url": "https://www.openstreetmap.org/way/18998272",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "09:00-22:00",
     "latitude": 51.1250047,
     "longitude": -114.2479415
   },
@@ -571,7 +637,8 @@
     "address": "325 Moore Avenue",
     "postal_code": "M4G3T6",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/43808633",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.6968123,
     "longitude": -79.3694851
   },
@@ -583,7 +650,9 @@
     "address": "407 Bayfield Street",
     "postal_code": "L4M6E5",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/109969454",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 08:00-22:00; Sa-Su 08:00-21:00",
     "latitude": 44.4083406,
     "longitude": -79.705824
   },
@@ -595,7 +664,8 @@
     "address": "55 Muskoka Road 118 West",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/149939884",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 45.0445795,
     "longitude": -79.3241059
   },
@@ -607,7 +677,8 @@
     "address": "90 Copper Creek Drive",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/179185401",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.8672645,
     "longitude": -79.228759
   },
@@ -619,7 +690,8 @@
     "address": "438 King Street West",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/192111175",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.8943968,
     "longitude": -78.8803889
   },
@@ -631,7 +703,8 @@
     "address": "405 Queen Street South",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/264693482",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 43.8720983,
     "longitude": -79.7266631
   },
@@ -643,6 +716,7 @@
     "address": "1530 20th Street West",
     "postal_code": "S7M0Z6",
     "phone": "306 652-6151",
+    "website": "https://rexall.ca/",
     "source_url": "https://rexall.ca/",
     "latitude": 52.1264367,
     "longitude": -106.6938105
@@ -655,7 +729,8 @@
     "address": "1975 Bancroft Drive",
     "postal_code": "P3B1T1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/271763418",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 46.4901638,
     "longitude": -80.935215
   },
@@ -667,7 +742,8 @@
     "address": "224 Highland Street",
     "postal_code": "K0M1S0",
     "phone": "705 457-1112",
-    "source_url": "https://www.openstreetmap.org/way/336893584",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 45.0461152,
     "longitude": -78.508016
   },
@@ -679,7 +755,9 @@
     "address": "17475 Highway 10",
     "postal_code": "",
     "phone": "604 576-7823",
+    "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
+    "hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00; PH 10:00-18:00",
     "latitude": 49.1045314,
     "longitude": -122.7393725
   },
@@ -691,7 +769,8 @@
     "address": "461 Holland Street West",
     "postal_code": "",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/396334928",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.1088467,
     "longitude": -79.5909226
   },
@@ -703,7 +782,9 @@
     "address": "123 Main Street",
     "postal_code": "N0B1T0",
     "phone": "519 833-2333",
+    "website": "https://www.rexall.ca/storelocator/store/1339",
     "source_url": "https://www.rexall.ca/storelocator/store/1339",
+    "hours": "Mo-Fr 08:00-20:00; Sa,Su 09:00-18:00",
     "latitude": 43.7709191,
     "longitude": -80.0643114
   },
@@ -715,7 +796,9 @@
     "address": "110 Place-d'Orléans Drive",
     "postal_code": "K1C2L9",
     "phone": "613 590-7540",
+    "website": "https://www.rexall.ca/storelocator/store/8151",
     "source_url": "https://www.rexall.ca/storelocator/store/8151",
+    "hours": "Mo-Sa 09:00-20:00; Su 10:00-17:00",
     "latitude": 45.4782495,
     "longitude": -75.5171264
   },
@@ -727,7 +810,9 @@
     "address": "70 High Street SE",
     "postal_code": "T2Z3T8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/569425329",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Sa 09:00-22:00",
     "latitude": 50.9147356,
     "longitude": -113.9604947
   },
@@ -739,7 +824,8 @@
     "address": "2 Beckwith Street North",
     "postal_code": "K7A2B1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/603728273",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
     "latitude": 44.8998989,
     "longitude": -76.0214629
   },
@@ -751,7 +837,9 @@
     "address": "4801 50 Avenue",
     "postal_code": "T7Z1L8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/678803209",
+    "website": "https://www.rexall.ca",
+    "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Su 09:00-21:00",
     "latitude": 53.5302759,
     "longitude": -114.002923
   },
@@ -763,7 +851,9 @@
     "address": "4826 Ross (50) Street",
     "postal_code": "T4N1X4",
     "phone": "403 342-6535",
+    "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
+    "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 11:00-17:00",
     "latitude": 52.2693113,
     "longitude": -113.8106637
   },
@@ -775,7 +865,9 @@
     "address": "88 West Pender Street",
     "postal_code": "V6B6N9",
     "phone": "604 683-4244",
+    "website": "https://www.rexall.ca/storelocator/store/7182",
     "source_url": "https://www.rexall.ca/storelocator/store/7182",
+    "hours": "Mo-Su 08:00-22:00",
     "latitude": 49.2798387,
     "longitude": -123.1068143
   }
