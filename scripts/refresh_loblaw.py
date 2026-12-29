@@ -21,19 +21,19 @@ PROV_MAP = {
 }
 
 BANNERS = [
-    ("maxi", "Maxi", "www.maxi.ca", "data/grocery/maxi-businesses.json", 150),
-    ("provigo", "Provigo", "www.provigo.ca", "data/grocery/provigo-businesses.json", 40),
-    ("loblaw", "Loblaws", "www.loblaws.ca", "data/grocery/loblaws-businesses.json", 40),
-    ("nofrills", "No Frills", "www.nofrills.ca", "data/grocery/nofrills-businesses.json", 150),
-    ("superstore", "Real Canadian Superstore", "www.realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 80),
-    ("zehrs", "Zehrs", "www.zehrs.ca", "data/grocery/zehrs-businesses.json", 25),
-    ("fortinos", "Fortinos", "www.fortinos.ca", "data/grocery/fortinos-businesses.json", 15),
-    ("independent", "Your Independent Grocer", "www.yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 50),
-    ("valumart", "Valu-mart", "www.valumart.ca", "data/grocery/valumart-businesses.json", 15),
-    ("atlanticsuperstore", "Atlantic Superstore", "www.atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 30),
-    ("dominion", "Dominion", "www.dominionstores.ca", "data/grocery/dominion-businesses.json", 8),
-    ("wholesaleclub", "Wholesale Club", "www.wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 20),
-    ("sdm", "Shoppers Drug Mart", "www.shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 500),
+    ("maxi", "Maxi", "www.maxi.ca", "data/grocery/maxi-businesses.json", 5),
+    ("provigo", "Provigo", "www.provigo.ca", "data/grocery/provigo-businesses.json", 5),
+    ("loblaw", "Loblaws", "www.loblaws.ca", "data/grocery/loblaws-businesses.json", 5),
+    ("nofrills", "No Frills", "www.nofrills.ca", "data/grocery/nofrills-businesses.json", 5),
+    ("superstore", "Real Canadian Superstore", "www.realcanadiansuperstore.ca", "data/grocery/superstore-businesses.json", 5),
+    ("zehrs", "Zehrs", "www.zehrs.ca", "data/grocery/zehrs-businesses.json", 5),
+    ("fortinos", "Fortinos", "www.fortinos.ca", "data/grocery/fortinos-businesses.json", 5),
+    ("independent", "Your Independent Grocer", "www.yourindependentgrocer.ca", "data/grocery/independent-businesses.json", 5),
+    ("valumart", "Valu-mart", "www.valumart.ca", "data/grocery/valumart-businesses.json", 5),
+    ("atlanticsuperstore", "Atlantic Superstore", "www.atlanticsuperstore.ca", "data/grocery/atlantic-superstore-businesses.json", 5),
+    ("dominion", "Dominion", "www.dominionstores.ca", "data/grocery/dominion-businesses.json", 5),
+    ("wholesaleclub", "Wholesale Club", "www.wholesaleclub.ca", "data/grocery/wholesaleclub-businesses.json", 5),
+    ("sdm", "Shoppers Drug Mart", "www.shoppersdrugmart.ca", "data/pharmacy/shoppers-pharmaprix-businesses.json", 5),
 ]
 
 def fmt_phone(raw):
@@ -82,11 +82,14 @@ def fetch_banner(banner_id, label, domain, out_path, min_count):
         if not (city and prov and address):
             continue
         biz_name = "Pharmaprix" if (banner_id == "sdm" and prov == "QC") else label
-        source_url = f"{base_url}/store-locator/details/{store_id}" if store_id else base_url
+        site_domain = "https://pharmaprix.ca" if biz_name == "Pharmaprix" else base_url
+        source_url = f"{site_domain}/store-locator/details/{store_id}" if store_id else site_domain
         if source_url in seen:
             continue
         seen.add(source_url)
         geo = s.get("geoPoint") or {}
+        open_data = s.get("openNowResponseData") or {}
+        hours_str = str(open_data.get("hours") or "").strip()
         row = {
             "business": biz_name,
             "branch_name": str(s.get("name") or "").strip(),
@@ -95,8 +98,11 @@ def fetch_banner(banner_id, label, domain, out_path, min_count):
             "address": address,
             "postal_code": postal,
             "phone": fmt_phone(s.get("orderContactNumber")),
+            "website": site_domain,
             "source_url": source_url,
         }
+        if hours_str:
+            row["hours"] = hours_str
         if geo.get("latitude") is not None and geo.get("longitude") is not None:
             row["latitude"] = geo["latitude"]
             row["longitude"] = geo["longitude"]
