@@ -7,6 +7,7 @@
     "address": "5900 Mavis Road",
     "postal_code": "L5R4G6",
     "phone": "905 755-9030",
+    "website": "http://www.ashleyfurniturehomestore.ca/",
     "source_url": "http://www.ashleyfurniturehomestore.ca/",
     "latitude": 43.6091079,
     "longitude": -79.6944977
@@ -19,7 +20,9 @@
     "address": "13932 137 Avenue NW",
     "postal_code": "T5L5H1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/6333800935",
+    "website": "https://www.ashleyhomestore.ca",
+    "source_url": "https://www.ashleyhomestore.ca",
+    "hours": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 11:00-18:00",
     "latitude": 53.6008687,
     "longitude": -113.561689
   },
@@ -31,7 +34,8 @@
     "address": "1303 3rd Avenue",
     "postal_code": "V2L3E8",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7259626126",
+    "website": "https://www.ashleyhomestore.ca",
+    "source_url": "https://www.ashleyhomestore.ca",
     "latitude": 53.9168192,
     "longitude": -122.7464812
   },
@@ -43,7 +47,8 @@
     "address": "36 Riedel Street",
     "postal_code": "T9H3E1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7282868204",
+    "website": "https://www.ashleyhomestore.ca",
+    "source_url": "https://www.ashleyhomestore.ca",
     "latitude": 56.7249314,
     "longitude": -111.3625062
   },
@@ -55,7 +60,8 @@
     "address": "1663 Trans-Canada Highway",
     "postal_code": "V2C",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/node/7884134936",
+    "website": "https://www.ashleyhomestore.ca",
+    "source_url": "https://www.ashleyhomestore.ca",
     "latitude": 50.6737199,
     "longitude": -120.2936666
   },
@@ -67,7 +73,9 @@
     "address": "901 64 Avenue NE",
     "postal_code": "T2E7P4",
     "phone": "403 250-3166",
+    "website": "https://ashleyhomestore.ca/apps/store-locator",
     "source_url": "https://ashleyhomestore.ca/apps/store-locator",
+    "hours": "Mo-Fr 10:00-21:00; Sa 09:30-19:00; Su 11:00-17:00",
     "latitude": 51.1093159,
     "longitude": -114.0395376
   },
@@ -79,7 +87,9 @@
     "address": "3912 50 Avenue",
     "postal_code": "T9V1B1",
     "phone": "",
-    "source_url": "https://www.openstreetmap.org/way/601447732",
+    "website": "https://www.ashleyhomestore.ca",
+    "source_url": "https://www.ashleyhomestore.ca",
+    "hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
     "latitude": 53.274092,
     "longitude": -110.0062601
   }
