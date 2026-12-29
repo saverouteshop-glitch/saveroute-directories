@@ -12,7 +12,6 @@ OVERPASS_ENDPOINTS = [
 ]
 OUTPUT_FILE = "data/sdm-businesses.json"
 
-# Queries Canada (ISO3166-1=CA) for Shoppers Drug Mart and Pharmaprix
 OVERPASS_QUERY = """
 [out:json][timeout:180];
 area["ISO3166-1"="CA"]->.canada;
@@ -25,7 +24,6 @@ area["ISO3166-1"="CA"]->.canada;
 );
 out center;
 """
-
 
 def fetch_osm_data(query, retries=2):
   data = urllib.parse.urlencode({"data": query.strip()}).encode("utf-8")
@@ -55,7 +53,6 @@ def fetch_osm_data(query, retries=2):
 
   raise RuntimeError(f"All Overpass endpoints failed. Last error: {last_error}")
 
-
 def normalize_element(el):
   tags = el.get("tags", {})
 
@@ -74,6 +71,10 @@ def normalize_element(el):
   postal_code = tags.get("addr:postcode", "").strip()
   phone = tags.get("phone", tags.get("contact:phone", "")).strip()
   hours = tags.get("opening_hours", "").strip()
+
+  # Skip incomplete OSM pins that lack a street address or city
+  if not address or not city:
+    return None
 
   raw_name = tags.get("name", "Shoppers Drug Mart").strip()
   brand = (
@@ -97,7 +98,6 @@ def normalize_element(el):
       "opening_hours": hours,
       "source": "OpenStreetMap",
   }
-
 
 def main():
   print("Fetching Shoppers Drug Mart / Pharmaprix locations from Overpass...")
@@ -134,8 +134,7 @@ def main():
   with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
     json.dump(output, f, indent=2, ensure_ascii=False)
 
-  print(f"Successfully saved {len(stores)} stores to {OUTPUT_FILE}.")
-
+  print(f"Successfully saved {len(stores)} complete stores to {OUTPUT_FILE}.")
 
 if __name__ == "__main__":
   main()
