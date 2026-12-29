@@ -1,30 +1,38 @@
-name: Refresh Canadian Store Directories
+name: Refresh Store Directories
+
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '25 7 * * 1'
+    # Runs every Sunday at 03:00 UTC
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
-  refresh:
+  refresh-data:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Fetch and validate Loblaw & SDM banners
-        run: python scripts/refresh_loblaw.py
-      - name: Fetch Metro, Sobeys & national retail chains
-        run: python scripts/refresh_osm.py
-      - name: Fetch Shoppers Drug Mart & Pharmaprix stores
+          python-version: '3.11'
+
+      - name: Run Shoppers Drug Mart refresh script
         run: python scripts/refresh_sdm.py
-      - name: Commit updated JSON files
+
+      - name: Commit and push updated JSON
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions@saveroute.shop'
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
           git add data/
-          if ! git diff --cached --quiet; then
-            git commit -m 'Refresh Canadian store directories'
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: refresh store directory data [skip ci]"
             git push
+          else
+            echo "No changes to commit."
           fi
