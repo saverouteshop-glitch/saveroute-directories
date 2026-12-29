@@ -28,21 +28,26 @@ out center;
 
 
 def fetch_osm_data(query, retries=2):
-  encoded_query = urllib.parse.urlencode({"data": query.strip()})
+  data = urllib.parse.urlencode({"data": query.strip()}).encode("utf-8")
   headers = {
       "User-Agent": "SaveRouteDirectoryBot/1.0 (https://github.com)",
+      "Content-Type": "application/x-www-form-urlencoded",
       "Accept": "application/json",
   }
 
   last_error = None
   for endpoint in OVERPASS_ENDPOINTS:
-    url = f"{endpoint}?{encoded_query}"
     for attempt in range(1, retries + 1):
       try:
         print(f"Querying {endpoint} (attempt {attempt})...")
-        req = urllib.request.Request(url, headers=headers, method="GET")
+        req = urllib.request.Request(
+            endpoint, data=data, headers=headers, method="POST"
+        )
         with urllib.request.urlopen(req, timeout=200) as response:
-          return json.loads(response.read().decode("utf-8"))
+          body = response.read().decode("utf-8").strip()
+          if not body.startswith("{"):
+            raise ValueError(f"Non-JSON response: {body[:120]}")
+          return json.loads(body)
       except Exception as e:
         last_error = e
         print(f"Failed on {endpoint} (attempt {attempt}): {e}")
