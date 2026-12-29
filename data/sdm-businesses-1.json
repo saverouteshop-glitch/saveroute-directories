@@ -1,0 +1,7170 @@
+[
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ATHOLVILLE",
+    "province": "NB",
+    "address": "312 VAL D'AMOURS ROAD",
+    "postal_code": "E3N4E2",
+    "phone": "+1 506-753-7678"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BATHURST",
+    "province": "NB",
+    "address": "939 ST. PETER AVE",
+    "postal_code": "E2A2Z3",
+    "phone": "+1 506-547-8023"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOUCTOUCHE",
+    "province": "NB",
+    "address": "193 IRVING BLVD.",
+    "postal_code": "E4S3K4",
+    "phone": "+1 506-743-2453"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMPBELLTON",
+    "province": "NB",
+    "address": "157 WATER ST",
+    "postal_code": "E3N3L4",
+    "phone": "+1 506-753-7723"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CARAQUET",
+    "province": "NB",
+    "address": "25 BLVD. ST.PIERRE OUEST",
+    "postal_code": "E1W1B8",
+    "phone": "+1 506-727-2611"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHIPMAN",
+    "province": "NB",
+    "address": "263 MAIN ST",
+    "postal_code": "E4A2H2",
+    "phone": "+1 506-339-6686"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DIEPPE",
+    "province": "NB",
+    "address": "18 CHAMPLAIN STREET",
+    "postal_code": "E1A1N3",
+    "phone": "+1 506-389-1680"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DIEPPE",
+    "province": "NB",
+    "address": "570 DIEPPE BLVD",
+    "postal_code": "E1A0E7",
+    "phone": "+1 506-382-8480"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "EDMUNDSTON",
+    "province": "NB",
+    "address": "160 HEBERT BLVD",
+    "postal_code": "E3V2S7",
+    "phone": "+1 506-735-8459"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FREDERICTON",
+    "province": "NB",
+    "address": "1015 REGENT ST",
+    "postal_code": "E3B3Y9",
+    "phone": "+1 506-459-8888"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FREDERICTON",
+    "province": "NB",
+    "address": "1040 PROSPECT ST",
+    "postal_code": "E3B3C1",
+    "phone": "+1 506-451-1567"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FREDERICTON",
+    "province": "NB",
+    "address": "200 TWO NATIONS CROSSING",
+    "postal_code": "E3A0W8",
+    "phone": "+1 506-451-4382"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FREDERICTON",
+    "province": "NB",
+    "address": "269 MAIN STREET",
+    "postal_code": "E3A1E1",
+    "phone": "+1 506-451-1550"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FREDERICTON",
+    "province": "NB",
+    "address": "440 KING STREET",
+    "postal_code": "E3B5H8",
+    "phone": "+1 506-451-1555"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRAND FALLS",
+    "province": "NB",
+    "address": "180 MADAWASKA RD",
+    "postal_code": "E3Y1A7",
+    "phone": "+1 506-473-3454"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAUT LAMEQUE",
+    "province": "NB",
+    "address": "5138 ROUTE 113",
+    "postal_code": "E8T3L4",
+    "phone": "+1 506-344-5003"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MINTO",
+    "province": "NB",
+    "address": "234 MAIN ST",
+    "postal_code": "E4B3R3",
+    "phone": "+1 506-327-3396"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MIRAMICHI",
+    "province": "NB",
+    "address": "2540 KING GEORGE HWY.",
+    "postal_code": "E1V6W5",
+    "phone": "+1 506-773-9415"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MIRAMICHI",
+    "province": "NB",
+    "address": "397 KING GEORGE HWY",
+    "postal_code": "E1V1L5",
+    "phone": "+1 506-622-4180"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "1633 MOUNTAIN ROAD",
+    "postal_code": "E1G1A5",
+    "phone": "+1 506-858-0055"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "320 ELMWOOD DRIVE",
+    "postal_code": "E1A6V2",
+    "phone": "+1 506-383-8303"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "350 ST. GEORGE STREET",
+    "postal_code": "E1C1X1",
+    "phone": "+1 506-857-6330"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "45 VAUGHAN HARVEY BLVD.",
+    "postal_code": "E1C0N7",
+    "phone": "+1 506-857-8702"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "681 MOUNTAIN RD",
+    "postal_code": "E1C2P4",
+    "phone": "+1 506-382-8615"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MONCTON",
+    "province": "NB",
+    "address": "860 MOUNTAIN RD",
+    "postal_code": "E1C2N7",
+    "phone": "+1 506-857-9700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OROMOCTO",
+    "province": "NB",
+    "address": "1198 ONONDAGA ST.",
+    "postal_code": "E2V1B8",
+    "phone": "+1 506-357-8435"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "QUISPAMSIS",
+    "province": "NB",
+    "address": "175 OLD HAMPTON RD",
+    "postal_code": "E2E4Y7",
+    "phone": "+1 506-849-1321"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RIVERVIEW",
+    "province": "NB",
+    "address": "500 COVERDALE RD",
+    "postal_code": "E1B3K2",
+    "phone": "+1 506-857-6380"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ROTHESAY",
+    "province": "NB",
+    "address": "77 MARR ROAD",
+    "postal_code": "E2E3J9",
+    "phone": "+1 506-849-6000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SAINT JOHN",
+    "province": "NB",
+    "address": "110 CROWN STREET",
+    "postal_code": "E2L2X7",
+    "phone": "+1 506-636-9610"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SAINT JOHN",
+    "province": "NB",
+    "address": "407 WESTMORLAND RD",
+    "postal_code": "E2J3S9",
+    "phone": "+1 506-636-7777"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SAINT QUENTIN",
+    "province": "NB",
+    "address": "344 RUE CANADA",
+    "postal_code": "E8A1H7",
+    "phone": "+1 506-235-2773"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SHEDIAC",
+    "province": "NB",
+    "address": "387 MAIN STREET",
+    "postal_code": "E4P2B5",
+    "phone": "+1 506-532-4403"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SHIPPAGAN",
+    "province": "NB",
+    "address": "229 BOUL. J.D. GAUTHIER",
+    "postal_code": "E8S1N2",
+    "phone": "+1 506-336-9774"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUSSEX",
+    "province": "NB",
+    "address": "201 MAIN STREET",
+    "postal_code": "E4E1R4",
+    "phone": "+1 506-433-4997"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TRACADIE-SHEILA",
+    "province": "NB",
+    "address": "3528 RUE PRINCIPALE",
+    "postal_code": "E1X1C9",
+    "phone": "+1 506-394-1230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODSTOCK",
+    "province": "NB",
+    "address": "370 CONNELL STREET",
+    "postal_code": "E7M5G9",
+    "phone": "+1 506-328-8801"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BADGER'S QUAY",
+    "province": "NL",
+    "address": "51 QUAY RD.",
+    "postal_code": "A0G1B0",
+    "phone": "+1 709-536-3144"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BAIE VERTE",
+    "province": "NL",
+    "address": "64 HIGHWAY 410",
+    "postal_code": "A0K1B0",
+    "phone": "+1 709-532-4296"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BAY ROBERTS",
+    "province": "NL",
+    "address": "286 CONCEPTION BAY HWY",
+    "postal_code": "A0A1G0",
+    "phone": "+1 709-786-6143"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BISHOP'S FALLS",
+    "province": "NL",
+    "address": "3 HELEN TULK DRIVE",
+    "postal_code": "A0H1C0",
+    "phone": "+1 709-258-5325"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOTWOOD",
+    "province": "NL",
+    "address": "251 WATER ST",
+    "postal_code": "A0H1E0",
+    "phone": "+1 709-257-2251"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CARBONEAR",
+    "province": "NL",
+    "address": "16 GOFF AVE",
+    "postal_code": "A1Y1A6",
+    "phone": "+1 709-596-5154"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CLARENVILLE",
+    "province": "NL",
+    "address": "246 MEMORIAL DR",
+    "postal_code": "A5A1N9",
+    "phone": "+1 709-466-3271"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CONCEPTION BAY SOUTH",
+    "province": "NL",
+    "address": "88 CONCEPTION BAY SOUTH HIGHWAY",
+    "postal_code": "A1W3A5",
+    "phone": "+1 709-834-2111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CORNER BROOK",
+    "province": "NL",
+    "address": "2 HERALD AVE",
+    "postal_code": "A2H2M5",
+    "phone": "+1 709-634-8875"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DEER LAKE",
+    "province": "NL",
+    "address": "1 FARM RD",
+    "postal_code": "A8A1J1",
+    "phone": "+1 709-635-5125"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GANDER",
+    "province": "NL",
+    "address": "143 BENNETT DRIVE",
+    "postal_code": "A1V2E6",
+    "phone": "+1 709-651-3423"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GOULDS",
+    "province": "NL",
+    "address": "355 MAIN ROAD",
+    "postal_code": "A1S1G7",
+    "phone": "+1 709-368-0621"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRAND BANK",
+    "province": "NL",
+    "address": "54 MAIN STREET",
+    "postal_code": "A0E1W0",
+    "phone": "+1 709-832-1621"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRAND FALLS-WINDSOR",
+    "province": "NL",
+    "address": "30 BOND STREET",
+    "postal_code": "A2B1J4",
+    "phone": "+1 709-489-2335"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LA SCIE",
+    "province": "NL",
+    "address": "32 WATER STREET",
+    "postal_code": "A0K3M0",
+    "phone": "+1 709-675-2000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LEWISPORTE",
+    "province": "NL",
+    "address": "180 MAIN STREET",
+    "postal_code": "A0G3A0",
+    "phone": "+1 709-535-2795"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARYSTOWN",
+    "province": "NL",
+    "address": "24 COLUMBIA DRIVE",
+    "postal_code": "A0E2M0",
+    "phone": "+1 709-279-3784"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MOUNT PEARL",
+    "province": "NL",
+    "address": "18 GIBSON DRIVE",
+    "postal_code": "A1N5K8",
+    "phone": "+1 709-747-6700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PARADISE",
+    "province": "NL",
+    "address": "1641 TOPSAIL ROAD",
+    "postal_code": "A1L1V1",
+    "phone": "+1 709-781-1791"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PASADENA",
+    "province": "NL",
+    "address": "5 FIRST AVE",
+    "postal_code": "A0L1K0",
+    "phone": "+1 709-686-2063"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PORT AUX BASQUES",
+    "province": "NL",
+    "address": "39 MAIN ST",
+    "postal_code": "A0M1C0",
+    "phone": "+1 709-695-7051"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "155 TORBAY RD",
+    "postal_code": "A1A0K6",
+    "phone": "+1 709-722-6270"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "204 FRESHWATER ROAD",
+    "postal_code": "A1C2P5",
+    "phone": "+1 709-579-2126"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "250 LE MARCHANT RD",
+    "postal_code": "A1E1P7",
+    "phone": "+1 709-739-9751"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "28 STAVANGER DRIVE",
+    "postal_code": "A1A5E8",
+    "phone": "+1 709-738-7100"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "39 ROWAN STREET",
+    "postal_code": "A1B2X2",
+    "phone": "+1 709-722-1500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. JOHN'S",
+    "province": "NL",
+    "address": "390 TOPSAIL RD",
+    "postal_code": "A1E2B8",
+    "phone": "+1 709-368-6084"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STEPHENVILLE",
+    "province": "NL",
+    "address": "42 QUEEN ST",
+    "postal_code": "A2N3A7",
+    "phone": "+1 709-643-5351"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ANTIGONISH",
+    "province": "NS",
+    "address": "303 MAIN ST",
+    "postal_code": "B2G2C3",
+    "phone": "+1 902-863-6522"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BEDFORD",
+    "province": "NS",
+    "address": "1595 BEDFORD HWY.",
+    "postal_code": "B4A3Y4",
+    "phone": "+1 902-835-3354"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BEDFORD",
+    "province": "NS",
+    "address": "20 DELLRIDGE LANE",
+    "postal_code": "B4A0H1",
+    "phone": "+1 902-832-0144"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BEDFORD",
+    "province": "NS",
+    "address": "950 BEDFORD HIGHWAY",
+    "postal_code": "B4A4B5",
+    "phone": "+1 902-835-1177"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRIDGEWATER",
+    "province": "NS",
+    "address": "421 LAHAVE ST",
+    "postal_code": "B4V3A2",
+    "phone": "+1 902-543-8186"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DARTMOUTH",
+    "province": "NS",
+    "address": "118 WYSE RD",
+    "postal_code": "B3A1N7",
+    "phone": "+1 902-464-9644"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DARTMOUTH",
+    "province": "NS",
+    "address": "21 MICMAC BLVD",
+    "postal_code": "B3A4K6",
+    "phone": "+1 902-463-3321"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DARTMOUTH",
+    "province": "NS",
+    "address": "4 FOREST HILLS PKWY",
+    "postal_code": "B2W5G7",
+    "phone": "+1 902-434-9800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DARTMOUTH",
+    "province": "NS",
+    "address": "660 PORTLAND STREET",
+    "postal_code": "B2W2M8",
+    "phone": "+1 902-434-9867"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DARTMOUTH",
+    "province": "NS",
+    "address": "80 TACOMA DR",
+    "postal_code": "B2W3E5",
+    "phone": "+1 902-434-0366"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DIGBY",
+    "province": "NS",
+    "address": "95 WARWICK ST.",
+    "postal_code": "B0V1A0",
+    "phone": "+1 902-245-4722"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ELMSDALE",
+    "province": "NS",
+    "address": "20 CHOICE WAY",
+    "postal_code": "B2S2L1",
+    "phone": "+1 902-883-3630"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FALL RIVER",
+    "province": "NS",
+    "address": "3260 HIGHWAY # 2",
+    "postal_code": "B2T1J5",
+    "phone": "+1 902-861-1777"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GLACE BAY",
+    "province": "NS",
+    "address": "255 COMMERCIAL ST",
+    "postal_code": "B1A3C3",
+    "phone": "+1 902-849-2920"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GREENWOOD",
+    "province": "NS",
+    "address": "1124 BRIDGE STREET",
+    "postal_code": "B0P1N0",
+    "phone": "+1 902-765-3060"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "1796 SUMMER STREET",
+    "postal_code": "B3H3A7",
+    "phone": "+1 902-473-7300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "278 LACEWOOD DR",
+    "postal_code": "B3M3N8",
+    "phone": "+1 902-443-5214"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "315 HERRING COVE RD",
+    "postal_code": "B3R1V5",
+    "phone": "+1 902-477-1210"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "3430 JOSEPH HOWE DR",
+    "postal_code": "B3L4H7",
+    "phone": "+1 902-443-6084"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "5524 SPRING GARDEN RD",
+    "postal_code": "B3J1G5",
+    "phone": "+1 902-429-2400"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "5595 FENWICK ST",
+    "postal_code": "B3H4M2",
+    "phone": "+1 902-421-1683"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "6025 ALMON STREET",
+    "postal_code": "B3K1T9",
+    "phone": "+1 902-453-3723"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "6139 QUINPOOL RD",
+    "postal_code": "B3L4P6",
+    "phone": "+1 902-429-1700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIFAX",
+    "province": "NS",
+    "address": "6960 MUMFORD ROAD",
+    "postal_code": "B3L4P1",
+    "phone": "+1 902-453-7750"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LOWER SACKVILLE",
+    "province": "NS",
+    "address": "766 SACKVILLE DR",
+    "postal_code": "B4E1R7",
+    "phone": "+1 902-864-4631"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEW GERMANY",
+    "province": "NS",
+    "address": "5068 HIGHWAY #10",
+    "postal_code": "B0R1E0",
+    "phone": "+1 902-644-3137"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEW GLASGOW",
+    "province": "NS",
+    "address": "394 WESTVILLE ROAD",
+    "postal_code": "B2H2J7",
+    "phone": "+1 902-755-2420"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEW GLASGOW",
+    "province": "NS",
+    "address": "912 EAST RIVER RD",
+    "postal_code": "B2H3S8",
+    "phone": "+1 902-752-0280"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH SYDNEY",
+    "province": "NS",
+    "address": "131 KING ST",
+    "postal_code": "B2A3S1",
+    "phone": "+1 902-794-7211"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PORT HAWKESBURY",
+    "province": "NS",
+    "address": "634 REEVES ST",
+    "postal_code": "B9A2R7",
+    "phone": "+1 902-625-1801"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SYDNEY",
+    "province": "NS",
+    "address": "254 PRINCE ST",
+    "postal_code": "B1P5K6",
+    "phone": "+1 902-562-1144"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SYDNEY RIVER",
+    "province": "NS",
+    "address": "1174 KINGS ROAD",
+    "postal_code": "B1S1C9",
+    "phone": "+1 902-539-8111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TRURO",
+    "province": "NS",
+    "address": "106 ROBIE ST",
+    "postal_code": "B2N1L1",
+    "phone": "+1 902-895-6318"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOLFVILLE",
+    "province": "NS",
+    "address": "433 MAIN ST",
+    "postal_code": "B4P1E1",
+    "phone": "+1 902-542-2248"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ACTON",
+    "province": "ON",
+    "address": "252 QUEEN STREET",
+    "postal_code": "L7J1P6",
+    "phone": "+1 519-853-3346"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AJAX",
+    "province": "ON",
+    "address": "15 WESTNEY RD N",
+    "postal_code": "L1T1P4",
+    "phone": "+1 905-426-3355"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AJAX",
+    "province": "ON",
+    "address": "1971 SALEM ROAD NORTH",
+    "postal_code": "L1T0J9",
+    "phone": "+1 905-424-7323"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AJAX",
+    "province": "ON",
+    "address": "314 HARWOOD AVE S",
+    "postal_code": "L1S2J1",
+    "phone": "+1 905-683-5222"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AJAX",
+    "province": "ON",
+    "address": "95 WILLIAMSON DRIVE WEST",
+    "postal_code": "L1T0K9",
+    "phone": "+1 905-428-3572"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ALEXANDRIA",
+    "province": "ON",
+    "address": "320 MAIN STREET SOUTH",
+    "postal_code": "K0C1A0",
+    "phone": "+1 613-525-2525"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ALLISTON",
+    "province": "ON",
+    "address": "67 VICTORIA ST. E",
+    "postal_code": "L9R1L5",
+    "phone": "+1 705-435-6051"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ALMONTE",
+    "province": "ON",
+    "address": "376 OTTAWA STREET",
+    "postal_code": "K0A1A0",
+    "phone": "+1 613-256-5238"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AMHERSTBURG",
+    "province": "ON",
+    "address": "199 SANDWICH ST. S",
+    "postal_code": "N9V1Z9",
+    "phone": "+1 519-736-5435"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AMHERSTVIEW",
+    "province": "ON",
+    "address": "15 SHERWOOD AVENUE",
+    "postal_code": "K7N1N1",
+    "phone": "+1 613-389-0344"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ANCASTER",
+    "province": "ON",
+    "address": "1000 GOLF LINKS RD",
+    "postal_code": "L9G3K9",
+    "phone": "+1 905-304-0097"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ANCASTER",
+    "province": "ON",
+    "address": "47 WILSON ST W",
+    "postal_code": "L9G1N1",
+    "phone": "+1 905-648-4493"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ANGUS",
+    "province": "ON",
+    "address": "247 MILL ST",
+    "postal_code": "L0M1B2",
+    "phone": "+1 705-424-0939"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ARNPRIOR",
+    "province": "ON",
+    "address": "55 ELGIN STREET W",
+    "postal_code": "K7S1N6",
+    "phone": "+1 613-623-7971"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AURORA",
+    "province": "ON",
+    "address": "14729 YONGE ST",
+    "postal_code": "L4G1N1",
+    "phone": "+1 905-727-4275"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AURORA",
+    "province": "ON",
+    "address": "15408 YONGE ST.",
+    "postal_code": "L4G1N9",
+    "phone": "+1 905-727-3111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AURORA",
+    "province": "ON",
+    "address": "446 HOLLANDVIEW TRAIL",
+    "postal_code": "L4G3H1",
+    "phone": "+1 905-726-3776"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AURORA",
+    "province": "ON",
+    "address": "70 GOULDING AVENUE",
+    "postal_code": "L4G4A2",
+    "phone": "+1 905-713-5837"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "AYLMER",
+    "province": "ON",
+    "address": "657 JOHN STREET NORTH",
+    "postal_code": "N5H3J1",
+    "phone": "+1 519-765-1214"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "165 WELLINGTON ST. W.",
+    "postal_code": "L4N1L7",
+    "phone": "+1 705-728-5943"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "279 YONGE STREET",
+    "postal_code": "L4N7T9",
+    "phone": "+1 705-739-9411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "380 MAPLEVIEW DRIVE WEST",
+    "postal_code": "L4N9G4",
+    "phone": "+1 705-792-6244"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "420 ESSA ROAD",
+    "postal_code": "L4N9J7",
+    "phone": "+1 705-792-4342"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "509 BAYFIELD STREET",
+    "postal_code": "L4M4Z8",
+    "phone": "+1 705-730-6736"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "524 BAYFIELD ST N",
+    "postal_code": "L4M5A2",
+    "phone": "+1 705-722-6300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "567 CUNDLES ROAD EAST",
+    "postal_code": "L4M5L1",
+    "phone": "+1 705-728-5407"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "649 YONGE ST",
+    "postal_code": "L4N4E7",
+    "phone": "+1 705-792-4388"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BARRIE",
+    "province": "ON",
+    "address": "831 BIG BAY POINT ROAD",
+    "postal_code": "L4N0G5",
+    "phone": "+1 705-726-5343"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BEAMSVILLE",
+    "province": "ON",
+    "address": "5005 SERENA DRIVE",
+    "postal_code": "L0R1B0",
+    "phone": "+1 905-563-7974"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BEETON",
+    "province": "ON",
+    "address": "50 MAIN STREET EAST",
+    "postal_code": "L0G1A0",
+    "phone": "+1 905-729-4555"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BELLE RIVER",
+    "province": "ON",
+    "address": "330 NOTRE DAME ST.",
+    "postal_code": "N0R1A0",
+    "phone": "+1 519-728-1610"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BELLEVILLE",
+    "province": "ON",
+    "address": "150 SIDNEY STREET",
+    "postal_code": "K8P5E2",
+    "phone": "+1 613-962-3406"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BELLEVILLE",
+    "province": "ON",
+    "address": "390 NORTH FRONT ST",
+    "postal_code": "K8P3E1",
+    "phone": "+1 613-966-7298"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BELLEVILLE",
+    "province": "ON",
+    "address": "405 DUNDAS STREET EAST",
+    "postal_code": "K8N1E7",
+    "phone": "+1 613-962-8812"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BINBROOK",
+    "province": "ON",
+    "address": "3027 BINBROOK ROAD WEST",
+    "postal_code": "L0R1C0",
+    "phone": "+1 905-692-0234"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BLENHEIM",
+    "province": "ON",
+    "address": "21 CHATHAM ST.NORTH",
+    "postal_code": "N0P1A0",
+    "phone": "+1 519-676-8164"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOLTON",
+    "province": "ON",
+    "address": "1 QUEENSGATE BLVD",
+    "postal_code": "L7E2X7",
+    "phone": "+1 905-857-2031"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOWMANVILLE",
+    "province": "ON",
+    "address": "2401 HIGHWAY #2",
+    "postal_code": "L1C4V4",
+    "phone": "+1 905-697-8595"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOWMANVILLE",
+    "province": "ON",
+    "address": "243 KING ST E.",
+    "postal_code": "L1C3X1",
+    "phone": "+1 905-623-2546"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BOWMANVILLE",
+    "province": "ON",
+    "address": "570 LONGWORTH AVE",
+    "postal_code": "L1C0H4",
+    "phone": "+1 905-697-0818"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRACEBRIDGE",
+    "province": "ON",
+    "address": "248 MANITOBA STREET",
+    "postal_code": "P1L2E1",
+    "phone": "+1 705-645-5234"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRADFORD",
+    "province": "ON",
+    "address": "140 HOLLAND ST W",
+    "postal_code": "L3Z1B0",
+    "phone": "+1 905-775-3187"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRADFORD",
+    "province": "ON",
+    "address": "504 HOLLAND STREET W",
+    "postal_code": "L3Z0A2",
+    "phone": "+1 905-778-0013"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "1 KENNEDY ROAD SOUTH",
+    "postal_code": "L6W3C9",
+    "phone": "+1 905-454-4464"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "10088 MCLAUGHLIN RD",
+    "postal_code": "L7A2X6",
+    "phone": "+1 905-846-4444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "10661 CHINGUACOUSY",
+    "postal_code": "L7A0N5",
+    "phone": "+1 905-495-7220"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "10665 BRAMALEA ROAD",
+    "postal_code": "L6R3P4",
+    "phone": "+1 905-793-2011"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "10970 AIRPORT ROAD",
+    "postal_code": "L6R0E1",
+    "phone": "+1 905-793-0308"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "11965 HURONTARIO ST",
+    "postal_code": "L6Z4P7",
+    "phone": "+1 905-495-0311"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "160 MAIN STREET SOUTH",
+    "postal_code": "L6W2E1",
+    "phone": "+1 905-451-0111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "180 SANDALWOOD PKWY",
+    "postal_code": "L6Z1Y4",
+    "phone": "+1 905-846-4700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "25 GREAT LAKES DR",
+    "postal_code": "L6R2S5",
+    "phone": "+1 905-799-0414"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "25 PEEL CENTRE DR",
+    "postal_code": "L6T3R5",
+    "phone": "+1 905-793-4844"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "34 A AVONDALE BLVD",
+    "postal_code": "L6T1H3",
+    "phone": "+1 905-793-4444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "366 MAIN STREET NORTH",
+    "postal_code": "L6V1P8",
+    "phone": "+1 905-456-0167"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "380 BOVAIRD DRIVE E",
+    "postal_code": "L6Z2S8",
+    "phone": "+1 905-495-0011"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "3938 COTTRELLE BLVD",
+    "postal_code": "L6P2R1",
+    "phone": "+1 905-794-7071"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "49 MOUNTAINASH RD",
+    "postal_code": "L6R1W4",
+    "phone": "+1 905-458-5526"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "520 CHAROLAIS BLVD",
+    "postal_code": "L6Y0R5",
+    "phone": "+1 905-451-5275"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "8965 CHINGUACOUSY ROAD",
+    "postal_code": "L6Y0J2",
+    "phone": "+1 905-454-1620"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "930 NORTH PARK DR",
+    "postal_code": "L6S3Y5",
+    "phone": "+1 905-792-3800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRAMPTON",
+    "province": "ON",
+    "address": "980 CENTRAL PARK DR",
+    "postal_code": "L6S3L7",
+    "phone": "+1 905-791-1797"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "10 STANLEY ST",
+    "postal_code": "N3S7N4",
+    "phone": "+1 519-757-1900"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "185 KING GEORGE RD.",
+    "postal_code": "N3R7R9",
+    "phone": "+1 519-753-8411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "225 FAIRVIEW DR",
+    "postal_code": "N3R7E3",
+    "phone": "+1 519-756-8680"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "269 CLARENCE STREET",
+    "postal_code": "N3R3T6",
+    "phone": "+1 519-753-9091"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "320 COLBORNE ST.W",
+    "postal_code": "N3T1M2",
+    "phone": "+1 519-759-8133"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRANTFORD",
+    "province": "ON",
+    "address": "84 LYNDEN RD",
+    "postal_code": "N3R6B8",
+    "phone": "+1 519-752-5443"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BRIGHT'S GROVE",
+    "province": "ON",
+    "address": "2600 NEW LAKESHORE RD.",
+    "postal_code": "N0N1C0",
+    "phone": "+1 519-869-4224"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BROCKVILLE",
+    "province": "ON",
+    "address": "126 KING STREET WEST",
+    "postal_code": "K6V3R3",
+    "phone": "+1 613-345-1486"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BROCKVILLE",
+    "province": "ON",
+    "address": "2399 PARKEDALE AVE",
+    "postal_code": "K6V3G9",
+    "phone": "+1 613-342-6701"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BROOKLIN",
+    "province": "ON",
+    "address": "5979 BALDWIN ST S",
+    "postal_code": "L1M2J7",
+    "phone": "+1 905-655-4624"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "1450 HEADON ROAD",
+    "postal_code": "L7M3Z5",
+    "phone": "+1 905-331-6502"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "2080 APPLEBY LINE",
+    "postal_code": "L7L6M6",
+    "phone": "+1 905-332-8787"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "2211 BRANT STREET",
+    "postal_code": "L7P0A1",
+    "phone": "+1 905-336-7282"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "2951 WALKERS LINE",
+    "postal_code": "L7M4Y1",
+    "phone": "+1 905-639-3608"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "3023 NEW ST",
+    "postal_code": "L7R1K3",
+    "phone": "+1 905-632-4477"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "3035 APPLEBY LINE",
+    "postal_code": "L7M0V7",
+    "phone": "+1 905-335-1668"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "3051 WALKER'S LINE",
+    "postal_code": "L7M0W3",
+    "phone": "+1 905-331-1025"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "3505 UPPER MIDDLE ROAD",
+    "postal_code": "L7M4C6",
+    "phone": "+1 905-319-3333"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "4524 NEW ST",
+    "postal_code": "L7L2X8",
+    "phone": "+1 905-639-2682"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "503 PLAINS RD EAST",
+    "postal_code": "L7T2E2",
+    "phone": "+1 905-632-3365"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "777 GUELPH LINE",
+    "postal_code": "L7R3N2",
+    "phone": "+1 905-632-6666"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURLINGTON",
+    "province": "ON",
+    "address": "900 MAPLE AVE.",
+    "postal_code": "L7S2J8",
+    "phone": "+1 905-681-1277"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CALEDONIA",
+    "province": "ON",
+    "address": "221 ARGYLE STREET SOUTH",
+    "postal_code": "N3W1K7",
+    "phone": "+1 905-765-5055"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "101 HOLIDAY INN DR",
+    "postal_code": "N3C1Z3",
+    "phone": "+1 519-658-2860"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "115 DUNDAS STREET NORTH",
+    "postal_code": "N1R5T8",
+    "phone": "+1 519-623-5920"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "130 CEDAR ST",
+    "postal_code": "N1S1W4",
+    "phone": "+1 519-621-1332"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "137 WATER STREET N",
+    "postal_code": "N1R3B8",
+    "phone": "+1 519-621-5410"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "1500 KING ST. E.",
+    "postal_code": "N3H3R5",
+    "phone": "+1 519-653-9700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "499 HESPELER RD",
+    "postal_code": "N1R6J2",
+    "phone": "+1 519-623-6770"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CAMBRIDGE",
+    "province": "ON",
+    "address": "950 FRANKLIN BLVD.",
+    "postal_code": "N1R8R3",
+    "phone": "+1 519-622-1344"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CARLETON PLACE",
+    "province": "ON",
+    "address": "315 MCNEELY AVE",
+    "postal_code": "K7C4S6",
+    "phone": "+1 613-253-5595"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHATHAM",
+    "province": "ON",
+    "address": "416 ST. CLAIR ST.",
+    "postal_code": "N7L3K5",
+    "phone": "+1 519-352-3200"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHATHAM",
+    "province": "ON",
+    "address": "420 QUEEN ST",
+    "postal_code": "N7M2J2",
+    "phone": "+1 519-352-3360"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHATHAM",
+    "province": "ON",
+    "address": "485 GRAND AVENUE WEST",
+    "postal_code": "N7L1C5",
+    "phone": "+1 519-354-1660"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "COBOURG",
+    "province": "ON",
+    "address": "1111 ELGIN STREET WEST",
+    "postal_code": "K9A5H7",
+    "phone": "+1 905-373-3730"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "COBOURG",
+    "province": "ON",
+    "address": "270 SPRING STREET",
+    "postal_code": "K9A3K2",
+    "phone": "+1 905-372-3333"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "COLLINGWOOD",
+    "province": "ON",
+    "address": "175 FIRST STREET",
+    "postal_code": "L9Y1A5",
+    "phone": "+1 705-444-6055"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CORNWALL",
+    "province": "ON",
+    "address": "1 WATER STREET EAST",
+    "postal_code": "K6H6M2",
+    "phone": "+1 613-938-6060"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CORNWALL",
+    "province": "ON",
+    "address": "1236 BROOKDALE AVENUE",
+    "postal_code": "K6J4P8",
+    "phone": "+1 613-938-3010"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CORNWALL",
+    "province": "ON",
+    "address": "1380 2ND STREET EAST",
+    "postal_code": "K6H2B8",
+    "phone": "+1 613-937-0956"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CORUNNA",
+    "province": "ON",
+    "address": "420 LYNDOCK ST.",
+    "postal_code": "N0N1G0",
+    "phone": "+1 519-862-1451"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "COURTICE",
+    "province": "ON",
+    "address": "1428 HIGHWAY 2",
+    "postal_code": "L1E2J5",
+    "phone": "+1 905-433-4723"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "COURTICE",
+    "province": "ON",
+    "address": "1645 HIGHWAY #2",
+    "postal_code": "L1E2R7",
+    "phone": "+1 905-438-8383"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DORCHESTER",
+    "province": "ON",
+    "address": "2300 DORCHESTER RD",
+    "postal_code": "N0L1G5",
+    "phone": "+1 519-268-7341"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DRYDEN",
+    "province": "ON",
+    "address": "25 DUKE STREET",
+    "postal_code": "P8N1E6",
+    "phone": "+1 807-223-3535"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DUNDAS",
+    "province": "ON",
+    "address": "101 OSLER DRIVE",
+    "postal_code": "L9H4H4",
+    "phone": "+1 905-628-2251"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DUNDAS",
+    "province": "ON",
+    "address": "133 KING ST W",
+    "postal_code": "L9H1V3",
+    "phone": "+1 905-628-6121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "DUNNVILLE",
+    "province": "ON",
+    "address": "937 BROAD ST E",
+    "postal_code": "N1A1H5",
+    "phone": "+1 905-774-8500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "EAST GWILLIMBURY",
+    "province": "ON",
+    "address": "18293 YONGE STREET",
+    "postal_code": "L9N0A2",
+    "phone": "+1 905-830-3663"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ELLIOT LAKE",
+    "province": "ON",
+    "address": "220 ONTARIO AVE",
+    "postal_code": "P5A1Y5",
+    "phone": "+1 705-848-7125"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ELMIRA",
+    "province": "ON",
+    "address": "11 ARTHUR ST NORTH",
+    "postal_code": "N3B1Z4",
+    "phone": "+1 519-669-1653"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ELORA",
+    "province": "ON",
+    "address": "89 GEDDES ST",
+    "postal_code": "N0B1S0",
+    "phone": "+1 519-846-5379"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "EMBRUN",
+    "province": "ON",
+    "address": "703 NOTRE DAME STREET",
+    "postal_code": "K0A1W1",
+    "phone": "+1 613-443-3669"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ESSEX",
+    "province": "ON",
+    "address": "5 TALBOT ST S",
+    "postal_code": "N8M1A6",
+    "phone": "+1 519-776-5246"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "1001 THE QUEENSWAY",
+    "postal_code": "M8Z6C7",
+    "phone": "+1 416-251-1226"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "123 REXDALE BLVD",
+    "postal_code": "M9W1P1",
+    "phone": "+1 416-743-1645"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "125 THE QUEENSWAY",
+    "postal_code": "M8Y1H6",
+    "phone": "+1 416-766-6196"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "1525 ALBION ROAD",
+    "postal_code": "M9V5G5",
+    "phone": "+1 416-746-2000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "1530 ALBION RD.",
+    "postal_code": "M9V1B4",
+    "phone": "+1 416-741-7711"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "1735 KIPLING AVE.",
+    "postal_code": "M9R2Y8",
+    "phone": "+1 416-247-8757"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "201 LLOYD MANOR RD",
+    "postal_code": "M9B6H6",
+    "phone": "+1 416-236-1131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "25 THE WEST MALL",
+    "postal_code": "M9C1B8",
+    "phone": "+1 416-621-2466"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "270 THE KINGSWAY",
+    "postal_code": "M9A3T7",
+    "phone": "+1 416-233-1155"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "2850 LAKE SHORE BLVD. WEST",
+    "postal_code": "M8V1J2",
+    "phone": "+1 416-255-2397"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "3010 BLOOR ST W",
+    "postal_code": "M8X1C2",
+    "phone": "+1 416-234-0136"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "3730 LAKE SHORE BLVD WEST",
+    "postal_code": "M8W1N6",
+    "phone": "+1 416-255-5243"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "415 THE WESTWAY",
+    "postal_code": "M9R1H5",
+    "phone": "+1 416-249-8344"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "5230 DUNDAS ST. W.",
+    "postal_code": "M9B1A8",
+    "phone": "+1 416-233-3269"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "600 THE EAST MALL",
+    "postal_code": "M9B4S1",
+    "phone": "+1 416-622-3253"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ETOBICOKE",
+    "province": "ON",
+    "address": "666 BURNHAMTHORPE ROAD",
+    "postal_code": "M9C2Z4",
+    "phone": "+1 416-620-4867"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FERGUS",
+    "province": "ON",
+    "address": "710 TOWER ST S",
+    "postal_code": "N1M2R3",
+    "phone": "+1 519-843-3160"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FONTHILL",
+    "province": "ON",
+    "address": "20 HIGHWAY 20 E",
+    "postal_code": "L0S1E0",
+    "phone": "+1 905-892-5791"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FORT ERIE",
+    "province": "ON",
+    "address": "450 GARRISON RD",
+    "postal_code": "L2A1N2",
+    "phone": "+1 905-871-2226"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FORT FRANCES",
+    "province": "ON",
+    "address": "140 SCOTT STREET",
+    "postal_code": "P9A1G6",
+    "phone": "+1 807-274-5351"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "FORT FRANCES",
+    "province": "ON",
+    "address": "301 VICTORIA AVE",
+    "postal_code": "P9A2C1",
+    "phone": "+1 807-274-6204"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GANANOQUE",
+    "province": "ON",
+    "address": "615 KING ST EAST",
+    "postal_code": "K7G1H4",
+    "phone": "+1 613-382-2303"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GEORGETOWN",
+    "province": "ON",
+    "address": "265 GUELPH ST.",
+    "postal_code": "L7G4B1",
+    "phone": "+1 905-877-2291"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GEORGETOWN",
+    "province": "ON",
+    "address": "333 MOUNTAINVIEW RD. S.",
+    "postal_code": "L7G6E8",
+    "phone": "+1 905-877-2299"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GLOUCESTER",
+    "province": "ON",
+    "address": "2012 OGILVIE RD",
+    "postal_code": "K1J7N9",
+    "phone": "+1 613-741-5151"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GLOUCESTER",
+    "province": "ON",
+    "address": "2638 INNES RD",
+    "postal_code": "K1B4Z5",
+    "phone": "+1 613-824-2257"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRAND BEND",
+    "province": "ON",
+    "address": "65 MAIN STREET E",
+    "postal_code": "N0M1T0",
+    "phone": "+1 519-238-8540"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRAVENHURST",
+    "province": "ON",
+    "address": "511 MUSKOKA ROAD SOUTH",
+    "postal_code": "P1P1J8",
+    "phone": "+1 705-687-2838"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRIMSBY",
+    "province": "ON",
+    "address": "150 MAIN STREET E",
+    "postal_code": "L3M1P1",
+    "phone": "+1 905-945-5422"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GRIMSBY",
+    "province": "ON",
+    "address": "42 ST.ANDREWS AVENUE",
+    "postal_code": "L3M3S2",
+    "phone": "+1 905-945-9775"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GUELPH",
+    "province": "ON",
+    "address": "104 SILVERCREEK PKWY NORTH",
+    "postal_code": "N1H7B4",
+    "phone": "+1 519-821-5080"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GUELPH",
+    "province": "ON",
+    "address": "375 ERAMOSA RD",
+    "postal_code": "N1E2N1",
+    "phone": "+1 519-822-2480"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GUELPH",
+    "province": "ON",
+    "address": "435 STONE ROAD WEST",
+    "postal_code": "N1G2X6",
+    "phone": "+1 519-821-7910"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GUELPH",
+    "province": "ON",
+    "address": "615 SCOTTSDALE DRIVE",
+    "postal_code": "N1G3P4",
+    "phone": "+1 519-823-8000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "GUELPH",
+    "province": "ON",
+    "address": "88 CLAIR ROAD EAST",
+    "postal_code": "N1L0G6",
+    "phone": "+1 519-763-3431"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HALIBURTON",
+    "province": "ON",
+    "address": "186 HIGHLAND STREET",
+    "postal_code": "K0M1S0",
+    "phone": "+1 705-457-5020"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "113 HERKIMER ST",
+    "postal_code": "L8P2G8",
+    "phone": "+1 905-527-2133"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1183 BARTON ST E",
+    "postal_code": "L8H2V4",
+    "phone": "+1 905-549-2408"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1300 GARTH ST.",
+    "postal_code": "L9C4L7",
+    "phone": "+1 905-387-2211"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1341 MAIN STREET WEST",
+    "postal_code": "L8S1C6",
+    "phone": "+1 905-525-9003"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1411 UPPER SHERMAN AVENUE",
+    "postal_code": "L8W1C4",
+    "phone": "+1 905-318-2636"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1599 UPPER JAMES ROAD",
+    "postal_code": "L9B0H7",
+    "phone": "+1 905-387-3333"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "181 MAIN STREET W",
+    "postal_code": "L8P4S1",
+    "phone": "+1 905-528-8765"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "1900 KING ST E",
+    "postal_code": "L8K1W1",
+    "phone": "+1 905-545-8402"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "210 MOHAWK ROAD EAST UNIT.#1",
+    "postal_code": "L9A2H6",
+    "phone": "+1 905-387-4040"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "232 CANNON STREET EAST",
+    "postal_code": "L8L0A9",
+    "phone": "+1 905-522-5707"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "399 GREENHILL AVE",
+    "postal_code": "L8K6N5",
+    "phone": "+1 905-560-4663"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "510 CONCESSION STREET",
+    "postal_code": "L9A1C4",
+    "phone": "+1 905-387-8656"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "620 KING STREET WEST",
+    "postal_code": "L8P1C2",
+    "phone": "+1 905-522-0207"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "661 UPPER JAMES ST.",
+    "postal_code": "L9C5R8",
+    "phone": "+1 905-385-3269"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "75 CENTENNIAL PARKWAY N",
+    "postal_code": "L8E2P2",
+    "phone": "+1 905-560-4800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "753 MAIN ST E",
+    "postal_code": "L8M1L2",
+    "phone": "+1 905-544-1153"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "801 MOHAWK ROAD W.",
+    "postal_code": "L9C6C2",
+    "phone": "+1 905-388-9191"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "902 MOHAWK RD E",
+    "postal_code": "L8T2R8",
+    "phone": "+1 905-387-2300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "963 FENNELL AVE. E.",
+    "postal_code": "L8T1R1",
+    "phone": "+1 905-385-5356"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "991 KING ST W",
+    "postal_code": "L8S1K9",
+    "phone": "+1 905-525-7772"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAMILTON",
+    "province": "ON",
+    "address": "999 UPPER WENTWORTH ST.",
+    "postal_code": "L9A4X5",
+    "phone": "+1 905-388-8450"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HANMER",
+    "province": "ON",
+    "address": "5118 HIGHWAY 69 NORTH",
+    "postal_code": "P3P1B9",
+    "phone": "+1 705-969-8000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HANNON",
+    "province": "ON",
+    "address": "2110 RYMAL ROAD EAST",
+    "postal_code": "L0R1P0",
+    "phone": "+1 905-692-1214"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HANOVER",
+    "province": "ON",
+    "address": "895 10TH STREET",
+    "postal_code": "N4N1S4",
+    "phone": "+1 519-364-3141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HARROW",
+    "province": "ON",
+    "address": "69 KING ST. E.",
+    "postal_code": "N0R1G0",
+    "phone": "+1 519-738-2226"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HAWKESBURY",
+    "province": "ON",
+    "address": "400 SPENCE AVENUE",
+    "postal_code": "K6A2Y3",
+    "phone": "+1 613-632-5636"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HUNTSVILLE",
+    "province": "ON",
+    "address": "51 KING WILLIAM STREET",
+    "postal_code": "P1H1G4",
+    "phone": "+1 705-789-4471"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "INGERSOLL",
+    "province": "ON",
+    "address": "120 THAMES STREET NORTH",
+    "postal_code": "N5C4B1",
+    "phone": "+1 519-485-2230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "INNISFIL",
+    "province": "ON",
+    "address": "1145 INNISFIL BEACH RD",
+    "postal_code": "L9S4B2",
+    "phone": "+1 705-436-2874"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KANATA",
+    "province": "ON",
+    "address": "1102 KLONDIKE ROAD",
+    "postal_code": "K2K1X7",
+    "phone": "+1 613-592-6010"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KANATA",
+    "province": "ON",
+    "address": "420 HAZELDEAN RD",
+    "postal_code": "K2L4B2",
+    "phone": "+1 613-831-2975"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KANATA",
+    "province": "ON",
+    "address": "499 TERRY FOX DR",
+    "postal_code": "K2T1H7",
+    "phone": "+1 613-271-9790"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KANATA",
+    "province": "ON",
+    "address": "5709 HAZELDEAN ROAD",
+    "postal_code": "K2S0P6",
+    "phone": "+1 613-836-3679"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KANATA",
+    "province": "ON",
+    "address": "680 EAGLESON ROAD",
+    "postal_code": "K2M2G9",
+    "phone": "+1 613-599-4595"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KAPUSKASING",
+    "province": "ON",
+    "address": "25 BRUNETVILLE RD",
+    "postal_code": "P5N2E9",
+    "phone": "+1 705-335-2249"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KEMPTVILLE",
+    "province": "ON",
+    "address": "2727 COUNTY ROAD #43",
+    "postal_code": "K0G1J0",
+    "phone": "+1 613-258-2557"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KENORA",
+    "province": "ON",
+    "address": "305 MAIN STREET SOUTH",
+    "postal_code": "P9N1T4",
+    "phone": "+1 807-468-8869"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KESWICK",
+    "province": "ON",
+    "address": "411 THE QUEENSWAY SOUTH",
+    "postal_code": "L4P2C7",
+    "phone": "+1 905-476-7751"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINCARDINE",
+    "province": "ON",
+    "address": "781 BROADWAY STREET",
+    "postal_code": "N2Z2G1",
+    "phone": "+1 519-396-6220"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KING CITY",
+    "province": "ON",
+    "address": "2140 KING ROAD",
+    "postal_code": "L7B1L5",
+    "phone": "+1 905-833-1368"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "1011 PRINCESS STREET",
+    "postal_code": "K7L1H3",
+    "phone": "+1 613-531-5373"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "105 SUTHERLAND DRIVE",
+    "postal_code": "K7K5V6",
+    "phone": "+1 613-542-0067"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "1201 DIVISION ST",
+    "postal_code": "K7K6X4",
+    "phone": "+1 613-546-3544"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "136 PRINCESS STREET",
+    "postal_code": "K7L1A7",
+    "phone": "+1 613-544-5330"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "1875 BATH ROAD",
+    "postal_code": "K7M4Y3",
+    "phone": "+1 613-384-6990"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "2437 PRINCESS STREET",
+    "postal_code": "K7M3G1",
+    "phone": "+1 613-546-6199"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "445 PRINCESS ST.",
+    "postal_code": "K7L1C3",
+    "phone": "+1 613-546-3696"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "775 STRAND BLVD",
+    "postal_code": "K7P2S7",
+    "phone": "+1 613-384-7477"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "823 HIGHWAY 15",
+    "postal_code": "K7L4V3",
+    "phone": "+1 613-547-9753"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSTON",
+    "province": "ON",
+    "address": "945 GARDINERS ROAD",
+    "postal_code": "K7M7H4",
+    "phone": "+1 613-389-7020"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KINGSVILLE",
+    "province": "ON",
+    "address": "370 MAIN STREET E",
+    "postal_code": "N9Y0C1",
+    "phone": "+1 519-733-4178"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "1005 OTTAWA ST. N",
+    "postal_code": "N2A1H2",
+    "phone": "+1 519-894-6813"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "1221 WEBER ST",
+    "postal_code": "N2A1C2",
+    "phone": "+1 519-748-2430"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "123B PIONEER DRIVE",
+    "postal_code": "N2P2A3",
+    "phone": "+1 519-748-4525"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "1400 OTTAWA STREET SOUTH",
+    "postal_code": "N2E4E2",
+    "phone": "+1 519-742-6160"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "1950 FISCHER-HALLMAN ROAD",
+    "postal_code": "N2R0V1",
+    "phone": "+1 519-593-0800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "235 IRA NEEDLES",
+    "postal_code": "N2N0B2",
+    "phone": "+1 519-744-4001"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "250 KING ST W",
+    "postal_code": "N2G1B6",
+    "phone": "+1 519-742-1903"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "310 FAIRWAY ROAD S",
+    "postal_code": "N2C1X3",
+    "phone": "+1 519-748-2776"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "563 HIGHLAND ROAD WEST",
+    "postal_code": "N2M5K2",
+    "phone": "+1 519-744-7851"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KITCHENER",
+    "province": "ON",
+    "address": "700 STRASBURG RD",
+    "postal_code": "N2E2M2",
+    "phone": "+1 519-576-8340"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KLEINBURG",
+    "province": "ON",
+    "address": "6520 MAJOR MACKENZIE DRIVE WEST",
+    "postal_code": "L4H5M1",
+    "phone": "+1 905-893-5258"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "KOMOKA",
+    "province": "ON",
+    "address": "362 CRESTVIEW DRIVE",
+    "postal_code": "N0L1R0",
+    "phone": "+1 519-471-4568"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LASALLE",
+    "province": "ON",
+    "address": "2125 FRONT ROAD",
+    "postal_code": "N9J2C1",
+    "phone": "+1 519-734-1747"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LASALLE",
+    "province": "ON",
+    "address": "2301 SANDWICH WEST PARKWAY",
+    "postal_code": "N9H0R3",
+    "phone": "+1 519-972-2896"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LASALLE",
+    "province": "ON",
+    "address": "6020 MALDEN RD",
+    "postal_code": "N9H1S8",
+    "phone": "+1 519-969-9971"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LEAMINGTON",
+    "province": "ON",
+    "address": "269 ERIE ST. S.",
+    "postal_code": "N8H3C4",
+    "phone": "+1 519-326-2663"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LISTOWEL",
+    "province": "ON",
+    "address": "210 WALLACE AVENUE NORTH",
+    "postal_code": "N4W1K9",
+    "phone": "+1 519-291-1930"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1051 WONDERLAND RD S",
+    "postal_code": "N6K3X4",
+    "phone": "+1 519-472-2222"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1105 WELLINGTON ROAD",
+    "postal_code": "N6E1V4",
+    "phone": "+1 519-685-2400"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1118 ADELAIDE ST N",
+    "postal_code": "N5Y2N5",
+    "phone": "+1 519-432-1809"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1155 COMMISSIONERS RD.E.",
+    "postal_code": "N5Z4L9",
+    "phone": "+1 519-649-0833"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1186 OXFORD STREET WEST",
+    "postal_code": "N6H4N2",
+    "phone": "+1 519-471-7151"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1224 COMMISSIONERS RD.W.",
+    "postal_code": "N6K1C7",
+    "phone": "+1 519-473-1440"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1225 WONDERLAND RD. N.",
+    "postal_code": "N6G2V9",
+    "phone": "+1 519-472-0020"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1365 HURON STREET",
+    "postal_code": "N5V2E3",
+    "phone": "+1 519-451-7992"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "142 CLARKE ROAD",
+    "postal_code": "N5W5E1",
+    "phone": "+1 519-453-2790"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1540 ROB PANZER ROAD",
+    "postal_code": "N5X0N7",
+    "phone": "+1 519-951-5069"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1657 DUNDAS ST E",
+    "postal_code": "N5W3C6",
+    "phone": "+1 519-453-1555"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "1680 RICHMOND ST N",
+    "postal_code": "N6G3Y9",
+    "phone": "+1 519-663-9370"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "301 OXFORD ST. W.",
+    "postal_code": "N6H1S6",
+    "phone": "+1 519-433-4071"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "3090 COLONEL TALBOT ROAD",
+    "postal_code": "N6P0B3",
+    "phone": "+1 519-652-9083"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "395 SOUTHDALE ROAD EAST",
+    "postal_code": "N6E1A2",
+    "phone": "+1 519-685-1160"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "431 RICHMOND STREET",
+    "postal_code": "N6A6E2",
+    "phone": "+1 519-672-7965"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "467 WHARNCLIFFE RD S.",
+    "postal_code": "N6J2M8",
+    "phone": "+1 519-672-4970"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "510 HAMILTON RD",
+    "postal_code": "N5Z1S4",
+    "phone": "+1 519-432-2673"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "530 COMMISSIONERS RD. W",
+    "postal_code": "N6J1Y6",
+    "phone": "+1 519-471-5330"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "603 FANSHAWE PARK ROAD WEST",
+    "postal_code": "N6G5B3",
+    "phone": "+1 519-657-9973"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "645 COMMISSIONERS RD",
+    "postal_code": "N6C2T9",
+    "phone": "+1 519-649-0844"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "805 OXFORD ST.",
+    "postal_code": "N5Y3J8",
+    "phone": "+1 519-679-4567"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "LONDON",
+    "province": "ON",
+    "address": "900 ADELAIDE ST S",
+    "postal_code": "N6E4A4",
+    "phone": "+1 519-681-2331"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MANOTICK",
+    "province": "ON",
+    "address": "5230 MITCH OWENS ROAD",
+    "postal_code": "K4M0V1",
+    "phone": "+1 613-692-6737"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MAPLE",
+    "province": "ON",
+    "address": "2266 MAJOR MACKENZIE DR",
+    "postal_code": "L6A3Y7",
+    "phone": "+1 905-303-5650"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MAPLE",
+    "province": "ON",
+    "address": "2943 MAJOR MACKENZIE DR.",
+    "postal_code": "L6A3N9",
+    "phone": "+1 905-832-9954"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "1661 DENISON ST.",
+    "postal_code": "L3R6E4",
+    "phone": "+1 905-946-8000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "1730 BUR OAK AVENUE",
+    "postal_code": "L6E0H8",
+    "phone": "+1 905-294-2116"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "2920 MAJOR MACKENZIE DRIVE EAST",
+    "postal_code": "L6C0G6",
+    "phone": "+1 905-927-7161"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "4630 HIGHWAY # 7 E",
+    "postal_code": "L3R1M5",
+    "phone": "+1 905-479-4044"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "5000 HIGHWAY 7 EAST",
+    "postal_code": "L3R4M9",
+    "phone": "+1 905-477-6320"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "5762 HWY # 7",
+    "postal_code": "L3P1A8",
+    "phone": "+1 905-294-2800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "6579 HIGHWAY 7 EAST",
+    "postal_code": "L3P3B4",
+    "phone": "+1 905-294-3333"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "7060 WARDEN AVE",
+    "postal_code": "L3R5Y2",
+    "phone": "+1 905-474-1414"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "7700 MARKHAM RD",
+    "postal_code": "L3S3K5",
+    "phone": "+1 905-201-3005"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "8601 WARDEN AVENUE",
+    "postal_code": "L3R0B5",
+    "phone": "+1 905-479-0772"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "9255 WOODBINE AVE",
+    "postal_code": "L6C1Y9",
+    "phone": "+1 905-887-3000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MARKHAM",
+    "province": "ON",
+    "address": "9620 MCCOWAN ROAD",
+    "postal_code": "L3P8M1",
+    "phone": "+1 905-927-2618"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MIDLAND",
+    "province": "ON",
+    "address": "240 PENETANGUISHENE ROAD",
+    "postal_code": "L4R4P4",
+    "phone": "+1 705-526-4269"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MIDLAND",
+    "province": "ON",
+    "address": "9186 HIGHWAY 93",
+    "postal_code": "L4R4K4",
+    "phone": "+1 705-526-7855"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MILTON",
+    "province": "ON",
+    "address": "1020 KENNEDY CIRCLE",
+    "postal_code": "L9T5S4",
+    "phone": "+1 905-878-6828"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MILTON",
+    "province": "ON",
+    "address": "265 MAIN ST. E.",
+    "postal_code": "L9T1P1",
+    "phone": "+1 905-878-4492"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MILTON",
+    "province": "ON",
+    "address": "6951 DERRY ROAD WEST",
+    "postal_code": "L9T7H5",
+    "phone": "+1 905-636-9064"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MILTON",
+    "province": "ON",
+    "address": "75 NIPISSING ROAD",
+    "postal_code": "L9T1R3",
+    "phone": "+1 905-878-4521"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "100 CITY CENTRE DRIVE",
+    "postal_code": "L5B2C9",
+    "phone": "+1 905-566-7003"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "1077 NORTH SERVICE ROAD",
+    "postal_code": "L4Y1A6",
+    "phone": "+1 905-277-3661"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "1125 BLOOR ST.",
+    "postal_code": "L4Y2N6",
+    "phone": "+1 905-279-3300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "128 QUEEN ST S",
+    "postal_code": "L5M1K8",
+    "phone": "+1 905-567-0744"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "1585 MISSISSAUGA VALLEY BLVD",
+    "postal_code": "L5A3W9",
+    "phone": "+1 905-272-1100"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "175 BURNHAMTHORPE ROAD WEST",
+    "postal_code": "L5B0S3",
+    "phone": "+1 905-896-2135"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "1891 RATHBURN RD. E.",
+    "postal_code": "L4W3Z3",
+    "phone": "+1 905-624-1895"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "2000 CREDIT VALLEY ROAD",
+    "postal_code": "L5M4N4",
+    "phone": "+1 905-820-3408"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "2126 BURNHAMTHORPE RD. W",
+    "postal_code": "L5L3A2",
+    "phone": "+1 905-820-7660"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "2225 ERIN MILLS PKWY.",
+    "postal_code": "L5K1T9",
+    "phone": "+1 905-822-6621"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "2470 HURONTARIO STREET",
+    "postal_code": "L5B0H2",
+    "phone": "+1 905-896-2500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "2815 EGLINTON AVENUE WEST",
+    "postal_code": "L5M6J3",
+    "phone": "+1 905-607-3131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3050 ARGENTIA ROAD",
+    "postal_code": "L5N8E1",
+    "phone": "+1 905-785-4000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3052 ELMCREEK ROAD",
+    "postal_code": "L5B0L3",
+    "phone": "+1 905-615-8887"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3163 WINSTON CHURCHILL BLVD",
+    "postal_code": "L5L2W1",
+    "phone": "+1 905-607-7871"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "321 LAKESHORE ROAD WEST",
+    "postal_code": "L5H1G9",
+    "phone": "+1 905-271-4581"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3476 GLEN ERIN DR",
+    "postal_code": "L5L3R4",
+    "phone": "+1 905-820-3770"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3530 DERRY ROAD EAST",
+    "postal_code": "L4T4E3",
+    "phone": "+1 905-673-5833"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "3980 GRAND PARK DR",
+    "postal_code": "L5B4M6",
+    "phone": "+1 905-566-9600"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "4141 DIXIE RD",
+    "postal_code": "L4W1V5",
+    "phone": "+1 905-625-4130"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "5033 HURONTARIO ST",
+    "postal_code": "L4Z3X7",
+    "phone": "+1 905-890-1313"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "5100 ERIN MILLS PKWY",
+    "postal_code": "L5M4Z5",
+    "phone": "+1 905-569-3939"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "5425 CREDITVIEW RD",
+    "postal_code": "L5V2P3",
+    "phone": "+1 905-858-8711"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "5602 TENTH LINE W",
+    "postal_code": "L5M5S5",
+    "phone": "+1 905-858-4618"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "579 LAKESHORE RD E",
+    "postal_code": "L5G1H9",
+    "phone": "+1 905-278-5506"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "5935 MAVIS ROAD",
+    "postal_code": "L5R3T7",
+    "phone": "+1 905-890-1003"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "6040 GLEN ERIN DR",
+    "postal_code": "L5N3M4",
+    "phone": "+1 905-821-8020"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "6975 MEADOWVALE TOWN C.C.",
+    "postal_code": "L5N2W7",
+    "phone": "+1 905-826-7112"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "700 BURNHAMTHORPE RD. E.",
+    "postal_code": "L4Y2X3",
+    "phone": "+1 905-279-1812"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "7070 MCLAUGHLIN RD",
+    "postal_code": "L5W1W7",
+    "phone": "+1 905-696-9791"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "720 BRISTOL RD W",
+    "postal_code": "L5R4A3",
+    "phone": "+1 905-755-9696"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "7205 GOREWAY DRIVE",
+    "postal_code": "L4T2T9",
+    "phone": "+1 905-677-7181"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "7235 BELLSHIRE GATE",
+    "postal_code": "L5N8A2",
+    "phone": "+1 905-670-3327"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MISSISSAUGA",
+    "province": "ON",
+    "address": "920 SOUTHDOWN ROAD",
+    "postal_code": "L5J2Y4",
+    "phone": "+1 905-823-8260"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MOUNT FOREST",
+    "province": "ON",
+    "address": "445 MAIN ST. NORTH",
+    "postal_code": "N0G2L1",
+    "phone": "+1 519-323-2302"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NAPANEE",
+    "province": "ON",
+    "address": "10 ALKENBRACK STREET",
+    "postal_code": "K7R0A6",
+    "phone": "+1 613-354-8500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEPEAN",
+    "province": "ON",
+    "address": "3151 STRANDHERD DRIVE",
+    "postal_code": "K2J5N1",
+    "phone": "+1 613-825-8717"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEPEAN",
+    "province": "ON",
+    "address": "3781 STRANDHERD DRIVE",
+    "postal_code": "K2J5M4",
+    "phone": "+1 613-825-9151"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEPEAN",
+    "province": "ON",
+    "address": "3850 CAMBRIAN ROAD",
+    "postal_code": "K2J0S6",
+    "phone": "+1 613-692-9785"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEW LISKEARD",
+    "province": "ON",
+    "address": "151 883303 HIGHWAY 65 EAST",
+    "postal_code": "P0J1P0",
+    "phone": "+1 705-647-1097"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWCASTLE",
+    "province": "ON",
+    "address": "1 KING AVENUE EAST",
+    "postal_code": "L1B1H3",
+    "phone": "+1 905-987-0000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWMARKET",
+    "province": "ON",
+    "address": "1111 DAVIS DRIVE",
+    "postal_code": "L3Y8X2",
+    "phone": "+1 905-898-7771"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWMARKET",
+    "province": "ON",
+    "address": "16639 YONGE ST",
+    "postal_code": "L3X1V6",
+    "phone": "+1 905-967-1216"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWMARKET",
+    "province": "ON",
+    "address": "17600 YONGE STREET",
+    "postal_code": "L3Y4Z1",
+    "phone": "+1 905-895-3171"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWMARKET",
+    "province": "ON",
+    "address": "20 DAVIS DRIVE",
+    "postal_code": "L3Y2M7",
+    "phone": "+1 905-853-6060"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NEWMARKET",
+    "province": "ON",
+    "address": "665 STONEHAVEN AVENUE",
+    "postal_code": "L3X2G2",
+    "phone": "+1 905-836-9697"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NIAGARA FALLS",
+    "province": "ON",
+    "address": "3701 PORTAGE RD",
+    "postal_code": "L2J2K8",
+    "phone": "+1 905-354-6511"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NIAGARA FALLS",
+    "province": "ON",
+    "address": "5125 MONTROSE RD",
+    "postal_code": "L2H1K7",
+    "phone": "+1 905-357-1100"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NIAGARA FALLS",
+    "province": "ON",
+    "address": "5175 VICTORIA AVE",
+    "postal_code": "L2E4E4",
+    "phone": "+1 905-356-5096"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NIAGARA FALLS",
+    "province": "ON",
+    "address": "6565 LUNDY'S LANE",
+    "postal_code": "L2G1V1",
+    "phone": "+1 905-354-3845"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NIAGARA ON THE LAKE",
+    "province": "ON",
+    "address": "111B GARRISON VILLAGE DR",
+    "postal_code": "L0S1J0",
+    "phone": "+1 905-468-0332"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH BAY",
+    "province": "ON",
+    "address": "2025 CASSELLS ST.",
+    "postal_code": "P1B4E1",
+    "phone": "+1 705-474-8200"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH BAY",
+    "province": "ON",
+    "address": "276 LAKESHORE DR",
+    "postal_code": "P1A2C2",
+    "phone": "+1 705-476-3244"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH BAY",
+    "province": "ON",
+    "address": "66 JOSEPHINE ST",
+    "postal_code": "P1B0A7",
+    "phone": "+1 705-497-8542"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "1597 WILSON AVENUE",
+    "postal_code": "M3L1A5",
+    "phone": "+1 416-244-6474"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "2550 FINCH AVE. W.",
+    "postal_code": "M9M2G3",
+    "phone": "+1 416-749-5271"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "3975 JANE ST",
+    "postal_code": "M3N2K1",
+    "phone": "+1 416-630-2553"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "5576 YONGE STREET",
+    "postal_code": "M2N5S2",
+    "phone": "+1 416-225-2321"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "598 SHEPPARD AVENUE WEST",
+    "postal_code": "M3H2S1",
+    "phone": "+1 416-633-1122"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "5998 BATHURST ST",
+    "postal_code": "M2R1Z1",
+    "phone": "+1 416-661-6863"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "6205 BATHURST ST.",
+    "postal_code": "M2R2A5",
+    "phone": "+1 416-222-5464"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "6428 YONGE STREET",
+    "postal_code": "M2M3X4",
+    "phone": "+1 416-223-6250"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH YORK",
+    "province": "ON",
+    "address": "80 YORK BLVD",
+    "postal_code": "M3J1P3",
+    "phone": "+1 416-514-0993"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORWICH",
+    "province": "ON",
+    "address": "19 STOVER ST N.",
+    "postal_code": "N0J1P0",
+    "phone": "+1 519-863-2401"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "1011 UPPER MIDDLE RD",
+    "postal_code": "L6H4L3",
+    "phone": "+1 905-842-3934"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "1515 REBECCA ST",
+    "postal_code": "L6L5G8",
+    "phone": "+1 905-827-4141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "183 LAKESHORE ROAD WEST",
+    "postal_code": "L6K1E7",
+    "phone": "+1 905-849-8878"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "2297 LAKESHORE RD W",
+    "postal_code": "L6L1H2",
+    "phone": "+1 905-827-1561"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "240 LEIGHLAND AVE",
+    "postal_code": "L6H3H6",
+    "phone": "+1 905-842-3730"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "2501 THIRD LINE",
+    "postal_code": "L6M5A9",
+    "phone": "+1 905-465-3000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "2525 PRINCE MICHAEL DRIVE",
+    "postal_code": "L6H0E9",
+    "phone": "+1 905-257-3938"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "351 CORNWALL ROAD",
+    "postal_code": "L6J7Z5",
+    "phone": "+1 905-842-2327"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "3535 REBECCA ST",
+    "postal_code": "L6L0E3",
+    "phone": "+1 905-637-5681"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "478 DUNDAS STREET W",
+    "postal_code": "L6H6Y3",
+    "phone": "+1 905-257-9737"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OAKVILLE",
+    "province": "ON",
+    "address": "550 KERR STREET",
+    "postal_code": "L6K3C7",
+    "phone": "+1 905-845-6674"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORILLIA",
+    "province": "ON",
+    "address": "149 WESTMOUNT DRIVE NORTH",
+    "postal_code": "L3V6C7",
+    "phone": "+1 705-326-7373"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORILLIA",
+    "province": "ON",
+    "address": "55 FRONT ST. N",
+    "postal_code": "L3V4R7",
+    "phone": "+1 705-325-2377"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "1675 TENTH LINE RD",
+    "postal_code": "K1E3P6",
+    "phone": "+1 613-837-6078"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "1937 PORTOBELLO BLVD.",
+    "postal_code": "K4A4W9",
+    "phone": "+1 613-590-1800"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "2301 10TH LINE ROAD",
+    "postal_code": "K4A3W6",
+    "phone": "+1 613-837-4131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "2954 ST. JOSEPH BLVD.",
+    "postal_code": "K1C1G7",
+    "phone": "+1 613-841-1535"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "3940 INNES ROAD",
+    "postal_code": "K1W1K9",
+    "phone": "+1 613-834-7383"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ORLEANS",
+    "province": "ON",
+    "address": "6491 JEANNE D'ARC BLVD",
+    "postal_code": "K1C2R1",
+    "phone": "+1 613-837-1521"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "199 WENTWORTH ST. W.",
+    "postal_code": "L1J6P4",
+    "phone": "+1 905-728-4621"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "20 WARREN AVE",
+    "postal_code": "L1J0A1",
+    "phone": "+1 905-576-6070"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "200 RITSON ROAD NORTH",
+    "postal_code": "L1G0B2",
+    "phone": "+1 905-440-1838"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "2045 SIMCOE STREET NORTH",
+    "postal_code": "L1H7K4",
+    "phone": "+1 905-723-8067"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "300 TAUNTON RD E",
+    "postal_code": "L1G7T4",
+    "phone": "+1 905-579-1900"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "419 KING STREET WEST",
+    "postal_code": "L1J2K5",
+    "phone": "+1 905-720-0108"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "545 ROSSLAND ROAD EAST",
+    "postal_code": "L1K1K8",
+    "phone": "+1 905-579-5557"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OSHAWA",
+    "province": "ON",
+    "address": "784 TAUNTON ROAD EAST",
+    "postal_code": "L1K1B7",
+    "phone": "+1 905-435-0305"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1080 BANK STREET",
+    "postal_code": "K1S3X3",
+    "phone": "+1 613-526-9537"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "111 ALBERT STREET",
+    "postal_code": "K1P1A5",
+    "phone": "+1 613-235-5139"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1180 WALKLEY ROAD",
+    "postal_code": "K1V2M5",
+    "phone": "+1 613-737-3344"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1200 ST. LAURENT BLVD",
+    "postal_code": "K1K3B8",
+    "phone": "+1 613-745-7015"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1309 CARLING AVE",
+    "postal_code": "K1Z7L3",
+    "phone": "+1 613-722-4277"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1460 RICHMOND ROAD",
+    "postal_code": "K2B6S1",
+    "phone": "+1 613-596-0509"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1469 MERIVALE ROAD",
+    "postal_code": "K2E5N9",
+    "phone": "+1 613-224-7270"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "150 MONTREAL RD.",
+    "postal_code": "K1L8H2",
+    "phone": "+1 613-842-7544"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1559 ALTA VISTA DR",
+    "postal_code": "K1G0E9",
+    "phone": "+1 613-738-1445"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1582 BANK STREET",
+    "postal_code": "K1H7Z5",
+    "phone": "+1 613-523-9016"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1642 MERIVALE RD",
+    "postal_code": "K2G4A1",
+    "phone": "+1 613-226-1155"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "174 BANK ST",
+    "postal_code": "K2P1W6",
+    "phone": "+1 613-232-5723"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "181 GREENBANK ROAD",
+    "postal_code": "K2H5V6",
+    "phone": "+1 613-820-1306"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "1821 ROBERTSON ROAD",
+    "postal_code": "K2H8X3",
+    "phone": "+1 613-828-4487"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "2148 CARLING AVE",
+    "postal_code": "K2A1H1",
+    "phone": "+1 613-725-9990"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "2210C BANK ST",
+    "postal_code": "K1V1J5",
+    "phone": "+1 613-737-1730"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "2339 OGILVIE RD",
+    "postal_code": "K1J8M6",
+    "phone": "+1 613-741-6465"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "2515 BANK ST",
+    "postal_code": "K1V8R9",
+    "phone": "+1 613-523-9999"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "3080 CARLING AVENUE",
+    "postal_code": "K2B7K2",
+    "phone": "+1 613-820-5350"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "322 RIDEAU STREET",
+    "postal_code": "K1N5Y5",
+    "phone": "+1 613-789-9700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "3310 MCCARTHY RD",
+    "postal_code": "K1V9S1",
+    "phone": "+1 613-523-2835"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "410 RICHMOND ROAD",
+    "postal_code": "K2A4C4",
+    "phone": "+1 613-761-5575"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "455 BANK STREET",
+    "postal_code": "K2P1Y9",
+    "phone": "+1 613-238-9041"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "4744 BANK STREET",
+    "postal_code": "K1T0K8",
+    "phone": "+1 613-822-0366"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "50 RIDEAU ST.",
+    "postal_code": "K1N9J7",
+    "phone": "+1 613-236-2533"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "541 MONTREAL ROAD",
+    "postal_code": "K1K0V1",
+    "phone": "+1 613-740-0616"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "647 EARL ARMSTRONG ROAD",
+    "postal_code": "K1V2G2",
+    "phone": "+1 613-822-6746"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "665 INDUSTRIAL AVENUE",
+    "postal_code": "K1G0Z1",
+    "phone": "+1 613-737-6210"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "702 BANK STREET",
+    "postal_code": "K1S3V2",
+    "phone": "+1 613-233-3202"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "801 KING EDWARD AVENUE",
+    "postal_code": "K1N6N5",
+    "phone": "+1 613-788-2029"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "876 MONTREAL ROAD",
+    "postal_code": "K1K4L3",
+    "phone": "+1 613-741-3660"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OTTAWA",
+    "province": "ON",
+    "address": "888 MEADOWLANDS DR E",
+    "postal_code": "K2C3R2",
+    "phone": "+1 613-225-6204"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OWEN SOUND",
+    "province": "ON",
+    "address": "100 10th STREET WEST",
+    "postal_code": "N4K3P9",
+    "phone": "+1 519-376-2876"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "OWEN SOUND",
+    "province": "ON",
+    "address": "1183 16 ST E",
+    "postal_code": "N4K1Z4",
+    "phone": "+1 519-371-5230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PARIS",
+    "province": "ON",
+    "address": "10 MARKEL DRIVE",
+    "postal_code": "N3L0M1",
+    "phone": "+1 519-442-8398"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PARRY SOUND",
+    "province": "ON",
+    "address": "90 BOWES STREET",
+    "postal_code": "P2A2L7",
+    "phone": "+1 705-746-2932"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PENETANGUISHENE",
+    "province": "ON",
+    "address": "122 MAIN ST.",
+    "postal_code": "L9M1T6",
+    "phone": "+1 705-549-2332"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PERTH",
+    "province": "ON",
+    "address": "50 DUFFERIN STREET",
+    "postal_code": "K7H3A6",
+    "phone": "+1 613-267-1616"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PICKERING",
+    "province": "ON",
+    "address": "1105 KINGSTON ROAD",
+    "postal_code": "L1V1B5",
+    "phone": "+1 905-420-4247"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PICKERING",
+    "province": "ON",
+    "address": "1355 KINGSTON RD",
+    "postal_code": "L1V1B8",
+    "phone": "+1 905-839-4488"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PICKERING",
+    "province": "ON",
+    "address": "650 KINGSTON RD",
+    "postal_code": "L1V3N7",
+    "phone": "+1 905-421-0424"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PICTON",
+    "province": "ON",
+    "address": "13311 LOYALIST PARKWAY",
+    "postal_code": "K0K2T0",
+    "phone": "+1 613-476-4004"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PORT COLBORNE",
+    "province": "ON",
+    "address": "77 CLARENCE ST.",
+    "postal_code": "L3K3G2",
+    "phone": "+1 905-834-4046"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PORT ELGIN",
+    "province": "ON",
+    "address": "1199 GODERICH STREET",
+    "postal_code": "N0H2C3",
+    "phone": "+1 519-832-3196"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PORT PERRY",
+    "province": "ON",
+    "address": "1865 SCUGOG STREET",
+    "postal_code": "L9L1J3",
+    "phone": "+1 905-985-8886"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PRESCOTT",
+    "province": "ON",
+    "address": "231 KING STREET WEST",
+    "postal_code": "K0E1T0",
+    "phone": "+1 613-925-2891"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RENFREW",
+    "province": "ON",
+    "address": "680 O'BRIEN ROAD",
+    "postal_code": "K7V0B4",
+    "phone": "+1 613-433-2900"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "10620 YONGE STREET",
+    "postal_code": "L4C3C8",
+    "phone": "+1 905-884-5233"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "1070 MAJOR MACKENZIE DR. E.",
+    "postal_code": "L4S1P3",
+    "phone": "+1 905-883-9984"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "10800 BAYVIEW AVE",
+    "postal_code": "L4S0A6",
+    "phone": "+1 905-770-7050"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "118 TOWER HILL ROAD",
+    "postal_code": "L4E0K6",
+    "phone": "+1 905-737-4799"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "13070 YONGE ST",
+    "postal_code": "L4E2T2",
+    "phone": "+1 905-773-1983"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "8865 YONGE STREET",
+    "postal_code": "L4C6Z1",
+    "phone": "+1 905-882-0255"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "9275 BAYVIEW AVE.",
+    "postal_code": "L4C9X4",
+    "phone": "+1 905-886-6676"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "9350 YONGE ST",
+    "postal_code": "L4C5G2",
+    "phone": "+1 905-884-0555"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RICHMOND HILL",
+    "province": "ON",
+    "address": "9651 YONGE ST",
+    "postal_code": "L4C1V7",
+    "phone": "+1 905-508-2921"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "RIDGETOWN",
+    "province": "ON",
+    "address": "22 MAIN ST W",
+    "postal_code": "N0P2C0",
+    "phone": "+1 519-674-5463"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ROCKLAND",
+    "province": "ON",
+    "address": "2755 LAURIER STREET",
+    "postal_code": "K4K1A3",
+    "phone": "+1 613-446-0910"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SARNIA",
+    "province": "ON",
+    "address": "1208 MICHIGAN AVENUE",
+    "postal_code": "N7S6M7",
+    "phone": "+1 519-541-9064"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SARNIA",
+    "province": "ON",
+    "address": "123 MITTON ST S",
+    "postal_code": "N7T3C5",
+    "phone": "+1 519-336-1234"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SARNIA",
+    "province": "ON",
+    "address": "260 INDIAN RD",
+    "postal_code": "N7T3W4",
+    "phone": "+1 519-337-3727"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SARNIA",
+    "province": "ON",
+    "address": "510 EXMOUTH STREET",
+    "postal_code": "N7T5P3",
+    "phone": "+1 519-344-2409"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SAULT STE. MARIE",
+    "province": "ON",
+    "address": "364 SECOND LINE W",
+    "postal_code": "P6C2J7",
+    "phone": "+1 705-945-1215"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SAULT STE. MARIE",
+    "province": "ON",
+    "address": "44 GREAT NORTHERN RD.",
+    "postal_code": "P6B4Y5",
+    "phone": "+1 705-949-2143"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "1235 MCCOWAN ROAD",
+    "postal_code": "M1H3K3",
+    "phone": "+1 416-412-1353"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "1400 NEILSON ROAD",
+    "postal_code": "M1B0C2",
+    "phone": "+1 416-754-3130"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "1571 SANDHURST CIRCLE",
+    "postal_code": "M1V1V2",
+    "phone": "+1 416-292-6602"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "1780 MARKHAM ROAD",
+    "postal_code": "M1B2W2",
+    "phone": "+1 416-412-1780"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2251 LAWRENCE AVE. E.",
+    "postal_code": "M1P2P5",
+    "phone": "+1 416-759-6767"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2330 KENNEDY ROAD",
+    "postal_code": "M1T3H1",
+    "phone": "+1 416-299-3532"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2355 WARDEN AVE",
+    "postal_code": "M1T1V7",
+    "phone": "+1 416-497-5444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "255 MORNINGSIDE AVENUE",
+    "postal_code": "M1E3E6",
+    "phone": "+1 416-282-1129"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "265 PORT UNION RD.",
+    "postal_code": "M1C2L3",
+    "phone": "+1 416-284-9229"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2650 LAWRENCE AVE. EAST",
+    "postal_code": "M1P2S1",
+    "phone": "+1 416-431-4822"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2751 EGLINTON AVE EAST",
+    "postal_code": "M1J2C7",
+    "phone": "+1 416-267-8211"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2863 ELLESMERE RD",
+    "postal_code": "M1E5E9",
+    "phone": "+1 416-724-6055"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2900 WARDEN AVE",
+    "postal_code": "M1W2S8",
+    "phone": "+1 416-497-7473"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2901 SHEPPARD AVE EAST",
+    "postal_code": "M1T3J3",
+    "phone": "+1 416-491-4444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "2999 KINGSTON RD",
+    "postal_code": "M1M1P1",
+    "phone": "+1 416-261-6114"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "300 BOROUGH DR",
+    "postal_code": "M1P4P5",
+    "phone": "+1 416-296-5056"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "5671 STEELES AVE E",
+    "postal_code": "M1V5P6",
+    "phone": "+1 416-292-2024"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "629 MARKHAM RD",
+    "postal_code": "M1H2A4",
+    "phone": "+1 416-439-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "85 ELLESMERE RD.",
+    "postal_code": "M1R4B7",
+    "phone": "+1 416-444-8478"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SCARBOROUGH",
+    "province": "ON",
+    "address": "91 RYLANDER BLVD",
+    "postal_code": "M1B5M5",
+    "phone": "+1 416-724-5344"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SEVERN",
+    "province": "ON",
+    "address": "1017 BRODIE DRIVE UNIT# 99",
+    "postal_code": "L3V7X6",
+    "phone": "+1 705-330-3150"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SHELBURNE",
+    "province": "ON",
+    "address": "101 2ND LINE",
+    "postal_code": "L9V3J4",
+    "phone": "+1 519-925-7049"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SIMCOE",
+    "province": "ON",
+    "address": "470 NORFOLK STREET",
+    "postal_code": "N3Y3P7",
+    "phone": "+1 519-429-3110"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SMITHS FALLS",
+    "province": "ON",
+    "address": "54 BECKWITH STREET NORTH",
+    "postal_code": "K7A2B5",
+    "phone": "+1 613-284-8288"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "105 LAKESHORE RD",
+    "postal_code": "L2N2T6",
+    "phone": "+1 905-934-5545"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "125 CARLTON STREET",
+    "postal_code": "L2R1R5",
+    "phone": "+1 905-688-2132"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "181 HARTZEL RD",
+    "postal_code": "L2P1N6",
+    "phone": "+1 905-641-1011"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "221 GLENDALE AVE",
+    "postal_code": "L2T2K9",
+    "phone": "+1 905-641-8855"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "275 FOURTH AVE",
+    "postal_code": "L2S0C2",
+    "phone": "+1 905-641-2244"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "286 BUNTING RD",
+    "postal_code": "L2M7S5",
+    "phone": "+1 905-688-6733"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "387 SCOTT STREET",
+    "postal_code": "L2M3W2",
+    "phone": "+1 905-934-4260"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "500 GRANTHAM AVE",
+    "postal_code": "L2M3J7",
+    "phone": "+1 905-937-5050"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. CATHARINES",
+    "province": "ON",
+    "address": "600 ONTARIO ST.",
+    "postal_code": "L2N7H8",
+    "phone": "+1 905-937-3532"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. THOMAS",
+    "province": "ON",
+    "address": "107 EDWARD STREET",
+    "postal_code": "N5P1Y8",
+    "phone": "+1 519-633-4402"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. THOMAS",
+    "province": "ON",
+    "address": "204 FIRST AVE",
+    "postal_code": "N5R4P5",
+    "phone": "+1 519-633-3070"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ST. THOMAS",
+    "province": "ON",
+    "address": "410 TALBOT ST.W",
+    "postal_code": "N5P1B9",
+    "phone": "+1 519-631-2300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STITTSVILLE",
+    "province": "ON",
+    "address": "1300 STITTSVILLE MAIN STREET",
+    "postal_code": "K2S1A3",
+    "phone": "+1 613-831-0901"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STONEY CREEK",
+    "province": "ON",
+    "address": "1 KING ST E",
+    "postal_code": "L8G1J7",
+    "phone": "+1 905-662-4092"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STONEY CREEK",
+    "province": "ON",
+    "address": "140 HIGHWAY 8",
+    "postal_code": "L8G1C2",
+    "phone": "+1 905-664-5778"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STONEY CREEK",
+    "province": "ON",
+    "address": "270 MUD STREET W",
+    "postal_code": "L8J3Z6",
+    "phone": "+1 905-560-6363"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STONEY CREEK",
+    "province": "ON",
+    "address": "369 377 HIGHWAY #8",
+    "postal_code": "L8G1E7",
+    "phone": "+1 905-662-9996"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STOUFFVILLE",
+    "province": "ON",
+    "address": "12277 10TH LINE",
+    "postal_code": "L4A7W6",
+    "phone": "+1 905-640-5888"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STOUFFVILLE",
+    "province": "ON",
+    "address": "5710 MAIN ST",
+    "postal_code": "L4A8A9",
+    "phone": "+1 905-640-2700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STRATFORD",
+    "province": "ON",
+    "address": "211 ONTARIO STREET",
+    "postal_code": "N5A3H3",
+    "phone": "+1 519-271-8600"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STRATFORD",
+    "province": "ON",
+    "address": "511 HURON STREET",
+    "postal_code": "N5A5T8",
+    "phone": "+1 519-271-9195"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STRATHROY",
+    "province": "ON",
+    "address": "78 FRONT ST E",
+    "postal_code": "N7G1Y7",
+    "phone": "+1 519-245-2980"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STURGEON FALLS",
+    "province": "ON",
+    "address": "12035 HWY 17 E",
+    "postal_code": "P2B2S6",
+    "phone": "+1 705-753-1777"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUDBURY",
+    "province": "ON",
+    "address": "1349 LASALLE BLVD",
+    "postal_code": "P3A1Z2",
+    "phone": "+1 705-566-9300"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUDBURY",
+    "province": "ON",
+    "address": "1935 PARIS STREET",
+    "postal_code": "P3E3C6",
+    "phone": "+1 705-522-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUDBURY",
+    "province": "ON",
+    "address": "2015 LONG LAKE RD",
+    "postal_code": "P3E4M8",
+    "phone": "+1 705-522-3030"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUDBURY",
+    "province": "ON",
+    "address": "359 RIVERSIDE DRIVE",
+    "postal_code": "P3E1H5",
+    "phone": "+1 705-673-3731"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUDBURY",
+    "province": "ON",
+    "address": "86 ELM STREET",
+    "postal_code": "P3C1T2",
+    "phone": "+1 705-671-9230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUTTON",
+    "province": "ON",
+    "address": "20917 DALTON RD",
+    "postal_code": "L0E1R0",
+    "phone": "+1 905-722-3237"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TECUMSEH",
+    "province": "ON",
+    "address": "500 MANNING ROAD",
+    "postal_code": "N8N5H3",
+    "phone": "+1 519-979-0009"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THORNHILL",
+    "province": "ON",
+    "address": "10 ROYAL ORCHARD BLVD",
+    "postal_code": "L3T3C3",
+    "phone": "+1 905-889-8171"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THORNHILL",
+    "province": "ON",
+    "address": "2900 STEELES AVENUE EAST",
+    "postal_code": "L3T4X1",
+    "phone": "+1 905-881-5660"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THORNHILL",
+    "province": "ON",
+    "address": "298 JOHN ST",
+    "postal_code": "L3T6M8",
+    "phone": "+1 905-886-3711"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THORNHILL",
+    "province": "ON",
+    "address": "441 CLARK AVE. W.",
+    "postal_code": "L4J6W8",
+    "phone": "+1 905-764-3606"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THORNHILL",
+    "province": "ON",
+    "address": "8000 BATHURST STREET",
+    "postal_code": "L4J0B8",
+    "phone": "+1 905-882-0201"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "1186 MEMORIAL AVE",
+    "postal_code": "P7B5K5",
+    "phone": "+1 807-623-3601"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "151 WEST FREDERICA STREET",
+    "postal_code": "P7E3V8",
+    "phone": "+1 807-475-7337"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "194 N. COURT ST",
+    "postal_code": "P7A4V7",
+    "phone": "+1 807-345-5611"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "300 MEMORIAL AVENUE",
+    "postal_code": "P7B3Y2",
+    "phone": "+1 807-343-3010"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "320 ARUNDEL STREET",
+    "postal_code": "P7A1L3",
+    "phone": "+1 807-683-6206"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "425 NORTH EDWARD ST.",
+    "postal_code": "P7C4P7",
+    "phone": "+1 807-475-5385"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "572 W. ARTHUR STREET",
+    "postal_code": "P7E5R7",
+    "phone": "+1 807-577-9700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "640 RIVER ST",
+    "postal_code": "P7A3S4",
+    "phone": "+1 807-345-8012"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "900 ARTHUR STREET EAST",
+    "postal_code": "P7E5M8",
+    "phone": "+1 807-623-2390"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "THUNDER BAY",
+    "province": "ON",
+    "address": "901 RED RIVER ROAD",
+    "postal_code": "P7B1K3",
+    "phone": "+1 807-767-4411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TILBURY",
+    "province": "ON",
+    "address": "20 MILL STREET WEST",
+    "postal_code": "N0P2L0",
+    "phone": "+1 519-682-2272"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TILLSONBURG",
+    "province": "ON",
+    "address": "200 BROADWAY ST",
+    "postal_code": "N4G5A7",
+    "phone": "+1 519-842-3521"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TIMMINS",
+    "province": "ON",
+    "address": "227 ALGONQUIN BLVD WEST",
+    "postal_code": "P4N2R8",
+    "phone": "+1 705-264-4311"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TIMMINS",
+    "province": "ON",
+    "address": "681 ALGONQUIN BLVD",
+    "postal_code": "P4N8S6",
+    "phone": "+1 705-264-6511"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1009 PAPE AVE.",
+    "postal_code": "M4K3V8",
+    "phone": "+1 416-423-3131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1027 YONGE ST",
+    "postal_code": "M4W2K9",
+    "phone": "+1 416-961-0155"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1084 WILSON AVE",
+    "postal_code": "M3K1G6",
+    "phone": "+1 416-633-9884"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1115 LODESTAR ROAD",
+    "postal_code": "M3J0G9",
+    "phone": "+1 416-633-8778"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1223 ST. CLAIR AVENUE WEST",
+    "postal_code": "M6E1B5",
+    "phone": "+1 416-656-6044"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1285 YORK MILLS ROAD",
+    "postal_code": "M3A1Z5",
+    "phone": "+1 416-447-5555"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "131 QUEENS QUAY E",
+    "postal_code": "M5A0A4",
+    "phone": "+1 416-253-2887"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1400 DUPONT STREET",
+    "postal_code": "M6H2B2",
+    "phone": "+1 416-532-9214"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1473 QUEEN STREET WEST",
+    "postal_code": "M6R1A1",
+    "phone": "+1 416-530-2799"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1500 AVENUE RD",
+    "postal_code": "M5M3X2",
+    "phone": "+1 416-781-6146"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1500 ISLINGTON AVE",
+    "postal_code": "M9A3L8",
+    "phone": "+1 416-239-2309"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1507 YONGE ST.",
+    "postal_code": "M4T1Z2",
+    "phone": "+1 416-923-7700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1515 STEELES AVE. E.",
+    "postal_code": "M2M3Y7",
+    "phone": "+1 416-226-1313"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1533 JANE ST",
+    "postal_code": "M9N2R2",
+    "phone": "+1 416-248-5424"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1601 BAYVIEW AVE",
+    "postal_code": "M4G3B5",
+    "phone": "+1 416-489-1873"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "180 DANFORTH AVE",
+    "postal_code": "M4K1N1",
+    "phone": "+1 416-466-5698"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1840 EGLINTON AVE W",
+    "postal_code": "M6E2J4",
+    "phone": "+1 416-256-6199"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1860 BAYVIEW AVENUE",
+    "postal_code": "M4G0C3",
+    "phone": "+1 416-482-9841"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1881 STEELES AVE WEST",
+    "postal_code": "M3H5Y4",
+    "phone": "+1 416-665-2631"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "1995 WESTON RD",
+    "postal_code": "M9N1X2",
+    "phone": "+1 416-241-1153"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "20 BLOOR ST E",
+    "postal_code": "M4W3G7",
+    "phone": "+1 416-967-7787"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2047 AVENUE ROAD",
+    "postal_code": "M5M4A7",
+    "phone": "+1 416-789-1122"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2050 LAWRENCE AVE E",
+    "postal_code": "M1R2Z5",
+    "phone": "+1 416-757-1114"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "220 YONGE ST",
+    "postal_code": "M5B2H1",
+    "phone": "+1 416-979-9373"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2206 LAKE SHORE BLVD WEST",
+    "postal_code": "M8V1A4",
+    "phone": "+1 416-259-1330"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2223 BLOOR ST. W",
+    "postal_code": "M6S1N7",
+    "phone": "+1 416-769-1105"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2290 DUNDAS STREET WEST",
+    "postal_code": "M6R1X4",
+    "phone": "+1 416-536-0220"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2343 EGLINTON AVENUE WEST",
+    "postal_code": "M6E2L6",
+    "phone": "+1 416-651-7111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2345 YONGE STREET",
+    "postal_code": "M4P1E4",
+    "phone": "+1 416-487-5411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "235 DANFORTH AVE",
+    "postal_code": "M4K1N2",
+    "phone": "+1 416-778-7780"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "236 BLOOR STREET WEST",
+    "postal_code": "M5S1T8",
+    "phone": "+1 416-927-0440"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "25 INDUSTRIAL STREET",
+    "postal_code": "M4G1Z2",
+    "phone": "+1 416-429-0202"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2528 BAYVIEW AVENUE",
+    "postal_code": "M2L1A9",
+    "phone": "+1 416-444-8411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "279 YONGE STREET",
+    "postal_code": "M5B1N8",
+    "phone": "+1 416-591-1733"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2901 BAYVIEW AVENUE",
+    "postal_code": "M2K1E6",
+    "phone": "+1 416-225-3380"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "292 DUPONT STREET",
+    "postal_code": "M5R1V9",
+    "phone": "+1 416-972-0232"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3110 BATHURST ST.",
+    "postal_code": "M6A2A1",
+    "phone": "+1 416-781-6128"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3366 YONGE STREET",
+    "postal_code": "M4N2M7",
+    "phone": "+1 416-483-3018"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3401 DUFFERIN ST.",
+    "postal_code": "M6A2T9",
+    "phone": "+1 416-789-1201"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3446 DUNDAS ST W",
+    "postal_code": "M6S2S1",
+    "phone": "+1 416-766-8131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "360A BLOOR ST. W.",
+    "postal_code": "M5S1X1",
+    "phone": "+1 416-961-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3874 BATHURST ST.",
+    "postal_code": "M3H3N3",
+    "phone": "+1 416-635-5601"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "399 BATHURST ST",
+    "postal_code": "M5T2S8",
+    "phone": "+1 416-603-5686"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "45 OVERLEA BLVD.",
+    "postal_code": "M4H1C3",
+    "phone": "+1 416-421-5141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "463 COLLEGE STREET",
+    "postal_code": "M6G4C1",
+    "phone": "+1 416-923-0755"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "465 YONGE ST",
+    "postal_code": "M4Y1X4",
+    "phone": "+1 416-408-4000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "467 PARLIAMENT ST.",
+    "postal_code": "M5A3A3",
+    "phone": "+1 416-925-4121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "4865 LESLIE ST.",
+    "postal_code": "M2J2K8",
+    "phone": "+1 416-493-2111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "5095 YONGE STREET",
+    "postal_code": "M2N6Z4",
+    "phone": "+1 416-226-0313"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "523 ST. CLAIR AVE. W.",
+    "postal_code": "M6C1A1",
+    "phone": "+1 416-538-1155"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "55 BLOOR STREET WEST",
+    "postal_code": "M4W1A5",
+    "phone": "+1 416-925-6949"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "550 EGLINTON AVE W",
+    "postal_code": "M5N1B6",
+    "phone": "+1 416-485-3093"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "555 UNIVERSITY AVE.",
+    "postal_code": "M5G1X8",
+    "phone": "+1 416-813-6700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "565 SHERBOURNE STREET",
+    "postal_code": "M4X1W7",
+    "phone": "+1 416-963-9495"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "5899 LESLIE ST.",
+    "postal_code": "M2H1J8",
+    "phone": "+1 416-493-6677"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "593 DUNDAS STREET EAST",
+    "postal_code": "M5A3H6",
+    "phone": "+1 416-214-9440"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "620 KEELE ST",
+    "postal_code": "M6N3E2",
+    "phone": "+1 416-766-3095"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "700 BAY ST",
+    "postal_code": "M5G1Z6",
+    "phone": "+1 416-979-2424"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "700 UNIVERSITY AVENUE",
+    "postal_code": "M5G1Z5",
+    "phone": "+1 416-591-9011"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "710 MOUNT PLEASANT RD.",
+    "postal_code": "M4S2N6",
+    "phone": "+1 416-482-7100"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "725 COLLEGE STREET",
+    "postal_code": "M6G1C5",
+    "phone": "+1 416-534-2375"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "728 YONGE STREET",
+    "postal_code": "M4Y2B3",
+    "phone": "+1 416-920-0098"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "747 DON MILLS ROAD",
+    "postal_code": "M3C1T2",
+    "phone": "+1 416-429-1444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "755 DANFORTH AVE",
+    "postal_code": "M4J1L2",
+    "phone": "+1 416-461-7533"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "770 LAWRENCE AVENUE WEST",
+    "postal_code": "M6A3C6",
+    "phone": "+1 416-787-0238"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "900 ALBION RD",
+    "postal_code": "M9V1A5",
+    "phone": "+1 416-741-2430"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "946 LAWRENCE AVE EAST",
+    "postal_code": "M3C1R1",
+    "phone": "+1 416-444-4445"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "951 BAY STREET",
+    "postal_code": "M5S0E1",
+    "phone": "+1 416-925-0881"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "958 BLOOR STREET W",
+    "postal_code": "M6H1L6",
+    "phone": "+1 416-538-0105"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TRENTON",
+    "province": "ON",
+    "address": "83 DUNDAS ST W",
+    "postal_code": "K8V3P4",
+    "phone": "+1 613-392-1212"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "UXBRIDGE",
+    "province": "ON",
+    "address": "232 TORONTO ST SOUTH",
+    "postal_code": "L9P0C4",
+    "phone": "+1 905-852-3345"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "1 BASS PRO MILLS DRIVE",
+    "postal_code": "L4K5W4",
+    "phone": "+1 905-738-1141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "100 NEW PARK PLACE UNIT# 4",
+    "postal_code": "L4K0H9",
+    "phone": "+1 905-709-3799"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "3737 MAJOR MACKENZIE DRIVE",
+    "postal_code": "L4H0A2",
+    "phone": "+1 905-417-4840"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "5694 HIGHWAY 7 WEST",
+    "postal_code": "L4L1T8",
+    "phone": "+1 905-856-9964"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "8545 HIGHWAY 27",
+    "postal_code": "L4L1A7",
+    "phone": "+1 905-851-3390"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9200 DUFFERIN STREET",
+    "postal_code": "L4K0C6",
+    "phone": "+1 289-304-8762"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9200 WESTON RD",
+    "postal_code": "L4H2P8",
+    "phone": "+1 905-417-9044"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9306 BATHURST STREET",
+    "postal_code": "L6A4N7",
+    "phone": "+1 289-304-8722"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9980 DUFFERIN STREET",
+    "postal_code": "L6A4K5",
+    "phone": "+1 905-303-5150"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WALLACEBURG",
+    "province": "ON",
+    "address": "30 MCNAUGHTON AVE",
+    "postal_code": "N8A1R9",
+    "phone": "+1 519-627-2204"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WASAGA BEACH",
+    "province": "ON",
+    "address": "1900 MOSLEY ST.",
+    "postal_code": "L9Z1Z3",
+    "phone": "+1 705-429-2203"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERDOWN",
+    "province": "ON",
+    "address": "25 HAMILTON ST N",
+    "postal_code": "L8B0E5",
+    "phone": "+1 905-689-7923"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "190 NORTHFIELD DRIVE WEST",
+    "postal_code": "N2L0C7",
+    "phone": "+1 519-884-3860"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "50 WEBER STREET NORTH",
+    "postal_code": "N2J3G7",
+    "phone": "+1 519-880-8083"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "550 KING ST. N.",
+    "postal_code": "N2L5W6",
+    "phone": "+1 519-886-6130"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "600 LAURELWOOD DRIVE",
+    "postal_code": "N2V0A2",
+    "phone": "+1 519-885-1292"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "658 ERB ST. W.",
+    "postal_code": "N2T2Z7",
+    "phone": "+1 519-886-3530"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "75 KING ST. S.",
+    "postal_code": "N2J1P2",
+    "phone": "+1 519-884-1500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "595 SOUTH PELHAM ROAD",
+    "postal_code": "L3C3C7",
+    "phone": "+1 905-735-5644"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "800 NIAGARA ST. N.",
+    "postal_code": "L3C5Z4",
+    "phone": "+1 905-735-7525"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "825 ONTARIO ROAD",
+    "postal_code": "L3B5V6",
+    "phone": "+1 905-788-2111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "1801 DUNDAS STREET EAST",
+    "postal_code": "L1N7C5",
+    "phone": "+1 905-436-1050"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "220 TAUNTON ROAD EAST",
+    "postal_code": "L1R0M5",
+    "phone": "+1 905-665-6115"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "3100 GARDEN STREET",
+    "postal_code": "L1R2G8",
+    "phone": "+1 905-430-6967"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "368 BROCK ST S",
+    "postal_code": "L1N4K4",
+    "phone": "+1 905-665-1881"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "4081 THICKSON RD N",
+    "postal_code": "L1R2X3",
+    "phone": "+1 905-655-1352"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "910 DUNDAS ST W",
+    "postal_code": "L1P1P7",
+    "phone": "+1 905-430-7550"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WILLOWDALE",
+    "province": "ON",
+    "address": "1800 SHEPPARD AVE E",
+    "postal_code": "M2J5A7",
+    "phone": "+1 416-491-5567"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WILLOWDALE",
+    "province": "ON",
+    "address": "4841 YONGE ST.",
+    "postal_code": "M2N5X2",
+    "phone": "+1 416-222-1174"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "11500 TECUMSEH ROAD E",
+    "postal_code": "N8N1L7",
+    "phone": "+1 519-735-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1421 GRAND MARAIS RD. W.",
+    "postal_code": "N9E4V1",
+    "phone": "+1 519-969-1234"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1675 WYANDOTTE ST W.",
+    "postal_code": "N9B1H8",
+    "phone": "+1 519-253-4477"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1760 HURON CHURCH ROAD",
+    "postal_code": "N9C2L4",
+    "phone": "+1 519-253-5653"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "2109 OTTAWA ST.",
+    "postal_code": "N8Y1R8",
+    "phone": "+1 519-253-2439"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "2670 TECUMSEH RD W.",
+    "postal_code": "N9B3P9",
+    "phone": "+1 519-252-5779"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3100 HOWARD AVE",
+    "postal_code": "N8X3Y8",
+    "phone": "+1 519-969-4523"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3950 DOUGALL AVE",
+    "postal_code": "N9G1X2",
+    "phone": "+1 519-969-2230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3970 SEMINOLE ST",
+    "postal_code": "N8Y4T2",
+    "phone": "+1 519-945-2301"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4324 WALKER ROAD",
+    "postal_code": "N8W3T5",
+    "phone": "+1 519-250-3500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4835 WYANDOTTE ST.E",
+    "postal_code": "N8Y1H9",
+    "phone": "+1 519-945-1107"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4974 TECUMSEH RD E",
+    "postal_code": "N8T1C1",
+    "phone": "+1 519-948-8108"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "500 TECUMSEH RD E.",
+    "postal_code": "N8X2S2",
+    "phone": "+1 519-253-1115"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "600 OUELLETTE AVE",
+    "postal_code": "N9A6Z3",
+    "phone": "+1 519-254-2505"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "7720 TECUMSEH ROAD EAST",
+    "postal_code": "N8T1E9",
+    "phone": "+1 519-945-2371"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "7980 MENARD STREET",
+    "postal_code": "N8S1V9",
+    "phone": "+1 519-945-2304"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODBRIDGE",
+    "province": "ON",
+    "address": "4000 HWY #7",
+    "postal_code": "L4L1A6",
+    "phone": "+1 905-851-2199"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODBRIDGE",
+    "province": "ON",
+    "address": "5100 RUTHERFORD RD",
+    "postal_code": "L4H2J2",
+    "phone": "+1 905-893-2866"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODSTOCK",
+    "province": "ON",
+    "address": "333 DUNDAS ST",
+    "postal_code": "N4S1B5",
+    "phone": "+1 519-537-3491"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODSTOCK",
+    "province": "ON",
+    "address": "959 DUNDAS ST E",
+    "postal_code": "N4S1H2",
+    "phone": "+1 519-537-2042"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "YORK",
+    "province": "ON",
+    "address": "935 EGLINTON AVENUE WEST",
+    "postal_code": "M6C2C3",
+    "phone": "+1 416-782-1119"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "172 QUEEN STREET",
+    "postal_code": "C1A4B5",
+    "phone": "+1 902-566-1200"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "403 UNIVERSITY AVE",
+    "postal_code": "C1A4N7",
+    "phone": "+1 902-892-3433"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "675 UNIVERSITY AVE",
+    "postal_code": "C1E1E5",
+    "phone": "+1 902-566-3211"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STRATFORD",
+    "province": "PE",
+    "address": "9 KINLOCK ROAD",
+    "postal_code": "C1B1L8",
+    "phone": "+1 902-892-1709"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUMMERSIDE",
+    "province": "PE",
+    "address": "454 GRANVILLE ST.",
+    "postal_code": "C1N4K7",
+    "phone": "+1 902-436-2218"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ALMA",
+    "province": "QC",
+    "address": "1050 AVENUE DU PONT SUD",
+    "postal_code": "G8B2V8",
+    "phone": "+1 418-668-3047"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "AYLMER",
+    "province": "QC",
+    "address": "178 PRINCIPALE",
+    "postal_code": "J9H6J9",
+    "phone": "+1 819-684-4074"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BAIE-COMEAU",
+    "province": "QC",
+    "address": "550 BOUL. LAFLECHE",
+    "postal_code": "G5C1C3",
+    "phone": "+1 418-589-9908"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BEACONSFIELD",
+    "province": "QC",
+    "address": "50 ST-CHARLES",
+    "postal_code": "H9W2X3",
+    "phone": "+1 514-697-4550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BELOEIL",
+    "province": "QC",
+    "address": "600 BOUL. LAURIER",
+    "postal_code": "J3G4J2",
+    "phone": "+1 450-467-0855"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BLAINVILLE",
+    "province": "QC",
+    "address": "1113 BOUL CURE-LABELLE",
+    "postal_code": "J7C2M2",
+    "phone": "+1 450-420-5831"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BLAINVILLE",
+    "province": "QC",
+    "address": "400 CURE-LABELLE",
+    "postal_code": "J7C2H2",
+    "phone": "+1 450-430-5002"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BOUCHERVILLE",
+    "province": "QC",
+    "address": "520 FORT ST-LOUIS",
+    "postal_code": "J4B1S5",
+    "phone": "+1 450-655-6651"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BOUCHERVILLE",
+    "province": "QC",
+    "address": "575 CHEMIN DE LA TOURAINE",
+    "postal_code": "J4B5E4",
+    "phone": "+1 450-655-9802"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BROSSARD",
+    "province": "QC",
+    "address": "5165 GRANDE ALLEE",
+    "postal_code": "J4Z3R2",
+    "phone": "+1 450-676-8787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BROSSARD",
+    "province": "QC",
+    "address": "8230 BOUL. TASCHEREAU",
+    "postal_code": "J4X1C2",
+    "phone": "+1 450-466-7379"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CANDIAC",
+    "province": "QC",
+    "address": "180 JEAN-LEMAN",
+    "postal_code": "J5R6E6",
+    "phone": "+1 450-444-3262"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CHATEAUGUAY",
+    "province": "QC",
+    "address": "180 ANJOU",
+    "postal_code": "J6K1C4",
+    "phone": "+1 450-692-0049"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CHELSEA",
+    "province": "QC",
+    "address": "13 CH. CROSS LOOP",
+    "postal_code": "J9B2K1",
+    "phone": "+1 819-459-2602"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "COTE ST-LUC",
+    "province": "QC",
+    "address": "5800 CAVENDISH BLVD",
+    "postal_code": "H4W2T5",
+    "phone": "+1 514-484-8463"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DELSON",
+    "province": "QC",
+    "address": "21 GEORGES - GAGNE",
+    "postal_code": "J5B2E4",
+    "phone": "+1 450-638-7787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DEUX MONTAGNES",
+    "province": "QC",
+    "address": "2500 DES PROMENADES BLVD",
+    "postal_code": "J7R6L2",
+    "phone": "+1 450-472-6444"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DOLLARD DES ORMEAUX",
+    "province": "QC",
+    "address": "3781 DES SOURCES",
+    "postal_code": "H9B2K4",
+    "phone": "+1 514-685-0707"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DOLLARD DES ORMEAUX",
+    "province": "QC",
+    "address": "4301 Boul. St-Jean",
+    "postal_code": "H9H2A4",
+    "phone": "+1 514-626-4477"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DORVAL",
+    "province": "QC",
+    "address": "350 DORVAL AVE",
+    "postal_code": "H9S3H7",
+    "phone": "+1 514-631-1827"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DRUMMONDVILLE",
+    "province": "QC",
+    "address": "1860 BLVD SAINT JOSEPH",
+    "postal_code": "J2B1R2",
+    "phone": "+1 819-472-6666"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DRUMMONDVILLE",
+    "province": "QC",
+    "address": "400 BOUL ST-JOSEPH",
+    "postal_code": "J2C2A8",
+    "phone": "+1 819-473-8555"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "1160 ST-JOSEPH",
+    "postal_code": "J8Z1T3",
+    "phone": "+1 819-778-2953"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "200 BOUL. GREBER",
+    "postal_code": "J8T6K2",
+    "phone": "+1 819-246-7555"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "320 BOUL. ST. JOSEPH",
+    "postal_code": "J8Y3Y8",
+    "phone": "+1 819-770-6668"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "345 RUE FRONT",
+    "postal_code": "J9J2X3",
+    "phone": "+1 819-682-2594"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "465 BOUL DE L'HOPITAL",
+    "postal_code": "J8T7X7",
+    "phone": "+1 819-246-8453"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GRANBY",
+    "province": "QC",
+    "address": "40 EVANGELINE",
+    "postal_code": "J2G8K1",
+    "phone": "+1 450-378-9946"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "JOLIETTE",
+    "province": "QC",
+    "address": "1075 BOUL. FIRESTONE",
+    "postal_code": "J6E6X6",
+    "phone": "+1 450-759-6114"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "JONQUIERE",
+    "province": "QC",
+    "address": "2306 RUE LANGELIER",
+    "postal_code": "G7S6A4",
+    "phone": "+1 418-548-3183"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "KIRKLAND",
+    "province": "QC",
+    "address": "3790 BOUL ST-CHARLES",
+    "postal_code": "H9H3C3",
+    "phone": "+1 514-426-1011"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LA PRAIRIE",
+    "province": "QC",
+    "address": "205 TASCHEREAU BLVD",
+    "postal_code": "J5R4H9",
+    "phone": "+1 450-619-9119"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "1006 RUE DE LA LAVATERE",
+    "postal_code": "H7X0C5",
+    "phone": "+1 450-689-0331"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "1803 BOUL. SAINT-MARTIN OUEST",
+    "postal_code": "H7S1N2",
+    "phone": "+1 450-686-5415"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3035 BOUL. LE CARREFOUR",
+    "postal_code": "H7T1C8",
+    "phone": "+1 450-978-0607"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3100 BOUL. CONCORDE EST",
+    "postal_code": "H7E2B8",
+    "phone": "+1 450-661-7748"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "334 CURE-LABELLE",
+    "postal_code": "H7L4T7",
+    "phone": "+1 450-625-2913"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3455 CARTIER BLVD WEST",
+    "postal_code": "H7V3W7",
+    "phone": "+1 450-978-5445"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3545 BOUL. DAGENAIS OUEST",
+    "postal_code": "H7P1V8",
+    "phone": "+1 450-628-4007"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "4600 BLVD. SAMSON",
+    "postal_code": "H7W2H3",
+    "phone": "+1 450-687-5330"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "471 BOUL CURE-LABELLE",
+    "postal_code": "H7P2P3",
+    "phone": "+1 450-628-8100"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "5780 DES LAURENTIDES",
+    "postal_code": "H7K2K6",
+    "phone": "+1 450-628-5621"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "965 BOUL CURE LABELLE",
+    "postal_code": "H7V2V7",
+    "phone": "+1 450-681-1683"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LEVIS",
+    "province": "QC",
+    "address": "1200 BOUL. ALPHONSE DESJARDINS",
+    "postal_code": "G6V6Y8",
+    "phone": "+1 418-833-1332"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LEVIS",
+    "province": "QC",
+    "address": "906 AVE TANIATA",
+    "postal_code": "G6Z2E5",
+    "phone": "+1 418-839-5335"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "1301 CURE-POIRIER OUEST",
+    "postal_code": "J4K2G6",
+    "phone": "+1 450-674-5738"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "1401 CHEMIN CHAMBLY",
+    "postal_code": "J4J3X6",
+    "phone": "+1 450-463-1313"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "2788 CHEMIN DE CHAMBLY",
+    "postal_code": "J4L1M9",
+    "phone": "+1 450-677-5221"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "3646 BOUL TASCHEREAU",
+    "postal_code": "J4V2H8",
+    "phone": "+1 450-672-3410"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "425 RUE ST CHARLES OUEST",
+    "postal_code": "J4H1G1",
+    "phone": "+1 450-651-2380"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "6250 BOUL. COUSINEAU",
+    "postal_code": "J3Y8X9",
+    "phone": "+1 450-656-5995"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MAGOG",
+    "province": "QC",
+    "address": "415 RUE SHERBROOKE",
+    "postal_code": "J1X2S4",
+    "phone": "+1 819-868-7810"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MASCOUCHE",
+    "province": "QC",
+    "address": "805 MONTEE MASSON",
+    "postal_code": "J7K3G1",
+    "phone": "+1 450-474-8896"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MATANE",
+    "province": "QC",
+    "address": "325 RUE ST-JEROME",
+    "postal_code": "G4W3A8",
+    "phone": "+1 418-562-2025"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MIRABEL",
+    "province": "QC",
+    "address": "8480 RUE SAINT-JACQUES",
+    "postal_code": "J7N2A3",
+    "phone": "+1 450-475-8888"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT ROYAL",
+    "province": "QC",
+    "address": "1335 CHEMIN CANORA",
+    "postal_code": "H3P2J5",
+    "phone": "+1 514-737-3655"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT ROYAL",
+    "province": "QC",
+    "address": "2310 CH LUCERNE",
+    "postal_code": "H3R2J8",
+    "phone": "+1 514-731-2728"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT-LAURIER",
+    "province": "QC",
+    "address": "1154 BOULEVARD ALBINY PAQUETTE",
+    "postal_code": "J9L2K4",
+    "phone": "+1 819-623-1357"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 AVE. MONT-ROYAL EST",
+    "postal_code": "H2T1N4",
+    "phone": "+1 514-284-1865"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 AVENUE WESTMINSTER NORD",
+    "postal_code": "H4X1Y8",
+    "phone": "+1 514-482-8126"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 PLACE VILLE MARIE",
+    "postal_code": "H3B3Y1",
+    "phone": "+1 514-866-9881"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1000 WELLINGTON STREET",
+    "postal_code": "H3C1V4",
+    "phone": "+1 514-866-2262"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1025 JEAN-TALON EST",
+    "postal_code": "H2R1V6",
+    "phone": "+1 514-274-5995"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "10305 BOUL. ST LAURENT",
+    "postal_code": "H3L2P1",
+    "phone": "+1 514-389-1551"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1051 DECARIE BLVD",
+    "postal_code": "H4L3M8",
+    "phone": "+1 514-748-7725"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "10551 BOUL. PIE IX",
+    "postal_code": "H1H4A3",
+    "phone": "+1 514-321-1230"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1120 RUE STE-CATHERINE OUEST",
+    "postal_code": "H3B1H4",
+    "phone": "+1 514-398-9759"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1125 PROVOST",
+    "postal_code": "H8S1N4",
+    "phone": "+1 514-637-4441"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "12800 SHERBROOKE EST",
+    "postal_code": "H1A4Y3",
+    "phone": "+1 514-498-4840"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1495 VAN HORNE",
+    "postal_code": "H2V1L3",
+    "phone": "+1 514-271-1248"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1500 AVENUE ATWATER",
+    "postal_code": "H3Z1X5",
+    "phone": "+1 514-931-4283"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1500 STE-CATHERINE OUEST",
+    "postal_code": "H3G1S8",
+    "phone": "+1 514-933-4744"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1580 ONTARIO STREET EAST",
+    "postal_code": "H2L1S5",
+    "phone": "+1 514-528-1219"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1775 FLEURY EST",
+    "postal_code": "H2C1T3",
+    "phone": "+1 514-388-5779"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2000 MARCEL-LAURIN BLVD",
+    "postal_code": "H4R1J9",
+    "phone": "+1 514-332-8689"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2135 JEAN TALON EST",
+    "postal_code": "H2E1V4",
+    "phone": "+1 514-721-4917"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2305 ROCKLAND ROAD",
+    "postal_code": "H3P3E9",
+    "phone": "+1 514-739-5551"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2368 BOUL. ROSEMONT",
+    "postal_code": "H2G1V1",
+    "phone": "+1 514-725-6446"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2530 BOUL DES SALABERRY",
+    "postal_code": "H3M1L3",
+    "phone": "+1 514-336-5115"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2740 NOTRE DAME OUEST",
+    "postal_code": "H3J1P1",
+    "phone": "+1 514-937-3924"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2759 SHERBROOKE EST",
+    "postal_code": "H2K1G9",
+    "phone": "+1 514-528-0176"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2871 RUE VAN HORNE",
+    "postal_code": "H3S1P6",
+    "phone": "+1 514-731-3366"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2880 REMEMBRANCE",
+    "postal_code": "H8S1X8",
+    "phone": "+1 514-637-3578"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3325 JARRY STREET EAST",
+    "postal_code": "H1Z2E5",
+    "phone": "+1 514-721-9942"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3425 MASSON",
+    "postal_code": "H1X1R6",
+    "phone": "+1 514-721-9910"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "38 PLACE DU COMMERCE",
+    "postal_code": "H3E1T8",
+    "phone": "+1 514-762-6666"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3845 ONTARIO EST",
+    "postal_code": "H1W1S5",
+    "phone": "+1 514-524-7727"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3861 ST- LAURENT",
+    "postal_code": "H2W1Y1",
+    "phone": "+1 514-844-3550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "390 STE-CATHERINE OUEST",
+    "postal_code": "H3B1A1",
+    "phone": "+1 514-875-7070"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4260 WELLINGTON",
+    "postal_code": "H4G1W2",
+    "phone": "+1 514-765-0444"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4290 ONTARIO EAST",
+    "postal_code": "H1V0B1",
+    "phone": "+1 514-254-1908"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4675 JEAN-TALON EAST",
+    "postal_code": "H1S1K3",
+    "phone": "+1 514-722-4664"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4720 RUE JARRY EST",
+    "postal_code": "H1R1X8",
+    "phone": "+1 514-725-1414"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4815 VAN HORNE",
+    "postal_code": "H3W1J2",
+    "phone": "+1 514-739-1758"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4933 DES SOURCES",
+    "postal_code": "H8Y3E1",
+    "phone": "+1 514-421-2525"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4999 CHEMIN QUEEN MARY",
+    "postal_code": "H3W1X4",
+    "phone": "+1 514-737-5454"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5038 SHERBROOKE OUEST",
+    "postal_code": "H4A1S7",
+    "phone": "+1 514-484-3531"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5122 CHEMIN DE LA COTE-DES-NEIGES",
+    "postal_code": "H3T1X8",
+    "phone": "+1 514-738-8464"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5696 SHERBROOKE EST",
+    "postal_code": "H1N1A1",
+    "phone": "+1 514-251-0990"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5730 AVENUE DE MONKLAND",
+    "postal_code": "H4A1E6",
+    "phone": "+1 514-484-6537"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5987 AVENUE DE VERDUN",
+    "postal_code": "H4H1M6",
+    "phone": "+1 514-769-8566"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6000 HENRI BOURRASSA EST",
+    "postal_code": "H1G2T6",
+    "phone": "+1 514-323-5010"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6180 CHEMIN DE LA COTE-DES-NEIGES",
+    "postal_code": "H3S1Z7",
+    "phone": "+1 514-739-8884"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6411 SHERBROOKE OUEST",
+    "postal_code": "H4B1N3",
+    "phone": "+1 514-489-9345"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6910 ST DENIS",
+    "postal_code": "H2S2S2",
+    "phone": "+1 514-273-1440"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7077 NEWMAN BLVD",
+    "postal_code": "H8N1X1",
+    "phone": "+1 514-366-0624"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7275 SHERBROOKE EST",
+    "postal_code": "H1N1E9",
+    "phone": "+1 514-352-5511"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7500 BD DES GALERIES D'ANJOU",
+    "postal_code": "H1M3M4",
+    "phone": "+1 514-841-9009"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8096 BOUL. CHAMPLAIN",
+    "postal_code": "H8P1B3",
+    "phone": "+1 514-367-3300"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8125 BOUL ST LAURENT",
+    "postal_code": "H2P2M1",
+    "phone": "+1 514-387-9883"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8222 Maurice Duplessis",
+    "postal_code": "H1E2Y5",
+    "phone": "+1 514-494-8888"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8371 NEWMAN",
+    "postal_code": "H8N1Y4",
+    "phone": "+1 514-595-8550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "901 STE CATHERINE EST",
+    "postal_code": "H2L2E5",
+    "phone": "+1 514-842-4915"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "9215 SHERBROOKE EST",
+    "postal_code": "H1L6K2",
+    "phone": "+1 514-354-0771"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "19224 BOUL. DE PIERREFONDS",
+    "postal_code": "H9K0B6",
+    "phone": "+1 514-626-0629"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "4955 RUE ST-PIERRE",
+    "postal_code": "H9H5M9",
+    "phone": "+1 514-624-8838"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "9515 BOUL. GOUIN",
+    "postal_code": "H8Y1T7",
+    "phone": "+1 514-684-3360"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PINCOURT",
+    "province": "QC",
+    "address": "101 BOUL. CARDINAL-LEGER",
+    "postal_code": "J7W3Y3",
+    "phone": "+1 514-453-6332"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "POINTE CLAIRE",
+    "province": "QC",
+    "address": "10 PLACE TRIAD",
+    "postal_code": "H9R0A2",
+    "phone": "+1 514-426-1081"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "POINTE CLAIRE",
+    "province": "QC",
+    "address": "6815 TRANS-CANADA HIGHWAY",
+    "postal_code": "H9R1C4",
+    "phone": "+1 514-695-4211"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1 GUYON",
+    "postal_code": "G1B1T1",
+    "phone": "+1 418-666-1410"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "11075 HENRI-BOURASSA BLVD",
+    "postal_code": "G1G3X8",
+    "phone": "+1 418-622-6622"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1130 DE LA CHAUDIERE",
+    "postal_code": "G1Y3J9",
+    "phone": "+1 418-651-8034"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1440 LOUIS XIV",
+    "postal_code": "G2L1M3",
+    "phone": "+1 418-626-1000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "2480 1IERE AVENUE",
+    "postal_code": "G1L3N3",
+    "phone": "+1 418-523-3000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "2880 CHEMIN DES QUATRE-BOURGEOIS",
+    "postal_code": "G1V4X7",
+    "phone": "+1 418-659-1000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "4850 HENRI-BOURASSA",
+    "postal_code": "G1H3A7",
+    "phone": "+1 418-624-2010"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "682 ROYALE",
+    "postal_code": "G1E1Z2",
+    "phone": "+1 418-661-7721"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "698 RUE ST-JEAN",
+    "postal_code": "G1R1P8",
+    "phone": "+1 418-529-2171"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "835 RENE-LEVESQUE OUEST",
+    "postal_code": "G1S1T4",
+    "phone": "+1 418-527-5220"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "900 RAYMOND",
+    "postal_code": "G1B3G3",
+    "phone": "+1 418-661-8423"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "9397 DE L'ORMIERE BLVD",
+    "postal_code": "G2B3K7",
+    "phone": "+1 418-847-0715"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "995 WILFRID HAMEL BLVD",
+    "postal_code": "G1M2R7",
+    "phone": "+1 418-682-8635"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "1337 IBERVILLE",
+    "postal_code": "J5Y4E9",
+    "phone": "+1 450-654-5926"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "333 BOULEVARD BRIEN",
+    "postal_code": "J5Z2J1",
+    "phone": "+1 450-657-0001"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "85 BOUL. BRIEN",
+    "postal_code": "J6A8B6",
+    "phone": "+1 450-470-1366"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "160 RUE DE L'EVECHE OUEST",
+    "postal_code": "G5L4H9",
+    "phone": "+1 418-723-4111"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "419 BOUL. JESSOP",
+    "postal_code": "G5L7Y5",
+    "phone": "+1 418-722-8226"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "92 2 EME RUE OUEST",
+    "postal_code": "G5L8B3",
+    "phone": "+1 418-723-2892"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIVIERE-DU-LOUP",
+    "province": "QC",
+    "address": "298 BOUL. ARMAND-THERIAULT",
+    "postal_code": "G5R4C2",
+    "phone": "+1 418-867-2121"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ROSEMERE",
+    "province": "QC",
+    "address": "401 BOUL. LABELLE",
+    "postal_code": "J7A3T2",
+    "phone": "+1 450-971-4664"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ROUYN-NORANDA",
+    "province": "QC",
+    "address": "100 RUE DU TERMINUS OUEST",
+    "postal_code": "J9X6H7",
+    "phone": "+1 819-797-1422"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAGUENAY",
+    "province": "QC",
+    "address": "1401 BOUL. TALBOT",
+    "postal_code": "G7H5N6",
+    "phone": "+1 418-545-4920"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAGUENAY",
+    "province": "QC",
+    "address": "2340 ST-HUBERT",
+    "postal_code": "G7X5N4",
+    "phone": "+1 418-547-5795"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT EUSTACHE",
+    "province": "QC",
+    "address": "377 BOUL. ARTHUR-SAUVE",
+    "postal_code": "J7P2B1",
+    "phone": "+1 450-623-5794"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT LAZARE",
+    "province": "QC",
+    "address": "1780 CHEMIN SAINTE ANGELIQUE",
+    "postal_code": "J7T2X8",
+    "phone": "+1 450-424-5751"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-BRUNO-DE-MONTARVILLE",
+    "province": "QC",
+    "address": "610 BOUL DES PROMENADES",
+    "postal_code": "J3V6L9",
+    "phone": "+1 450-441-1884"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-FELICIEN",
+    "province": "QC",
+    "address": "1023 SACRE-COEUR",
+    "postal_code": "G8K1R5",
+    "phone": "+1 418-679-5454"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-GEORGES-DE-BEAUCE",
+    "province": "QC",
+    "address": "17330 BOUL. LACROIX",
+    "postal_code": "G5Y8G9",
+    "phone": "+1 418-220-5498"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-JEROME",
+    "province": "QC",
+    "address": "399 RUE LAMONTAGNE",
+    "postal_code": "J7Y0L7",
+    "phone": "+1 450-569-0077"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SALABERRY DE VALLEYFIELD",
+    "province": "QC",
+    "address": "1484 MGR LANGLOIS",
+    "postal_code": "J6S1E3",
+    "phone": "+1 450-377-1787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SEPT-ILES",
+    "province": "QC",
+    "address": "1005 BOUL LAURE",
+    "postal_code": "G4R4S6",
+    "phone": "+1 418-962-9711"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHAWINIGAN",
+    "province": "QC",
+    "address": "1 PLAZA DE LA MAURICIE",
+    "postal_code": "G9N7C1",
+    "phone": "+1 819-539-5416"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "1811 KING OUEST",
+    "postal_code": "J1J2E3",
+    "phone": "+1 819-822-3333"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "3050 BOUL. DE PORTLAND",
+    "postal_code": "J1L1K1",
+    "phone": "+1 819-569-9621"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "420 BELVEDERE SUD",
+    "postal_code": "J1H4B5",
+    "phone": "+1 819-566-6821"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "5000 BOURQUE",
+    "postal_code": "J1N2K7",
+    "phone": "+1 819-823-2295"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "930 13IEME AVENUE NORD",
+    "postal_code": "J1E3J7",
+    "phone": "+1 819-565-9131"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST EUSTACHE",
+    "province": "QC",
+    "address": "179 25 IEME AVENUE",
+    "postal_code": "J7P2V1",
+    "phone": "+1 450-491-4111"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST EUSTACHE",
+    "province": "QC",
+    "address": "757 ARTHUR SAUVE",
+    "postal_code": "J7R4K3",
+    "phone": "+1 450-472-9662"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST JEROME",
+    "province": "QC",
+    "address": "204 DURAND",
+    "postal_code": "J7Z7E2",
+    "phone": "+1 450-431-9941"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST JEROME",
+    "province": "QC",
+    "address": "900 BOUL GRIGNON",
+    "postal_code": "J7Y3S7",
+    "phone": "+1 450-438-1293"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-CONSTANT",
+    "province": "QC",
+    "address": "400 ROUTE 132",
+    "postal_code": "J5A2J8",
+    "phone": "+1 450-638-4317"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-JEAN-SUR-RICHELIEU",
+    "province": "QC",
+    "address": "1000 DU SEMINAIRE",
+    "postal_code": "J3A1E5",
+    "phone": "+1 450-348-6813"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-JEAN-SUR-RICHELIEU",
+    "province": "QC",
+    "address": "600 PIERRE-CAISSE",
+    "postal_code": "J3A1M1",
+    "phone": "+1 450-348-1103"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-LAMBERT",
+    "province": "QC",
+    "address": "1031 AVENUE VICTORIA",
+    "postal_code": "J4R1P6",
+    "phone": "+1 450-671-8367"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST. HYACINTHE",
+    "province": "QC",
+    "address": "1350 RUE DANIEL JOHNSON OUEST",
+    "postal_code": "J2S8J4",
+    "phone": "+1 450-774-1338"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST. LEONARD",
+    "province": "QC",
+    "address": "5875 RUE BELANGER",
+    "postal_code": "H1T1G5",
+    "phone": "+1 514-252-7000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "STE. CLAIRE",
+    "province": "QC",
+    "address": "90 BOULEVARD BEGIN",
+    "postal_code": "G0R2V0",
+    "phone": "+1 418-883-3345"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TERREBONNE",
+    "province": "QC",
+    "address": "1185 BOUL. MOODY",
+    "postal_code": "J6W3Z5",
+    "phone": "+1 450-471-2801"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TERREBONNE",
+    "province": "QC",
+    "address": "5791 BLVD LAURIER",
+    "postal_code": "J7M1C3",
+    "phone": "+1 450-477-5470"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "3950 BOUL. DES FORGES",
+    "postal_code": "G8Y1V7",
+    "phone": "+1 819-375-1730"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "5550 BOUL JEAN XXIII",
+    "postal_code": "G8Z4A9",
+    "phone": "+1 819-375-2934"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "810 BOUL THIBEAU NORD",
+    "postal_code": "G8T7A6",
+    "phone": "+1 819-374-8119"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VARENNES",
+    "province": "QC",
+    "address": "2444 RENE-GAULTIER BLVD",
+    "postal_code": "J3X1X7",
+    "phone": "+1 450-929-2780"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VAUDREUIL",
+    "province": "QC",
+    "address": "585 ST-CHARLES",
+    "postal_code": "J7V8P9",
+    "phone": "+1 450-455-5568"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VICTORIAVILLE",
+    "province": "QC",
+    "address": "1111 BOUL JUTRAS EST",
+    "postal_code": "G6S1C1",
+    "phone": "+1 819-357-4748"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VIMONT",
+    "province": "QC",
+    "address": "2220 BOUL. DES LAURENTIDES",
+    "postal_code": "H7K3G5",
+    "phone": "+1 450-975-9878"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "lLE PERROT",
+    "province": "QC",
+    "address": "10 DON QUICHOTTE BLVD",
+    "postal_code": "J7V6N5",
+    "phone": "+1 514-425-9000"
+  }
+]
