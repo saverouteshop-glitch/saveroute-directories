@@ -3,11 +3,8 @@ import os
 import time
 import urllib.request
 
-OUTPUT_FILE_1 = "data/sdm-businesses-1.json"
-OUTPUT_FILE_2 = "data/sdm-businesses-2.json"
 ATP_LATEST_URL = "https://" + "data.alltheplaces.xyz" + "/runs/latest.json"
-
-EASTERN_PROVINCES = {"ON", "QC", "NB", "NS", "PE", "NL"}
+CHUNK_SIZE = 325
 
 HEADERS = {
     "User-Agent": "SaveRouteDirectoryBot/1.0",
@@ -42,8 +39,7 @@ def main():
   print(f"Fetching {geojson_url}...")
   geojson = fetch_json(geojson_url, retries=3, timeout=90)
 
-  east_stores = []
-  west_stores = []
+  stores = []
   seen_keys = set()
 
   for feat in geojson.get("features", []):
@@ -75,35 +71,27 @@ def main():
         else "Shoppers Drug Mart"
     )
 
-    store_entry = {
+    stores.append({
         "business": business_name,
         "city": city,
         "province": province,
         "address": address,
         "postal_code": postal_code,
         "phone": phone,
-    }
+    })
 
-    if province in EASTERN_PROVINCES:
-      east_stores.append(store_entry)
-    else:
-      west_stores.append(store_entry)
-
-  for group in (east_stores, west_stores):
-    group.sort(key=lambda x: (x["province"], x["city"], x["address"]))
-
+  stores.sort(key=lambda x: (x["province"], x["city"], x["address"]))
   os.makedirs("data", exist_ok=True)
 
-  with open(OUTPUT_FILE_1, "w", encoding="utf-8") as f:
-    json.dump(east_stores, f, indent=2, ensure_ascii=False)
-
-  with open(OUTPUT_FILE_2, "w", encoding="utf-8") as f:
-    json.dump(west_stores, f, indent=2, ensure_ascii=False)
-
-  print(
-      f"Saved {len(east_stores)} stores to {OUTPUT_FILE_1} and"
-      f" {len(west_stores)} stores to {OUTPUT_FILE_2}."
-  )
+  # Split into ~325-store chunks (4 files total)
+  chunks = [
+      stores[i : i + CHUNK_SIZE] for i in range(0, len(stores), CHUNK_SIZE)
+  ]
+  for idx, chunk in enumerate(chunks, 1):
+    out_path = f"data/sdm-businesses-{idx}.json"
+    with open(out_path, "w", encoding="utf-8") as f:
+      json.dump(chunk, f, indent=2, ensure_ascii=False)
+    print(f"Saved {len(chunk)} stores to {out_path}")
 
 if __name__ == "__main__":
   main()
