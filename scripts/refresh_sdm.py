@@ -1,4 +1,3 @@
-from datetime import datetime, timezone
 import json
 import os
 import time
@@ -47,76 +46,60 @@ def main():
 
   for feat in geojson.get("features", []):
     props = feat.get("properties") or {}
-    geom = feat.get("geometry") or {}
-    coords = geom.get("coordinates") or []
-
-    lon = round(float(coords[0]), 6) if len(coords) >= 2 else None
-    lat = round(float(coords[1]), 6) if len(coords) >= 2 else None
 
     ref = str(props.get("ref") or "").strip()
     address = (props.get("addr:street_address") or "").strip()
     city = (props.get("addr:city") or "").strip()
-    province = (props.get("addr:state") or "").strip()
-    postal_code = (props.get("addr:postcode") or "").strip()
+    province = (props.get("addr:state") or "").strip().upper()
+    postal_code = (props.get("addr:postcode") or "").strip().replace(" ", "")
     phone = (props.get("phone") or "").strip()
-    hours = (props.get("opening_hours") or "").strip()
-    raw_name = (props.get("name") or "Shoppers Drug Mart").strip()
+    raw_name = (props.get("name") or "").strip()
 
-    if not address and not postal_code:
+    if not address or not city:
       continue
 
     dedup_key = (
         f"sdm-{ref}"
         if ref
-        else f"{address.lower()}|{postal_code.lower()}|{lat}|{lon}"
+        else f"{address.lower()}|{city.lower()}|{postal_code.lower()}"
     )
     if dedup_key in seen_keys:
       continue
     seen_keys.add(dedup_key)
 
-    brand = (
+    business_name = (
         "Pharmaprix"
-        if "pharmaprix" in raw_name.lower() or province.upper() == "QC"
+        if "pharmaprix" in raw_name.lower() or province == "QC"
         else "Shoppers Drug Mart"
     )
 
-    stores.append({
-        "id": f"sdm-{ref}" if ref else f"atp-{len(stores)+1}",
-        "store_number": ref,
-        "name": raw_name,
-        "brand": brand,
-        "address": address,
+    store_entry = {
+        "business": business_name,
         "city": city,
         "province": province,
+        "address": address,
         "postal_code": postal_code,
-        "country": "CA",
-        "latitude": lat,
-        "longitude": lon,
         "phone": phone,
-        "opening_hours": hours,
-        "source": "AllThePlaces",
-    })
+    }
+    if ref:
+      store_entry["source_url"] = (
+          f"https://shoppersdrugmart.ca{ref}"
+      )
+
+    stores.append(store_entry)
 
   stores.sort(
       key=lambda x: (
           x["province"],
           x["city"],
           x["address"],
-          x["id"],
       )
   )
 
   os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
 
-  output = {
-      "chain": "Shoppers Drug Mart / Pharmaprix",
-      "updated_at": datetime.now(timezone.utc).isoformat(),
-      "count": len(stores),
-      "stores": stores,
-  }
-
   with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-    json.dump(output, f, indent=2, ensure_ascii=False)
+    json.dump(stores, f, indent=2, ensure_ascii=False)
 
   print(f"Successfully saved {len(stores)} stores to {OUTPUT_FILE}.")
 
