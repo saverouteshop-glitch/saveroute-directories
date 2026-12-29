@@ -1,11 +1,15 @@
 import json
 import os
 import time
-import urllib.request
 import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 
-OVERPASS_URL = "https://overpass-api.de"
+OVERPASS_ENDPOINTS = [
+    "https://overpass-api.de",
+    "https://kumi.systems",
+    "https://mail.ru",
+]
 OUTPUT_FILE = "data/sdm-businesses.json"
 
 # Queries Canada (ISO3166-1=CA) for Shoppers Drug Mart and Pharmaprix
@@ -23,30 +27,33 @@ out center;
 """
 
 
-def fetch_osm_data(query, retries=3):
-  data = urllib.parse.urlencode({"data": query}).encode("utf-8")
+def fetch_osm_data(query, retries=2):
+  encoded_query = urllib.parse.urlencode({"data": query.strip()})
   headers = {
-      "User-Agent": "SaveRouteDirectoryBot/1.0",
-      "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": "SaveRouteDirectoryBot/1.0 (https://github.com)",
+      "Accept": "application/json",
   }
 
-  for attempt in range(1, retries + 1):
-    try:
-      req = urllib.request.Request(OVERPASS_URL, data=data, headers=headers)
-      with urllib.request.urlopen(req, timeout=200) as response:
-        return json.loads(response.read().decode("utf-8"))
-    except Exception as e:
-      print(f"Attempt {attempt} failed: {e}")
-      if attempt < retries:
-        time.sleep(10 * attempt)
-      else:
-        raise
+  last_error = None
+  for endpoint in OVERPASS_ENDPOINTS:
+    url = f"{endpoint}?{encoded_query}"
+    for attempt in range(1, retries + 1):
+      try:
+        print(f"Querying {endpoint} (attempt {attempt})...")
+        req = urllib.request.Request(url, headers=headers, method="GET")
+        with urllib.request.urlopen(req, timeout=200) as response:
+          return json.loads(response.read().decode("utf-8"))
+      except Exception as e:
+        last_error = e
+        print(f"Failed on {endpoint} (attempt {attempt}): {e}")
+        time.sleep(5 * attempt)
+
+  raise RuntimeError(f"All Overpass endpoints failed. Last error: {last_error}")
 
 
 def normalize_element(el):
   tags = el.get("tags", {})
 
-  # Extract coordinates (nodes have lat/lon directly; ways/relations use 'center')
   lat = el.get("lat") or el.get("center", {}).get("lat")
   lon = el.get("lon") or el.get("center", {}).get("lon")
 
@@ -63,7 +70,6 @@ def normalize_element(el):
   phone = tags.get("phone", tags.get("contact:phone", "")).strip()
   hours = tags.get("opening_hours", "").strip()
 
-  # Distinguish banner name
   raw_name = tags.get("name", "Shoppers Drug Mart").strip()
   brand = (
       "Pharmaprix"
@@ -102,7 +108,6 @@ def main():
       seen_ids.add(store["id"])
       stores.append(store)
 
-  # Sort consistently by province, city, and address to keep Git diffs clean
   stores.sort(
       key=lambda x: (
           x["province"],
