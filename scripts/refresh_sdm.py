@@ -1,7 +1,7 @@
 import concurrent.futures, json, pathlib, re, urllib.request, xml.etree.ElementTree as ET
 
 SITEMAP_INDEX = "https://" + "www.shoppersdrugmart.ca/sitemap.xml"
-OUT_PATH = "data/pharmacy/shoppers-pharmaprix-businesses.json"
+OUT_PATH = "data/pharmacy/shoppers-pharmaprix-businesses.json" 
 
 PROV_MAP = {
     "quebec": "QC", "québec": "QC", "qc": "QC",
