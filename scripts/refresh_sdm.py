@@ -1,4 +1,4 @@
-import concurrent.futures, json, pathlib, re, time, urllib.request, xml.etree.ElementTree as ET
+import concurrent.futures, json, pathlib, re, urllib.request, xml.etree.ElementTree as ET
 
 SITEMAP_INDEX = "https://" + "www.shoppersdrugmart.ca/sitemap.xml"
 OUT_PATH = "data/pharmacy/shoppers-pharmaprix-businesses.json"
@@ -59,56 +59,87 @@ def get_store_urls():
                 store_urls.append(u)
     return sorted(set(store_urls))
 
+def find_store_dict(obj):
+    if isinstance(obj, dict):
+        if ("streetAddress" in obj or "line1" in obj or "address1" in obj) and ("postalCode" in obj or "city" in obj or "town" in obj or "addressLocality" in obj):
+            return obj
+        for v in obj.values():
+            found = find_store_dict(v)
+            if found:
+                return found
+    elif isinstance(obj, list):
+        for item in obj:
+            found = find_store_dict(item)
+            if found:
+                return found
+    return None
+
 def parse_store(url):
     try:
         html = fetch_text(url, timeout=20)
     except Exception:
         return None
-    for m in re.finditer(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html, re.S | re.I):
+
+    m = re.search(r'<script[^>]+id=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>', html, re.S | re.I)
+    if m:
         try:
-            data = json.loads(m.group(1).strip())
+            nd = json.loads(m.group(1))
+            s = find_store_dict(nd)
+            if s:
+                street = str(s.get("streetAddress") or s.get("line1") or s.get("address1") or "").strip()
+                city = str(s.get("addressLocality") or s.get("city") or s.get("town") or "").strip()
+                prov_raw = str(s.get("addressRegion") or s.get("province") or s.get("region") or s.get("provinceCode") or "").strip().lower()
+                prov = PROV_MAP.get(prov_raw, prov_raw.upper()[:2])
+                postal = re.sub(r"\s+", "", str(s.get("postalCode") or "")).upper()
+                if street and city and prov:
+                    biz_name = "Pharmaprix" if prov == "QC" else "Shoppers Drug Mart"
+                    site = "https://pharmaprix.ca" if prov == "QC" else "https://shoppersdrugmart.ca"
+                    row = {
+                        "business": biz_name,
+                        "branch_name": str(s.get("name") or s.get("storeName") or biz_name).strip(),
+                        "city": city,
+                        "province": prov,
+                        "address": street,
+                        "postal_code": postal,
+                        "phone": fmt_phone(s.get("telephone") or s.get("phone") or s.get("phoneNumber")),
+                        "website": site,
+                        "source_url": url,
+                    }
+                    lat = s.get("latitude") or s.get("lat")
+                    lon = s.get("longitude") or s.get("lng") or s.get("lon")
+                    if lat is not None and lon is not None:
+                        row["latitude"] = float(lat)
+                        row["longitude"] = float(lon)
+                    return row
         except Exception:
-            continue
-        items = data if isinstance(data, list) else [data]
-        for obj in items:
-            if not isinstance(obj, dict):
-                continue
-            addr = obj.get("address")
-            if not isinstance(addr, dict):
-                continue
-            street = str(addr.get("streetAddress") or "").strip()
-            city = str(addr.get("addressLocality") or "").strip()
-            prov_raw = str(addr.get("addressRegion") or "").strip().lower()
-            prov = PROV_MAP.get(prov_raw, prov_raw.upper()[:2])
-            postal = re.sub(r"\s+", "", str(addr.get("postalCode") or "")).upper()
-            if not (street and city and prov):
-                continue
-            biz_name = "Pharmaprix" if prov == "QC" else "Shoppers Drug Mart"
-            site = "https://pharmaprix.ca" if prov == "QC" else "https://www.shoppersdrugmart.ca"
-            geo = obj.get("geo") if isinstance(obj.get("geo"), dict) else {}
-            hours = ""
-            oh = obj.get("openingHoursSpecification")
-            if isinstance(oh, list) and oh:
-                first = oh[0] if isinstance(oh[0], dict) else {}
-                if first.get("opens") and first.get("closes"):
-                    hours = f"{first['opens']} - {first['closes']}"
-            row = {
-                "business": biz_name,
-                "branch_name": str(obj.get("name") or biz_name).strip(),
-                "city": city,
-                "province": prov,
-                "address": street,
-                "postal_code": postal,
-                "phone": fmt_phone(obj.get("telephone")),
-                "website": site,
-                "source_url": url,
-            }
-            if hours:
-                row["hours"] = hours
-            if geo.get("latitude") is not None and geo.get("longitude") is not None:
-                row["latitude"] = float(geo["latitude"])
-                row["longitude"] = float(geo["longitude"])
-            return row
+            pass
+
+    for m2 in re.finditer(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html, re.S | re.I):
+        try:
+            data = json.loads(m2.group(1).strip())
+            s = find_store_dict(data)
+            if s:
+                street = str(s.get("streetAddress") or "").strip()
+                city = str(s.get("addressLocality") or "").strip()
+                prov_raw = str(s.get("addressRegion") or "").strip().lower()
+                prov = PROV_MAP.get(prov_raw, prov_raw.upper()[:2])
+                postal = re.sub(r"\s+", "", str(s.get("postalCode") or "")).upper()
+                if street and city and prov:
+                    biz_name = "Pharmaprix" if prov == "QC" else "Shoppers Drug Mart"
+                    site = "https://pharmaprix.ca" if prov == "QC" else "https://shoppersdrugmart.ca"
+                    return {
+                        "business": biz_name,
+                        "branch_name": str(s.get("name") or biz_name).strip(),
+                        "city": city,
+                        "province": prov,
+                        "address": street,
+                        "postal_code": postal,
+                        "phone": fmt_phone(s.get("telephone")),
+                        "website": site,
+                        "source_url": url,
+                    }
+        except Exception:
+            pass
     return None
 
 if __name__ == "__main__":
