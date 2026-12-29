@@ -1,82 +1,154 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+import gzip
 import json
 import os
+import re
 import time
-import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+import xml.etree.ElementTree as ET
 
-OVERPASS_ENDPOINTS = [
-    "https://" + "overpass-api.de" + "/api/interpreter",
-    "https://" + "overpass.kumi.systems" + "/api/interpreter",
-    "https://" + "maps.mail.ru" + "/osm/tools/overpass/api/interpreter",
+SITEMAP_INDEX_URLS = [
+    "https://shoppersdrugmart.ca",
+    "https://shoppersdrugmart.ca",
 ]
 OUTPUT_FILE = "data/sdm-businesses.json"
+MAX_WORKERS = 10
 
-OVERPASS_QUERY = """
-[out:json][timeout:180];
-area["ISO3166-1"="CA"]->.canada;
-(
-  node["brand:wikidata"="Q1847747"](area.canada);
-  way["brand:wikidata"="Q1847747"](area.canada);
-  relation["brand:wikidata"="Q1847747"](area.canada);
-  node["name"~"^(Shoppers Drug Mart|Pharmaprix)$",i](area.canada);
-  way["name"~"^(Shoppers Drug Mart|Pharmaprix)$",i](area.canada);
-);
-out center;
-"""
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-CA,en;q=0.9",
+}
 
-def fetch_osm_data(query, retries=2):
-  data = urllib.parse.urlencode({"data": query.strip()}).encode("utf-8")
-  headers = {
-      "User-Agent": "SaveRouteDirectoryBot/1.0",
-      "Content-Type": "application/x-www-form-urlencoded",
-      "Accept": "application/json",
-  }
 
-  last_error = None
-  for endpoint in OVERPASS_ENDPOINTS:
-    for attempt in range(1, retries + 1):
-      try:
-        print(f"Querying {endpoint} (attempt {attempt})...")
-        req = urllib.request.Request(
-            endpoint, data=data, headers=headers, method="POST"
+def fetch_bytes(url, retries=3, timeout=30):
+  for attempt in range(1, retries + 1):
+    try:
+      req = urllib.request.Request(url, headers=HEADERS)
+      with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw = resp.read()
+        if url.endswith(".gz") or resp.headers.get("Content-Encoding") == "gzip":
+          raw = gzip.decompress(raw)
+        return raw
+    except Exception as e:
+      if attempt == retries:
+        raise
+      time.sleep(1.5 * attempt)
+
+
+def parse_xml_locs(xml_bytes):
+  root = ET.fromstring(xml_bytes)
+  locs = []
+  for elem in root.iter():
+    if elem.tag.endswith("loc") and elem.text:
+      locs.append(elem.text.strip())
+  return locs
+
+
+def discover_store_urls():
+  store_urls = set()
+  visited_sitemaps = set()
+  queue = list(SITEMAP_INDEX_URLS)
+
+  while queue:
+    sm_url = queue.pop(0)
+    if sm_url in visited_sitemaps:
+      continue
+    visited_sitemaps.add(sm_url)
+
+    try:
+      xml_bytes = fetch_bytes(sm_url)
+      locs = parse_xml_locs(xml_bytes)
+    except Exception as e:
+      print(f"Skipping sitemap {sm_url}: {e}")
+      continue
+
+    for loc in locs:
+      lower = loc.lower()
+      if lower.endswith(".xml") or lower.endswith(".xml.gz"):
+        if "store" in lower or "sitemap" in lower:
+          queue.append(loc)
+      elif re.search(r"/store-locator/store/\d+/?$", lower):
+        # Normalize to canonical English store URL
+        store_id = re.search(r"/store-locator/store/(\d+)", lower).group(1)
+        store_urls.add(
+            f"https://www.shoppersdrugmart.ca/en/store-locator/store/{store_id}"
         )
-        with urllib.request.urlopen(req, timeout=200) as response:
-          body = response.read().decode("utf-8").strip()
-          if not body.startswith("{"):
-            raise ValueError(f"Non-JSON response: {body[:120]}")
-          return json.loads(body)
-      except Exception as e:
-        last_error = e
-        print(f"Failed on {endpoint} (attempt {attempt}): {e}")
-        time.sleep(5 * attempt)
 
-  raise RuntimeError(f"All Overpass endpoints failed. Last error: {last_error}")
+  return sorted(store_urls)
 
-def normalize_element(el):
-  tags = el.get("tags", {})
 
-  lat = el.get("lat") or el.get("center", {}).get("lat")
-  lon = el.get("lon") or el.get("center", {}).get("lon")
+def extract_json_ld(html_text):
+  scripts = re.findall(
+      r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+      html_text,
+      flags=re.DOTALL | re.IGNORECASE,
+  )
+  for raw_json in scripts:
+    try:
+      data = json.loads(raw_json.strip())
+      items = data if isinstance(data, list) else [data]
+      for item in items:
+        if isinstance(item, dict) and item.get("@type") in (
+            "Pharmacy",
+            "Store",
+            "LocalBusiness",
+            "DrugStore",
+        ):
+          return item
+    except Exception:
+      continue
+  return None
 
-  if lat is None or lon is None:
+
+def parse_store_page(url):
+  store_num = url.rstrip("/").split("/")[-1]
+  try:
+    html = fetch_bytes(url, retries=2, timeout=25).decode("utf-8", errors="ignore")
+  except Exception:
     return None
 
-  house_num = tags.get("addr:housenumber", "").strip()
-  street = tags.get("addr:street", "").strip()
-  address = f"{house_num} {street}".strip()
-
-  city = tags.get("addr:city", "").strip()
-  province = tags.get("addr:province", tags.get("addr:state", "")).strip()
-  postal_code = tags.get("addr:postcode", "").strip()
-  phone = tags.get("phone", tags.get("contact:phone", "")).strip()
-  hours = tags.get("opening_hours", "").strip()
-
-  # Skip incomplete OSM pins that lack a street address or city
-  if not address or not city:
+  ld = extract_json_ld(html)
+  if not ld:
     return None
 
-  raw_name = tags.get("name", "Shoppers Drug Mart").strip()
+  addr = ld.get("address") or {}
+  geo = ld.get("geo") or {}
+
+  street = (addr.get("streetAddress") or "").strip()
+  city = (addr.get("addressLocality") or "").strip()
+  province = (addr.get("addressRegion") or "").strip()
+  postal_code = (addr.get("postalCode") or "").strip()
+
+  if not street and not postal_code:
+    return None
+
+  lat = geo.get("latitude")
+  lon = geo.get("longitude")
+  phone = (ld.get("telephone") or "").strip()
+  raw_name = (ld.get("name") or f"Shoppers Drug Mart #{store_num}").strip()
+
+  hours_spec = ld.get("openingHoursSpecification") or []
+  hours_parts = []
+  if isinstance(hours_spec, list):
+    for h in hours_spec:
+      if not isinstance(h, dict):
+        continue
+      days = h.get("dayOfWeek", "")
+      if isinstance(days, list):
+        days = ",".join(d.split("/")[-1][:3] for d in days)
+      elif isinstance(days, str):
+        days = days.split("/")[-1][:3]
+      opens = h.get("opens", "")
+      closes = h.get("closes", "")
+      if days and opens and closes:
+        hours_parts.append(f"{days} {opens}-{closes}")
+
   brand = (
       "Pharmaprix"
       if "pharmaprix" in raw_name.lower() or province.upper() == "QC"
@@ -84,41 +156,45 @@ def normalize_element(el):
   )
 
   return {
-      "id": f"osm-{el['type']}-{el['id']}",
+      "id": f"sdm-{store_num}",
+      "store_number": store_num,
       "name": raw_name,
       "brand": brand,
-      "address": address,
+      "address": street,
       "city": city,
       "province": province,
       "postal_code": postal_code,
       "country": "CA",
-      "latitude": round(float(lat), 6),
-      "longitude": round(float(lon), 6),
+      "latitude": round(float(lat), 6) if lat is not None else None,
+      "longitude": round(float(lon), 6) if lon is not None else None,
       "phone": phone,
-      "opening_hours": hours,
-      "source": "OpenStreetMap",
+      "opening_hours": "; ".join(hours_parts),
+      "url": url,
+      "source": "shoppersdrugmart.ca",
   }
 
+
 def main():
-  print("Fetching Shoppers Drug Mart / Pharmaprix locations from Overpass...")
-  raw_data = fetch_osm_data(OVERPASS_QUERY)
-  elements = raw_data.get("elements", [])
+  print("Discovering official store URLs from shoppersdrugmart.ca sitemap...")
+  store_urls = discover_store_urls()
+  print(f"Found {len(store_urls)} store URLs. Fetching store details...")
 
   stores = []
-  seen_ids = set()
-
-  for el in elements:
-    store = normalize_element(el)
-    if store and store["id"] not in seen_ids:
-      seen_ids.add(store["id"])
-      stores.append(store)
+  with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+    futures = {pool.submit(parse_store_page, url): url for url in store_urls}
+    for idx, future in enumerate(as_completed(futures), 1):
+      store = future.result()
+      if store:
+        stores.append(store)
+      if idx % 200 == 0:
+        print(f"Processed {idx}/{len(store_urls)} pages...")
 
   stores.sort(
       key=lambda x: (
           x["province"],
           x["city"],
           x["address"],
-          x["id"],
+          x["store_number"],
       )
   )
 
@@ -134,7 +210,8 @@ def main():
   with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
     json.dump(output, f, indent=2, ensure_ascii=False)
 
-  print(f"Successfully saved {len(stores)} complete stores to {OUTPUT_FILE}.")
+  print(f"Successfully saved {len(stores)} official stores to {OUTPUT_FILE}.")
+
 
 if __name__ == "__main__":
   main()
