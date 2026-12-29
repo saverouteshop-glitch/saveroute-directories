@@ -1,0 +1,2570 @@
+[
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2223 BLOOR ST. W",
+    "postal_code": "M6S1N7",
+    "phone": "+1 416-769-1105"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2290 DUNDAS STREET WEST",
+    "postal_code": "M6R1X4",
+    "phone": "+1 416-536-0220"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2343 EGLINTON AVENUE WEST",
+    "postal_code": "M6E2L6",
+    "phone": "+1 416-651-7111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2345 YONGE STREET",
+    "postal_code": "M4P1E4",
+    "phone": "+1 416-487-5411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "235 DANFORTH AVE",
+    "postal_code": "M4K1N2",
+    "phone": "+1 416-778-7780"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "236 BLOOR STREET WEST",
+    "postal_code": "M5S1T8",
+    "phone": "+1 416-927-0440"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "25 INDUSTRIAL STREET",
+    "postal_code": "M4G1Z2",
+    "phone": "+1 416-429-0202"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2528 BAYVIEW AVENUE",
+    "postal_code": "M2L1A9",
+    "phone": "+1 416-444-8411"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "279 YONGE STREET",
+    "postal_code": "M5B1N8",
+    "phone": "+1 416-591-1733"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "2901 BAYVIEW AVENUE",
+    "postal_code": "M2K1E6",
+    "phone": "+1 416-225-3380"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "292 DUPONT STREET",
+    "postal_code": "M5R1V9",
+    "phone": "+1 416-972-0232"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3110 BATHURST ST.",
+    "postal_code": "M6A2A1",
+    "phone": "+1 416-781-6128"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3366 YONGE STREET",
+    "postal_code": "M4N2M7",
+    "phone": "+1 416-483-3018"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3401 DUFFERIN ST.",
+    "postal_code": "M6A2T9",
+    "phone": "+1 416-789-1201"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3446 DUNDAS ST W",
+    "postal_code": "M6S2S1",
+    "phone": "+1 416-766-8131"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "360A BLOOR ST. W.",
+    "postal_code": "M5S1X1",
+    "phone": "+1 416-961-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "3874 BATHURST ST.",
+    "postal_code": "M3H3N3",
+    "phone": "+1 416-635-5601"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "399 BATHURST ST",
+    "postal_code": "M5T2S8",
+    "phone": "+1 416-603-5686"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "45 OVERLEA BLVD.",
+    "postal_code": "M4H1C3",
+    "phone": "+1 416-421-5141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "463 COLLEGE STREET",
+    "postal_code": "M6G4C1",
+    "phone": "+1 416-923-0755"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "465 YONGE ST",
+    "postal_code": "M4Y1X4",
+    "phone": "+1 416-408-4000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "467 PARLIAMENT ST.",
+    "postal_code": "M5A3A3",
+    "phone": "+1 416-925-4121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "4865 LESLIE ST.",
+    "postal_code": "M2J2K8",
+    "phone": "+1 416-493-2111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "5095 YONGE STREET",
+    "postal_code": "M2N6Z4",
+    "phone": "+1 416-226-0313"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "523 ST. CLAIR AVE. W.",
+    "postal_code": "M6C1A1",
+    "phone": "+1 416-538-1155"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "55 BLOOR STREET WEST",
+    "postal_code": "M4W1A5",
+    "phone": "+1 416-925-6949"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "550 EGLINTON AVE W",
+    "postal_code": "M5N1B6",
+    "phone": "+1 416-485-3093"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "555 UNIVERSITY AVE.",
+    "postal_code": "M5G1X8",
+    "phone": "+1 416-813-6700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "565 SHERBOURNE STREET",
+    "postal_code": "M4X1W7",
+    "phone": "+1 416-963-9495"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "5899 LESLIE ST.",
+    "postal_code": "M2H1J8",
+    "phone": "+1 416-493-6677"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "593 DUNDAS STREET EAST",
+    "postal_code": "M5A3H6",
+    "phone": "+1 416-214-9440"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "620 KEELE ST",
+    "postal_code": "M6N3E2",
+    "phone": "+1 416-766-3095"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "700 BAY ST",
+    "postal_code": "M5G1Z6",
+    "phone": "+1 416-979-2424"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "700 UNIVERSITY AVENUE",
+    "postal_code": "M5G1Z5",
+    "phone": "+1 416-591-9011"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "710 MOUNT PLEASANT RD.",
+    "postal_code": "M4S2N6",
+    "phone": "+1 416-482-7100"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "725 COLLEGE STREET",
+    "postal_code": "M6G1C5",
+    "phone": "+1 416-534-2375"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "728 YONGE STREET",
+    "postal_code": "M4Y2B3",
+    "phone": "+1 416-920-0098"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "747 DON MILLS ROAD",
+    "postal_code": "M3C1T2",
+    "phone": "+1 416-429-1444"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "755 DANFORTH AVE",
+    "postal_code": "M4J1L2",
+    "phone": "+1 416-461-7533"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "770 LAWRENCE AVENUE WEST",
+    "postal_code": "M6A3C6",
+    "phone": "+1 416-787-0238"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "900 ALBION RD",
+    "postal_code": "M9V1A5",
+    "phone": "+1 416-741-2430"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "946 LAWRENCE AVE EAST",
+    "postal_code": "M3C1R1",
+    "phone": "+1 416-444-4445"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "951 BAY STREET",
+    "postal_code": "M5S0E1",
+    "phone": "+1 416-925-0881"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
+    "address": "958 BLOOR STREET W",
+    "postal_code": "M6H1L6",
+    "phone": "+1 416-538-0105"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TRENTON",
+    "province": "ON",
+    "address": "83 DUNDAS ST W",
+    "postal_code": "K8V3P4",
+    "phone": "+1 613-392-1212"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "UXBRIDGE",
+    "province": "ON",
+    "address": "232 TORONTO ST SOUTH",
+    "postal_code": "L9P0C4",
+    "phone": "+1 905-852-3345"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "1 BASS PRO MILLS DRIVE",
+    "postal_code": "L4K5W4",
+    "phone": "+1 905-738-1141"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "100 NEW PARK PLACE UNIT# 4",
+    "postal_code": "L4K0H9",
+    "phone": "+1 905-709-3799"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "3737 MAJOR MACKENZIE DRIVE",
+    "postal_code": "L4H0A2",
+    "phone": "+1 905-417-4840"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "5694 HIGHWAY 7 WEST",
+    "postal_code": "L4L1T8",
+    "phone": "+1 905-856-9964"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "8545 HIGHWAY 27",
+    "postal_code": "L4L1A7",
+    "phone": "+1 905-851-3390"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9200 DUFFERIN STREET",
+    "postal_code": "L4K0C6",
+    "phone": "+1 289-304-8762"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9200 WESTON RD",
+    "postal_code": "L4H2P8",
+    "phone": "+1 905-417-9044"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9306 BATHURST STREET",
+    "postal_code": "L6A4N7",
+    "phone": "+1 289-304-8722"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "VAUGHAN",
+    "province": "ON",
+    "address": "9980 DUFFERIN STREET",
+    "postal_code": "L6A4K5",
+    "phone": "+1 905-303-5150"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WALLACEBURG",
+    "province": "ON",
+    "address": "30 MCNAUGHTON AVE",
+    "postal_code": "N8A1R9",
+    "phone": "+1 519-627-2204"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WASAGA BEACH",
+    "province": "ON",
+    "address": "1900 MOSLEY ST.",
+    "postal_code": "L9Z1Z3",
+    "phone": "+1 705-429-2203"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERDOWN",
+    "province": "ON",
+    "address": "25 HAMILTON ST N",
+    "postal_code": "L8B0E5",
+    "phone": "+1 905-689-7923"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "190 NORTHFIELD DRIVE WEST",
+    "postal_code": "N2L0C7",
+    "phone": "+1 519-884-3860"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "50 WEBER STREET NORTH",
+    "postal_code": "N2J3G7",
+    "phone": "+1 519-880-8083"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "550 KING ST. N.",
+    "postal_code": "N2L5W6",
+    "phone": "+1 519-886-6130"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "600 LAURELWOOD DRIVE",
+    "postal_code": "N2V0A2",
+    "phone": "+1 519-885-1292"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "658 ERB ST. W.",
+    "postal_code": "N2T2Z7",
+    "phone": "+1 519-886-3530"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WATERLOO",
+    "province": "ON",
+    "address": "75 KING ST. S.",
+    "postal_code": "N2J1P2",
+    "phone": "+1 519-884-1500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "595 SOUTH PELHAM ROAD",
+    "postal_code": "L3C3C7",
+    "phone": "+1 905-735-5644"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "800 NIAGARA ST. N.",
+    "postal_code": "L3C5Z4",
+    "phone": "+1 905-735-7525"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WELLAND",
+    "province": "ON",
+    "address": "825 ONTARIO ROAD",
+    "postal_code": "L3B5V6",
+    "phone": "+1 905-788-2111"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "1801 DUNDAS STREET EAST",
+    "postal_code": "L1N7C5",
+    "phone": "+1 905-436-1050"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "220 TAUNTON ROAD EAST",
+    "postal_code": "L1R0M5",
+    "phone": "+1 905-665-6115"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "3100 GARDEN STREET",
+    "postal_code": "L1R2G8",
+    "phone": "+1 905-430-6967"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "368 BROCK ST S",
+    "postal_code": "L1N4K4",
+    "phone": "+1 905-665-1881"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "4081 THICKSON RD N",
+    "postal_code": "L1R2X3",
+    "phone": "+1 905-655-1352"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WHITBY",
+    "province": "ON",
+    "address": "910 DUNDAS ST W",
+    "postal_code": "L1P1P7",
+    "phone": "+1 905-430-7550"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WILLOWDALE",
+    "province": "ON",
+    "address": "1800 SHEPPARD AVE E",
+    "postal_code": "M2J5A7",
+    "phone": "+1 416-491-5567"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WILLOWDALE",
+    "province": "ON",
+    "address": "4841 YONGE ST.",
+    "postal_code": "M2N5X2",
+    "phone": "+1 416-222-1174"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "11500 TECUMSEH ROAD E",
+    "postal_code": "N8N1L7",
+    "phone": "+1 519-735-2121"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1421 GRAND MARAIS RD. W.",
+    "postal_code": "N9E4V1",
+    "phone": "+1 519-969-1234"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1675 WYANDOTTE ST W.",
+    "postal_code": "N9B1H8",
+    "phone": "+1 519-253-4477"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "1760 HURON CHURCH ROAD",
+    "postal_code": "N9C2L4",
+    "phone": "+1 519-253-5653"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "2109 OTTAWA ST.",
+    "postal_code": "N8Y1R8",
+    "phone": "+1 519-253-2439"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "2670 TECUMSEH RD W.",
+    "postal_code": "N9B3P9",
+    "phone": "+1 519-252-5779"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3100 HOWARD AVE",
+    "postal_code": "N8X3Y8",
+    "phone": "+1 519-969-4523"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3950 DOUGALL AVE",
+    "postal_code": "N9G1X2",
+    "phone": "+1 519-969-2230"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "3970 SEMINOLE ST",
+    "postal_code": "N8Y4T2",
+    "phone": "+1 519-945-2301"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4324 WALKER ROAD",
+    "postal_code": "N8W3T5",
+    "phone": "+1 519-250-3500"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4835 WYANDOTTE ST.E",
+    "postal_code": "N8Y1H9",
+    "phone": "+1 519-945-1107"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "4974 TECUMSEH RD E",
+    "postal_code": "N8T1C1",
+    "phone": "+1 519-948-8108"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "500 TECUMSEH RD E.",
+    "postal_code": "N8X2S2",
+    "phone": "+1 519-253-1115"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "600 OUELLETTE AVE",
+    "postal_code": "N9A6Z3",
+    "phone": "+1 519-254-2505"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "7720 TECUMSEH ROAD EAST",
+    "postal_code": "N8T1E9",
+    "phone": "+1 519-945-2371"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WINDSOR",
+    "province": "ON",
+    "address": "7980 MENARD STREET",
+    "postal_code": "N8S1V9",
+    "phone": "+1 519-945-2304"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODBRIDGE",
+    "province": "ON",
+    "address": "4000 HWY #7",
+    "postal_code": "L4L1A6",
+    "phone": "+1 905-851-2199"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODBRIDGE",
+    "province": "ON",
+    "address": "5100 RUTHERFORD RD",
+    "postal_code": "L4H2J2",
+    "phone": "+1 905-893-2866"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODSTOCK",
+    "province": "ON",
+    "address": "333 DUNDAS ST",
+    "postal_code": "N4S1B5",
+    "phone": "+1 519-537-3491"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WOODSTOCK",
+    "province": "ON",
+    "address": "959 DUNDAS ST E",
+    "postal_code": "N4S1H2",
+    "phone": "+1 519-537-2042"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "YORK",
+    "province": "ON",
+    "address": "935 EGLINTON AVENUE WEST",
+    "postal_code": "M6C2C3",
+    "phone": "+1 416-782-1119"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "172 QUEEN STREET",
+    "postal_code": "C1A4B5",
+    "phone": "+1 902-566-1200"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "403 UNIVERSITY AVE",
+    "postal_code": "C1A4N7",
+    "phone": "+1 902-892-3433"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "CHARLOTTETOWN",
+    "province": "PE",
+    "address": "675 UNIVERSITY AVE",
+    "postal_code": "C1E1E5",
+    "phone": "+1 902-566-3211"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "STRATFORD",
+    "province": "PE",
+    "address": "9 KINLOCK ROAD",
+    "postal_code": "C1B1L8",
+    "phone": "+1 902-892-1709"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SUMMERSIDE",
+    "province": "PE",
+    "address": "454 GRANVILLE ST.",
+    "postal_code": "C1N4K7",
+    "phone": "+1 902-436-2218"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ALMA",
+    "province": "QC",
+    "address": "1050 AVENUE DU PONT SUD",
+    "postal_code": "G8B2V8",
+    "phone": "+1 418-668-3047"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "AYLMER",
+    "province": "QC",
+    "address": "178 PRINCIPALE",
+    "postal_code": "J9H6J9",
+    "phone": "+1 819-684-4074"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BAIE-COMEAU",
+    "province": "QC",
+    "address": "550 BOUL. LAFLECHE",
+    "postal_code": "G5C1C3",
+    "phone": "+1 418-589-9908"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BEACONSFIELD",
+    "province": "QC",
+    "address": "50 ST-CHARLES",
+    "postal_code": "H9W2X3",
+    "phone": "+1 514-697-4550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BELOEIL",
+    "province": "QC",
+    "address": "600 BOUL. LAURIER",
+    "postal_code": "J3G4J2",
+    "phone": "+1 450-467-0855"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BLAINVILLE",
+    "province": "QC",
+    "address": "1113 BOUL CURE-LABELLE",
+    "postal_code": "J7C2M2",
+    "phone": "+1 450-420-5831"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BLAINVILLE",
+    "province": "QC",
+    "address": "400 CURE-LABELLE",
+    "postal_code": "J7C2H2",
+    "phone": "+1 450-430-5002"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BOUCHERVILLE",
+    "province": "QC",
+    "address": "520 FORT ST-LOUIS",
+    "postal_code": "J4B1S5",
+    "phone": "+1 450-655-6651"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BOUCHERVILLE",
+    "province": "QC",
+    "address": "575 CHEMIN DE LA TOURAINE",
+    "postal_code": "J4B5E4",
+    "phone": "+1 450-655-9802"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BROSSARD",
+    "province": "QC",
+    "address": "5165 GRANDE ALLEE",
+    "postal_code": "J4Z3R2",
+    "phone": "+1 450-676-8787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "BROSSARD",
+    "province": "QC",
+    "address": "8230 BOUL. TASCHEREAU",
+    "postal_code": "J4X1C2",
+    "phone": "+1 450-466-7379"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CANDIAC",
+    "province": "QC",
+    "address": "180 JEAN-LEMAN",
+    "postal_code": "J5R6E6",
+    "phone": "+1 450-444-3262"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CHATEAUGUAY",
+    "province": "QC",
+    "address": "180 ANJOU",
+    "postal_code": "J6K1C4",
+    "phone": "+1 450-692-0049"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "CHELSEA",
+    "province": "QC",
+    "address": "13 CH. CROSS LOOP",
+    "postal_code": "J9B2K1",
+    "phone": "+1 819-459-2602"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "COTE ST-LUC",
+    "province": "QC",
+    "address": "5800 CAVENDISH BLVD",
+    "postal_code": "H4W2T5",
+    "phone": "+1 514-484-8463"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DELSON",
+    "province": "QC",
+    "address": "21 GEORGES - GAGNE",
+    "postal_code": "J5B2E4",
+    "phone": "+1 450-638-7787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DEUX MONTAGNES",
+    "province": "QC",
+    "address": "2500 DES PROMENADES BLVD",
+    "postal_code": "J7R6L2",
+    "phone": "+1 450-472-6444"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DOLLARD DES ORMEAUX",
+    "province": "QC",
+    "address": "3781 DES SOURCES",
+    "postal_code": "H9B2K4",
+    "phone": "+1 514-685-0707"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DOLLARD DES ORMEAUX",
+    "province": "QC",
+    "address": "4301 Boul. St-Jean",
+    "postal_code": "H9H2A4",
+    "phone": "+1 514-626-4477"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DORVAL",
+    "province": "QC",
+    "address": "350 DORVAL AVE",
+    "postal_code": "H9S3H7",
+    "phone": "+1 514-631-1827"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DRUMMONDVILLE",
+    "province": "QC",
+    "address": "1860 BLVD SAINT JOSEPH",
+    "postal_code": "J2B1R2",
+    "phone": "+1 819-472-6666"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "DRUMMONDVILLE",
+    "province": "QC",
+    "address": "400 BOUL ST-JOSEPH",
+    "postal_code": "J2C2A8",
+    "phone": "+1 819-473-8555"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "1160 ST-JOSEPH",
+    "postal_code": "J8Z1T3",
+    "phone": "+1 819-778-2953"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "200 BOUL. GREBER",
+    "postal_code": "J8T6K2",
+    "phone": "+1 819-246-7555"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "320 BOUL. ST. JOSEPH",
+    "postal_code": "J8Y3Y8",
+    "phone": "+1 819-770-6668"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "345 RUE FRONT",
+    "postal_code": "J9J2X3",
+    "phone": "+1 819-682-2594"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GATINEAU",
+    "province": "QC",
+    "address": "465 BOUL DE L'HOPITAL",
+    "postal_code": "J8T7X7",
+    "phone": "+1 819-246-8453"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "GRANBY",
+    "province": "QC",
+    "address": "40 EVANGELINE",
+    "postal_code": "J2G8K1",
+    "phone": "+1 450-378-9946"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "JOLIETTE",
+    "province": "QC",
+    "address": "1075 BOUL. FIRESTONE",
+    "postal_code": "J6E6X6",
+    "phone": "+1 450-759-6114"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "JONQUIERE",
+    "province": "QC",
+    "address": "2306 RUE LANGELIER",
+    "postal_code": "G7S6A4",
+    "phone": "+1 418-548-3183"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "KIRKLAND",
+    "province": "QC",
+    "address": "3790 BOUL ST-CHARLES",
+    "postal_code": "H9H3C3",
+    "phone": "+1 514-426-1011"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LA PRAIRIE",
+    "province": "QC",
+    "address": "205 TASCHEREAU BLVD",
+    "postal_code": "J5R4H9",
+    "phone": "+1 450-619-9119"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "1006 RUE DE LA LAVATERE",
+    "postal_code": "H7X0C5",
+    "phone": "+1 450-689-0331"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "1803 BOUL. SAINT-MARTIN OUEST",
+    "postal_code": "H7S1N2",
+    "phone": "+1 450-686-5415"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3035 BOUL. LE CARREFOUR",
+    "postal_code": "H7T1C8",
+    "phone": "+1 450-978-0607"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3100 BOUL. CONCORDE EST",
+    "postal_code": "H7E2B8",
+    "phone": "+1 450-661-7748"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "334 CURE-LABELLE",
+    "postal_code": "H7L4T7",
+    "phone": "+1 450-625-2913"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3455 CARTIER BLVD WEST",
+    "postal_code": "H7V3W7",
+    "phone": "+1 450-978-5445"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "3545 BOUL. DAGENAIS OUEST",
+    "postal_code": "H7P1V8",
+    "phone": "+1 450-628-4007"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "4600 BLVD. SAMSON",
+    "postal_code": "H7W2H3",
+    "phone": "+1 450-687-5330"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "471 BOUL CURE-LABELLE",
+    "postal_code": "H7P2P3",
+    "phone": "+1 450-628-8100"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "5780 DES LAURENTIDES",
+    "postal_code": "H7K2K6",
+    "phone": "+1 450-628-5621"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LAVAL",
+    "province": "QC",
+    "address": "965 BOUL CURE LABELLE",
+    "postal_code": "H7V2V7",
+    "phone": "+1 450-681-1683"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LEVIS",
+    "province": "QC",
+    "address": "1200 BOUL. ALPHONSE DESJARDINS",
+    "postal_code": "G6V6Y8",
+    "phone": "+1 418-833-1332"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LEVIS",
+    "province": "QC",
+    "address": "906 AVE TANIATA",
+    "postal_code": "G6Z2E5",
+    "phone": "+1 418-839-5335"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "1301 CURE-POIRIER OUEST",
+    "postal_code": "J4K2G6",
+    "phone": "+1 450-674-5738"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "1401 CHEMIN CHAMBLY",
+    "postal_code": "J4J3X6",
+    "phone": "+1 450-463-1313"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "2788 CHEMIN DE CHAMBLY",
+    "postal_code": "J4L1M9",
+    "phone": "+1 450-677-5221"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "3646 BOUL TASCHEREAU",
+    "postal_code": "J4V2H8",
+    "phone": "+1 450-672-3410"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "425 RUE ST CHARLES OUEST",
+    "postal_code": "J4H1G1",
+    "phone": "+1 450-651-2380"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "LONGUEUIL",
+    "province": "QC",
+    "address": "6250 BOUL. COUSINEAU",
+    "postal_code": "J3Y8X9",
+    "phone": "+1 450-656-5995"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MAGOG",
+    "province": "QC",
+    "address": "415 RUE SHERBROOKE",
+    "postal_code": "J1X2S4",
+    "phone": "+1 819-868-7810"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MASCOUCHE",
+    "province": "QC",
+    "address": "805 MONTEE MASSON",
+    "postal_code": "J7K3G1",
+    "phone": "+1 450-474-8896"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MATANE",
+    "province": "QC",
+    "address": "325 RUE ST-JEROME",
+    "postal_code": "G4W3A8",
+    "phone": "+1 418-562-2025"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MIRABEL",
+    "province": "QC",
+    "address": "8480 RUE SAINT-JACQUES",
+    "postal_code": "J7N2A3",
+    "phone": "+1 450-475-8888"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT ROYAL",
+    "province": "QC",
+    "address": "1335 CHEMIN CANORA",
+    "postal_code": "H3P2J5",
+    "phone": "+1 514-737-3655"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT ROYAL",
+    "province": "QC",
+    "address": "2310 CH LUCERNE",
+    "postal_code": "H3R2J8",
+    "phone": "+1 514-731-2728"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONT-LAURIER",
+    "province": "QC",
+    "address": "1154 BOULEVARD ALBINY PAQUETTE",
+    "postal_code": "J9L2K4",
+    "phone": "+1 819-623-1357"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 AVE. MONT-ROYAL EST",
+    "postal_code": "H2T1N4",
+    "phone": "+1 514-284-1865"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 AVENUE WESTMINSTER NORD",
+    "postal_code": "H4X1Y8",
+    "phone": "+1 514-482-8126"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1 PLACE VILLE MARIE",
+    "postal_code": "H3B3Y1",
+    "phone": "+1 514-866-9881"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1000 WELLINGTON STREET",
+    "postal_code": "H3C1V4",
+    "phone": "+1 514-866-2262"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1025 JEAN-TALON EST",
+    "postal_code": "H2R1V6",
+    "phone": "+1 514-274-5995"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "10305 BOUL. ST LAURENT",
+    "postal_code": "H3L2P1",
+    "phone": "+1 514-389-1551"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1051 DECARIE BLVD",
+    "postal_code": "H4L3M8",
+    "phone": "+1 514-748-7725"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "10551 BOUL. PIE IX",
+    "postal_code": "H1H4A3",
+    "phone": "+1 514-321-1230"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1120 RUE STE-CATHERINE OUEST",
+    "postal_code": "H3B1H4",
+    "phone": "+1 514-398-9759"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1125 PROVOST",
+    "postal_code": "H8S1N4",
+    "phone": "+1 514-637-4441"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "12800 SHERBROOKE EST",
+    "postal_code": "H1A4Y3",
+    "phone": "+1 514-498-4840"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1495 VAN HORNE",
+    "postal_code": "H2V1L3",
+    "phone": "+1 514-271-1248"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1500 AVENUE ATWATER",
+    "postal_code": "H3Z1X5",
+    "phone": "+1 514-931-4283"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1500 STE-CATHERINE OUEST",
+    "postal_code": "H3G1S8",
+    "phone": "+1 514-933-4744"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1580 ONTARIO STREET EAST",
+    "postal_code": "H2L1S5",
+    "phone": "+1 514-528-1219"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "1775 FLEURY EST",
+    "postal_code": "H2C1T3",
+    "phone": "+1 514-388-5779"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2000 MARCEL-LAURIN BLVD",
+    "postal_code": "H4R1J9",
+    "phone": "+1 514-332-8689"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2135 JEAN TALON EST",
+    "postal_code": "H2E1V4",
+    "phone": "+1 514-721-4917"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2305 ROCKLAND ROAD",
+    "postal_code": "H3P3E9",
+    "phone": "+1 514-739-5551"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2368 BOUL. ROSEMONT",
+    "postal_code": "H2G1V1",
+    "phone": "+1 514-725-6446"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2530 BOUL DES SALABERRY",
+    "postal_code": "H3M1L3",
+    "phone": "+1 514-336-5115"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2740 NOTRE DAME OUEST",
+    "postal_code": "H3J1P1",
+    "phone": "+1 514-937-3924"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2759 SHERBROOKE EST",
+    "postal_code": "H2K1G9",
+    "phone": "+1 514-528-0176"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2871 RUE VAN HORNE",
+    "postal_code": "H3S1P6",
+    "phone": "+1 514-731-3366"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "2880 REMEMBRANCE",
+    "postal_code": "H8S1X8",
+    "phone": "+1 514-637-3578"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3325 JARRY STREET EAST",
+    "postal_code": "H1Z2E5",
+    "phone": "+1 514-721-9942"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3425 MASSON",
+    "postal_code": "H1X1R6",
+    "phone": "+1 514-721-9910"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "38 PLACE DU COMMERCE",
+    "postal_code": "H3E1T8",
+    "phone": "+1 514-762-6666"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3845 ONTARIO EST",
+    "postal_code": "H1W1S5",
+    "phone": "+1 514-524-7727"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "3861 ST- LAURENT",
+    "postal_code": "H2W1Y1",
+    "phone": "+1 514-844-3550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "390 STE-CATHERINE OUEST",
+    "postal_code": "H3B1A1",
+    "phone": "+1 514-875-7070"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4260 WELLINGTON",
+    "postal_code": "H4G1W2",
+    "phone": "+1 514-765-0444"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4290 ONTARIO EAST",
+    "postal_code": "H1V0B1",
+    "phone": "+1 514-254-1908"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4675 JEAN-TALON EAST",
+    "postal_code": "H1S1K3",
+    "phone": "+1 514-722-4664"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4720 RUE JARRY EST",
+    "postal_code": "H1R1X8",
+    "phone": "+1 514-725-1414"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4815 VAN HORNE",
+    "postal_code": "H3W1J2",
+    "phone": "+1 514-739-1758"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4933 DES SOURCES",
+    "postal_code": "H8Y3E1",
+    "phone": "+1 514-421-2525"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "4999 CHEMIN QUEEN MARY",
+    "postal_code": "H3W1X4",
+    "phone": "+1 514-737-5454"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5038 SHERBROOKE OUEST",
+    "postal_code": "H4A1S7",
+    "phone": "+1 514-484-3531"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5122 CHEMIN DE LA COTE-DES-NEIGES",
+    "postal_code": "H3T1X8",
+    "phone": "+1 514-738-8464"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5696 SHERBROOKE EST",
+    "postal_code": "H1N1A1",
+    "phone": "+1 514-251-0990"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5730 AVENUE DE MONKLAND",
+    "postal_code": "H4A1E6",
+    "phone": "+1 514-484-6537"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "5987 AVENUE DE VERDUN",
+    "postal_code": "H4H1M6",
+    "phone": "+1 514-769-8566"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6000 HENRI BOURRASSA EST",
+    "postal_code": "H1G2T6",
+    "phone": "+1 514-323-5010"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6180 CHEMIN DE LA COTE-DES-NEIGES",
+    "postal_code": "H3S1Z7",
+    "phone": "+1 514-739-8884"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6411 SHERBROOKE OUEST",
+    "postal_code": "H4B1N3",
+    "phone": "+1 514-489-9345"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "6910 ST DENIS",
+    "postal_code": "H2S2S2",
+    "phone": "+1 514-273-1440"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7077 NEWMAN BLVD",
+    "postal_code": "H8N1X1",
+    "phone": "+1 514-366-0624"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7275 SHERBROOKE EST",
+    "postal_code": "H1N1E9",
+    "phone": "+1 514-352-5511"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "7500 BD DES GALERIES D'ANJOU",
+    "postal_code": "H1M3M4",
+    "phone": "+1 514-841-9009"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8096 BOUL. CHAMPLAIN",
+    "postal_code": "H8P1B3",
+    "phone": "+1 514-367-3300"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8125 BOUL ST LAURENT",
+    "postal_code": "H2P2M1",
+    "phone": "+1 514-387-9883"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8222 Maurice Duplessis",
+    "postal_code": "H1E2Y5",
+    "phone": "+1 514-494-8888"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "8371 NEWMAN",
+    "postal_code": "H8N1Y4",
+    "phone": "+1 514-595-8550"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "901 STE CATHERINE EST",
+    "postal_code": "H2L2E5",
+    "phone": "+1 514-842-4915"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "MONTREAL",
+    "province": "QC",
+    "address": "9215 SHERBROOKE EST",
+    "postal_code": "H1L6K2",
+    "phone": "+1 514-354-0771"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "19224 BOUL. DE PIERREFONDS",
+    "postal_code": "H9K0B6",
+    "phone": "+1 514-626-0629"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "4955 RUE ST-PIERRE",
+    "postal_code": "H9H5M9",
+    "phone": "+1 514-624-8838"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PIERREFONDS",
+    "province": "QC",
+    "address": "9515 BOUL. GOUIN",
+    "postal_code": "H8Y1T7",
+    "phone": "+1 514-684-3360"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "PINCOURT",
+    "province": "QC",
+    "address": "101 BOUL. CARDINAL-LEGER",
+    "postal_code": "J7W3Y3",
+    "phone": "+1 514-453-6332"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "POINTE CLAIRE",
+    "province": "QC",
+    "address": "10 PLACE TRIAD",
+    "postal_code": "H9R0A2",
+    "phone": "+1 514-426-1081"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "POINTE CLAIRE",
+    "province": "QC",
+    "address": "6815 TRANS-CANADA HIGHWAY",
+    "postal_code": "H9R1C4",
+    "phone": "+1 514-695-4211"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1 GUYON",
+    "postal_code": "G1B1T1",
+    "phone": "+1 418-666-1410"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "11075 HENRI-BOURASSA BLVD",
+    "postal_code": "G1G3X8",
+    "phone": "+1 418-622-6622"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1130 DE LA CHAUDIERE",
+    "postal_code": "G1Y3J9",
+    "phone": "+1 418-651-8034"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "1440 LOUIS XIV",
+    "postal_code": "G2L1M3",
+    "phone": "+1 418-626-1000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "2480 1IERE AVENUE",
+    "postal_code": "G1L3N3",
+    "phone": "+1 418-523-3000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "2880 CHEMIN DES QUATRE-BOURGEOIS",
+    "postal_code": "G1V4X7",
+    "phone": "+1 418-659-1000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "4850 HENRI-BOURASSA",
+    "postal_code": "G1H3A7",
+    "phone": "+1 418-624-2010"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "682 ROYALE",
+    "postal_code": "G1E1Z2",
+    "phone": "+1 418-661-7721"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "698 RUE ST-JEAN",
+    "postal_code": "G1R1P8",
+    "phone": "+1 418-529-2171"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "835 RENE-LEVESQUE OUEST",
+    "postal_code": "G1S1T4",
+    "phone": "+1 418-527-5220"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "900 RAYMOND",
+    "postal_code": "G1B3G3",
+    "phone": "+1 418-661-8423"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "9397 DE L'ORMIERE BLVD",
+    "postal_code": "G2B3K7",
+    "phone": "+1 418-847-0715"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "QUEBEC",
+    "province": "QC",
+    "address": "995 WILFRID HAMEL BLVD",
+    "postal_code": "G1M2R7",
+    "phone": "+1 418-682-8635"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "1337 IBERVILLE",
+    "postal_code": "J5Y4E9",
+    "phone": "+1 450-654-5926"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "333 BOULEVARD BRIEN",
+    "postal_code": "J5Z2J1",
+    "phone": "+1 450-657-0001"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "REPENTIGNY",
+    "province": "QC",
+    "address": "85 BOUL. BRIEN",
+    "postal_code": "J6A8B6",
+    "phone": "+1 450-470-1366"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "160 RUE DE L'EVECHE OUEST",
+    "postal_code": "G5L4H9",
+    "phone": "+1 418-723-4111"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "419 BOUL. JESSOP",
+    "postal_code": "G5L7Y5",
+    "phone": "+1 418-722-8226"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIMOUSKI",
+    "province": "QC",
+    "address": "92 2 EME RUE OUEST",
+    "postal_code": "G5L8B3",
+    "phone": "+1 418-723-2892"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "RIVIERE-DU-LOUP",
+    "province": "QC",
+    "address": "298 BOUL. ARMAND-THERIAULT",
+    "postal_code": "G5R4C2",
+    "phone": "+1 418-867-2121"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ROSEMERE",
+    "province": "QC",
+    "address": "401 BOUL. LABELLE",
+    "postal_code": "J7A3T2",
+    "phone": "+1 450-971-4664"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ROUYN-NORANDA",
+    "province": "QC",
+    "address": "100 RUE DU TERMINUS OUEST",
+    "postal_code": "J9X6H7",
+    "phone": "+1 819-797-1422"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAGUENAY",
+    "province": "QC",
+    "address": "1401 BOUL. TALBOT",
+    "postal_code": "G7H5N6",
+    "phone": "+1 418-545-4920"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAGUENAY",
+    "province": "QC",
+    "address": "2340 ST-HUBERT",
+    "postal_code": "G7X5N4",
+    "phone": "+1 418-547-5795"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT EUSTACHE",
+    "province": "QC",
+    "address": "377 BOUL. ARTHUR-SAUVE",
+    "postal_code": "J7P2B1",
+    "phone": "+1 450-623-5794"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT LAZARE",
+    "province": "QC",
+    "address": "1780 CHEMIN SAINTE ANGELIQUE",
+    "postal_code": "J7T2X8",
+    "phone": "+1 450-424-5751"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-BRUNO-DE-MONTARVILLE",
+    "province": "QC",
+    "address": "610 BOUL DES PROMENADES",
+    "postal_code": "J3V6L9",
+    "phone": "+1 450-441-1884"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-FELICIEN",
+    "province": "QC",
+    "address": "1023 SACRE-COEUR",
+    "postal_code": "G8K1R5",
+    "phone": "+1 418-679-5454"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-GEORGES-DE-BEAUCE",
+    "province": "QC",
+    "address": "17330 BOUL. LACROIX",
+    "postal_code": "G5Y8G9",
+    "phone": "+1 418-220-5498"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SAINT-JEROME",
+    "province": "QC",
+    "address": "399 RUE LAMONTAGNE",
+    "postal_code": "J7Y0L7",
+    "phone": "+1 450-569-0077"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SALABERRY DE VALLEYFIELD",
+    "province": "QC",
+    "address": "1484 MGR LANGLOIS",
+    "postal_code": "J6S1E3",
+    "phone": "+1 450-377-1787"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SEPT-ILES",
+    "province": "QC",
+    "address": "1005 BOUL LAURE",
+    "postal_code": "G4R4S6",
+    "phone": "+1 418-962-9711"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHAWINIGAN",
+    "province": "QC",
+    "address": "1 PLAZA DE LA MAURICIE",
+    "postal_code": "G9N7C1",
+    "phone": "+1 819-539-5416"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "1811 KING OUEST",
+    "postal_code": "J1J2E3",
+    "phone": "+1 819-822-3333"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "3050 BOUL. DE PORTLAND",
+    "postal_code": "J1L1K1",
+    "phone": "+1 819-569-9621"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "420 BELVEDERE SUD",
+    "postal_code": "J1H4B5",
+    "phone": "+1 819-566-6821"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "5000 BOURQUE",
+    "postal_code": "J1N2K7",
+    "phone": "+1 819-823-2295"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "SHERBROOKE",
+    "province": "QC",
+    "address": "930 13IEME AVENUE NORD",
+    "postal_code": "J1E3J7",
+    "phone": "+1 819-565-9131"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST EUSTACHE",
+    "province": "QC",
+    "address": "179 25 IEME AVENUE",
+    "postal_code": "J7P2V1",
+    "phone": "+1 450-491-4111"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST EUSTACHE",
+    "province": "QC",
+    "address": "757 ARTHUR SAUVE",
+    "postal_code": "J7R4K3",
+    "phone": "+1 450-472-9662"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST JEROME",
+    "province": "QC",
+    "address": "204 DURAND",
+    "postal_code": "J7Z7E2",
+    "phone": "+1 450-431-9941"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST JEROME",
+    "province": "QC",
+    "address": "900 BOUL GRIGNON",
+    "postal_code": "J7Y3S7",
+    "phone": "+1 450-438-1293"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-CONSTANT",
+    "province": "QC",
+    "address": "400 ROUTE 132",
+    "postal_code": "J5A2J8",
+    "phone": "+1 450-638-4317"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-JEAN-SUR-RICHELIEU",
+    "province": "QC",
+    "address": "1000 DU SEMINAIRE",
+    "postal_code": "J3A1E5",
+    "phone": "+1 450-348-6813"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-JEAN-SUR-RICHELIEU",
+    "province": "QC",
+    "address": "600 PIERRE-CAISSE",
+    "postal_code": "J3A1M1",
+    "phone": "+1 450-348-1103"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST-LAMBERT",
+    "province": "QC",
+    "address": "1031 AVENUE VICTORIA",
+    "postal_code": "J4R1P6",
+    "phone": "+1 450-671-8367"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST. HYACINTHE",
+    "province": "QC",
+    "address": "1350 RUE DANIEL JOHNSON OUEST",
+    "postal_code": "J2S8J4",
+    "phone": "+1 450-774-1338"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "ST. LEONARD",
+    "province": "QC",
+    "address": "5875 RUE BELANGER",
+    "postal_code": "H1T1G5",
+    "phone": "+1 514-252-7000"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "STE. CLAIRE",
+    "province": "QC",
+    "address": "90 BOULEVARD BEGIN",
+    "postal_code": "G0R2V0",
+    "phone": "+1 418-883-3345"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TERREBONNE",
+    "province": "QC",
+    "address": "1185 BOUL. MOODY",
+    "postal_code": "J6W3Z5",
+    "phone": "+1 450-471-2801"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TERREBONNE",
+    "province": "QC",
+    "address": "5791 BLVD LAURIER",
+    "postal_code": "J7M1C3",
+    "phone": "+1 450-477-5470"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "3950 BOUL. DES FORGES",
+    "postal_code": "G8Y1V7",
+    "phone": "+1 819-375-1730"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "5550 BOUL JEAN XXIII",
+    "postal_code": "G8Z4A9",
+    "phone": "+1 819-375-2934"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "TROIS-RIVIERES",
+    "province": "QC",
+    "address": "810 BOUL THIBEAU NORD",
+    "postal_code": "G8T7A6",
+    "phone": "+1 819-374-8119"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VARENNES",
+    "province": "QC",
+    "address": "2444 RENE-GAULTIER BLVD",
+    "postal_code": "J3X1X7",
+    "phone": "+1 450-929-2780"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VAUDREUIL",
+    "province": "QC",
+    "address": "585 ST-CHARLES",
+    "postal_code": "J7V8P9",
+    "phone": "+1 450-455-5568"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VICTORIAVILLE",
+    "province": "QC",
+    "address": "1111 BOUL JUTRAS EST",
+    "postal_code": "G6S1C1",
+    "phone": "+1 819-357-4748"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "VIMONT",
+    "province": "QC",
+    "address": "2220 BOUL. DES LAURENTIDES",
+    "postal_code": "H7K3G5",
+    "phone": "+1 450-975-9878"
+  },
+  {
+    "business": "Pharmaprix",
+    "city": "lLE PERROT",
+    "province": "QC",
+    "address": "10 DON QUICHOTTE BLVD",
+    "postal_code": "J7V6N5",
+    "phone": "+1 514-425-9000"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ASSINIBOIA",
+    "province": "SK",
+    "address": "424 CENTRE STREET",
+    "postal_code": "S0H0B0",
+    "phone": "+1 306-642-7370"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "EMERALD PARK",
+    "province": "SK",
+    "address": "22B GREAT PLAINS ROAD",
+    "postal_code": "S4L1B6",
+    "phone": "+1 306-721-7290"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "ESTEVAN",
+    "province": "SK",
+    "address": "137 KING ST",
+    "postal_code": "S4A2T5",
+    "phone": "+1 639-534-1016"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "HUMBOLDT",
+    "province": "SK",
+    "address": "1919 8TH AVENUE",
+    "postal_code": "S0K2A0",
+    "phone": "+1 306-682-2541"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MELFORT",
+    "province": "SK",
+    "address": "209 MAIN ST",
+    "postal_code": "S0E1A0",
+    "phone": "+1 306-752-2717"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MOOSE JAW",
+    "province": "SK",
+    "address": "428 LILLOOET ST W",
+    "postal_code": "S6H7T1",
+    "phone": "+1 306-691-4870"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "MOOSE JAW",
+    "province": "SK",
+    "address": "710 MAIN ST. N",
+    "postal_code": "S6H3K5",
+    "phone": "+1 306-693-5184"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "NORTH BATTLEFORD",
+    "province": "SK",
+    "address": "11412 RAILWAY AVE E",
+    "postal_code": "S9A3G8",
+    "phone": "+1 306-445-6253"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PRINCE ALBERT",
+    "province": "SK",
+    "address": "2995 2ND AVE W SOUTH HILL MALL",
+    "postal_code": "S6V5V5",
+    "phone": "+1 306-764-5207"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "PRINCE ALBERT",
+    "province": "SK",
+    "address": "800 15TH ST E",
+    "postal_code": "S6V8E3",
+    "phone": "+1 306-922-6144"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "Prince Albert",
+    "province": "SK",
+    "address": "2345 10 Ave W",
+    "postal_code": "S6V4H5",
+    "phone": "+1 306-922-8959"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "2028 PARK ST",
+    "postal_code": "S4N2G6",
+    "phone": "+1 306-777-8030"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "2102 11TH AVE.",
+    "postal_code": "S4P3Y6",
+    "phone": "+1 306-777-8192"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "2202 BROAD STREET",
+    "postal_code": "S4P4V6",
+    "phone": "+1 306-777-8166"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "2223 VICTORIA AVE E.",
+    "postal_code": "S4N6E4",
+    "phone": "+1 306-777-8060"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "2965 GORDON ROAD",
+    "postal_code": "S4S6H7",
+    "phone": "+1 639-221-4298"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "303 ALBERT ST.N.",
+    "postal_code": "S4R3C4",
+    "phone": "+1 306-777-8010"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "3709 CHUKA BLVD",
+    "postal_code": "S4V3P7",
+    "phone": "+1 306-789-3940"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "380 MCCARTHY BLVD. N.",
+    "postal_code": "S4R7M2",
+    "phone": "+1 306-777-8070"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "4130 ALBERT ST",
+    "postal_code": "S4S3R8",
+    "phone": "+1 306-777-8040"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "4420 ROCHDALE BLVD",
+    "postal_code": "S4X4N9",
+    "phone": "+1 306-949-3077"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "5060 4TH AVENUE",
+    "postal_code": "S4T0J6",
+    "phone": "+1 306-777-8181"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "REGINA",
+    "province": "SK",
+    "address": "5875 ROCHDALE BLVD.",
+    "postal_code": "S4X2P9",
+    "phone": "+1 306-949-6616"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "110 33RD ST. W",
+    "postal_code": "S7K0T8",
+    "phone": "+1 306-653-0882"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "125 KENSINGTON BLVD",
+    "postal_code": "S7L6V7",
+    "phone": "+1 306-244-6573"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "153 GIBSON BEND",
+    "postal_code": "S7V0P1",
+    "phone": "+1 306-244-8505"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "1804 MCORMOND DRIVE",
+    "postal_code": "S7S0A6",
+    "phone": "+1 306-249-4455"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "201 1ST AVENUE SOUTH",
+    "postal_code": "S7K1J9",
+    "phone": "+1 306-653-4866"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "2105 8TH STREET EAST",
+    "postal_code": "S7H0T8",
+    "phone": "+1 306-374-4888"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "2325 PRESTON AVE. S.",
+    "postal_code": "S7J2G2",
+    "phone": "+1 306-374-4911"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "2410 22ND ST. W",
+    "postal_code": "S7M0V7",
+    "phone": "+1 306-382-5005"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "3010 PRESTON AVENUE",
+    "postal_code": "S7T0V2",
+    "phone": "+1 306-934-6934"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "3014 MCCLOCKLIN ROAD",
+    "postal_code": "S7R0J1",
+    "phone": "+1 306-249-2930"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "3310 8TH ST. E.",
+    "postal_code": "S7H5M3",
+    "phone": "+1 306-373-5556"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "365 HORNER CRESCENT",
+    "postal_code": "S7W1E8",
+    "phone": "+1 639-220-0279"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "415 HEROLD COURT",
+    "postal_code": "S7V0A7",
+    "phone": "+1 306-664-5010"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "610 TAYLOR STREET EAST",
+    "postal_code": "S7H1V8",
+    "phone": "+1 306-343-1606"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SASKATOON",
+    "province": "SK",
+    "address": "7 ASSINIBOINE DR",
+    "postal_code": "S7K1H1",
+    "phone": "+1 306-934-6700"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "SWIFT CURRENT",
+    "province": "SK",
+    "address": "911 CENTRAL AVENUE NORTH",
+    "postal_code": "S9H3V3",
+    "phone": "+1 306-773-5301"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "WARMAN",
+    "province": "SK",
+    "address": "710 CENTENNIAL BLVD",
+    "postal_code": "S0K4S1",
+    "phone": "+1 306-242-5301"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "YORKTON",
+    "province": "SK",
+    "address": "277 BROADWAY ST. E.",
+    "postal_code": "S3N3G7",
+    "phone": "+1 306-783-9796"
+  }
+]
