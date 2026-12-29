@@ -28,6 +28,8 @@ jobs:
       - name: Commit and push updated JSON
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
+
+          
           git config --local user.name "github-actions[bot]"
           git add data/
           if ! git diff --staged --quiet; then
