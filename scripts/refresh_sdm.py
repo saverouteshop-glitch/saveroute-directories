@@ -3,14 +3,16 @@ import os
 import time
 import urllib.request
 
-OUTPUT_FILE = "data/sdm-businesses.json"
+OUTPUT_FILE_1 = "data/sdm-businesses-1.json"
+OUTPUT_FILE_2 = "data/sdm-businesses-2.json"
 ATP_LATEST_URL = "https://" + "data.alltheplaces.xyz" + "/runs/latest.json"
+
+EASTERN_PROVINCES = {"ON", "QC", "NB", "NS", "PE", "NL"}
 
 HEADERS = {
     "User-Agent": "SaveRouteDirectoryBot/1.0",
     "Accept": "application/json, text/plain, */*",
 }
-
 
 def fetch_json(url, retries=3, timeout=60):
   last_err = None
@@ -28,7 +30,6 @@ def fetch_json(url, retries=3, timeout=60):
       time.sleep(3 * attempt)
   raise last_err
 
-
 def main():
   print("Checking latest AllThePlaces run for official SDM/Pharmaprix data...")
   latest = fetch_json(ATP_LATEST_URL)
@@ -41,7 +42,8 @@ def main():
   print(f"Fetching {geojson_url}...")
   geojson = fetch_json(geojson_url, retries=3, timeout=90)
 
-  stores = []
+  east_stores = []
+  west_stores = []
   seen_keys = set()
 
   for feat in geojson.get("features", []):
@@ -81,28 +83,27 @@ def main():
         "postal_code": postal_code,
         "phone": phone,
     }
-    if ref:
-      store_entry["source_url"] = (
-          f"https://shoppersdrugmart.ca{ref}"
-      )
 
-    stores.append(store_entry)
+    if province in EASTERN_PROVINCES:
+      east_stores.append(store_entry)
+    else:
+      west_stores.append(store_entry)
 
-  stores.sort(
-      key=lambda x: (
-          x["province"],
-          x["city"],
-          x["address"],
-      )
+  for group in (east_stores, west_stores):
+    group.sort(key=lambda x: (x["province"], x["city"], x["address"]))
+
+  os.makedirs("data", exist_ok=True)
+
+  with open(OUTPUT_FILE_1, "w", encoding="utf-8") as f:
+    json.dump(east_stores, f, indent=2, ensure_ascii=False)
+
+  with open(OUTPUT_FILE_2, "w", encoding="utf-8") as f:
+    json.dump(west_stores, f, indent=2, ensure_ascii=False)
+
+  print(
+      f"Saved {len(east_stores)} stores to {OUTPUT_FILE_1} and"
+      f" {len(west_stores)} stores to {OUTPUT_FILE_2}."
   )
-
-  os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
-
-  with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-    json.dump(stores, f, indent=2, ensure_ascii=False)
-
-  print(f"Successfully saved {len(stores)} stores to {OUTPUT_FILE}.")
-
 
 if __name__ == "__main__":
   main()
