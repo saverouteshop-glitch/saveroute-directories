@@ -30,25 +30,25 @@ POSTAL_PREFIX_PROV = {
 }
 
 CHAINS = [
-    ("Super C", ["Super C"], "data/grocery/superc-businesses.json"),
-    ("Food Basics", ["Food Basics"], "data/grocery/foodbasics-businesses.json"),
-    ("Adonis", ["Adonis", "Marché Adonis"], "data/grocery/adonis-businesses.json"),
-    ("FreshCo", ["FreshCo", "Chalo! FreshCo"], "data/grocery/freshco-businesses.json"),
-    ("Giant Tiger", ["Giant Tiger", "Tigre Géant"], "data/department/giant-tiger-businesses.json"),
-    ("Canadian Tire", ["Canadian Tire"], "data/hardware/canadian-tire-businesses.json"),
-    ("Home Depot", ["The Home Depot", "Home Depot"], "data/hardware/home-depot-businesses.json"),
-    ("Rona", ["Rona", "RONA", "Rona+", "RONA+"], "data/hardware/rona-businesses.json"),
-    ("Home Hardware", ["Home Hardware", "Home Hardware Building Centre"], "data/hardware/home-hardware-businesses.json"),
-    ("Best Buy", ["Best Buy", "Best Buy Express"], "data/electronics/best-buy-businesses.json"),
-    ("The Brick", ["The Brick", "Brick"], "data/furniture/the-brick-businesses.json"),
-    ("Ameublements Tanguay", ["Ameublements Tanguay", "Tanguay"], "data/furniture/tanguay-businesses.json"),
-    ("Ashley HomeStore", ["Ashley HomeStore", "Ashley"], "data/furniture/ashley-businesses.json"),
-    ("Sport Chek", ["Sport Chek", "Sports Experts"], "data/sports/sportchek-sports-experts-businesses.json"),
-    ("Kal Tire", ["Kal Tire"], "data/auto/kal-tire-businesses.json"),
-    ("Brunet", ["Brunet", "Brunet Plus", "Brunet Clinique"], "data/pharmacy/brunet-businesses.json"),
-    ("Familiprix", ["Familiprix", "Familiprix Extra", "Familiprix Clinique"], "data/pharmacy/familiprix-businesses.json"),
-    ("Uniprix", ["Uniprix", "Uniprix Clinique"], "data/pharmacy/uniprix-businesses.json"),
-    ("Rexall", ["Rexall", "Rexall Pharma Plus"], "data/pharmacy/rexall-businesses.json"),
+    ("Super C", ["Super C"], "www.superc.ca", "data/grocery/superc-businesses.json"),
+    ("Food Basics", ["Food Basics"], "www.foodbasics.ca", "data/grocery/foodbasics-businesses.json"),
+    ("Adonis", ["Adonis", "Marché Adonis"], "www.groupeadonis.ca", "data/grocery/adonis-businesses.json"),
+    ("FreshCo", ["FreshCo", "Chalo! FreshCo"], "https://freshco.com", "data/grocery/freshco-businesses.json"),
+    ("Giant Tiger", ["Giant Tiger", "Tigre Géant"], "https://gianttiger.com", "data/department/giant-tiger-businesses.json"),
+    ("Canadian Tire", ["Canadian Tire"], "www.canadiantire.ca", "data/hardware/canadian-tire-businesses.json"),
+    ("Home Depot", ["The Home Depot", "Home Depot"], "www.homedepot.ca", "data/hardware/home-depot-businesses.json"),
+    ("Rona", ["Rona", "RONA", "Rona+", "RONA+"], "www.rona.ca", "data/hardware/rona-businesses.json"),
+    ("Home Hardware", ["Home Hardware", "Home Hardware Building Centre"], "www.homehardware.ca", "data/hardware/home-hardware-businesses.json"),
+    ("Best Buy", ["Best Buy", "Best Buy Express"], "www.bestbuy.ca", "data/electronics/best-buy-businesses.json"),
+    ("The Brick", ["The Brick", "Brick"], "https://thebrick.com", "data/furniture/the-brick-businesses.json"),
+    ("Ameublements Tanguay", ["Ameublements Tanguay", "Tanguay"], "www.tanguay.ca", "data/furniture/tanguay-businesses.json"),
+    ("Ashley HomeStore", ["Ashley HomeStore", "Ashley"], "www.ashleyhomestore.ca", "data/furniture/ashley-businesses.json"),
+    ("Sport Chek", ["Sport Chek", "Sports Experts"], "www.sportchek.ca", "data/sports/sportchek-sports-experts-businesses.json"),
+    ("Kal Tire", ["Kal Tire"], "https://kaltire.com", "data/auto/kal-tire-businesses.json"),
+    ("Brunet", ["Brunet", "Brunet Plus", "Brunet Clinique"], "www.brunet.ca", "data/pharmacy/brunet-businesses.json"),
+    ("Familiprix", ["Familiprix", "Familiprix Extra", "Familiprix Clinique"], "https://familiprix.com", "data/pharmacy/familiprix-businesses.json"),
+    ("Uniprix", ["Uniprix", "Uniprix Clinique"], "https://uniprix.com", "data/pharmacy/uniprix-businesses.json"),
+    ("Rexall", ["Rexall", "Rexall Pharma Plus"], "www.rexall.ca", "data/pharmacy/rexall-businesses.json"),
 ]
 
 def fmt_phone(raw):
@@ -71,7 +71,8 @@ def run_overpass(query):
             time.sleep(1)
     return None
 
-def fetch_chain(label, names, out_path):
+def fetch_chain(label, names, domain, out_path):
+    default_site = "https://" + domain
     clauses = []
     for n in names:
         clauses.append(f'nwr["brand"="{n}"](area.ca);')
@@ -99,13 +100,14 @@ def fetch_chain(label, names, out_path):
             prov = POSTAL_PREFIX_PROV.get(postal[0], "")
         if not (address and city and prov):
             continue
-        osm_key = "https://" + f"www.openstreetmap.org/{el.get('type','node')}/{el.get('id','')}"
         dedup_key = f"{label}|{prov}|{city.lower()}|{address.lower()}"
         if dedup_key in seen:
             continue
         seen.add(dedup_key)
         lat = el.get("lat") if el.get("lat") is not None else (el.get("center") or {}).get("lat")
         lon = el.get("lon") if el.get("lon") is not None else (el.get("center") or {}).get("lon")
+        site = str(tags.get("website") or tags.get("contact:website") or default_site).strip()
+        hours_str = str(tags.get("opening_hours") or "").strip()
         row = {
             "business": label,
             "branch_name": str(tags.get("name") or label).strip(),
@@ -114,8 +116,11 @@ def fetch_chain(label, names, out_path):
             "address": address,
             "postal_code": postal,
             "phone": fmt_phone(tags.get("phone") or tags.get("contact:phone")),
-            "source_url": str(tags.get("website") or osm_key).strip(),
+            "website": site,
+            "source_url": site,
         }
+        if hours_str:
+            row["hours"] = hours_str
         if lat is not None and lon is not None:
             row["latitude"] = lat
             row["longitude"] = lon
