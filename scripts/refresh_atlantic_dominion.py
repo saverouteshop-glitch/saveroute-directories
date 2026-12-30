@@ -6,23 +6,11 @@ import urllib.request
 
 ATP_LATEST_URL = "https://" + "data.alltheplaces.xyz" + "/runs/latest.json"
 
-BANNERS = [
-    (
-        "atlantic_superstore_ca",
-        "Atlantic Superstore",
-        "data/atlantic-superstore-businesses.json",
-    ),
-    (
-        "dominion_ca",
-        "Dominion",
-        "data/dominion-businesses.json",
-    ),
-]
-
 HEADERS = {
     "User-Agent": "SaveRouteDirectoryBot/1.0",
     "Accept": "application/json, text/plain, */*",
 }
+
 
 def fetch_json(url, retries=3, timeout=60):
   last_err = None
@@ -37,8 +25,9 @@ def fetch_json(url, retries=3, timeout=60):
     except Exception as e:
       last_err = e
       print(f"Attempt {attempt} failed for {url}: {e}")
-      time.sleep(3 * attempt)
+      time.sleep(2 * attempt)
   raise last_err
+
 
 def format_phone(raw_phone):
   digits = re.sub(r"\D", "", raw_phone or "")
@@ -48,6 +37,35 @@ def format_phone(raw_phone):
     return f"{digits[:3]} {digits[3:6]}-{digits[6:]}"
   return (raw_phone or "").strip()
 
+
+def discover_loblaw_spiders(base_url):
+  # Check stats.json to find exact spider filenames present in this run
+  stats_url = f"{base_url}/stats.json"
+  try:
+    stats = fetch_json(stats_url, retries=2, timeout=30)
+    results = stats.get("results") or stats
+    if isinstance(results, dict):
+      matches = [
+          name
+          for name in results.keys()
+          if any(k in name.lower() for k in ("loblaw", "atlantic", "dominion"))
+          and "us" not in name.lower()
+      ]
+      if matches:
+        print(f"Discovered spiders in stats.json: {matches}")
+        return matches
+  except Exception as e:
+    print(f"Could not read stats.json ({e}), using known Loblaw spider names...")
+
+  return [
+      "loblaw_ca",
+      "loblaws_ca",
+      "loblaw_companies_ca",
+      "atlanticsuperstore_ca",
+      "dominion_stores_ca",
+  ]
+
+
 def main():
   print("Checking latest AllThePlaces run for Atlantic Superstore & Dominion...")
   latest = fetch_json(ATP_LATEST_URL)
@@ -56,18 +74,32 @@ def main():
     raise ValueError("Missing output_url in AllThePlaces latest.json")
 
   base_url = output_url.rsplit("/", 1)[0]
-  os.makedirs("data", exist_ok=True)
+  spiders = discover_loblaw_spiders(base_url)
 
-  for spider_name, default_brand, output_file in BANNERS:
-    geojson_url = f"{base_url}/output/{spider_name}.geojson"
-    print(f"Fetching {geojson_url}...")
-    geojson = fetch_json(geojson_url, retries=3, timeout=90)
+  atlantic_stores = []
+  dominion_stores = []
+  seen_keys = set()
 
-    stores = []
-    seen_keys = set()
+  for spider in spiders:
+    geojson_url = f"{base_url}/output/{spider}.geojson"
+    try:
+      print(f"Fetching {geojson_url}...")
+      geojson = fetch_json(geojson_url, retries=2, timeout=60)
+    except Exception as e:
+      print(f"Skipping {spider}: {e}")
+      continue
 
     for feat in geojson.get("features", []):
       props = feat.get("properties") or {}
+      raw_name = (props.get("name") or props.get("brand") or "").strip()
+      lower_name = raw_name.lower()
+
+      if "atlantic superstore" in lower_name or "atlanticsuperstore" in spider.lower():
+        banner = "Atlantic Superstore"
+      elif "dominion" in lower_name or "dominion" in spider.lower():
+        banner = "Dominion"
+      else:
+        continue
 
       ref = str(props.get("ref") or "").strip()
       address = (props.get("addr:street_address") or "").strip().title()
@@ -77,35 +109,57 @@ def main():
           (props.get("addr:postcode") or "").strip().replace(" ", "")
       )
       phone = format_phone(props.get("phone"))
-      raw_name = (props.get("name") or default_brand).strip()
 
       if not address or not city:
         continue
+      if banner == "Dominion" and province and province != "NL":
+        continue
 
       dedup_key = (
-          f"{spider_name}-{ref}"
+          f"{banner}-{ref}"
           if ref
-          else f"{address.lower()}|{city.lower()}|{postal_code.lower()}"
+          else f"{banner}|{address.lower()}|{city.lower()}"
       )
       if dedup_key in seen_keys:
         continue
       seen_keys.add(dedup_key)
 
-      stores.append({
-          "business": raw_name or default_brand,
+      entry = {
+          "business": banner,
           "city": city,
           "province": province,
           "address": address,
           "postal_code": postal_code,
           "phone": phone,
-      })
+      }
+      if banner == "Atlantic Superstore":
+        atlantic_stores.append(entry)
+      else:
+        dominion_stores.append(entry)
 
-    stores.sort(key=lambda x: (x["province"], x["city"], x["address"]))
+  if not atlantic_stores and not dominion_stores:
+    raise RuntimeError(
+        "No Atlantic Superstore or Dominion records found in AllThePlaces."
+    )
 
-    with open(output_file, "w", encoding="utf-8") as f:
-      json.dump(stores, f, indent=2, ensure_ascii=False)
+  for group in (atlantic_stores, dominion_stores):
+    group.sort(key=lambda x: (x["province"], x["city"], x["address"]))
 
-    print(f"Successfully saved {len(stores)} stores to {output_file}.")
+  os.makedirs("data", exist_ok=True)
+
+  with open(
+      "data/atlantic-superstore-businesses.json", "w", encoding="utf-8"
+  ) as f:
+    json.dump(atlantic_stores, f, indent=2, ensure_ascii=False)
+
+  with open("data/dominion-businesses.json", "w", encoding="utf-8") as f:
+    json.dump(dominion_stores, f, indent=2, ensure_ascii=False)
+
+  print(
+      f"Successfully saved {len(atlantic_stores)} Atlantic Superstore and"
+      f" {len(dominion_stores)} Dominion locations."
+  )
+
 
 if __name__ == "__main__":
   main()
