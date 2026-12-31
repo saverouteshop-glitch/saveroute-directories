@@ -30,9 +30,12 @@ jobs:
       - name: Run Shoppers Drug Mart refresh script
         run: python scripts/refresh_sdm.py
 
+      - name: Run Atlantic Superstore & Dominion refresh script
+        run: python scripts/refresh_atlantic_dominion.py
+
       - name: Commit and push updated JSON files
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "41898282+github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add data/
           if git diff --staged --quiet; then
