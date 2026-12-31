@@ -7,6 +7,7 @@ import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
+SL_BASE = "https://" + "https://storelocators.com"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -19,16 +20,16 @@ BRANDS = [
         "slug": "sobeys",
         "brand_name": "Sobeys",
         "directory_urls": [
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
+            f"{SL_BASE}/sobeys",
+            f"{SL_BASE}/sobeys/nova-scotia",
+            f"{SL_BASE}/sobeys/new-brunswick",
+            f"{SL_BASE}/sobeys/prince-edward-island",
+            f"{SL_BASE}/sobeys/newfoundland-and-labrador",
+            f"{SL_BASE}/sobeys/ontario",
+            f"{SL_BASE}/sobeys/manitoba",
+            f"{SL_BASE}/sobeys/saskatchewan",
+            f"{SL_BASE}/sobeys/alberta",
+            f"{SL_BASE}/sobeys/british-columbia",
         ],
         "spider_keywords": ("sobeys", "empire"),
         "name_keywords": ("sobeys",),
@@ -38,12 +39,12 @@ BRANDS = [
         "slug": "foodland",
         "brand_name": "Foodland",
         "directory_urls": [
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
+            f"{SL_BASE}/foodland",
+            f"{SL_BASE}/foodland/ontario",
+            f"{SL_BASE}/foodland/nova-scotia",
+            f"{SL_BASE}/foodland/new-brunswick",
+            f"{SL_BASE}/foodland/newfoundland-and-labrador",
+            f"{SL_BASE}/foodland/prince-edward-island",
         ],
         "spider_keywords": ("foodland", "sobeys", "empire"),
         "name_keywords": ("foodland",),
@@ -237,3 +238,16 @@ def build_brand_records(brand: dict) -> list[dict]:
         if any(ex in low_name for ex in brand["exclude_keywords"]):
             continue
         formatted_pc = f"{row['postal'][:3]} {row['postal'][3:]}"
+        fallback_records.append({
+            "id": f"{brand['slug']}-{row['postal'].lower()}-{idx}",
+            "store_number": "",
+            "name": row["name"] or f"{brand['brand_name']} {row['city']}",
+            "brand": brand["brand_name"],
+            "category": "Grocery",
+            "address": row["address"],
+            "city": row["city"],
+            "province": row["province"],
+            "postal_code": formatted_pc,
+            "phone": row["phone"],
+            "opening_hours": row["hours"],
+            "website": "",
