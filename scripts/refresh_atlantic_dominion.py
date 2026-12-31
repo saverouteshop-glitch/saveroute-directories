@@ -1,4 +1,5 @@
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import html
 import json
 import os
 import re
@@ -50,52 +51,59 @@ def normalize_province(raw: str) -> str:
     return mapping.get(val, val)
 
 
-def format_opening_hours(parsed_store: dict) -> str:
-    hours = parsed_store.get("openingHours")
-    if isinstance(hours, list):
-        return "; ".join(str(h).strip() for h in hours if str(h).strip())
-    if isinstance(hours, str) and hours.strip():
-        return hours.strip()
-
-    specs = parsed_store.get("openingHoursSpecification")
-    if isinstance(specs, list):
-        parts = []
-        for item in specs:
-            if not isinstance(item, dict):
-                continue
-            days = item.get("dayOfWeek")
-            opens = (item.get("opens") or "").strip()
-            closes = (item.get("closes") or "").strip()
-            if not opens or not closes:
-                continue
-            if isinstance(days, list):
-                day_str = ",".join(str(d).split("/")[-1][:3] for d in days)
-            elif isinstance(days, str):
-                day_str = days.split("/")[-1][:3]
-            else:
-                day_str = ""
-            parts.append(f"{day_str} {opens}-{closes}".strip())
-        return "; ".join(parts)
-
-    return ""
+def format_phone(raw_phone: str) -> str:
+    digits = re.sub(r"\D", "", raw_phone or "")
+    if len(digits) == 11 and digits.startswith("1"):
+        digits = digits[1:]
+    if len(digits) == 10:
+        return f"{digits[:3]}-{digits[3:6]}-{digits[6:]}"
+    return (raw_phone or "").strip()
 
 
-def parse_store_jsonld(html_text: str) -> dict | None:
-    ld_blocks = re.findall(
-        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
-        html_text,
-        flags=re.S | re.I,
+def extract_phone_and_hours_from_html(raw_html: str) -> tuple[str, str]:
+    # Strip tags into normalized plain text so we can match rendered sections cleanly
+    text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.S | re.I)
+    text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    text = re.sub(r"\s+", " ", text).strip()
+
+    # 1. Extract Store Telephone (e.g., "Store Telephone 9028881581" or "Store & PC Express phone 9028881581")
+    phone = ""
+    phone_match = re.search(
+        r"(?:Store\s+Telephone|Store\s*(?:&|and)\s*PC\s*Express\s*phone)\s*[:\-]?\s*(\+?1?[\s\-\.\(\)]*\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})",
+        text,
+        flags=re.I,
     )
-    for raw_ld in ld_blocks:
-        try:
-            obj = json.loads(raw_ld.strip())
-        except Exception:
-            continue
-        items = obj if isinstance(obj, list) else [obj]
-        for item in items:
-            if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
-                return item
-    return None
+    if phone_match:
+        phone = format_phone(phone_match.group(1))
+
+    # 2. Extract Weekly Store Hours block
+    hours = ""
+    store_hours_block = re.search(
+        r"Store\s+Hours.*?Weekly\s+Hours\s*(.*?)(?:Pharmacy\s+Hours|Optical\s+Hours|Medical\s+clinic|Specsavers|View\s+Store\s+Flyer|Store\s+Telephone)",
+        text,
+        flags=re.I,
+    )
+    if store_hours_block:
+        days_matches = re.findall(
+            r"(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s*:\s*([0-9]{1,2}:[0-9]{2}\s*[AP]M\s*-\s*[0-9]{1,2}:[0-9]{2}\s*[AP]M|CLOSED(?:\s*-\s*CLOSED)?)",
+            store_hours_block.group(1),
+            flags=re.I,
+        )
+        if days_matches:
+            formatted_days = []
+            for day, span in days_matches:
+                clean_span = "Closed" if "CLOSED" in span.upper() else re.sub(r"\s+", " ", span).strip()
+                formatted_days.append(f"{day[:3]}: {clean_span}")
+            hours = "; ".join(formatted_days)
+
+    # Fallback to meta description summary if Weekly Hours block wasn't matched
+    if not hours:
+        meta_hours = re.search(r"Hours:\s*Store\s*\(([^)]+)\)", text, flags=re.I)
+        if meta_hours:
+            hours = meta_hours.group(1).strip()
+
+    return phone, hours
 
 
 def enrich_store_details(session: requests.Session, record: dict) -> dict:
@@ -103,21 +111,25 @@ def enrich_store_details(session: requests.Session, record: dict) -> dict:
     if not url:
         return record
 
-    try:
-        resp = session.get(url, timeout=15)
-        if resp.status_code != 200:
-            return record
-    except Exception:
-        return record
+    # Try both /en/store-locator/details/{id} and /store-locator/details/{id}
+    candidate_urls = [url]
+    if "/en/store-locator/" in url:
+        candidate_urls.append(url.replace("/en/store-locator/", "/store-locator/"))
 
-    parsed = parse_store_jsonld(resp.text)
-    if parsed:
-        phone = (parsed.get("telephone") or "").strip()
-        if phone:
-            record["phone"] = phone
-        hours = format_opening_hours(parsed)
-        if hours:
-            record["opening_hours"] = hours
+    for target_url in candidate_urls:
+        try:
+            resp = session.get(target_url, timeout=15)
+            if resp.status_code != 200 or "404 |" in resp.text:
+                continue
+            phone, hours = extract_phone_and_hours_from_html(resp.text)
+            if phone:
+                record["phone"] = phone
+            if hours:
+                record["opening_hours"] = hours
+            if phone or hours:
+                break
+        except Exception:
+            continue
 
     return record
 
@@ -128,7 +140,7 @@ def enrich_all_records(records: list) -> list:
 
     with requests.Session() as session:
         session.headers.update(HEADERS)
-        with ThreadPoolExecutor(max_workers=12) as pool:
+        with ThreadPoolExecutor(max_workers=10) as pool:
             futures = [pool.submit(enrich_store_details, session, rec) for rec in records]
             for fut in as_completed(futures):
                 fut.result()
@@ -204,7 +216,7 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                     "city": (props.get("addr:city") or "").strip(),
                     "province": prov,
                     "postal_code": (props.get("addr:postcode") or "").strip(),
-                    "phone": (props.get("phone") or "").strip(),
+                    "phone": format_phone(props.get("phone") or ""),
                     "opening_hours": (props.get("opening_hours") or "").strip(),
                     "website": (props.get("website") or "").strip(),
                     "lat": round(float(coords[1]), 6),
@@ -212,68 +224,6 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                     "source": "AllThePlaces",
                 }
             )
-
-    return records
-
-
-def fetch_single_store_page(session: requests.Session, brand: dict, store_num: str) -> dict | None:
-    url = f"{brand['base_url']}/{store_num}"
-    try:
-        page = session.get(url, timeout=15)
-        if page.status_code != 200:
-            return None
-    except Exception:
-        return None
-
-    parsed_store = parse_store_jsonld(page.text)
-    if not parsed_store:
-        return None
-
-    addr = parsed_store.get("address") or {}
-    geo = parsed_store.get("geo") or {}
-    prov = normalize_province(addr.get("addressRegion") or "")
-    if prov and prov not in brand["provinces"]:
-        return None
-
-    lat = geo.get("latitude")
-    lng = geo.get("longitude")
-    if lat is None or lng is None:
-        return None
-
-    return {
-        "id": f"loblaw-{store_num}",
-        "store_number": store_num,
-        "name": (parsed_store.get("name") or brand["brand_name"]).strip(),
-        "brand": brand["brand_name"],
-        "category": "Grocery",
-        "address": (addr.get("streetAddress") or "").strip(),
-        "city": (addr.get("addressLocality") or "").strip(),
-        "province": prov,
-        "postal_code": (addr.get("postalCode") or "").strip(),
-        "phone": (parsed_store.get("telephone") or "").strip(),
-        "opening_hours": format_opening_hours(parsed_store),
-        "website": url,
-        "lat": round(float(lat), 6),
-        "lng": round(float(lng), 6),
-        "source": "Loblaw Store Locator",
-    }
-
-
-def fetch_from_official_store_pages(brand: dict) -> list:
-    candidate_ids = [f"{num:04d}" for rng in brand["id_ranges"] for num in rng]
-    records = []
-
-    with requests.Session() as session:
-        session.headers.update(HEADERS)
-        with ThreadPoolExecutor(max_workers=20) as pool:
-            futures = {
-                pool.submit(fetch_single_store_page, session, brand, sid): sid
-                for sid in candidate_ids
-            }
-            for fut in as_completed(futures):
-                rec = fut.result()
-                if rec:
-                    records.append(rec)
 
     return records
 
@@ -286,5 +236,27 @@ def main() -> None:
         print(f"Fetching {brand['brand_name']} from AllThePlaces stats...")
         records = fetch_from_alltheplaces_stats(brand)
 
-        if records:
-            print(f"Enriching phone and hours from official store pages for {len(records)} {brand['brand_name']} stores...")
+        if not records:
+            raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
+
+        print(f"Enriching phone and hours from official store pages for {len(records)} {brand['brand_name']} stores...")
+        records = enrich_all_records(records)
+
+        enriched_phones = sum(1 for r in records if r.get("phone"))
+        enriched_hours = sum(1 for r in records if r.get("opening_hours"))
+        print(f"Enriched {enriched_phones}/{len(records)} phones and {enriched_hours}/{len(records)} hours for {brand['brand_name']}")
+
+        records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
+        filename = f"{brand['slug']}-businesses.json"
+
+        for out_dir in OUTPUT_DIRS:
+            out_path = os.path.join(out_dir, filename)
+            with open(out_path, "w", encoding="utf-8") as f:
+                json.dump(records, f, indent=2, ensure_ascii=False)
+            print(f"Wrote {len(records)} records to {out_path}")
+
+        time.sleep(1)
+
+
+if __name__ == "__main__":
+    main()
