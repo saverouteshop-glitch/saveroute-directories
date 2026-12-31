@@ -1,165 +1,143 @@
 import json
 import os
-import re
 import time
+import urllib.parse
 import urllib.request
 
-ATP_LATEST_URL = "https://" + "data.alltheplaces.xyz" + "/runs/latest.json"
+OVERPASS_ENDPOINTS = [
+    "https://overpass-api.de",
+    "https://kumi.systems",
+    "https://overpass-api.de",
+]
 
-HEADERS = {
-    "User-Agent": "SaveRouteDirectoryBot/1.0",
-    "Accept": "application/json, text/plain, */*",
-}
+OUTPUT_DIRS = ["data", "data/grocery"]
 
-
-def fetch_json(url, retries=3, timeout=60):
-  last_err = None
-  for attempt in range(1, retries + 1):
-    try:
-      req = urllib.request.Request(url, headers=HEADERS, method="GET")
-      with urllib.request.urlopen(req, timeout=timeout) as resp:
-        body = resp.read().decode("utf-8").strip()
-        if not body.startswith("{"):
-          raise ValueError(f"Non-JSON response: {body[:120]}")
-        return json.loads(body)
-    except Exception as e:
-      last_err = e
-      print(f"Attempt {attempt} failed for {url}: {e}")
-      time.sleep(2 * attempt)
-  raise last_err
-
-
-def format_phone(raw_phone):
-  digits = re.sub(r"\D", "", raw_phone or "")
-  if len(digits) == 11 and digits.startswith("1"):
-    digits = digits[1:]
-  if len(digits) == 10:
-    return f"{digits[:3]} {digits[3:6]}-{digits[6:]}"
-  return (raw_phone or "").strip()
+BRANDS = [
+    {
+        "slug": "atlantic-superstore",
+        "brand_name": "Atlantic Superstore",
+        "wikidata": "Q4816566",
+        "regex": "Atlantic Superstore",
+        "provinces": ["NB", "NS", "PE"],
+    },
+    {
+        "slug": "dominion",
+        "brand_name": "Dominion",
+        "wikidata": "Q5291079",
+        "regex": "^Dominion$",
+        "provinces": ["NL"],
+    },
+]
 
 
-def discover_loblaw_spiders(base_url):
-  # Check stats.json to find exact spider filenames present in this run
-  stats_url = f"{base_url}/stats.json"
-  try:
-    stats = fetch_json(stats_url, retries=2, timeout=30)
-    results = stats.get("results") or stats
-    if isinstance(results, dict):
-      matches = [
-          name
-          for name in results.keys()
-          if any(k in name.lower() for k in ("loblaw", "atlantic", "dominion"))
-          and "us" not in name.lower()
-      ]
-      if matches:
-        print(f"Discovered spiders in stats.json: {matches}")
-        return matches
-  except Exception as e:
-    print(f"Could not read stats.json ({e}), using known Loblaw spider names...")
+def fetch_overpass(query: str) -> dict:
+    data = urllib.parse.urlencode({"data": query}).encode("utf-8")
+    headers = {"User-Agent": "SaveRouteDirectories/1.0"}
+    last_err = None
 
-  return [
-      "loblaw_ca",
-      "loblaws_ca",
-      "loblaw_companies_ca",
-      "atlanticsuperstore_ca",
-      "dominion_stores_ca",
-  ]
+    for endpoint in OVERPASS_ENDPOINTS:
+        try:
+            req = urllib.request.Request(endpoint, data=data, headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            last_err = exc
+            time.sleep(2)
+
+    raise RuntimeError(f"All Overpass endpoints failed: {last_err}")
 
 
-def main():
-  print("Checking latest AllThePlaces run for Atlantic Superstore & Dominion...")
-  latest = fetch_json(ATP_LATEST_URL)
-  output_url = latest.get("output_url", "")
-  if not output_url:
-    raise ValueError("Missing output_url in AllThePlaces latest.json")
-
-  base_url = output_url.rsplit("/", 1)[0]
-  spiders = discover_loblaw_spiders(base_url)
-
-  atlantic_stores = []
-  dominion_stores = []
-  seen_keys = set()
-
-  for spider in spiders:
-    geojson_url = f"{base_url}/output/{spider}.geojson"
-    try:
-      print(f"Fetching {geojson_url}...")
-      geojson = fetch_json(geojson_url, retries=2, timeout=60)
-    except Exception as e:
-      print(f"Skipping {spider}: {e}")
-      continue
-
-    for feat in geojson.get("features", []):
-      props = feat.get("properties") or {}
-      raw_name = (props.get("name") or props.get("brand") or "").strip()
-      lower_name = raw_name.lower()
-
-      if "atlantic superstore" in lower_name or "atlanticsuperstore" in spider.lower():
-        banner = "Atlantic Superstore"
-      elif "dominion" in lower_name or "dominion" in spider.lower():
-        banner = "Dominion"
-      else:
-        continue
-
-      ref = str(props.get("ref") or "").strip()
-      address = (props.get("addr:street_address") or "").strip().title()
-      city = (props.get("addr:city") or "").strip().title()
-      province = (props.get("addr:state") or "").strip().upper()
-      postal_code = (
-          (props.get("addr:postcode") or "").strip().replace(" ", "")
-      )
-      phone = format_phone(props.get("phone"))
-
-      if not address or not city:
-        continue
-      if banner == "Dominion" and province and province != "NL":
-        continue
-
-      dedup_key = (
-          f"{banner}-{ref}"
-          if ref
-          else f"{banner}|{address.lower()}|{city.lower()}"
-      )
-      if dedup_key in seen_keys:
-        continue
-      seen_keys.add(dedup_key)
-
-      entry = {
-          "business": banner,
-          "city": city,
-          "province": province,
-          "address": address,
-          "postal_code": postal_code,
-          "phone": phone,
-      }
-      if banner == "Atlantic Superstore":
-        atlantic_stores.append(entry)
-      else:
-        dominion_stores.append(entry)
-
-  if not atlantic_stores and not dominion_stores:
-    raise RuntimeError(
-        "No Atlantic Superstore or Dominion records found in AllThePlaces."
+def build_query(brand: dict) -> str:
+    prov_filters = "".join(
+        f'area["ISO3166-2"="CA-{p}"]->.a_{p};' for p in brand["provinces"]
     )
+    union_parts = []
+    for p in brand["provinces"]:
+        union_parts.append(
+            f'nwr(area.a_{p})["shop"~"supermarket|grocery"]["brand:wikidata"="{brand["wikidata"]}"];'
+        )
+        union_parts.append(
+            f'nwr(area.a_{p})["shop"~"supermarket|grocery"]["name"~"{brand["regex"]}",i];'
+        )
+    union_block = "\n  ".join(union_parts)
 
-  for group in (atlantic_stores, dominion_stores):
-    group.sort(key=lambda x: (x["province"], x["city"], x["address"]))
+    return f"""
+[out:json][timeout:60];
+{prov_filters}
+(
+  {union_block}
+);
+out center tags;
+""".strip()
 
-  os.makedirs("data", exist_ok=True)
 
-  with open(
-      "data/atlantic-superstore-businesses.json", "w", encoding="utf-8"
-  ) as f:
-    json.dump(atlantic_stores, f, indent=2, ensure_ascii=False)
+def format_records(elements: list, default_brand: str) -> list:
+    seen = set()
+    records = []
 
-  with open("data/dominion-businesses.json", "w", encoding="utf-8") as f:
-    json.dump(dominion_stores, f, indent=2, ensure_ascii=False)
+    for el in elements:
+        osm_key = f"{el.get('type')}/{el.get('id')}"
+        if osm_key in seen:
+            continue
+        seen.add(osm_key)
 
-  print(
-      f"Successfully saved {len(atlantic_stores)} Atlantic Superstore and"
-      f" {len(dominion_stores)} Dominion locations."
-  )
+        tags = el.get("tags", {})
+        lat = el.get("lat") or el.get("center", {}).get("lat")
+        lon = el.get("lon") or el.get("center", {}).get("lon")
+        if lat is None or lon is None:
+            continue
+
+        housenumber = tags.get("addr:housenumber", "").strip()
+        street = tags.get("addr:street", "").strip()
+        address = " ".join(part for part in [housenumber, street] if part)
+
+        city = tags.get("addr:city", "").strip()
+        province = tags.get("addr:province") or tags.get("addr:state") or ""
+        postal_code = tags.get("addr:postcode", "").strip()
+
+        record = {
+            "id": osm_key,
+            "name": tags.get("name", default_brand).strip(),
+            "brand": default_brand,
+            "category": "Grocery",
+            "address": address,
+            "city": city,
+            "province": province.strip(),
+            "postal_code": postal_code,
+            "phone": (tags.get("phone") or tags.get("contact:phone") or "").strip(),
+            "website": (tags.get("website") or tags.get("contact:website") or "").strip(),
+            "hours": tags.get("opening_hours", "").strip(),
+            "lat": round(float(lat), 6),
+            "lng": round(float(lon), 6),
+            "source": "OpenStreetMap",
+        }
+        records.append(record)
+
+    records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
+    return records
+
+
+def main() -> None:
+    for out_dir in OUTPUT_DIRS:
+        os.makedirs(out_dir, exist_ok=True)
+
+    for brand in BRANDS:
+        query = build_query(brand)
+        raw = fetch_overpass(query)
+        records = format_records(raw.get("elements", []), brand["brand_name"])
+
+        if not records:
+            raise RuntimeError(f"0 records returned for {brand['brand_name']}; aborting overwrite.")
+
+        filename = f"{brand['slug']}-businesses.json"
+        for out_dir in OUTPUT_DIRS:
+            out_path = os.path.join(out_dir, filename)
+            with open(out_path, "w", encoding="utf-8") as f:
+                json.dump(records, f, indent=2, ensure_ascii=False)
+            print(f"Wrote {len(records)} records to {out_path}")
+
+        time.sleep(2)
 
 
 if __name__ == "__main__":
-  main()
+    main()
