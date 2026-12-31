@@ -1,18 +1,19 @@
-import gzip
 import json
 import os
 import time
-import urllib.request
+import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 
-HEADERS = {
+LOBLAW_API_URL = "https://pcexpress.ca"
+ATP_LATEST_URL = "https://openaddresses.io"
+
+BASE_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/json",
-    "Site-Banner": "superstore",
+    "Origin": "https://atlanticsuperstore.ca",
+    "Referer": "https://atlanticsuperstore.ca",
 }
-
-LOBLAW_ENDPOINT = "https://pcexpress.ca"
 
 BRANDS = [
     {
@@ -32,29 +33,23 @@ BRANDS = [
 ]
 
 
-def fetch_json(url: str, extra_headers: dict | None = None):
-    req_headers = dict(HEADERS)
-    if extra_headers:
-        req_headers.update(extra_headers)
-    req = urllib.request.Request(url, headers=req_headers)
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        raw = resp.read()
-        if raw[:2] == b"\x1f\x8b":
-            raw = gzip.decompress(raw)
-        return json.loads(raw.decode("utf-8"))
-
-
 def fetch_from_loblaw(brand: dict) -> list:
     records = []
     seen = set()
 
     for banner in brand["banner_ids"]:
+        headers = {**BASE_HEADERS, "Site-Banner": banner}
         try:
-            data = fetch_json(
-                f"{LOBLAW_ENDPOINT}?bannerIds={banner}",
-                {"Site-Banner": banner},
+            resp = requests.get(
+                LOBLAW_API_URL,
+                params={"bannerIds": banner},
+                headers=headers,
+                timeout=45,
             )
-        except Exception:
+            resp.raise_for_status()
+            data = resp.json()
+        except Exception as exc:
+            print(f"Loblaw API request failed for banner '{banner}': {exc}")
             continue
 
         locations = data if isinstance(data, list) else data.get("locations", [])
@@ -75,10 +70,6 @@ def fetch_from_loblaw(brand: dict) -> list:
             if lat is None or lng is None:
                 continue
 
-            street = (addr.get("line1") or addr.get("streetAddress") or "").strip()
-            city = (addr.get("town") or addr.get("city") or "").strip()
-            postal = (addr.get("postalCode") or "").strip()
-
             records.append(
                 {
                     "id": f"loblaw-{store_id}",
@@ -86,10 +77,10 @@ def fetch_from_loblaw(brand: dict) -> list:
                     "name": (loc.get("name") or brand["brand_name"]).strip(),
                     "brand": brand["brand_name"],
                     "category": "Grocery",
-                    "address": street,
-                    "city": city,
+                    "address": (addr.get("line1") or addr.get("streetAddress") or "").strip(),
+                    "city": (addr.get("town") or addr.get("city") or "").strip(),
                     "province": prov,
-                    "postal_code": postal,
+                    "postal_code": (addr.get("postalCode") or "").strip(),
                     "phone": (loc.get("phoneNumber") or "").strip(),
                     "website": (loc.get("url") or "").strip(),
                     "lat": round(float(lat), 6),
@@ -102,7 +93,10 @@ def fetch_from_loblaw(brand: dict) -> list:
 
 
 def fetch_from_alltheplaces(brand: dict) -> list:
-    latest = fetch_json("https://openaddresses.io")
+    resp = requests.get(ATP_LATEST_URL, timeout=30)
+    resp.raise_for_status()
+    latest = resp.json()
+
     output_url = latest.get("output_url", "")
     base_url = output_url.rsplit("/", 1)[0]
 
@@ -112,8 +106,11 @@ def fetch_from_alltheplaces(brand: dict) -> list:
     for spider in brand["atp_spiders"]:
         url = f"{base_url}/output/{spider}.geojson"
         try:
-            geojson = fetch_json(url)
-        except Exception:
+            g_resp = requests.get(url, timeout=45)
+            g_resp.raise_for_status()
+            geojson = g_resp.json()
+        except Exception as exc:
+            print(f"AllThePlaces spider '{spider}' unavailable: {exc}")
             continue
 
         for feat in geojson.get("features", []):
@@ -161,7 +158,7 @@ def main() -> None:
     for brand in BRANDS:
         records = fetch_from_loblaw(brand)
         if not records:
-            print(f"Loblaw endpoint returned 0 for {brand['brand_name']}, trying AllThePlaces latest...")
+            print(f"Falling back to AllThePlaces latest run for {brand['brand_name']}...")
             records = fetch_from_alltheplaces(brand)
 
         if not records:
