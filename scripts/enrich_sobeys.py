@@ -109,7 +109,7 @@ def fetch_sobeys_page_details(session: requests.Session, rec: dict) -> None:
             rec["phone"] = format_phone(p_match.group(1))
 
     day_pairs = re.findall(
-        r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*[:\-]?\s*([0-9]{1,2}:[0-9]{2}\s*[ap]\.?m\.?\s*(?:to|-|–)\s*[0-9]{1,2}:[0-9]{2}\s*[ap]\.?m\.?|Closed)",
+        r"\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b[\s:\-\|]*([0-9]{1,2}:[0-9]{2}\s*(?:[ap]\.?m\.?|[AP]M)\s*(?:to|-|–|—)\s*[0-9]{1,2}:[0-9]{2}\s*(?:[ap]\.?m\.?|[AP]M)|Closed)",
         text,
         flags=re.I,
     )
@@ -129,6 +129,8 @@ def main() -> None:
         records = json.load(f)
 
     dir_rows = fetch_directory_rows()
+    print(f"StoreLocators rows fetched: {len(dir_rows)}", flush=True)
+
     for rec in records:
         rec.setdefault("opening_hours", "")
         if rec.get("phone"):
