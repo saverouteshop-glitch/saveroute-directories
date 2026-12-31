@@ -1,30 +1,35 @@
-import asyncio
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import html
 import json
 import os
 import re
 import time
+import urllib.parse
 import requests
-from playwright.async_api import async_playwright
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
+YP_SEARCH_BASE = "https://" + "www.yellowpages.ca/search/si/1"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "application/json,*/*;q=0.8",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
+    "Accept-Language": "en-CA,en;q=0.9",
 }
 
 BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
+        "yp_query": "Atlantic Superstore",
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
+        "yp_query": "Dominion",
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
@@ -55,83 +60,147 @@ def format_phone(raw_phone: str) -> str:
     return (raw_phone or "").strip()
 
 
-def parse_rendered_text(text: str) -> tuple[str, str]:
-    clean = re.sub(r"\s+", " ", text or "").strip()
+def extract_street_number(address: str) -> str:
+    m = re.match(r"^\s*(\d+)", address or "")
+    return m.group(1) if m else ""
 
-    phone = ""
-    phone_match = re.search(
-        r"(?:Store\s+Telephone|Store\s*(?:&|and)\s*PC\s*Express\s*phone|Telephone)\s*[:\-]?\s*(\+?1?[\s\-\.\(\)]*\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})",
-        clean,
-        flags=re.I,
+
+def parse_yp_hours(raw_hours: object) -> str:
+    if isinstance(raw_hours, list):
+        return "; ".join(str(h).strip() for h in raw_hours if str(h).strip())
+    if isinstance(raw_hours, str):
+        return raw_hours.strip()
+    return ""
+
+
+def lookup_city_listings(session: requests.Session, brand_query: str, city: str, province: str) -> list[dict]:
+    q_term = urllib.parse.quote(brand_query)
+    loc_term = urllib.parse.quote(f"{city} {province}")
+    url = f"{YP_SEARCH_BASE}/{q_term}/{loc_term}"
+
+    try:
+        resp = session.get(url, timeout=20)
+        if not resp.ok:
+            return []
+    except Exception:
+        return []
+
+    listings = []
+
+    # 1. Extract structured JSON-LD LocalBusiness / GroceryStore items from YellowPages results
+    ld_blocks = re.findall(
+        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+        resp.text,
+        flags=re.S | re.I,
     )
-    if phone_match:
-        phone = format_phone(phone_match.group(1))
+    for block in ld_blocks:
+        try:
+            data = json.loads(block.strip())
+        except Exception:
+            continue
 
-    hours = ""
-    days_matches = re.findall(
-        r"(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s*[:\-]?\s*([0-9]{1,2}:[0-9]{2}\s*[AP]M\s*(?:-|to|–)\s*[0-9]{1,2}:[0-9]{2}\s*[AP]M|Closed)",
-        clean,
-        flags=re.I,
+        candidates = []
+        if isinstance(data, list):
+            candidates.extend(data)
+        elif isinstance(data, dict):
+            candidates.append(data)
+            if isinstance(data.get("itemListElement"), list):
+                for el in data["itemListElement"]:
+                    if isinstance(el, dict) and isinstance(el.get("item"), dict):
+                        candidates.append(el["item"])
+
+        for item in candidates:
+            if not isinstance(item, dict):
+                continue
+            name = str(item.get("name") or "")
+            if "superstore" not in name.lower() and "dominion" not in name.lower():
+                continue
+            addr = item.get("address") or {}
+            street = str(addr.get("streetAddress") or "")
+            postal = str(addr.get("postalCode") or "").replace(" ", "").upper()
+            phone = format_phone(str(item.get("telephone") or ""))
+            hours = parse_yp_hours(item.get("openingHours"))
+            if phone or hours:
+                listings.append(
+                    {
+                        "street_num": extract_street_number(street),
+                        "postal": postal,
+                        "phone": phone,
+                        "hours": hours,
+                    }
+                )
+
+    # 2. Also scan HTML listing cards for data-phone / tel links + address snippets
+    card_blocks = re.findall(
+        r'class="listing__content__wrapper"(.*?)</div>\s*</div>\s*</div>',
+        resp.text,
+        flags=re.S | re.I,
     )
-    if days_matches:
-        seen_days = {}
-        for day, span in days_matches:
-            key = day[:3].capitalize()
-            if key not in seen_days:
-                seen_days[key] = "Closed" if "closed" in span.lower() else re.sub(r"\s+", " ", span).strip()
-        if seen_days:
-            hours = "; ".join(f"{d}: {s}" for d, s in seen_days.items())
+    for card in card_blocks:
+        clean_card = html.unescape(re.sub(r"<[^>]+>", " ", card))
+        clean_card = re.sub(r"\s+", " ", clean_card)
+        if "superstore" not in clean_card.lower() and "dominion" not in clean_card.lower():
+            continue
+        p_match = re.search(r"(\d{3}[\-\.\s]\d{3}[\-\.\s]\d{4})", clean_card)
+        pc_match = re.search(r"\b([A-Z]\d[A-Z]\s*\d[A-Z]\d)\b", clean_card, re.I)
+        num_match = re.search(r"\b(\d{1,5})\s+[A-Za-z]", clean_card)
+        if p_match:
+            listings.append(
+                {
+                    "street_num": num_match.group(1) if num_match else "",
+                    "postal": pc_match.group(1).replace(" ", "").upper() if pc_match else "",
+                    "phone": format_phone(p_match.group(1)),
+                    "hours": "",
+                }
+            )
 
-    return phone, hours
+    return listings
 
 
-async def enrich_with_browser(records: list) -> list:
+def enrich_all_records(records: list, brand: dict) -> list:
     for rec in records:
         rec.setdefault("opening_hours", "")
 
-    sem = asyncio.Semaphore(5)
+    # Group by (city, province) so we only make ~40 search requests instead of 63+
+    city_keys = sorted({(r["city"], r["province"]) for r in records if r.get("city") and r.get("province")})
+    city_cache: dict[tuple[str, str], list[dict]] = {}
 
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
-        context = await browser.new_context(
-            user_agent=HEADERS["User-Agent"],
-            locale="en-CA",
-        )
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            future_map = {
+                pool.submit(lookup_city_listings, session, brand["yp_query"], city, prov): (city, prov)
+                for city, prov in city_keys
+            }
+            for fut in as_completed(future_map):
+                key = future_map[fut]
+                city_cache[key] = fut.result()
 
-        # Block images/fonts/media to keep page loads fast
-        await context.route(
-            "**/*",
-            lambda route: route.abort()
-            if route.request.resource_type in {"image", "media", "font"}
-            else route.continue_(),
-        )
+    for rec in records:
+        key = (rec.get("city", ""), rec.get("province", ""))
+        candidates = city_cache.get(key, [])
+        if not candidates:
+            continue
 
-        async def process_record(rec: dict) -> None:
-            url = rec.get("website", "").strip()
-            if not url:
-                return
-            async with sem:
-                page = await context.new_page()
-                try:
-                    await page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                    try:
-                        await page.wait_for_selector("text=/Sunday|Monday|Telephone/i", timeout=8000)
-                    except Exception:
-                        await page.wait_for_timeout(2500)
+        rec_postal = (rec.get("postal_code") or "").replace(" ", "").upper()
+        rec_num = extract_street_number(rec.get("address") or "")
 
-                    body_text = await page.inner_text("body")
-                    phone, hours = parse_rendered_text(body_text)
-                    if phone:
-                        rec["phone"] = phone
-                    if hours:
-                        rec["opening_hours"] = hours
-                except Exception:
-                    pass
-                finally:
-                    await page.close()
+        best = None
+        for cand in candidates:
+            if rec_postal and cand["postal"] and rec_postal == cand["postal"]:
+                best = cand
+                break
+            if rec_num and cand["street_num"] and rec_num == cand["street_num"]:
+                best = cand
+                break
+        if not best and len(candidates) == 1:
+            best = candidates[0]
 
-        await asyncio.gather(*(process_record(r) for r in records))
-        await browser.close()
+        if best:
+            if best["phone"] and not rec.get("phone"):
+                rec["phone"] = best["phone"]
+            if best["hours"] and not rec.get("opening_hours"):
+                rec["opening_hours"] = best["hours"]
 
     return records
 
@@ -203,45 +272,3 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                     "postal_code": (props.get("addr:postcode") or "").strip(),
                     "phone": format_phone(props.get("phone") or ""),
                     "opening_hours": (props.get("opening_hours") or "").strip(),
-                    "website": (props.get("website") or "").strip(),
-                    "lat": round(float(coords[1]), 6),
-                    "lng": round(float(coords[0]), 6),
-                    "source": "AllThePlaces",
-                }
-            )
-
-    return records
-
-
-def main() -> None:
-    for out_dir in OUTPUT_DIRS:
-        os.makedirs(out_dir, exist_ok=True)
-
-    for brand in BRANDS:
-        print(f"Fetching {brand['brand_name']} from AllThePlaces stats...")
-        records = fetch_from_alltheplaces_stats(brand)
-
-        if not records:
-            raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
-
-        print(f"Rendering official pages for {len(records)} {brand['brand_name']} stores...")
-        records = asyncio.run(enrich_with_browser(records))
-
-        enriched_phones = sum(1 for r in records if r.get("phone"))
-        enriched_hours = sum(1 for r in records if r.get("opening_hours"))
-        print(f"Enriched {enriched_phones}/{len(records)} phones and {enriched_hours}/{len(records)} hours for {brand['brand_name']}")
-
-        records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
-        filename = f"{brand['slug']}-businesses.json"
-
-        for out_dir in OUTPUT_DIRS:
-            out_path = os.path.join(out_dir, filename)
-            with open(out_path, "w", encoding="utf-8") as f:
-                json.dump(records, f, indent=2, ensure_ascii=False)
-            print(f"Wrote {len(records)} records to {out_path}")
-
-        time.sleep(1)
-
-
-if __name__ == "__main__":
-    main()
