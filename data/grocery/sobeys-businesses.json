@@ -9,7 +9,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/296500226",
     "latitude": 51.15523,
-    "longitude": -114.0577683
+    "longitude": -114.0577683,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/298502014",
     "latitude": 50.978593,
-    "longitude": -114.013673
+    "longitude": -114.013673,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/298520391",
     "latitude": 51.0479541,
-    "longitude": -114.1867775
+    "longitude": -114.1867775,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -45,7 +48,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/380298698",
     "latitude": 43.9121782,
-    "longitude": -79.4487906
+    "longitude": -79.4487906,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -54,10 +58,11 @@
     "province": "NB",
     "address": "1380 Mountain Road",
     "postal_code": "E1C2T6",
-    "phone": "506 858-8283",
+    "phone": "506-858-8283",
     "source_url": "https://www.sobeys.com/stores/sobeys-mountain-road",
     "latitude": 46.1092537,
-    "longitude": -64.8322443
+    "longitude": -64.8322443,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -66,10 +71,11 @@
     "province": "NS",
     "address": "955 Bedford Highway",
     "postal_code": "B4A1A9",
-    "phone": "902 835-3335",
+    "phone": "902-835-3335",
     "source_url": "https://www.sobeys.com/stores/sobeys-bedford/",
     "latitude": 44.7150996,
-    "longitude": -63.6757688
+    "longitude": -63.6757688,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/574044214",
     "latitude": 51.1242274,
-    "longitude": -114.2488972
+    "longitude": -114.2488972,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -90,10 +97,11 @@
     "province": "ON",
     "address": "22 Balliol Street",
     "postal_code": "M4S1C1",
-    "phone": "416 485-1022",
+    "phone": "416-485-1022",
     "source_url": "https://www.openstreetmap.org/node/582753955",
     "latitude": 43.6978473,
-    "longitude": -79.3955072
+    "longitude": -79.3955072,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -102,10 +110,11 @@
     "province": "NS",
     "address": "2 Forest Hills Parkway",
     "postal_code": "B2W5G7",
-    "phone": "902 435-3909",
+    "phone": "902-435-3909",
     "source_url": "https://www.sobeys.com/en/stores/sobeys-cole-harbour/?f=789",
     "latitude": 44.6723601,
-    "longitude": -63.491987
+    "longitude": -63.491987,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -117,7 +126,8 @@
     "phone": "",
     "source_url": "https://www.sobeys.com/",
     "latitude": 49.8525743,
-    "longitude": -97.1649954
+    "longitude": -97.1649954,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1071837751",
     "latitude": 43.8460835,
-    "longitude": -79.4607236
+    "longitude": -79.4607236,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -138,10 +149,11 @@
     "province": "NS",
     "address": "6990 Mumford Road",
     "postal_code": "B3L4W4",
-    "phone": "902 454-7277",
+    "phone": "902-454-7277",
     "source_url": "https://www.sobeys.com/",
     "latitude": 44.6462743,
-    "longitude": -63.6199245
+    "longitude": -63.6199245,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -153,7 +165,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1373422521",
     "latitude": 44.6979068,
-    "longitude": -63.6868714
+    "longitude": -63.6868714,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -162,10 +175,11 @@
     "province": "NS",
     "address": "279 Herring Cove Road",
     "postal_code": "B3P1M2",
-    "phone": "902 477-2817",
+    "phone": "902-477-2817",
     "source_url": "https://www.sobeys.com/en/stores/sobeys-herring-cove-rd/",
     "latitude": 44.6173899,
-    "longitude": -63.6163077
+    "longitude": -63.6163077,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -174,10 +188,11 @@
     "province": "ON",
     "address": "225 Edward Street",
     "postal_code": "P1P1K8",
-    "phone": "705 684-8302",
+    "phone": "705-684-8302",
     "source_url": "https://www.openstreetmap.org/node/1864630037",
     "latitude": 44.907664,
-    "longitude": -79.3708698
+    "longitude": -79.3708698,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -186,10 +201,11 @@
     "province": "NS",
     "address": "269 Highway 214",
     "postal_code": "B2S1K1",
-    "phone": "902 883-8111",
+    "phone": "902-883-8111",
     "source_url": "https://www.sobeys.com/stores/sobeys-elmsdale-elmsdale-shopping-centre/",
     "latitude": 44.9766653,
-    "longitude": -63.5056158
+    "longitude": -63.5056158,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -198,10 +214,11 @@
     "province": "AB",
     "address": "4227 75 Avenue",
     "postal_code": "T9V2E9",
-    "phone": "780 871-0955",
+    "phone": "780-871-0955",
     "source_url": "https://www.sobeys.com/en/stores/sobeys-lloydminster/",
     "latitude": 53.276018,
-    "longitude": -110.0530294
+    "longitude": -110.0530294,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -213,7 +230,8 @@
     "phone": "",
     "source_url": "https://www.sobeys.com/stores/sobeys-milton",
     "latitude": 43.4889684,
-    "longitude": -79.8582826
+    "longitude": -79.8582826,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -222,10 +240,11 @@
     "province": "NS",
     "address": "250 Prince Street",
     "postal_code": "B1P5K6",
-    "phone": "902 562-1762",
+    "phone": "902-562-1762",
     "source_url": "https://www.openstreetmap.org/node/3472240626",
     "latitude": 46.1384071,
-    "longitude": -60.1876212
+    "longitude": -60.1876212,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -234,10 +253,11 @@
     "province": "NS",
     "address": "349 LaHave Street",
     "postal_code": "B4V3A2",
-    "phone": "902 543-9244",
+    "phone": "902-543-9244",
     "source_url": "https://www.sobeys.com/stores/sobeys-bridgewater",
     "latitude": 44.3768366,
-    "longitude": -64.5141835
+    "longitude": -64.5141835,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -246,10 +266,11 @@
     "province": "AB",
     "address": "2335 162 Avenue SW",
     "postal_code": "T2Y4S6",
-    "phone": "403 873-9202",
+    "phone": "403-873-9202",
     "source_url": "https://www.openstreetmap.org/node/4747208355",
     "latitude": 50.9061613,
-    "longitude": -114.1129333
+    "longitude": -114.1129333,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -258,10 +279,11 @@
     "province": "ON",
     "address": "5150 Innes Road",
     "postal_code": "K4A0G4",
-    "phone": "613 590-7144",
+    "phone": "613-590-7144",
     "source_url": "https://www.openstreetmap.org/node/4784909437",
     "latitude": 45.4693182,
-    "longitude": -75.4559865
+    "longitude": -75.4559865,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -273,7 +295,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4954869656",
     "latitude": 44.655159,
-    "longitude": -63.5308512
+    "longitude": -63.5308512,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -282,10 +305,11 @@
     "province": "AB",
     "address": "4410 48 Street",
     "postal_code": "T7Z1L4",
-    "phone": "780 968-4024",
+    "phone": "780-968-4024",
     "source_url": "https://www.openstreetmap.org/node/5526583339",
     "latitude": 53.5346916,
-    "longitude": -114.0038931
+    "longitude": -114.0038931,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -294,10 +318,11 @@
     "province": "ON",
     "address": "1035 Bronte St S",
     "postal_code": "L9T8X3",
-    "phone": "905 636-7521",
+    "phone": "905-636-7521",
     "source_url": "https://www.sobeys.com/",
     "latitude": 43.4889684,
-    "longitude": -79.8582826
+    "longitude": -79.8582826,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -306,10 +331,11 @@
     "province": "AB",
     "address": "7415 Ray Nelson Drive",
     "postal_code": "T9V2X1",
-    "phone": "780 875-7117",
+    "phone": "780-875-7117",
     "source_url": "https://liquor.sobeys.com/stores/lloydminster/",
     "latitude": 53.2772886,
-    "longitude": -110.0532785
+    "longitude": -110.0532785,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -318,10 +344,11 @@
     "province": "AB",
     "address": "3601 51 Avenue",
     "postal_code": "T9V2C3",
-    "phone": "780 871-0567",
+    "phone": "780-871-0567",
     "source_url": "https://liquor.sobeys.com/stores/lloydminster-36-st/",
     "latitude": 53.2709739,
-    "longitude": -110.0076954
+    "longitude": -110.0076954,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -330,10 +357,11 @@
     "province": "ON",
     "address": "3300 Bloor Street West",
     "postal_code": "M8X2X9",
-    "phone": "416 233-3058",
+    "phone": "416-233-3058",
     "source_url": "https://www.sobeys.com/stores/sobeys-bloor-and-islington/",
     "latitude": 43.645222,
-    "longitude": -79.5231736
+    "longitude": -79.5231736,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -342,10 +370,11 @@
     "province": "NS",
     "address": "65 Marketway Lane",
     "postal_code": "B3T0J5",
-    "phone": "902 876-1490",
+    "phone": "902-876-1490",
     "source_url": "https://www.sobeys.com/stores/sobeys-timberlea/",
     "latitude": 44.6370498,
-    "longitude": -63.7167492
+    "longitude": -63.7167492,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -357,7 +386,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7341061352",
     "latitude": 45.3580929,
-    "longitude": -75.9338473
+    "longitude": -75.9338473,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -369,7 +399,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7369433855",
     "latitude": 44.2828414,
-    "longitude": -78.3504724
+    "longitude": -78.3504724,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -381,7 +412,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7613431902",
     "latitude": 44.7103113,
-    "longitude": -63.5685726
+    "longitude": -63.5685726,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -393,7 +425,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8797027786",
     "latitude": 51.1112638,
-    "longitude": -114.0398913
+    "longitude": -114.0398913,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -402,10 +435,11 @@
     "province": "SK",
     "address": "440 King Street",
     "postal_code": "S4A2B4",
-    "phone": "306 637-2550",
+    "phone": "306-637-2550",
     "source_url": "https://www.sobeys.com/en/stores/sobeys-estevan/",
     "latitude": 49.1454926,
-    "longitude": -102.979776
+    "longitude": -102.979776,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -417,7 +451,8 @@
     "phone": "",
     "source_url": "https://liquor.sobeys.com/stores/sobeys-liquor-royal-oak/",
     "latitude": 51.1519498,
-    "longitude": -114.2146645
+    "longitude": -114.2146645,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -429,7 +464,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/20623899",
     "latitude": 44.77185,
-    "longitude": -63.6951981
+    "longitude": -63.6951981,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -438,10 +474,11 @@
     "province": "ON",
     "address": "2451 Danforth Avenue",
     "postal_code": "M4C1L1",
-    "phone": "416 698-6868",
+    "phone": "416-698-6868",
     "source_url": "https://www.openstreetmap.org/way/24985307",
     "latitude": 43.687304,
-    "longitude": -79.303906
+    "longitude": -79.303906,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -453,7 +490,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/26296502",
     "latitude": 44.7040612,
-    "longitude": -63.8599707
+    "longitude": -63.8599707,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -465,7 +503,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/28331647",
     "latitude": 46.2462682,
-    "longitude": -63.1329715
+    "longitude": -63.1329715,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -477,7 +516,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/42778639",
     "latitude": 53.453614,
-    "longitude": -113.4215523
+    "longitude": -113.4215523,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -486,10 +526,11 @@
     "province": "AB",
     "address": "688 Wye Road",
     "postal_code": "T8B6G3",
-    "phone": "780 416-7920",
+    "phone": "780-416-7920",
     "source_url": "https://www.sobeys.com/en/stores/sobeys-nottingham/",
     "latitude": 53.512877,
-    "longitude": -113.271423
+    "longitude": -113.271423,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -498,10 +539,11 @@
     "province": "AB",
     "address": "688 A Wye Road",
     "postal_code": "T8A6G3",
-    "phone": "780 416-2970",
+    "phone": "780-416-2970",
     "source_url": "https://liquor.sobeys.com/stores/nottingham/",
     "latitude": 53.512523,
-    "longitude": -113.2730195
+    "longitude": -113.2730195,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -513,7 +555,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/51056463",
     "latitude": 53.5184658,
-    "longitude": -113.5125066
+    "longitude": -113.5125066,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -522,10 +565,11 @@
     "province": "NB",
     "address": "501 Regis Street",
     "postal_code": "E1A1Y2",
-    "phone": "506 382-0470",
+    "phone": "506-382-0470",
     "source_url": "https://www.sobeys.com/stores/sobeys-regis-street",
     "latitude": 46.0983634,
-    "longitude": -64.7583125
+    "longitude": -64.7583125,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -534,10 +578,11 @@
     "province": "NS",
     "address": "720 Central Avenue",
     "postal_code": "B0P1N0",
-    "phone": "902 765-4033",
+    "phone": "902-765-4033",
     "source_url": "https://www.sobeys.com/stores/sobeys-greenwood/",
     "latitude": 44.967546,
-    "longitude": -64.9385593
+    "longitude": -64.9385593,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -549,7 +594,8 @@
     "phone": "",
     "source_url": "https://www.sobeys.com/stores/sobeys-highland/",
     "latitude": 43.4397613,
-    "longitude": -80.5093524
+    "longitude": -80.5093524,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -558,10 +604,11 @@
     "province": "ON",
     "address": "814 Durham Street",
     "postal_code": "",
-    "phone": "519 395-0022",
+    "phone": "519-395-0022",
     "source_url": "https://www.openstreetmap.org/way/179308998",
     "latitude": 44.1705515,
-    "longitude": -81.6162848
+    "longitude": -81.6162848,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -573,7 +620,8 @@
     "phone": "",
     "source_url": "https://www.sobeys.com/en/home.aspx;sobeys.com",
     "latitude": 46.0492507,
-    "longitude": -64.7950463
+    "longitude": -64.7950463,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -585,7 +633,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/181683761",
     "latitude": 44.6534031,
-    "longitude": -63.599282
+    "longitude": -63.599282,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -597,7 +646,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/182128125",
     "latitude": 50.7034843,
-    "longitude": -113.9737585
+    "longitude": -113.9737585,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -606,10 +656,11 @@
     "province": "SK",
     "address": "9801 Territorial Drive",
     "postal_code": "S9A3Z8",
-    "phone": "306 445-1934",
+    "phone": "306-445-1934",
     "source_url": "https://www.openstreetmap.org/way/183211920",
     "latitude": 52.7925758,
-    "longitude": -108.3036525
+    "longitude": -108.3036525,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -621,7 +672,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/205665510",
     "latitude": 53.473552,
-    "longitude": -113.3913099
+    "longitude": -113.3913099,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -633,7 +685,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/205665515",
     "latitude": 53.4733058,
-    "longitude": -113.392894
+    "longitude": -113.392894,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -642,10 +695,11 @@
     "province": "AB",
     "address": "3715 47 Avenue",
     "postal_code": "T4S0C8",
-    "phone": "403 887-3982",
+    "phone": "403-887-3982",
     "source_url": "https://www.sobeys.com/",
     "latitude": 52.3038286,
-    "longitude": -114.0775987
+    "longitude": -114.0775987,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -657,7 +711,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/261468510",
     "latitude": 51.0372224,
-    "longitude": -113.96084
+    "longitude": -113.96084,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -666,10 +721,11 @@
     "province": "ON",
     "address": "247 Mill Street",
     "postal_code": "L0M1B1",
-    "phone": "705 424-1588",
+    "phone": "705-424-1588",
     "source_url": "https://www.sobeys.com/stores/sobeys-angus/",
     "latitude": 44.3282891,
-    "longitude": -79.8905595
+    "longitude": -79.8905595,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -678,10 +734,11 @@
     "province": "AB",
     "address": "13504 Victoria Trail NW",
     "postal_code": "T5A5B9",
-    "phone": "780 473-3111",
+    "phone": "780-473-3111",
     "source_url": "https://www.openstreetmap.org/way/295601885",
     "latitude": 53.5977145,
-    "longitude": -113.3887494
+    "longitude": -113.3887494,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -690,10 +747,11 @@
     "province": "AB",
     "address": "6380 50 Avenue",
     "postal_code": "T4N4C6",
-    "phone": "403 347-4600",
+    "phone": "403-347-4600",
     "source_url": "https://www.openstreetmap.org/way/298840180",
     "latitude": 52.2867578,
-    "longitude": -113.8161256
+    "longitude": -113.8161256,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -702,10 +760,11 @@
     "province": "AB",
     "address": "590 Baseline Road",
     "postal_code": "T8H1Y4",
-    "phone": "780 417-0461",
+    "phone": "780-417-0461",
     "source_url": "https://www.sobeys.com/stores/sobeys-lakeland-ridge/",
     "latitude": 53.5425645,
-    "longitude": -113.2648285
+    "longitude": -113.2648285,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -714,10 +773,11 @@
     "province": "AB",
     "address": "100 Ranch Market",
     "postal_code": "T1P0A5",
-    "phone": "403 934-4512",
+    "phone": "403-934-4512",
     "source_url": "https://www.openstreetmap.org/way/308951950",
     "latitude": 51.0395538,
-    "longitude": -113.3801812
+    "longitude": -113.3801812,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -726,10 +786,11 @@
     "province": "NB",
     "address": "77 Filles de Jesus Ave",
     "postal_code": "E1A9G6",
-    "phone": "506 855-6761",
+    "phone": "506-855-6761",
     "source_url": "https://www.sobeys.com/stores/sobeys-elmwood-drive",
     "latitude": 46.122718,
-    "longitude": -64.7681755
+    "longitude": -64.7681755,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -741,7 +802,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/316712151",
     "latitude": 54.4296566,
-    "longitude": -110.2064762
+    "longitude": -110.2064762,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -753,7 +815,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/320156554",
     "latitude": 53.4228781,
-    "longitude": -113.5143554
+    "longitude": -113.5143554,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -765,7 +828,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/321208048",
     "latitude": 53.4539446,
-    "longitude": -113.4231112
+    "longitude": -113.4231112,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -777,7 +841,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/358577221",
     "latitude": 44.6724404,
-    "longitude": -63.5399192
+    "longitude": -63.5399192,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -789,7 +854,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/359227310",
     "latitude": 51.2611704,
-    "longitude": -114.0044141
+    "longitude": -114.0044141,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -798,10 +864,11 @@
     "province": "NS",
     "address": "287 Lacewood Drive",
     "postal_code": "B3M3Y7",
-    "phone": "902 457-2102",
+    "phone": "902-457-2102",
     "source_url": "https://www.openstreetmap.org/way/362973469",
     "latitude": 44.6629183,
-    "longitude": -63.6575627
+    "longitude": -63.6575627,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -813,7 +880,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/363363486",
     "latitude": 44.6742775,
-    "longitude": -63.5832451
+    "longitude": -63.5832451,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -822,10 +890,11 @@
     "province": "NS",
     "address": "985 Prince Street",
     "postal_code": "B2N1H7",
-    "phone": "902 895-9579",
+    "phone": "902-895-9579",
     "source_url": "https://www.sobeys.com/stores/sobeys-robie-st/",
     "latitude": 45.3653885,
-    "longitude": -63.2713059
+    "longitude": -63.2713059,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -837,7 +906,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/403687848",
     "latitude": 44.6935775,
-    "longitude": -63.4970431
+    "longitude": -63.4970431,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -846,10 +916,11 @@
     "province": "NS",
     "address": "293 South Foord Street",
     "postal_code": "B0K1S0",
-    "phone": "902 755-1830",
+    "phone": "902-755-1830",
     "source_url": "https://www.sobeys.com/stores/sobeys-stellarton/",
     "latitude": 45.5561263,
-    "longitude": -62.6598672
+    "longitude": -62.6598672,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -861,7 +932,8 @@
     "phone": "",
     "source_url": "https://www.sobeys.com/stores/sobeys-northfield/",
     "latitude": 43.4988514,
-    "longitude": -80.5495997
+    "longitude": -80.5495997,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -870,10 +942,11 @@
     "province": "AB",
     "address": "2425 17 Street NW",
     "postal_code": "T6T0Y2",
-    "phone": "587 463-5893",
+    "phone": "587-463-5893",
     "source_url": "https://liquor.sobeys.com/stores/tamarack/",
     "latitude": 53.455859,
-    "longitude": -113.3669601
+    "longitude": -113.3669601,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -885,7 +958,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/484113377",
     "latitude": 50.8973252,
-    "longitude": -113.9411521
+    "longitude": -113.9411521,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -897,7 +971,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/491377368",
     "latitude": 52.0866861,
-    "longitude": -106.6250744
+    "longitude": -106.6250744,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/491377369",
     "latitude": 52.0863779,
-    "longitude": -106.6233754
+    "longitude": -106.6233754,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -921,7 +997,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/506050927",
     "latitude": 44.6792713,
-    "longitude": -63.5378288
+    "longitude": -63.5378288,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -930,10 +1007,11 @@
     "province": "AB",
     "address": "11 Westway Drive",
     "postal_code": "T7X0K7",
-    "phone": "780 962-4121",
+    "phone": "780-962-4121",
     "source_url": "https://www.openstreetmap.org/way/560604729",
     "latitude": 53.5423559,
-    "longitude": -113.9257273
+    "longitude": -113.9257273,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -942,10 +1020,11 @@
     "province": "AB",
     "address": "5309 Ellerslie Road SW",
     "postal_code": "T6X1A4",
-    "phone": "780 450-0007",
+    "phone": "780-450-0007",
     "source_url": "https://www.sobeys.com/stores/sobeys-walker/",
     "latitude": 53.4242234,
-    "longitude": -113.4251857
+    "longitude": -113.4251857,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -954,10 +1033,11 @@
     "province": "ON",
     "address": "2276 Tenth Line Road",
     "postal_code": "K4A0X4",
-    "phone": "613 590-9179",
+    "phone": "613-590-9179",
     "source_url": "https://www.sobeys.com/stores/sobeys-orleans",
     "latitude": 45.4521801,
-    "longitude": -75.4850915
+    "longitude": -75.4850915,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -969,7 +1049,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/679185756",
     "latitude": 51.2905887,
-    "longitude": -114.0246212
+    "longitude": -114.0246212,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -981,7 +1062,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/680502040",
     "latitude": 51.2912811,
-    "longitude": -114.0247918
+    "longitude": -114.0247918,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -993,7 +1075,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/743345669",
     "latitude": 51.2703736,
-    "longitude": -113.995242
+    "longitude": -113.995242,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1005,7 +1088,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/951676878",
     "latitude": 45.7055191,
-    "longitude": -73.7210073
+    "longitude": -73.7210073,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1014,10 +1098,11 @@
     "province": "PE",
     "address": "531 Main Street",
     "postal_code": "C0A1R0",
-    "phone": "902 838-3388",
+    "phone": "902-838-3388",
     "source_url": "https://www.sobeys.com/stores/sobeys-montague",
     "latitude": 46.1680034,
-    "longitude": -62.6505662
+    "longitude": -62.6505662,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1026,10 +1111,11 @@
     "province": "ON",
     "address": "44 Livingston Avenue",
     "postal_code": "L3M1L1",
-    "phone": "905 945-9973",
+    "phone": "905-945-9973",
     "source_url": "https://www.sobeys.com/",
     "latitude": 43.1975028,
-    "longitude": -79.5682948
+    "longitude": -79.5682948,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1038,10 +1124,11 @@
     "province": "NS",
     "address": "68 Robie Street",
     "postal_code": "B2N1L1",
-    "phone": "902 893-9388",
+    "phone": "902-893-9388",
     "source_url": "https://www.openstreetmap.org/way/1342232468",
     "latitude": 45.3662454,
-    "longitude": -63.3124965
+    "longitude": -63.3124965,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1053,7 +1140,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1343096405",
     "latitude": 45.0661384,
-    "longitude": -64.4445301
+    "longitude": -64.4445301,
+    "opening_hours": ""
   },
   {
     "business": "Sobeys",
@@ -1065,6 +1153,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/relation/16161401",
     "latitude": 44.7786176,
-    "longitude": -63.6696426
+    "longitude": -63.6696426,
+    "opening_hours": ""
   }
 ]
