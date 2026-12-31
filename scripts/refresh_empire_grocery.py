@@ -8,6 +8,7 @@ import requests
 OUTPUT_DIRS = ["data", "data/grocery"]
 ATP_LATEST_URL = "https://openaddresses.io"
 SL_BASE = "https://storelocators.com"
+TIMEOUT = (10, 15)
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -17,64 +18,31 @@ HEADERS = {
 
 BRANDS = [
     {
-        "slug": "sobeys",
-        "brand_name": "Sobeys",
-        "directory_urls": [
-            f"{SL_BASE}/sobeys",
-            f"{SL_BASE}/sobeys/nova-scotia",
-            f"{SL_BASE}/sobeys/new-brunswick",
-            f"{SL_BASE}/sobeys/prince-edward-island",
-            f"{SL_BASE}/sobeys/newfoundland-and-labrador",
-            f"{SL_BASE}/sobeys/ontario",
-            f"{SL_BASE}/sobeys/manitoba",
-            f"{SL_BASE}/sobeys/saskatchewan",
-            f"{SL_BASE}/sobeys/alberta",
-            f"{SL_BASE}/sobeys/british-columbia",
-        ],
-        "spider_keywords": ("sobeys", "empire"),
-        "name_keywords": ("sobeys",),
-        "exclude_keywords": ("sobeys liquor", "sobeys pharmacy", "sobeys express"),
+        "slug": "atlantic-superstore",
+        "brand_name": "Atlantic Superstore",
+        "directory_url": f"{SL_BASE}/real_atlantic_superstore",
+        "provinces": {"NB", "NS", "PE"},
+        "keywords": ("atlantic superstore", "superstore"),
     },
     {
-        "slug": "foodland",
-        "brand_name": "Foodland",
-        "directory_urls": [
-            f"{SL_BASE}/foodland",
-            f"{SL_BASE}/foodland/ontario",
-            f"{SL_BASE}/foodland/nova-scotia",
-            f"{SL_BASE}/foodland/new-brunswick",
-            f"{SL_BASE}/foodland/newfoundland-and-labrador",
-            f"{SL_BASE}/foodland/prince-edward-island",
-        ],
-        "spider_keywords": ("foodland", "sobeys", "empire"),
-        "name_keywords": ("foodland",),
-        "exclude_keywords": ("foodland liquor",),
+        "slug": "dominion",
+        "brand_name": "Dominion",
+        "directory_url": f"{SL_BASE}/dominion/newfoundland-and-labrador",
+        "provinces": {"NL"},
+        "keywords": ("dominion",),
     },
 ]
 
 PROVINCE_MAP = {
-    "ALBERTA": "AB",
-    "BRITISH COLUMBIA": "BC",
-    "COLOMBIE-BRITANNIQUE": "BC",
-    "MANITOBA": "MB",
     "NEW BRUNSWICK": "NB",
     "NOUVEAU-BRUNSWICK": "NB",
-    "NEWFOUNDLAND AND LABRADOR": "NL",
-    "TERRE-NEUVE-ET-LABRADOR": "NL",
     "NOVA SCOTIA": "NS",
     "NOUVELLE-ÉCOSSE": "NS",
-    "NORTHWEST TERRITORIES": "NT",
-    "NUNAVUT": "NU",
-    "ONTARIO": "ON",
     "PRINCE EDWARD ISLAND": "PE",
     "ÎLE-DU-PRINCE-ÉDOUARD": "PE",
-    "QUEBEC": "QC",
-    "QUÉBEC": "QC",
-    "SASKATCHEWAN": "SK",
-    "YUKON": "YT",
+    "NEWFOUNDLAND AND LABRADOR": "NL",
+    "TERRE-NEUVE-ET-LABRADOR": "NL",
 }
-
-PROVINCE_CODES = set(PROVINCE_MAP.values())
 
 def normalize_province(raw: str) -> str:
     val = (raw or "").strip().upper()
@@ -102,69 +70,50 @@ def extract_street_number(address: str) -> str:
     m = re.match(r"^\s*(\d+)", address or "")
     return m.group(1) if m else ""
 
-def fetch_directory_rows(urls: list[str]) -> list[dict]:
+def fetch_directory_rows(url: str) -> list[dict]:
+    print(f"Fetching directory: {url}", flush=True)
+    resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+    resp.raise_for_status()
+
     rows = []
-    seen = set()
-    for url in urls:
-        try:
-            resp = requests.get(url, headers=HEADERS, timeout=30)
-            if not resp.ok:
-                continue
-        except Exception:
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.S | re.I):
+        cells = [
+            re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", td))).strip()
+            for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)
+        ]
+        if len(cells) < 7:
             continue
-
-        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.S | re.I):
-            cells = [
-                re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", td))).strip()
-                for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)
-            ]
-            if len(cells) < 7:
-                continue
-            postal = cells[4].replace(" ", "").upper()
-            if not re.match(r"^[A-Z]\d[A-Z]\d[A-Z]\d$", postal):
-                continue
-            prov = normalize_province(cells[3])
-            if prov not in PROVINCE_CODES:
-                continue
-            key = f"{postal}-{cells[1].strip().lower()}"
-            if key in seen:
-                continue
-            seen.add(key)
-
-            lat_m = re.search(r'data-lat=["\']([0-9\.\-]+)["\']', tr)
-            lng_m = re.search(r'data-lng=["\']([0-9\.\-]+)["\']', tr)
-
-            rows.append({
-                "name": cells[0].strip(),
-                "address": cells[1].strip(),
-                "street_num": extract_street_number(cells[1]),
-                "city": cells[2].strip(),
-                "province": prov,
-                "postal": postal,
-                "phone": format_phone(cells[6]),
-                "hours": format_hours(cells[7] if len(cells) > 7 else ""),
-                "lat": round(float(lat_m.group(1)), 6) if lat_m else 0.0,
-                "lng": round(float(lng_m.group(1)), 6) if lng_m else 0.0,
-            })
+        postal = cells[4].replace(" ", "").upper()
+        if not re.match(r"^[A-Z]\d[A-Z]\d[A-Z]\d$", postal):
+            continue
+        rows.append({
+            "street_num": extract_street_number(cells[1]),
+            "city": cells[2].strip().lower(),
+            "province": normalize_province(cells[3]),
+            "postal": postal,
+            "phone": format_phone(cells[6]),
+            "hours": format_hours(cells[7] if len(cells) > 7 else ""),
+        })
     return rows
 
 def fetch_from_alltheplaces_stats(brand: dict) -> list[dict]:
-    latest = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=30).json()
+    print(f"Checking AllThePlaces manifest for {brand['brand_name']}...", flush=True)
+    latest = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=TIMEOUT).json()
     run_base = latest.get("output_url", "").rsplit("/", 1)[0]
     stats_url = latest.get("stats_url") or f"{run_base}/stats.json"
-    s_resp = requests.get(stats_url, headers=HEADERS, timeout=30)
+    s_resp = requests.get(stats_url, headers=HEADERS, timeout=TIMEOUT)
     results = (s_resp.json().get("results") if isinstance(s_resp.json(), dict) else s_resp.json()) if s_resp.ok else []
 
     spider_names = [
         e.get("spider") or e.get("name") or ""
         for e in (results if isinstance(results, list) else [])
-        if any(k in (e.get("spider") or e.get("name") or "").lower() for k in brand["spider_keywords"])
+        if any(k in (e.get("spider") or e.get("name") or "").lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic"))
     ]
 
     records, seen = [], set()
     for spider in dict.fromkeys(spider_names):
         try:
-            g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=60)
+            g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=TIMEOUT)
             if not g_resp.ok or not g_resp.text.strip():
                 continue
             geojson = g_resp.json()
@@ -177,13 +126,10 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list[dict]:
             if len(coords) < 2:
                 continue
             prov = normalize_province(props.get("addr:state") or "")
-            if prov not in PROVINCE_CODES:
+            if prov not in brand["provinces"]:
                 continue
             raw_name = (props.get("name") or props.get("brand") or "").strip()
-            low_name = raw_name.lower()
-            if not any(k in low_name for k in brand["name_keywords"]):
-                continue
-            if any(ex in low_name for ex in brand["exclude_keywords"]):
+            if not any(k in raw_name.lower() for k in brand["keywords"]):
                 continue
             ref = str(props.get("ref") or f"{coords[1]},{coords[0]}")
             if ref in seen:
@@ -208,12 +154,15 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list[dict]:
             })
     return records
 
-def build_brand_records(brand: dict) -> list[dict]:
-    atp_records = fetch_from_alltheplaces_stats(brand)
-    dir_rows = fetch_directory_rows(brand["directory_urls"])
-
-    if atp_records:
-        for rec in atp_records:
+def main() -> None:
+    for out_dir in OUTPUT_DIRS:
+        os.makedirs(out_dir, exist_ok=True)
+    for brand in BRANDS:
+        records = fetch_from_alltheplaces_stats(brand)
+        if not records:
+            raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
+        dir_rows = fetch_directory_rows(brand["directory_url"])
+        for rec in records:
             rec_postal = (rec.get("postal_code") or "").replace(" ", "").upper()
             rec_num = extract_street_number(rec.get("address") or "")
             rec_city = (rec.get("city") or "").strip().lower()
@@ -222,7 +171,7 @@ def build_brand_records(brand: dict) -> list[dict]:
             match = next((r for r in dir_rows if rec_postal and r["postal"] == rec_postal), None)
             if not match:
                 match = next(
-                    (r for r in dir_rows if r["province"] == rec_prov and r["city"].lower() == rec_city and rec_num and r["street_num"] == rec_num),
+                    (r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city and rec_num and r["street_num"] == rec_num),
                     None,
                 )
             if match:
@@ -230,24 +179,16 @@ def build_brand_records(brand: dict) -> list[dict]:
                     rec["phone"] = match["phone"]
                 if match["hours"]:
                     rec["opening_hours"] = match["hours"]
-        return atp_records
 
-    fallback_records = []
-    for idx, row in enumerate(dir_rows, start=1):
-        low_name = row["name"].lower()
-        if any(ex in low_name for ex in brand["exclude_keywords"]):
-            continue
-        formatted_pc = f"{row['postal'][:3]} {row['postal'][3:]}"
-        fallback_records.append({
-            "id": f"{brand['slug']}-{row['postal'].lower()}-{idx}",
-            "store_number": "",
-            "name": row["name"] or f"{brand['brand_name']} {row['city']}",
-            "brand": brand["brand_name"],
-            "category": "Grocery",
-            "address": row["address"],
-            "city": row["city"],
-            "province": row["province"],
-            "postal_code": formatted_pc,
-            "phone": row["phone"],
-            "opening_hours": row["hours"],
-            "website": "",
+        phones = sum(1 for r in records if r.get("phone"))
+        hours = sum(1 for r in records if r.get("opening_hours"))
+        print(f"{brand['brand_name']}: {len(records)} stores | {phones} phones | {hours} hours", flush=True)
+        records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
+        for out_dir in OUTPUT_DIRS:
+            out_path = os.path.join(out_dir, f"{brand['slug']}-businesses.json")
+            with open(out_path, "w", encoding="utf-8") as f:
+                json.dump(records, f, indent=2, ensure_ascii=False)
+        time.sleep(1)
+
+if __name__ == "__main__":
+    main()
