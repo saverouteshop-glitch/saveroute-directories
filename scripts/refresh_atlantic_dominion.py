@@ -1,20 +1,18 @@
-from concurrent.futures import ThreadPoolExecutor, as_completed
-import html
+import asyncio
 import json
 import os
 import re
 import time
 import requests
+from playwright.async_api import async_playwright
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
-JINA_PREFIX = "https://" + "r.jina.ai/"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
-    "Accept-Language": "en-CA,en;q=0.9",
+    "Accept": "application/json,*/*;q=0.8",
 }
 
 BRANDS = [
@@ -57,83 +55,83 @@ def format_phone(raw_phone: str) -> str:
     return (raw_phone or "").strip()
 
 
-def extract_phone_and_hours(raw_content: str) -> tuple[str, str]:
-    text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_content, flags=re.S | re.I)
-    text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    text = re.sub(r"\s+", " ", text).strip()
+def parse_rendered_text(text: str) -> tuple[str, str]:
+    clean = re.sub(r"\s+", " ", text or "").strip()
 
     phone = ""
     phone_match = re.search(
-        r"(?:Store\s+Telephone|Store\s*(?:&|and)\s*PC\s*Express\s*phone)\s*[:\-]?\s*(\+?1?[\s\-\.\(\)]*\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})",
-        text,
+        r"(?:Store\s+Telephone|Store\s*(?:&|and)\s*PC\s*Express\s*phone|Telephone)\s*[:\-]?\s*(\+?1?[\s\-\.\(\)]*\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})",
+        clean,
         flags=re.I,
     )
     if phone_match:
         phone = format_phone(phone_match.group(1))
 
     hours = ""
-    store_hours_block = re.search(
-        r"Store\s+Hours.*?Weekly\s+Hours\s*(.*?)(?:Pharmacy\s+Hours|Optical\s+Hours|Medical\s+clinic|Specsavers|View\s+Store\s+Flyer|Store\s+Telephone)",
-        text,
+    days_matches = re.findall(
+        r"(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s*[:\-]?\s*([0-9]{1,2}:[0-9]{2}\s*[AP]M\s*(?:-|to|–)\s*[0-9]{1,2}:[0-9]{2}\s*[AP]M|Closed)",
+        clean,
         flags=re.I,
     )
-    if store_hours_block:
-        days_matches = re.findall(
-            r"(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s*:\s*([0-9]{1,2}:[0-9]{2}\s*[AP]M\s*-\s*[0-9]{1,2}:[0-9]{2}\s*[AP]M|CLOSED(?:\s*-\s*CLOSED)?)",
-            store_hours_block.group(1),
-            flags=re.I,
-        )
-        if days_matches:
-            formatted_days = []
-            for day, span in days_matches:
-                clean_span = "Closed" if "CLOSED" in span.upper() else re.sub(r"\s+", " ", span).strip()
-                formatted_days.append(f"{day[:3]}: {clean_span}")
-            hours = "; ".join(formatted_days)
-
-    if not hours:
-        meta_hours = re.search(r"Hours:\s*Store\s*\(([^)]+)\)", text, flags=re.I)
-        if meta_hours:
-            hours = meta_hours.group(1).strip()
+    if days_matches:
+        seen_days = {}
+        for day, span in days_matches:
+            key = day[:3].capitalize()
+            if key not in seen_days:
+                seen_days[key] = "Closed" if "closed" in span.lower() else re.sub(r"\s+", " ", span).strip()
+        if seen_days:
+            hours = "; ".join(f"{d}: {s}" for d, s in seen_days.items())
 
     return phone, hours
 
 
-def enrich_store_details(session: requests.Session, record: dict) -> dict:
-    url = record.get("website", "").strip()
-    if not url:
-        return record
-
-    # Try direct URL first, then Jina rendered markdown proxy if blocked/empty
-    attempts = [url, f"{JINA_PREFIX}{url}"]
-    for target in attempts:
-        try:
-            resp = session.get(target, timeout=25)
-            if resp.status_code != 200 or "404 |" in resp.text:
-                continue
-            phone, hours = extract_phone_and_hours(resp.text)
-            if phone:
-                record["phone"] = phone
-            if hours:
-                record["opening_hours"] = hours
-            if phone or hours:
-                break
-        except Exception:
-            continue
-
-    return record
-
-
-def enrich_all_records(records: list) -> list:
+async def enrich_with_browser(records: list) -> list:
     for rec in records:
         rec.setdefault("opening_hours", "")
 
-    with requests.Session() as session:
-        session.headers.update(HEADERS)
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            futures = [pool.submit(enrich_store_details, session, rec) for rec in records]
-            for fut in as_completed(futures):
-                fut.result()
+    sem = asyncio.Semaphore(5)
+
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        context = await browser.new_context(
+            user_agent=HEADERS["User-Agent"],
+            locale="en-CA",
+        )
+
+        # Block images/fonts/media to keep page loads fast
+        await context.route(
+            "**/*",
+            lambda route: route.abort()
+            if route.request.resource_type in {"image", "media", "font"}
+            else route.continue_(),
+        )
+
+        async def process_record(rec: dict) -> None:
+            url = rec.get("website", "").strip()
+            if not url:
+                return
+            async with sem:
+                page = await context.new_page()
+                try:
+                    await page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                    try:
+                        await page.wait_for_selector("text=/Sunday|Monday|Telephone/i", timeout=8000)
+                    except Exception:
+                        await page.wait_for_timeout(2500)
+
+                    body_text = await page.inner_text("body")
+                    phone, hours = parse_rendered_text(body_text)
+                    if phone:
+                        rec["phone"] = phone
+                    if hours:
+                        rec["opening_hours"] = hours
+                except Exception:
+                    pass
+                finally:
+                    await page.close()
+
+        await asyncio.gather(*(process_record(r) for r in records))
+        await browser.close()
 
     return records
 
@@ -226,8 +224,8 @@ def main() -> None:
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
 
-        print(f"Enriching phone and hours for {len(records)} {brand['brand_name']} stores...")
-        records = enrich_all_records(records)
+        print(f"Rendering official pages for {len(records)} {brand['brand_name']} stores...")
+        records = asyncio.run(enrich_with_browser(records))
 
         enriched_phones = sum(1 for r in records if r.get("phone"))
         enriched_hours = sum(1 for r in records if r.get("opening_hours"))
