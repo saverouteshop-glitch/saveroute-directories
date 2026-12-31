@@ -1,13 +1,16 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
 import os
 import re
 import time
+import urllib.parse
 import requests
 
 SOBEYS_PATH = "data/grocery/sobeys-businesses.json"
-SL_BASE = "https://storelocators.com"
-TIMEOUT = (10, 15)
+SL_BASE = urllib.parse.urlunparse(("https", "https://storelocators.com", "/store-lists", "", "", ""))
+JINA_PREFIX = urllib.parse.urlunparse(("https", "r.jina.ai", "/", "", "", ""))
+TIMEOUT = (10, 20)
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -26,6 +29,8 @@ DIRECTORY_URLS = [
     f"{SL_BASE}/sobeys/saskatchewan",
     f"{SL_BASE}/sobeys/alberta",
     f"{SL_BASE}/sobeys/british-columbia",
+    f"{SL_BASE}/sobeys-liquor",
+    f"{SL_BASE}/sobeys-urban-fresh",
 ]
 
 PROVINCE_MAP = {
@@ -48,18 +53,8 @@ def format_phone(raw_phone: str) -> str:
         digits = digits[1:]
     return f"{digits[:3]}-{digits[3:6]}-{digits[6:]}" if len(digits) == 10 else (raw_phone or "").strip()
 
-def format_hours(raw_hours: str) -> str:
-    clean = re.sub(r"\s+", " ", (raw_hours or "")).strip()
-    if not clean:
-        return ""
-    clean = re.sub(r"\s*SatClosed\b", "", clean, flags=re.I)
-    clean = re.sub(r"(?<=[0-9APMapm])\s+(?=(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat))", "; ", clean)
-    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?:–|-)(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1–\2 ", clean)
-    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1 ", clean)
-    return clean.strip(" ;")
-
 def extract_street_number(address: str) -> str:
-    m = re.match(r"^\s*(\d+)", address or "")
+    m = re.search(r"\b(\d{1,6})\b", address or "")
     return m.group(1) if m else ""
 
 def fetch_directory_rows() -> list[dict]:
@@ -92,9 +87,39 @@ def fetch_directory_rows() -> list[dict]:
                 "province": prov,
                 "postal": postal,
                 "phone": format_phone(cells[6]),
-                "hours": format_hours(cells[7] if len(cells) > 7 else ""),
             })
     return rows
+
+def fetch_sobeys_page_details(session: requests.Session, rec: dict) -> None:
+    src = (rec.get("source_url") or "").strip()
+    if "sobeys.com" not in src or "/stores/" not in src:
+        return
+    clean_url = src.split(";")[0].split("?")[0]
+    try:
+        resp = session.get(f"{JINA_PREFIX}{clean_url}", timeout=TIMEOUT)
+        if not resp.ok or len(resp.text) < 300:
+            return
+    except Exception:
+        return
+
+    text = re.sub(r"\s+", " ", resp.text)
+    if not rec.get("phone"):
+        p_match = re.search(r"(?:Phone|Tel)[:\s]*\+?1?[\s\-\.\(\)]*(\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})", text, flags=re.I)
+        if p_match:
+            rec["phone"] = format_phone(p_match.group(1))
+
+    day_pairs = re.findall(
+        r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*[:\-]?\s*([0-9]{1,2}:[0-9]{2}\s*[ap]\.?m\.?\s*(?:to|-|–)\s*[0-9]{1,2}:[0-9]{2}\s*[ap]\.?m\.?|Closed)",
+        text,
+        flags=re.I,
+    )
+    if day_pairs:
+        seen_d = {}
+        for d, h in day_pairs:
+            k = d[:3].capitalize()
+            if k not in seen_d:
+                seen_d[k] = re.sub(r"\s+", " ", h).strip()
+        rec["opening_hours"] = "; ".join(f"{k}: {v}" for k, v in seen_d.items())
 
 def main() -> None:
     if not os.path.exists(SOBEYS_PATH):
@@ -104,8 +129,6 @@ def main() -> None:
         records = json.load(f)
 
     dir_rows = fetch_directory_rows()
-    print(f"Loaded {len(records)} existing Sobeys records and {len(dir_rows)} directory rows", flush=True)
-
     for rec in records:
         rec.setdefault("opening_hours", "")
         if rec.get("phone"):
@@ -126,12 +149,15 @@ def main() -> None:
             city_matches = [r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city]
             if len(city_matches) == 1:
                 match = city_matches[0]
+        if match and match["phone"] and not rec.get("phone"):
+            rec["phone"] = match["phone"]
 
-        if match:
-            if match["phone"] and not rec.get("phone"):
-                rec["phone"] = match["phone"]
-            if match["hours"] and not rec.get("opening_hours"):
-                rec["opening_hours"] = match["hours"]
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futures = [pool.submit(fetch_sobeys_page_details, session, r) for r in records]
+            for fut in as_completed(futures):
+                fut.result()
 
     phones = sum(1 for r in records if r.get("phone"))
     hours = sum(1 for r in records if r.get("opening_hours"))
