@@ -9,6 +9,7 @@ import requests
 OUTPUT_DIRS = ["data", "data/grocery"]
 
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
+JINA_PREFIX = "https://" + "r.jina.ai/"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -20,16 +21,12 @@ BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "base_url": "https://" + "www.atlanticsuperstore.ca/en/store-locator/details",
-        "id_ranges": [range(300, 450), range(800, 1000)],
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "base_url": "https://" + "www.newfoundlandgrocerystores.ca/en/store-locator/details",
-        "id_ranges": [range(850, 1000)],
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
@@ -60,14 +57,12 @@ def format_phone(raw_phone: str) -> str:
     return (raw_phone or "").strip()
 
 
-def extract_phone_and_hours_from_html(raw_html: str) -> tuple[str, str]:
-    # Strip tags into normalized plain text so we can match rendered sections cleanly
-    text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.S | re.I)
+def extract_phone_and_hours(raw_content: str) -> tuple[str, str]:
+    text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_content, flags=re.S | re.I)
     text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
     text = re.sub(r"\s+", " ", text).strip()
 
-    # 1. Extract Store Telephone (e.g., "Store Telephone 9028881581" or "Store & PC Express phone 9028881581")
     phone = ""
     phone_match = re.search(
         r"(?:Store\s+Telephone|Store\s*(?:&|and)\s*PC\s*Express\s*phone)\s*[:\-]?\s*(\+?1?[\s\-\.\(\)]*\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})",
@@ -77,7 +72,6 @@ def extract_phone_and_hours_from_html(raw_html: str) -> tuple[str, str]:
     if phone_match:
         phone = format_phone(phone_match.group(1))
 
-    # 2. Extract Weekly Store Hours block
     hours = ""
     store_hours_block = re.search(
         r"Store\s+Hours.*?Weekly\s+Hours\s*(.*?)(?:Pharmacy\s+Hours|Optical\s+Hours|Medical\s+clinic|Specsavers|View\s+Store\s+Flyer|Store\s+Telephone)",
@@ -97,7 +91,6 @@ def extract_phone_and_hours_from_html(raw_html: str) -> tuple[str, str]:
                 formatted_days.append(f"{day[:3]}: {clean_span}")
             hours = "; ".join(formatted_days)
 
-    # Fallback to meta description summary if Weekly Hours block wasn't matched
     if not hours:
         meta_hours = re.search(r"Hours:\s*Store\s*\(([^)]+)\)", text, flags=re.I)
         if meta_hours:
@@ -111,17 +104,14 @@ def enrich_store_details(session: requests.Session, record: dict) -> dict:
     if not url:
         return record
 
-    # Try both /en/store-locator/details/{id} and /store-locator/details/{id}
-    candidate_urls = [url]
-    if "/en/store-locator/" in url:
-        candidate_urls.append(url.replace("/en/store-locator/", "/store-locator/"))
-
-    for target_url in candidate_urls:
+    # Try direct URL first, then Jina rendered markdown proxy if blocked/empty
+    attempts = [url, f"{JINA_PREFIX}{url}"]
+    for target in attempts:
         try:
-            resp = session.get(target_url, timeout=15)
+            resp = session.get(target, timeout=25)
             if resp.status_code != 200 or "404 |" in resp.text:
                 continue
-            phone, hours = extract_phone_and_hours_from_html(resp.text)
+            phone, hours = extract_phone_and_hours(resp.text)
             if phone:
                 record["phone"] = phone
             if hours:
@@ -140,7 +130,7 @@ def enrich_all_records(records: list) -> list:
 
     with requests.Session() as session:
         session.headers.update(HEADERS)
-        with ThreadPoolExecutor(max_workers=10) as pool:
+        with ThreadPoolExecutor(max_workers=6) as pool:
             futures = [pool.submit(enrich_store_details, session, rec) for rec in records]
             for fut in as_completed(futures):
                 fut.result()
@@ -158,18 +148,15 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
     stats_url = latest.get("stats_url") or f"{run_base}/stats.json"
 
     spider_names = []
-    try:
-        s_resp = requests.get(stats_url, headers=HEADERS, timeout=30)
-        if s_resp.ok:
-            stats_data = s_resp.json()
-            results = stats_data.get("results") if isinstance(stats_data, dict) else stats_data
-            if isinstance(results, list):
-                for entry in results:
-                    name = entry.get("spider") or entry.get("name") or ""
-                    if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
-                        spider_names.append(name)
-    except Exception as exc:
-        print(f"Could not read ATP stats.json: {exc}")
+    s_resp = requests.get(stats_url, headers=HEADERS, timeout=30)
+    if s_resp.ok:
+        stats_data = s_resp.json()
+        results = stats_data.get("results") if isinstance(stats_data, dict) else stats_data
+        if isinstance(results, list):
+            for entry in results:
+                name = entry.get("spider") or entry.get("name") or ""
+                if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
+                    spider_names.append(name)
 
     records = []
     seen = set()
@@ -239,7 +226,7 @@ def main() -> None:
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
 
-        print(f"Enriching phone and hours from official store pages for {len(records)} {brand['brand_name']} stores...")
+        print(f"Enriching phone and hours for {len(records)} {brand['brand_name']} stores...")
         records = enrich_all_records(records)
 
         enriched_phones = sum(1 for r in records if r.get("phone"))
