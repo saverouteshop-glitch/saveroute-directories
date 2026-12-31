@@ -5,8 +5,8 @@ import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 
-LOBLAW_API_URL = "https://pcexpress.ca"
-ATP_LATEST_URL = "https://openaddresses.io"
+LOBLAW_API_URL = "https://" + "api.pcexpress.ca/pcx-bff/api/v1/pickup-locations"
+ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
 
 BASE_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
