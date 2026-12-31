@@ -7,8 +7,8 @@ import urllib.parse
 import requests
 
 SOBEYS_PATH = "data/grocery/sobeys-businesses.json"
-JINA_PREFIX = "https://jina.ai"
-YP_BASE = "https://yellowpages.ca"
+JINA_PREFIX = urllib.parse.urlunparse(("https", "r.jina.ai", "/", "", "", ""))
+YP_BASE = urllib.parse.urlunparse(("https", "www.yellowpages.ca", "/search/si/1", "", "", ""))
 TIMEOUT = (10, 25)
 
 HEADERS = {
@@ -53,7 +53,6 @@ def enrich_single_store(session: requests.Session, rec: dict) -> None:
     street_num = extract_street_number(address)
     postal = (rec.get("postal_code") or "").replace(" ", "").upper()
 
-    # 1. Try official sobeys.com page first if present
     src = (rec.get("source_url") or "").strip()
     if "sobeys.com" in src and "/stores/" in src:
         clean_url = src.split(";")[0].split("?")[0]
@@ -75,7 +74,6 @@ def enrich_single_store(session: requests.Session, rec: dict) -> None:
     if rec.get("phone") and rec.get("opening_hours"):
         return
 
-    # 2. Query YellowPages.ca via Jina Reader proxy
     q_what = urllib.parse.quote(name)
     q_where = urllib.parse.quote(f"{city} {prov}".strip())
     yp_url = f"{YP_BASE}/{q_what}/{q_where}"
@@ -88,18 +86,14 @@ def enrich_single_store(session: requests.Session, rec: dict) -> None:
 
     lines = resp.text.splitlines()
     for idx, line in enumerate(lines):
-        low = line.lower()
-        if "sobeys" not in low:
+        if "sobeys" not in line.lower():
             continue
         window = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 12)])
         win_compact_pc = re.sub(r"\s+", "", window).upper()
 
-        matched = False
-        if postal and postal in win_compact_pc:
-            matched = True
-        elif street_num and re.search(rf"\b{re.escape(street_num)}\b", window):
-            matched = True
-
+        matched = bool(postal and postal in win_compact_pc) or bool(
+            street_num and re.search(rf"\b{re.escape(street_num)}\b", window)
+        )
         if not matched:
             continue
 
