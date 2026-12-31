@@ -3,6 +3,14 @@
     "business": "Shoppers Drug Mart",
     "city": "TORONTO",
     "province": "ON",
+    "address": "2206 LAKE SHORE BLVD WEST",
+    "postal_code": "M8V1A4",
+    "phone": "+1 416-259-1330"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "TORONTO",
+    "province": "ON",
     "address": "2223 BLOOR ST. W",
     "postal_code": "M6S1N7",
     "phone": "+1 416-769-1105"

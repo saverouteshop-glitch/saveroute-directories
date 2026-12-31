@@ -1,6 +1,14 @@
 [
   {
     "business": "Shoppers Drug Mart",
+    "city": "KING CITY",
+    "province": "ON",
+    "address": "2140 KING ROAD",
+    "postal_code": "L7B1L5",
+    "phone": "+1 905-833-1368"
+  },
+  {
+    "business": "Shoppers Drug Mart",
     "city": "KINGSTON",
     "province": "ON",
     "address": "1011 PRINCESS STREET",
@@ -2590,13 +2598,5 @@
     "address": "220 YONGE ST",
     "postal_code": "M5B2H1",
     "phone": "+1 416-979-9373"
-  },
-  {
-    "business": "Shoppers Drug Mart",
-    "city": "TORONTO",
-    "province": "ON",
-    "address": "2206 LAKE SHORE BLVD WEST",
-    "postal_code": "M8V1A4",
-    "phone": "+1 416-259-1330"
   }
 ]

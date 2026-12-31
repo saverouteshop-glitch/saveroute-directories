@@ -1379,6 +1379,14 @@
     "business": "Shoppers Drug Mart",
     "city": "BURNABY",
     "province": "BC",
+    "address": "4112 LOUGHEED HWY",
+    "postal_code": "V5C0P1",
+    "phone": "+1 604-678-3669"
+  },
+  {
+    "business": "Shoppers Drug Mart",
+    "city": "BURNABY",
+    "province": "BC",
     "address": "4303 HASTINGS STREET",
     "postal_code": "V5C2J7",
     "phone": "+1 604-298-4101"
@@ -2590,13 +2598,5 @@
     "address": "382 MAIN STREET",
     "postal_code": "R5G1Z1",
     "phone": "+1 204-326-3747"
-  },
-  {
-    "business": "Shoppers Drug Mart",
-    "city": "TEULON",
-    "province": "MB",
-    "address": "44 MAIN STREET",
-    "postal_code": "R0C3B0",
-    "phone": "+1 204-886-2814"
   }
 ]

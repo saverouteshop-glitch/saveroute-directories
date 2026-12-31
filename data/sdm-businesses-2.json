@@ -1,6 +1,14 @@
 [
   {
     "business": "Shoppers Drug Mart",
+    "city": "TEULON",
+    "province": "MB",
+    "address": "44 MAIN STREET",
+    "postal_code": "R0C3B0",
+    "phone": "+1 204-886-2814"
+  },
+  {
+    "business": "Shoppers Drug Mart",
     "city": "THE PAS",
     "province": "MB",
     "address": "333 EDWARDS AVENUE",
@@ -2590,13 +2598,5 @@
     "address": "781 BROADWAY STREET",
     "postal_code": "N2Z2G1",
     "phone": "+1 519-396-6220"
-  },
-  {
-    "business": "Shoppers Drug Mart",
-    "city": "KING CITY",
-    "province": "ON",
-    "address": "2140 KING ROAD",
-    "postal_code": "L7B1L5",
-    "phone": "+1 905-833-1368"
   }
 ]
