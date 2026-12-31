@@ -260,7 +260,7 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
             if not any(k in raw_name.lower() for k in brand["keywords"]):
                 continue
 
-            ref = str(props.get("ref") or f"{coords[1]},{coords[0]}") 
+            ref = str(props.get("ref") or f"{coords[1]},{coords[0]}")
             if ref in seen:
                 continue
             seen.add(ref)
