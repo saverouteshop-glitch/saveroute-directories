@@ -7,7 +7,7 @@ import time
 import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
-JINA_PREFIX = "https://jina.ai"
+JINA_PREFIX = "https://" + "r.jina.ai/"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -19,13 +19,13 @@ BRANDS = [
     {
         "slug": "sobeys",
         "brand_name": "Sobeys",
-        "domain": "https://sobeys.com",
+        "domain": "https://" + "www.sobeys.com",
         "exclude_keywords": ("sobeys liquor", "sobeys pharmacy", "sobeys express"),
     },
     {
         "slug": "foodland",
         "brand_name": "Foodland",
-        "domain": "https://foodland.ca",
+        "domain": "https://" + "www.foodland.ca",
         "exclude_keywords": ("foodland liquor",),
     },
 ]
@@ -49,42 +49,59 @@ def format_postal(raw_postal: str) -> str:
     return (raw_postal or "").strip().upper()
 
 
+def fetch_text(session: requests.Session, url: str) -> str:
+    attempts = [
+        (url, {}),
+        (f"{JINA_PREFIX}{url}", {"X-Return-Format": "html"}),
+        (f"{JINA_PREFIX}{url}", {}),
+    ]
+    for target, extra_headers in attempts:
+        try:
+            resp = session.get(target, headers=extra_headers, timeout=25)
+            if resp.ok and len(resp.text) > 300:
+                return resp.text
+        except Exception:
+            continue
+    return ""
+
+
 def discover_urls(session: requests.Session, domain: str) -> list[str]:
-    sitemaps = [
+    queue = [
+        f"{domain}/robots.txt",
         f"{domain}/sitemap.xml",
+        f"{domain}/sitemap_index.xml",
+        f"{domain}/server-sitemap.xml",
         f"{domain}/sitemap/stores/sitemap/1.xml",
     ]
+    visited = set()
     found_urls = []
-    for sm in sitemaps:
-        for target in (sm, f"{JINA_PREFIX}{sm}"):
-            try:
-                resp = session.get(target, timeout=25)
-                if not resp.ok:
-                    continue
-                matches = re.findall(r"https?://[^\s<\"')]+/stores/[^\s<\"')]+", resp.text)
-                for m in matches:
-                    clean_u = m.rstrip("/")
-                    if not clean_u.endswith("/stores"):
-                        found_urls.append(clean_u)
-                if found_urls:
-                    break
-            except Exception:
-                continue
-        if found_urls:
-            break
+
+    while queue:
+        sm = queue.pop(0)
+        if sm in visited:
+            continue
+        visited.add(sm)
+
+        body = fetch_text(session, sm)
+        if not body:
+            continue
+
+        nested_xml = re.findall(r"https?://[^\s<\"')]+\.xml(?:\?[^\s<\"')]*)?", body)
+        for nx in nested_xml:
+            if nx not in visited and ("store" in nx.lower() or "sitemap" in nx.lower()):
+                queue.append(nx)
+
+        matches = re.findall(r"https?://[^\s<\"')]+/stores/[^\s<\"')]+", body)
+        for m in matches:
+            clean_u = m.rstrip("/")
+            if not clean_u.endswith("/stores"):
+                found_urls.append(clean_u)
+
     return list(dict.fromkeys(found_urls))
 
 
 def parse_store(session: requests.Session, brand: dict, url: str) -> dict | None:
-    text = ""
-    for target in (url, f"{JINA_PREFIX}{url}"):
-        try:
-            resp = session.get(target, timeout=25)
-            if resp.ok and len(resp.text) > 500:
-                text = resp.text
-                break
-        except Exception:
-            continue
+    text = fetch_text(session, url)
     if not text:
         return None
 
@@ -107,8 +124,13 @@ def parse_store(session: requests.Session, brand: dict, url: str) -> dict | None
         return None
 
     slug_id = url.rstrip("/").split("/")[-1]
-    title_m = re.search(r"(?:Title:\s*|#\s+)([^\n|]+)", text)
-    name = title_m.group(1).strip() if title_m else f"{brand['brand_name']} {city}"
+    title_m = re.search(r"<h1[^>]*>(.*?)</h1>", text, flags=re.S | re.I)
+    if title_m:
+        name = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", title_m.group(1)))).strip()
+    else:
+        md_title = re.search(r"(?:Title:\s*|#\s+)([^\n|]+)", text)
+        name = md_title.group(1).strip() if md_title else f"{brand['brand_name']} {city}"
+
     if any(ex in name.lower() for ex in brand["exclude_keywords"]):
         return None
 
