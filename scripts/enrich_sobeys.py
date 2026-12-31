@@ -4,12 +4,11 @@ import json
 import os
 import re
 import time
-import urllib.parse
 import requests
 
 SOBEYS_PATH = "data/grocery/sobeys-businesses.json"
-SL_BASE = urllib.parse.urlunparse(("https", "https://storelocators.com", "/store-lists", "", "", ""))
-JINA_PREFIX = urllib.parse.urlunparse(("https", "r.jina.ai", "/", "", "", ""))
+SL_BASE = "https://" + "https://storelocators.com" + "/store-lists"
+JINA_PREFIX = "https://" + "r.jina.ai" + "/"
 TIMEOUT = (10, 20)
 
 HEADERS = {
@@ -64,7 +63,8 @@ def fetch_directory_rows() -> list[dict]:
             resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
             if not resp.ok:
                 continue
-        except Exception:
+        except Exception as exc:
+            print(f"Directory error for {url}: {exc}", flush=True)
             continue
         for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.S | re.I):
             cells = [
