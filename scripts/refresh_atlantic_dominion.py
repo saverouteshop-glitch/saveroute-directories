@@ -1,134 +1,92 @@
 import json
 import os
+import re
 import time
+import xml.etree.ElementTree as ET
 import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 
-LOBLAW_API_URL = "https://" + "api.pcexpress.ca/pcx-bff/api/v1/pickup-locations"
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
 
-BASE_HEADERS = {
+HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "application/json",
-    "x-apikey": "C1xujSegT5j3ap3yexJjqhOfELwGKYvz",
-    "Business-User-Agent": "PCXWEB",
-    "x-application-type": "Web",
-    "x-loblaw-tenant-id": "ONLINE_GROCERIES",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
+    "Accept-Language": "en-CA,en;q=0.9",
 }
 
 BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "banner_ids": ["superstore", "atlanticsuperstore"],
+        "domain": "https://atlanticsuperstore.ca",
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "banner_ids": ["dominion"],
+        "domain": "https://newfoundlandgrocerystores.ca",
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
 ]
 
 
-def fetch_from_loblaw(brand: dict) -> list:
-    records = []
-    seen = set()
-
-    for banner in brand["banner_ids"]:
-        headers = {
-            **BASE_HEADERS,
-            "Site-Banner": banner,
-            "baseSiteId": banner,
-            "Origin": "https://atlanticsuperstore.ca" if banner != "dominion" else "https://newfoundlandgrocerystores.ca",
-            "Referer": "https://atlanticsuperstore.ca" if banner != "dominion" else "https://newfoundlandgrocerystores.ca",
-        }
-        try:
-            resp = requests.get(
-                LOBLAW_API_URL,
-                params={"bannerIds": banner},
-                headers=headers,
-                timeout=45,
-            )
-            resp.raise_for_status()
-            data = resp.json()
-        except Exception as exc:
-            print(f"Loblaw API request failed for banner '{banner}': {exc}")
-            continue
-
-        locations = data if isinstance(data, list) else data.get("locations", [])
-        for loc in locations:
-            addr = loc.get("address") or {}
-            prov = (addr.get("region") or addr.get("province") or "").strip().upper()
-            if prov not in brand["provinces"]:
-                continue
-
-            store_id = str(loc.get("storeId") or loc.get("id") or "")
-            if not store_id or store_id in seen:
-                continue
-            seen.add(store_id)
-
-            geo = loc.get("geoPoint") or {}
-            lat = geo.get("latitude")
-            lng = geo.get("longitude")
-            if lat is None or lng is None:
-                continue
-
-            records.append(
-                {
-                    "id": f"loblaw-{store_id}",
-                    "store_number": store_id,
-                    "name": (loc.get("name") or brand["brand_name"]).strip(),
-                    "brand": brand["brand_name"],
-                    "category": "Grocery",
-                    "address": (addr.get("line1") or addr.get("streetAddress") or "").strip(),
-                    "city": (addr.get("town") or addr.get("city") or "").strip(),
-                    "province": prov,
-                    "postal_code": (addr.get("postalCode") or "").strip(),
-                    "phone": (loc.get("phoneNumber") or "").strip(),
-                    "website": (loc.get("url") or "").strip(),
-                    "lat": round(float(lat), 6),
-                    "lng": round(float(lng), 6),
-                    "source": "Loblaw Store Locator",
-                }
-            )
-
-    return records
+def normalize_province(raw: str) -> str:
+    val = (raw or "").strip().upper()
+    mapping = {
+        "NEW BRUNSWICK": "NB",
+        "NOUVEAU-BRUNSWICK": "NB",
+        "NOVA SCOTIA": "NS",
+        "NOUVELLE-ÉCOSSE": "NS",
+        "PRINCE EDWARD ISLAND": "PE",
+        "ÎLE-DU-PRINCE-ÉDOUARD": "PE",
+        "NEWFOUNDLAND AND LABRADOR": "NL",
+        "TERRE-NEUVE-ET-LABRADOR": "NL",
+    }
+    return mapping.get(val, val)
 
 
-def fetch_from_alltheplaces(brand: dict) -> list:
-    resp = requests.get(ATP_LATEST_URL, timeout=30)
+def fetch_from_alltheplaces_manifest(brand: dict) -> list:
+    resp = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     latest = resp.json()
 
     output_url = latest.get("output_url", "")
     base_url = output_url.rsplit("/", 1)[0]
 
-    candidate_spiders = [
-        "loblaw_companies_ca",
-        "loblaw_ca",
-        "loblaws_ca",
-        "real_canadian_superstore_ca",
-        "newfoundland_grocery_stores_ca",
-    ]
+    # Discover actual spider GeoJSON URLs from the run summary/spiders list if present
+    spider_urls = []
+    spiders = latest.get("spiders") or []
+    if isinstance(spiders, list):
+        for s in spiders:
+            name = s if isinstance(s, str) else (s.get("name") or s.get("spider") or "")
+            if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
+                spider_urls.append(f"{base_url}/output/{name}.geojson")
+
+    # Also check the run's output index page for matching .geojson links
+    if not spider_urls:
+        try:
+            idx_resp = requests.get(f"{base_url}/output/", headers=HEADERS, timeout=30)
+            if idx_resp.ok:
+                found = re.findall(r'href="([^"]*?(?:loblaw|superstore|dominion|newfoundland|atlantic)[^"]*?\.geojson)"', idx_resp.text, re.I)
+                for fn in dict.fromkeys(found):
+                    spider_urls.append(fn if fn.startswith("http") else f"{base_url}/output/{fn.lstrip('./')}")
+        except Exception as exc:
+            print(f"Could not list ATP output index: {exc}")
 
     records = []
     seen = set()
 
-    for spider in candidate_spiders:
-        url = f"{base_url}/output/{spider}.geojson"
+    for url in spider_urls:
         try:
-            g_resp = requests.get(url, timeout=60)
-            if g_resp.status_code == 404:
+            g_resp = requests.get(url, headers=HEADERS, timeout=60)
+            if not g_resp.ok:
                 continue
-            g_resp.raise_for_status()
             geojson = g_resp.json()
         except Exception as exc:
-            print(f"AllThePlaces spider '{spider}' error: {exc}")
+            print(f"ATP fetch failed for {url}: {exc}")
             continue
 
         for feat in geojson.get("features", []):
@@ -138,7 +96,7 @@ def fetch_from_alltheplaces(brand: dict) -> list:
             if len(coords) < 2:
                 continue
 
-            prov = (props.get("addr:state") or "").strip().upper()
+            prov = normalize_province(props.get("addr:state") or "")
             if prov not in brand["provinces"]:
                 continue
 
@@ -170,8 +128,105 @@ def fetch_from_alltheplaces(brand: dict) -> list:
                 }
             )
 
-        if records:
-            break
+    return records
+
+
+def extract_store_urls_from_sitemap(sitemap_url: str, seen_sitemaps: set) -> list:
+    if sitemap_url in seen_sitemaps:
+        return []
+    seen_sitemaps.add(sitemap_url)
+
+    resp = requests.get(sitemap_url, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    root = ET.fromstring(resp.content)
+
+    store_urls = []
+    for loc in root.findall(".//{*}loc"):
+        url = (loc.text or "").strip()
+        if not url:
+            continue
+        if url.endswith(".xml") and ("store" in url.lower() or "sitemap" in url.lower()):
+            store_urls.extend(extract_store_urls_from_sitemap(url, seen_sitemaps))
+        elif "/en/store-locator/details/" in url or "/store-locator/details/" in url:
+            store_urls.append(url)
+
+    return list(dict.fromkeys(store_urls))
+
+
+def fetch_from_official_sitemap(brand: dict) -> list:
+    sitemap_index = f"{brand['domain']}/sitemap.xml"
+    detail_urls = extract_store_urls_from_sitemap(sitemap_index, set())
+    print(f"Found {len(detail_urls)} store detail URLs in {sitemap_index}")
+
+    records = []
+    seen = set()
+
+    for url in detail_urls:
+        store_num = url.rstrip("/").split("/")[-1]
+        if store_num in seen:
+            continue
+        seen.add(store_num)
+
+        try:
+            page = requests.get(url, headers=HEADERS, timeout=30)
+            if not page.ok:
+                continue
+        except Exception:
+            continue
+
+        ld_blocks = re.findall(
+            r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+            page.text,
+            flags=re.S | re.I,
+        )
+
+        parsed_store = None
+        for raw_ld in ld_blocks:
+            try:
+                obj = json.loads(raw_ld.strip())
+            except Exception:
+                continue
+            items = obj if isinstance(obj, list) else [obj]
+            for item in items:
+                if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
+                    parsed_store = item
+                    break
+            if parsed_store:
+                break
+
+        if not parsed_store:
+            continue
+
+        addr = parsed_store.get("address") or {}
+        geo = parsed_store.get("geo") or {}
+        prov = normalize_province(addr.get("addressRegion") or "")
+        if prov and prov not in brand["provinces"]:
+            continue
+
+        lat = geo.get("latitude")
+        lng = geo.get("longitude")
+        if lat is None or lng is None:
+            continue
+
+        records.append(
+            {
+                "id": f"loblaw-{store_num}",
+                "store_number": store_num,
+                "name": (parsed_store.get("name") or brand["brand_name"]).strip(),
+                "brand": brand["brand_name"],
+                "category": "Grocery",
+                "address": (addr.get("streetAddress") or "").strip(),
+                "city": (addr.get("addressLocality") or "").strip(),
+                "province": prov,
+                "postal_code": (addr.get("postalCode") or "").strip(),
+                "phone": (parsed_store.get("telephone") or "").strip(),
+                "website": url,
+                "lat": round(float(lat), 6),
+                "lng": round(float(lng), 6),
+                "source": "Loblaw Store Locator",
+            }
+        )
+        time.sleep(0.25)
 
     return records
 
@@ -181,10 +236,12 @@ def main() -> None:
         os.makedirs(out_dir, exist_ok=True)
 
     for brand in BRANDS:
-        records = fetch_from_loblaw(brand)
+        print(f"Fetching {brand['brand_name']} from AllThePlaces manifest...")
+        records = fetch_from_alltheplaces_manifest(brand)
+
         if not records:
-            print(f"Falling back to AllThePlaces latest run for {brand['brand_name']}...")
-            records = fetch_from_alltheplaces(brand)
+            print(f"Falling back to official sitemap & JSON-LD pages for {brand['brand_name']}...")
+            records = fetch_from_official_sitemap(brand)
 
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
