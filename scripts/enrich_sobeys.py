@@ -7,7 +7,8 @@ import time
 import requests
 
 SOBEYS_PATH = "data/grocery/sobeys-businesses.json"
-SL_BASE = "https://" + "https://storelocators.com" + "/store-lists"
+SL_BASE = "https://" + "www.storelocators.com" + "/store-lists"
+
 JINA_PREFIX = "https://" + "r.jina.ai" + "/"
 TIMEOUT = (10, 20)
 
