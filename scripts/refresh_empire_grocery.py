@@ -95,7 +95,6 @@ def parse_store_page(session: requests.Session, brand: dict, url: str) -> dict |
     raw_html = resp.text
     slug_id = url.rstrip("/").split("/")[-1]
 
-    # 1. Try JSON-LD structured data first
     ld_store = None
     for block in re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', raw_html, flags=re.S | re.I):
         try:
@@ -110,7 +109,6 @@ def parse_store_page(session: requests.Session, brand: dict, url: str) -> dict |
         if ld_store:
             break
 
-    # 2. Extract plain text for fallback fields
     clean_text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.S | re.I)
     clean_text = re.sub(r"<style[^>]*>.*?</style>", " ", clean_text, flags=re.S | re.I)
     clean_text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", clean_text))).strip()
@@ -143,14 +141,12 @@ def parse_store_page(session: requests.Session, brand: dict, url: str) -> dict |
     if province not in PROVINCE_CODES:
         return None
 
-    # Phone
     phone = format_phone(str(ld_store.get("telephone") or "")) if ld_store else ""
     if not phone:
         p_match = re.search(r"Phone:\s*\+?1?[\s\-\.\(\)]*(\d{3}[\s\-\.\)]*\d{3}[\s\-\.]*\d{4})", clean_text, flags=re.I)
         if p_match:
             phone = format_phone(p_match.group(1))
 
-    # Store Hours
     hours = ""
     hours_section = re.search(r"Store Hours\s+Holiday Hours\s+(.*?)(?:December|January|No holidays|Address\s+)", clean_text, flags=re.I)
     if hours_section:
@@ -160,12 +156,15 @@ def parse_store_page(session: requests.Session, brand: dict, url: str) -> dict |
             flags=re.I,
         )
         if day_pairs:
-            hours = "; ".join(f"{d[:3]}: {re.sub(r'\s+', ' ', h).strip()}" for d, h in day_pairs)
+            formatted_days = []
+            for d, h in day_pairs:
+                clean_h = re.sub(r"\s+", " ", h).strip()
+                formatted_days.append(f"{d[:3]}: {clean_h}")
+            hours = "; ".join(formatted_days)
 
     if not hours and ld_store and isinstance(ld_store.get("openingHours"), list):
         hours = "; ".join(str(h).strip() for h in ld_store["openingHours"] if str(h).strip())
 
-    # Coordinates
     lat = None
     lng = None
     if ld_store and isinstance(ld_store.get("geo"), dict):
