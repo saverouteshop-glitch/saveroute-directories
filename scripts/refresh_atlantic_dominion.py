@@ -1,119 +1,156 @@
+import gzip
 import json
 import os
 import time
-import urllib.parse
 import urllib.request
 
-OVERPASS_ENDPOINTS = [
-    "https://overpass-api.de",
-    "https://kumi.systems",
-    "https://overpass-api.de",
-]
-
 OUTPUT_DIRS = ["data", "data/grocery"]
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json",
+    "Site-Banner": "superstore",
+}
+
+LOBLAW_ENDPOINT = "https://pcexpress.ca"
 
 BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "wikidata": "Q4816566",
-        "regex": "Atlantic Superstore",
-        "provinces": ["NB", "NS", "PE"],
+        "banner_ids": ["superstore", "atlanticsuperstore"],
+        "provinces": {"NB", "NS", "PE"},
+        "atp_spiders": ["atlantic_superstore_ca", "real_atlantic_superstore_ca"],
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "wikidata": "Q5291079",
-        "regex": "^Dominion$",
-        "provinces": ["NL"],
+        "banner_ids": ["dominion"],
+        "provinces": {"NL"},
+        "atp_spiders": ["dominion_stores_ca", "dominion_ca"],
     },
 ]
 
 
-def fetch_overpass(query: str) -> dict:
-    data = urllib.parse.urlencode({"data": query}).encode("utf-8")
-    headers = {"User-Agent": "SaveRouteDirectories/1.0"}
-    last_err = None
-
-    for endpoint in OVERPASS_ENDPOINTS:
-        try:
-            req = urllib.request.Request(endpoint, data=data, headers=headers, method="POST")
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except Exception as exc:
-            last_err = exc
-            time.sleep(2)
-
-    raise RuntimeError(f"All Overpass endpoints failed: {last_err}")
+def fetch_json(url: str, extra_headers: dict | None = None):
+    req_headers = dict(HEADERS)
+    if extra_headers:
+        req_headers.update(extra_headers)
+    req = urllib.request.Request(url, headers=req_headers)
+    with urllib.request.urlopen(req, timeout=45) as resp:
+        raw = resp.read()
+        if raw[:2] == b"\x1f\x8b":
+            raw = gzip.decompress(raw)
+        return json.loads(raw.decode("utf-8"))
 
 
-def build_query(brand: dict) -> str:
-    prov_filters = "".join(
-        f'area["ISO3166-2"="CA-{p}"]->.a_{p};' for p in brand["provinces"]
-    )
-    union_parts = []
-    for p in brand["provinces"]:
-        union_parts.append(
-            f'nwr(area.a_{p})["shop"~"supermarket|grocery"]["brand:wikidata"="{brand["wikidata"]}"];'
-        )
-        union_parts.append(
-            f'nwr(area.a_{p})["shop"~"supermarket|grocery"]["name"~"{brand["regex"]}",i];'
-        )
-    union_block = "\n  ".join(union_parts)
-
-    return f"""
-[out:json][timeout:60];
-{prov_filters}
-(
-  {union_block}
-);
-out center tags;
-""".strip()
-
-
-def format_records(elements: list, default_brand: str) -> list:
-    seen = set()
+def fetch_from_loblaw(brand: dict) -> list:
     records = []
+    seen = set()
 
-    for el in elements:
-        osm_key = f"{el.get('type')}/{el.get('id')}"
-        if osm_key in seen:
-            continue
-        seen.add(osm_key)
-
-        tags = el.get("tags", {})
-        lat = el.get("lat") or el.get("center", {}).get("lat")
-        lon = el.get("lon") or el.get("center", {}).get("lon")
-        if lat is None or lon is None:
+    for banner in brand["banner_ids"]:
+        try:
+            data = fetch_json(
+                f"{LOBLAW_ENDPOINT}?bannerIds={banner}",
+                {"Site-Banner": banner},
+            )
+        except Exception:
             continue
 
-        housenumber = tags.get("addr:housenumber", "").strip()
-        street = tags.get("addr:street", "").strip()
-        address = " ".join(part for part in [housenumber, street] if part)
+        locations = data if isinstance(data, list) else data.get("locations", [])
+        for loc in locations:
+            addr = loc.get("address") or {}
+            prov = (addr.get("region") or addr.get("province") or "").strip().upper()
+            if prov not in brand["provinces"]:
+                continue
 
-        city = tags.get("addr:city", "").strip()
-        province = tags.get("addr:province") or tags.get("addr:state") or ""
-        postal_code = tags.get("addr:postcode", "").strip()
+            store_id = str(loc.get("storeId") or loc.get("id") or "")
+            if not store_id or store_id in seen:
+                continue
+            seen.add(store_id)
 
-        record = {
-            "id": osm_key,
-            "name": tags.get("name", default_brand).strip(),
-            "brand": default_brand,
-            "category": "Grocery",
-            "address": address,
-            "city": city,
-            "province": province.strip(),
-            "postal_code": postal_code,
-            "phone": (tags.get("phone") or tags.get("contact:phone") or "").strip(),
-            "website": (tags.get("website") or tags.get("contact:website") or "").strip(),
-            "hours": tags.get("opening_hours", "").strip(),
-            "lat": round(float(lat), 6),
-            "lng": round(float(lon), 6),
-            "source": "OpenStreetMap",
-        }
-        records.append(record)
+            geo = loc.get("geoPoint") or {}
+            lat = geo.get("latitude")
+            lng = geo.get("longitude")
+            if lat is None or lng is None:
+                continue
 
-    records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
+            street = (addr.get("line1") or addr.get("streetAddress") or "").strip()
+            city = (addr.get("town") or addr.get("city") or "").strip()
+            postal = (addr.get("postalCode") or "").strip()
+
+            records.append(
+                {
+                    "id": f"loblaw-{store_id}",
+                    "store_number": store_id,
+                    "name": (loc.get("name") or brand["brand_name"]).strip(),
+                    "brand": brand["brand_name"],
+                    "category": "Grocery",
+                    "address": street,
+                    "city": city,
+                    "province": prov,
+                    "postal_code": postal,
+                    "phone": (loc.get("phoneNumber") or "").strip(),
+                    "website": (loc.get("url") or "").strip(),
+                    "lat": round(float(lat), 6),
+                    "lng": round(float(lng), 6),
+                    "source": "Loblaw Store Locator",
+                }
+            )
+
+    return records
+
+
+def fetch_from_alltheplaces(brand: dict) -> list:
+    latest = fetch_json("https://openaddresses.io")
+    output_url = latest.get("output_url", "")
+    base_url = output_url.rsplit("/", 1)[0]
+
+    records = []
+    seen = set()
+
+    for spider in brand["atp_spiders"]:
+        url = f"{base_url}/output/{spider}.geojson"
+        try:
+            geojson = fetch_json(url)
+        except Exception:
+            continue
+
+        for feat in geojson.get("features", []):
+            props = feat.get("properties") or {}
+            geom = feat.get("geometry") or {}
+            coords = geom.get("coordinates") or []
+            if len(coords) < 2:
+                continue
+
+            ref = str(props.get("ref") or f"{coords[1]},{coords[0]}")
+            if ref in seen:
+                continue
+            seen.add(ref)
+
+            prov = (props.get("addr:state") or "").strip().upper()
+            if prov and prov not in brand["provinces"]:
+                continue
+
+            records.append(
+                {
+                    "id": f"atp-{brand['slug']}-{ref}",
+                    "store_number": str(props.get("ref") or ""),
+                    "name": (props.get("name") or brand["brand_name"]).strip(),
+                    "brand": brand["brand_name"],
+                    "category": "Grocery",
+                    "address": (props.get("addr:street_address") or "").strip(),
+                    "city": (props.get("addr:city") or "").strip(),
+                    "province": prov,
+                    "postal_code": (props.get("addr:postcode") or "").strip(),
+                    "phone": (props.get("phone") or "").strip(),
+                    "website": (props.get("website") or "").strip(),
+                    "lat": round(float(coords[1]), 6),
+                    "lng": round(float(coords[0]), 6),
+                    "source": "AllThePlaces",
+                }
+            )
+
     return records
 
 
@@ -122,21 +159,24 @@ def main() -> None:
         os.makedirs(out_dir, exist_ok=True)
 
     for brand in BRANDS:
-        query = build_query(brand)
-        raw = fetch_overpass(query)
-        records = format_records(raw.get("elements", []), brand["brand_name"])
+        records = fetch_from_loblaw(brand)
+        if not records:
+            print(f"Loblaw endpoint returned 0 for {brand['brand_name']}, trying AllThePlaces latest...")
+            records = fetch_from_alltheplaces(brand)
 
         if not records:
-            raise RuntimeError(f"0 records returned for {brand['brand_name']}; aborting overwrite.")
+            raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
 
+        records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
         filename = f"{brand['slug']}-businesses.json"
+
         for out_dir in OUTPUT_DIRS:
             out_path = os.path.join(out_dir, filename)
             with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(records, f, indent=2, ensure_ascii=False)
             print(f"Wrote {len(records)} records to {out_path}")
 
-        time.sleep(2)
+        time.sleep(1)
 
 
 if __name__ == "__main__":
