@@ -7,12 +7,11 @@ import time
 import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
-ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
-JINA_PREFIX = "https://" + "r.jina.ai/"
+JINA_PREFIX = "https://jina.ai"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-CA,en;q=0.9",
 }
 
@@ -20,65 +19,18 @@ BRANDS = [
     {
         "slug": "sobeys",
         "brand_name": "Sobeys",
-        "domain": "https://" + "https://sobeys.com",
-        "storelocators_urls": [
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-        ],
+        "domain": "https://sobeys.com",
         "exclude_keywords": ("sobeys liquor", "sobeys pharmacy", "sobeys express"),
     },
     {
         "slug": "foodland",
         "brand_name": "Foodland",
-        "domain": "https://" + "www.foodland.ca",
-        "storelocators_urls": [
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-            "https://" + "https://storelocators.com",
-        ],
+        "domain": "https://foodland.ca",
         "exclude_keywords": ("foodland liquor",),
     },
 ]
 
-PROVINCE_MAP = {
-    "ALBERTA": "AB",
-    "BRITISH COLUMBIA": "BC",
-    "COLOMBIE-BRITANNIQUE": "BC",
-    "MANITOBA": "MB",
-    "NEW BRUNSWICK": "NB",
-    "NOUVEAU-BRUNSWICK": "NB",
-    "NEWFOUNDLAND AND LABRADOR": "NL",
-    "TERRE-NEUVE-ET-LABRADOR": "NL",
-    "NOVA SCOTIA": "NS",
-    "NOUVELLE-ÉCOSSE": "NS",
-    "NORTHWEST TERRITORIES": "NT",
-    "NUNAVUT": "NU",
-    "ONTARIO": "ON",
-    "PRINCE EDWARD ISLAND": "PE",
-    "ÎLE-DU-PRINCE-ÉDOUARD": "PE",
-    "QUEBEC": "QC",
-    "QUÉBEC": "QC",
-    "SASKATCHEWAN": "SK",
-    "YUKON": "YT",
-}
-
-PROVINCE_CODES = set(PROVINCE_MAP.values())
-
-
-def normalize_province(raw: str) -> str:
-    val = (raw or "").strip().upper()
-    return PROVINCE_MAP.get(val, val)
+PROVINCE_CODES = {"AB", "BC", "MB", "NB", "NL", "NS", "NT", "NU", "ON", "PE", "QC", "SK", "YT"}
 
 
 def format_phone(raw_phone: str) -> str:
@@ -97,104 +49,33 @@ def format_postal(raw_postal: str) -> str:
     return (raw_postal or "").strip().upper()
 
 
-def format_hours(raw_hours: str) -> str:
-    clean = re.sub(r"\s+", " ", (raw_hours or "")).strip()
-    if not clean:
-        return ""
-    clean = re.sub(r"\s*SatClosed\b", "", clean, flags=re.I)
-    clean = re.sub(r"(?<=[0-9APMapm])\s+(?=(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat))", "; ", clean)
-    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?:–|-)(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1–\2 ", clean)
-    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1 ", clean)
-    return clean.strip(" ;")
-
-
-def fetch_from_storelocators(session: requests.Session, brand: dict) -> list[dict]:
-    records = []
-    seen_postals = set()
-
-    for url in brand["storelocators_urls"]:
-        try:
-            resp = session.get(url, timeout=25)
-            if not resp.ok:
-                continue
-        except Exception:
-            continue
-
-        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.S | re.I):
-            cells = [
-                re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", td))).strip()
-                for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)
-            ]
-            if len(cells) < 7:
-                continue
-
-            postal = format_postal(cells[4])
-            compact_pc = postal.replace(" ", "")
-            if not re.match(r"^[A-Z]\d[A-Z]\d[A-Z]\d$", compact_pc):
-                continue
-
-            prov = normalize_province(cells[3])
-            if prov not in PROVINCE_CODES:
-                continue
-
-            name = cells[0].strip() or brand["brand_name"]
-            if any(ex in name.lower() for ex in brand["exclude_keywords"]):
-                continue
-
-            dedup_key = f"{compact_pc}-{cells[1].strip().lower()}"
-            if dedup_key in seen_postals:
-                continue
-            seen_postals.add(dedup_key)
-
-            lat_m = re.search(r'data-lat=["\']([0-9\.\-]+)["\']', tr)
-            lng_m = re.search(r'data-lng=["\']([0-9\.\-]+)["\']', tr)
-
-            records.append({
-                "id": f"{brand['slug']}-{compact_pc.lower()}-{len(records) + 1}",
-                "store_number": "",
-                "name": name,
-                "brand": brand["brand_name"],
-                "category": "Grocery",
-                "address": cells[1].strip(),
-                "city": cells[2].strip(),
-                "province": prov,
-                "postal_code": postal,
-                "phone": format_phone(cells[6]),
-                "opening_hours": format_hours(cells[7] if len(cells) > 7 else ""),
-                "website": f"{brand['domain']}/stores",
-                "lat": round(float(lat_m.group(1)), 6) if lat_m else 0.0,
-                "lng": round(float(lng_m.group(1)), 6) if lng_m else 0.0,
-                "source": "StoreLocators",
-            })
-
-    return records
-
-
-def discover_urls_via_proxy(session: requests.Session, domain: str) -> list[str]:
+def discover_urls(session: requests.Session, domain: str) -> list[str]:
     sitemaps = [
         f"{domain}/sitemap.xml",
         f"{domain}/sitemap/stores/sitemap/1.xml",
-        f"{domain}/store-sitemap.xml",
     ]
-    store_urls = []
+    found_urls = []
     for sm in sitemaps:
         for target in (sm, f"{JINA_PREFIX}{sm}"):
             try:
                 resp = session.get(target, timeout=25)
                 if not resp.ok:
                     continue
-                found = re.findall(r"https?://[^\s<\"')]+/stores/[^\s<\"')]+", resp.text)
-                if found:
-                    store_urls.extend(u.rstrip("/") for u in found if not u.rstrip("/").endswith("/stores"))
+                matches = re.findall(r"https?://[^\s<\"')]+/stores/[^\s<\"')]+", resp.text)
+                for m in matches:
+                    clean_u = m.rstrip("/")
+                    if not clean_u.endswith("/stores"):
+                        found_urls.append(clean_u)
+                if found_urls:
                     break
             except Exception:
                 continue
-        if store_urls:
+        if found_urls:
             break
-    return list(dict.fromkeys(store_urls))
+    return list(dict.fromkeys(found_urls))
 
 
-def parse_store_via_proxy(session: requests.Session, brand: dict, url: str) -> dict | None:
+def parse_store(session: requests.Session, brand: dict, url: str) -> dict | None:
     text = ""
     for target in (url, f"{JINA_PREFIX}{url}"):
         try:
@@ -222,6 +103,9 @@ def parse_store_via_proxy(session: requests.Session, brand: dict, url: str) -> d
     province = addr_match.group(3).strip().upper()
     postal = format_postal(addr_match.group(4))
 
+    if province not in PROVINCE_CODES:
+        return None
+
     slug_id = url.rstrip("/").split("/")[-1]
     title_m = re.search(r"(?:Title:\s*|#\s+)([^\n|]+)", text)
     name = title_m.group(1).strip() if title_m else f"{brand['brand_name']} {city}"
@@ -240,9 +124,9 @@ def parse_store_via_proxy(session: requests.Session, brand: dict, url: str) -> d
     if day_pairs:
         seen_d = {}
         for d, h in day_pairs:
-            k = d[:3].capitalize()
-            if k not in seen_d:
-                seen_d[k] = re.sub(r"\s+", " ", h).strip()
+            key = d[:3].capitalize()
+            if key not in seen_d:
+                seen_d[key] = re.sub(r"\s+", " ", h).strip()
         hours = "; ".join(f"{k}: {v}" for k, v in seen_d.items())
 
     lat_m = re.search(r'"latitude"\s*:\s*([0-9\.\-]+)', text)
@@ -271,3 +155,38 @@ def main() -> None:
     for out_dir in OUTPUT_DIRS:
         os.makedirs(out_dir, exist_ok=True)
 
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+
+        for brand in BRANDS:
+            urls = discover_urls(session, brand["domain"])
+            print(f"{brand['brand_name']}: discovered {len(urls)} store URLs")
+            if not urls:
+                raise RuntimeError(f"0 store URLs discovered for {brand['brand_name']}; aborting.")
+
+            records = []
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                futures = [pool.submit(parse_store, session, brand, u) for u in urls]
+                for fut in as_completed(futures):
+                    rec = fut.result()
+                    if rec:
+                        records.append(rec)
+
+            if not records:
+                raise RuntimeError(f"0 records parsed for {brand['brand_name']}; aborting.")
+
+            phones = sum(1 for r in records if r.get("phone"))
+            hours = sum(1 for r in records if r.get("opening_hours"))
+            print(f"{brand['brand_name']}: {len(records)} stores | {phones} phones | {hours} hours")
+
+            records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
+            for out_dir in OUTPUT_DIRS:
+                out_path = os.path.join(out_dir, f"{brand['slug']}-businesses.json")
+                with open(out_path, "w", encoding="utf-8") as f:
+                    json.dump(records, f, indent=2, ensure_ascii=False)
+
+            time.sleep(1)
+
+
+if __name__ == "__main__":
+    main()
