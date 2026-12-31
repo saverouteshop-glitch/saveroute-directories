@@ -7,6 +7,8 @@ import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
+SL_BASE = "https://" + "https://storelocators.com"
+TIMEOUT = (10, 15)
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -18,14 +20,14 @@ BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "directory_url": "https://" + "www.storelocators.com/store-lists/real_atlantic_superstore",
+        "directory_url": f"{SL_BASE}/real_atlantic_superstore",
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "directory_url": "https://" + "www.storelocators.com/store-lists/dominion/newfoundland-and-labrador",
+        "directory_url": f"{SL_BASE}/dominion/newfoundland-and-labrador",
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
@@ -42,11 +44,9 @@ PROVINCE_MAP = {
     "TERRE-NEUVE-ET-LABRADOR": "NL",
 }
 
-
 def normalize_province(raw: str) -> str:
     val = (raw or "").strip().upper()
     return PROVINCE_MAP.get(val, val)
-
 
 def format_phone(raw_phone: str) -> str:
     digits = re.sub(r"\D", "", raw_phone or "")
@@ -55,7 +55,6 @@ def format_phone(raw_phone: str) -> str:
     if len(digits) == 10:
         return f"{digits[:3]}-{digits[3:6]}-{digits[6:]}"
     return (raw_phone or "").strip()
-
 
 def format_hours(raw_hours: str) -> str:
     clean = re.sub(r"\s+", " ", (raw_hours or "")).strip()
@@ -67,14 +66,12 @@ def format_hours(raw_hours: str) -> str:
     clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1 ", clean)
     return clean.strip(" ;")
 
-
 def extract_street_number(address: str) -> str:
     m = re.match(r"^\s*(\d+)", address or "")
     return m.group(1) if m else ""
 
-
 def fetch_directory_rows(url: str) -> list[dict]:
-    resp = requests.get(url, headers=HEADERS, timeout=30)
+    resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
     resp.raise_for_status()
 
     rows = []
@@ -98,43 +95,11 @@ def fetch_directory_rows(url: str) -> list[dict]:
         })
     return rows
 
-
-def enrich_records(records: list, directory_url: str) -> list:
-    for rec in records:
-        rec.setdefault("opening_hours", "")
-
-    dir_rows = fetch_directory_rows(directory_url)
-    for rec in records:
-        rec_postal = (rec.get("postal_code") or "").replace(" ", "").upper()
-        rec_num = extract_street_number(rec.get("address") or "")
-        rec_city = (rec.get("city") or "").strip().lower()
-        rec_prov = (rec.get("province") or "").strip().upper()
-
-        match = next((r for r in dir_rows if rec_postal and r["postal"] == rec_postal), None)
-        if not match:
-            match = next(
-                (r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city and rec_num and r["street_num"] == rec_num),
-                None,
-            )
-        if not match:
-            city_matches = [r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city]
-            if len(city_matches) == 1:
-                match = city_matches[0]
-
-        if match:
-            if match["phone"]:
-                rec["phone"] = match["phone"]
-            if match["hours"]:
-                rec["opening_hours"] = match["hours"]
-
-    return records
-
-
-def fetch_from_alltheplaces_stats(brand: dict) -> list:
-    latest = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=30).json()
+def fetch_from_alltheplaces_stats(brand: dict) -> list[dict]:
+    latest = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=TIMEOUT).json()
     run_base = latest.get("output_url", "").rsplit("/", 1)[0]
     stats_url = latest.get("stats_url") or f"{run_base}/stats.json"
-    s_resp = requests.get(stats_url, headers=HEADERS, timeout=30)
+    s_resp = requests.get(stats_url, headers=HEADERS, timeout=TIMEOUT)
     results = (s_resp.json().get("results") if isinstance(s_resp.json(), dict) else s_resp.json()) if s_resp.ok else []
 
     spider_names = [
@@ -146,7 +111,7 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
     records, seen = [], set()
     for spider in dict.fromkeys(spider_names):
         try:
-            g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=60)
+            g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=TIMEOUT)
             if not g_resp.ok or not g_resp.text.strip():
                 continue
             geojson = g_resp.json()
@@ -179,14 +144,13 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                 "province": prov,
                 "postal_code": (props.get("addr:postcode") or "").strip(),
                 "phone": format_phone(props.get("phone") or ""),
-                "opening_hours": (props.get("opening_hours") or "").strip(),
+                "opening_hours": format_hours(props.get("opening_hours") or ""),
                 "website": (props.get("website") or "").strip(),
                 "lat": round(float(coords[1]), 6),
                 "lng": round(float(coords[0]), 6),
                 "source": "AllThePlaces",
             })
     return records
-
 
 def main() -> None:
     for out_dir in OUTPUT_DIRS:
@@ -195,17 +159,34 @@ def main() -> None:
         records = fetch_from_alltheplaces_stats(brand)
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
-        records = enrich_records(records, brand["directory_url"])
+        dir_rows = fetch_directory_rows(brand["directory_url"])
+        for rec in records:
+            rec_postal = (rec.get("postal_code") or "").replace(" ", "").upper()
+            rec_num = extract_street_number(rec.get("address") or "")
+            rec_city = (rec.get("city") or "").strip().lower()
+            rec_prov = (rec.get("province") or "").strip().upper()
+
+            match = next((r for r in dir_rows if rec_postal and r["postal"] == rec_postal), None)
+            if not match:
+                match = next(
+                    (r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city and rec_num and r["street_num"] == rec_num),
+                    None,
+                )
+            if match:
+                if match["phone"]:
+                    rec["phone"] = match["phone"]
+                if match["hours"]:
+                    rec["opening_hours"] = match["hours"]
+
         phones = sum(1 for r in records if r.get("phone"))
         hours = sum(1 for r in records if r.get("opening_hours"))
-        print(f"{brand['brand_name']}: {len(records)} stores | {phones} phones | {hours} hours")
+        print(f"{brand['brand_name']}: {len(records)} stores | {phones} phones | {hours} hours", flush=True)
         records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
         for out_dir in OUTPUT_DIRS:
             out_path = os.path.join(out_dir, f"{brand['slug']}-businesses.json")
             with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(records, f, indent=2, ensure_ascii=False)
         time.sleep(1)
-
 
 if __name__ == "__main__":
     main()
