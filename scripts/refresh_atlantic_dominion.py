@@ -77,7 +77,7 @@ def lookup_city_listings(session: requests.Session, brand_query: str, city: str,
     url = f"{YP_SEARCH_BASE}/{urllib.parse.quote(brand_query)}/{urllib.parse.quote(f'{city} {province}')}"
     try:
         resp = session.get(url, timeout=20)
-        if not resp.ok:
+        if not resp.ok or not resp.text.strip():
             return []
     except Exception:
         return []
@@ -172,10 +172,15 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
 
     records, seen = [], set()
     for spider in dict.fromkeys(spider_names):
-        g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=60)
-        if not g_resp.ok:
+        try:
+            g_resp = requests.get(f"{run_base}/output/{spider}.geojson", headers=HEADERS, timeout=60)
+            if not g_resp.ok or not g_resp.text.strip():
+                continue
+            geojson = g_resp.json()
+        except Exception:
             continue
-        for feat in g_resp.json().get("features", []):
+
+        for feat in geojson.get("features", []):
             props = feat.get("properties") or {}
             coords = (feat.get("geometry") or {}).get("coordinates") or []
             if len(coords) < 2:
