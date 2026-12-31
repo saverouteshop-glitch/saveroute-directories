@@ -1,8 +1,8 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 import re
 import time
-import xml.etree.ElementTree as ET
 import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
@@ -19,14 +19,16 @@ BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "domain": "https://atlanticsuperstore.ca",
+        "base_url": "https://" + "www.atlanticsuperstore.ca/en/store-locator/details",
+        "id_ranges": [range(300, 450), range(800, 1000)],
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "domain": "https://newfoundlandgrocerystores.ca",
+        "base_url": "https://" + "www.newfoundlandgrocerystores.ca/en/store-locator/details",
+        "id_ranges": [range(850, 1000)],
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
@@ -48,45 +50,41 @@ def normalize_province(raw: str) -> str:
     return mapping.get(val, val)
 
 
-def fetch_from_alltheplaces_manifest(brand: dict) -> list:
+def fetch_from_alltheplaces_stats(brand: dict) -> list:
     resp = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     latest = resp.json()
 
     output_url = latest.get("output_url", "")
-    base_url = output_url.rsplit("/", 1)[0]
+    run_base = output_url.rsplit("/", 1)[0]
+    stats_url = latest.get("stats_url") or f"{run_base}/stats.json"
 
-    # Discover actual spider GeoJSON URLs from the run summary/spiders list if present
-    spider_urls = []
-    spiders = latest.get("spiders") or []
-    if isinstance(spiders, list):
-        for s in spiders:
-            name = s if isinstance(s, str) else (s.get("name") or s.get("spider") or "")
-            if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
-                spider_urls.append(f"{base_url}/output/{name}.geojson")
-
-    # Also check the run's output index page for matching .geojson links
-    if not spider_urls:
-        try:
-            idx_resp = requests.get(f"{base_url}/output/", headers=HEADERS, timeout=30)
-            if idx_resp.ok:
-                found = re.findall(r'href="([^"]*?(?:loblaw|superstore|dominion|newfoundland|atlantic)[^"]*?\.geojson)"', idx_resp.text, re.I)
-                for fn in dict.fromkeys(found):
-                    spider_urls.append(fn if fn.startswith("http") else f"{base_url}/output/{fn.lstrip('./')}")
-        except Exception as exc:
-            print(f"Could not list ATP output index: {exc}")
+    spider_names = []
+    try:
+        s_resp = requests.get(stats_url, headers=HEADERS, timeout=30)
+        if s_resp.ok:
+            stats_data = s_resp.json()
+            results = stats_data.get("results") if isinstance(stats_data, dict) else stats_data
+            if isinstance(results, list):
+                for entry in results:
+                    name = entry.get("spider") or entry.get("name") or ""
+                    if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
+                        spider_names.append(name)
+    except Exception as exc:
+        print(f"Could not read ATP stats.json: {exc}")
 
     records = []
     seen = set()
 
-    for url in spider_urls:
+    for spider in dict.fromkeys(spider_names):
+        url = f"{run_base}/output/{spider}.geojson"
         try:
             g_resp = requests.get(url, headers=HEADERS, timeout=60)
             if not g_resp.ok:
                 continue
             geojson = g_resp.json()
         except Exception as exc:
-            print(f"ATP fetch failed for {url}: {exc}")
+            print(f"ATP spider '{spider}' failed: {exc}")
             continue
 
         for feat in geojson.get("features", []):
@@ -131,102 +129,82 @@ def fetch_from_alltheplaces_manifest(brand: dict) -> list:
     return records
 
 
-def extract_store_urls_from_sitemap(sitemap_url: str, seen_sitemaps: set) -> list:
-    if sitemap_url in seen_sitemaps:
-        return []
-    seen_sitemaps.add(sitemap_url)
+def fetch_single_store_page(session: requests.Session, brand: dict, store_num: str) -> dict | None:
+    url = f"{brand['base_url']}/{store_num}"
+    try:
+        page = session.get(url, timeout=15)
+        if page.status_code != 200:
+            return None
+    except Exception:
+        return None
 
-    resp = requests.get(sitemap_url, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
-    root = ET.fromstring(resp.content)
+    ld_blocks = re.findall(
+        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+        page.text,
+        flags=re.S | re.I,
+    )
 
-    store_urls = []
-    for loc in root.findall(".//{*}loc"):
-        url = (loc.text or "").strip()
-        if not url:
-            continue
-        if url.endswith(".xml") and ("store" in url.lower() or "sitemap" in url.lower()):
-            store_urls.extend(extract_store_urls_from_sitemap(url, seen_sitemaps))
-        elif "/en/store-locator/details/" in url or "/store-locator/details/" in url:
-            store_urls.append(url)
-
-    return list(dict.fromkeys(store_urls))
-
-
-def fetch_from_official_sitemap(brand: dict) -> list:
-    sitemap_index = f"{brand['domain']}/sitemap.xml"
-    detail_urls = extract_store_urls_from_sitemap(sitemap_index, set())
-    print(f"Found {len(detail_urls)} store detail URLs in {sitemap_index}")
-
-    records = []
-    seen = set()
-
-    for url in detail_urls:
-        store_num = url.rstrip("/").split("/")[-1]
-        if store_num in seen:
-            continue
-        seen.add(store_num)
-
+    parsed_store = None
+    for raw_ld in ld_blocks:
         try:
-            page = requests.get(url, headers=HEADERS, timeout=30)
-            if not page.ok:
-                continue
+            obj = json.loads(raw_ld.strip())
         except Exception:
             continue
-
-        ld_blocks = re.findall(
-            r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
-            page.text,
-            flags=re.S | re.I,
-        )
-
-        parsed_store = None
-        for raw_ld in ld_blocks:
-            try:
-                obj = json.loads(raw_ld.strip())
-            except Exception:
-                continue
-            items = obj if isinstance(obj, list) else [obj]
-            for item in items:
-                if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
-                    parsed_store = item
-                    break
-            if parsed_store:
+        items = obj if isinstance(obj, list) else [obj]
+        for item in items:
+            if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
+                parsed_store = item
                 break
+        if parsed_store:
+            break
 
-        if not parsed_store:
-            continue
+    if not parsed_store:
+        return None
 
-        addr = parsed_store.get("address") or {}
-        geo = parsed_store.get("geo") or {}
-        prov = normalize_province(addr.get("addressRegion") or "")
-        if prov and prov not in brand["provinces"]:
-            continue
+    addr = parsed_store.get("address") or {}
+    geo = parsed_store.get("geo") or {}
+    prov = normalize_province(addr.get("addressRegion") or "")
+    if prov and prov not in brand["provinces"]:
+        return None
 
-        lat = geo.get("latitude")
-        lng = geo.get("longitude")
-        if lat is None or lng is None:
-            continue
+    lat = geo.get("latitude")
+    lng = geo.get("longitude")
+    if lat is None or lng is None:
+        return None
 
-        records.append(
-            {
-                "id": f"loblaw-{store_num}",
-                "store_number": store_num,
-                "name": (parsed_store.get("name") or brand["brand_name"]).strip(),
-                "brand": brand["brand_name"],
-                "category": "Grocery",
-                "address": (addr.get("streetAddress") or "").strip(),
-                "city": (addr.get("addressLocality") or "").strip(),
-                "province": prov,
-                "postal_code": (addr.get("postalCode") or "").strip(),
-                "phone": (parsed_store.get("telephone") or "").strip(),
-                "website": url,
-                "lat": round(float(lat), 6),
-                "lng": round(float(lng), 6),
-                "source": "Loblaw Store Locator",
+    return {
+        "id": f"loblaw-{store_num}",
+        "store_number": store_num,
+        "name": (parsed_store.get("name") or brand["brand_name"]).strip(),
+        "brand": brand["brand_name"],
+        "category": "Grocery",
+        "address": (addr.get("streetAddress") or "").strip(),
+        "city": (addr.get("addressLocality") or "").strip(),
+        "province": prov,
+        "postal_code": (addr.get("postalCode") or "").strip(),
+        "phone": (parsed_store.get("telephone") or "").strip(),
+        "website": url,
+        "lat": round(float(lat), 6),
+        "lng": round(float(lng), 6),
+        "source": "Loblaw Store Locator",
+    }
+
+
+def fetch_from_official_store_pages(brand: dict) -> list:
+    candidate_ids = [f"{num:04d}" for rng in brand["id_ranges"] for num in rng]
+    records = []
+
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        with ThreadPoolExecutor(max_workers=20) as pool:
+            futures = {
+                pool.submit(fetch_single_store_page, session, brand, sid): sid
+                for sid in candidate_ids
             }
-        )
-        time.sleep(0.25)
+            for fut in as_completed(futures):
+                rec = fut.result()
+                if rec:
+                    records.append(rec)
 
     return records
 
@@ -236,12 +214,12 @@ def main() -> None:
         os.makedirs(out_dir, exist_ok=True)
 
     for brand in BRANDS:
-        print(f"Fetching {brand['brand_name']} from AllThePlaces manifest...")
-        records = fetch_from_alltheplaces_manifest(brand)
+        print(f"Fetching {brand['brand_name']} from AllThePlaces stats...")
+        records = fetch_from_alltheplaces_stats(brand)
 
         if not records:
-            print(f"Falling back to official sitemap & JSON-LD pages for {brand['brand_name']}...")
-            records = fetch_from_official_sitemap(brand)
+            print(f"Scanning official {brand['brand_name']} store pages...")
+            records = fetch_from_official_store_pages(brand)
 
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
