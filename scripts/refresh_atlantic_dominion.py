@@ -1,15 +1,12 @@
-from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
 import os
 import re
 import time
-import urllib.parse
 import requests
 
 OUTPUT_DIRS = ["data", "data/grocery"]
 ATP_LATEST_URL = "https://" + "alltheplaces-data.openaddresses.io/runs/latest.json"
-YP_SEARCH_BASE = "https://" + "www.yellowpages.ca/search/si/1"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -21,14 +18,14 @@ BRANDS = [
     {
         "slug": "atlantic-superstore",
         "brand_name": "Atlantic Superstore",
-        "yp_query": "Atlantic Superstore",
+        "directory_url": "https://" + "www.storelocators.com/store-lists/real_atlantic_superstore",
         "provinces": {"NB", "NS", "PE"},
         "keywords": ("atlantic superstore", "superstore"),
     },
     {
         "slug": "dominion",
         "brand_name": "Dominion",
-        "yp_query": "Dominion",
+        "directory_url": "https://" + "www.storelocators.com/store-lists/dominion/newfoundland-and-labrador",
         "provinces": {"NL"},
         "keywords": ("dominion",),
     },
@@ -60,100 +57,76 @@ def format_phone(raw_phone: str) -> str:
     return (raw_phone or "").strip()
 
 
+def format_hours(raw_hours: str) -> str:
+    clean = re.sub(r"\s+", " ", (raw_hours or "")).strip()
+    if not clean:
+        return ""
+    clean = re.sub(r"\s*SatClosed\b", "", clean, flags=re.I)
+    clean = re.sub(r"(?<=[0-9APMapm])\s+(?=(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat))", "; ", clean)
+    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?:–|-)(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1–\2 ", clean)
+    clean = re.sub(r"\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(?=\d)", r"\1 ", clean)
+    return clean.strip(" ;")
+
+
 def extract_street_number(address: str) -> str:
     m = re.match(r"^\s*(\d+)", address or "")
     return m.group(1) if m else ""
 
 
-def parse_yp_hours(raw_hours: object) -> str:
-    if isinstance(raw_hours, list):
-        return "; ".join(str(h).strip() for h in raw_hours if str(h).strip())
-    if isinstance(raw_hours, str):
-        return raw_hours.strip()
-    return ""
+def fetch_directory_rows(url: str) -> list[dict]:
+    resp = requests.get(url, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
 
-
-def lookup_city_listings(session: requests.Session, brand_query: str, city: str, province: str) -> list[dict]:
-    url = f"{YP_SEARCH_BASE}/{urllib.parse.quote(brand_query)}/{urllib.parse.quote(f'{city} {province}')}"
-    try:
-        resp = session.get(url, timeout=20)
-        if not resp.ok or not resp.text.strip():
-            return []
-    except Exception:
-        return []
-
-    listings = []
-    for block in re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', resp.text, flags=re.S | re.I):
-        try:
-            data = json.loads(block.strip())
-        except Exception:
+    rows = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, flags=re.S | re.I):
+        cells = [
+            re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", td))).strip()
+            for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)
+        ]
+        if len(cells) < 7:
             continue
-        candidates = data if isinstance(data, list) else [data]
-        if isinstance(data, dict) and isinstance(data.get("itemListElement"), list):
-            candidates.extend(el["item"] for el in data["itemListElement"] if isinstance(el, dict) and isinstance(el.get("item"), dict))
-        for item in candidates:
-            if not isinstance(item, dict):
-                continue
-            name = str(item.get("name") or "").lower()
-            if "superstore" not in name and "dominion" not in name:
-                continue
-            addr = item.get("address") or {}
-            phone = format_phone(str(item.get("telephone") or ""))
-            hours = parse_yp_hours(item.get("openingHours"))
-            if phone or hours:
-                listings.append({
-                    "street_num": extract_street_number(str(addr.get("streetAddress") or "")),
-                    "postal": str(addr.get("postalCode") or "").replace(" ", "").upper(),
-                    "phone": phone,
-                    "hours": hours,
-                })
-
-    for card in re.findall(r'class="listing__content__wrapper"(.*?)</div>\s*</div>\s*</div>', resp.text, flags=re.S | re.I):
-        clean = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", card)))
-        if "superstore" not in clean.lower() and "dominion" not in clean.lower():
+        postal = cells[4].replace(" ", "").upper()
+        if not re.match(r"^[A-Z]\d[A-Z]\d[A-Z]\d$", postal):
             continue
-        p_match = re.search(r"(\d{3}[\-\.\s]\d{3}[\-\.\s]\d{4})", clean)
-        pc_match = re.search(r"\b([A-Z]\d[A-Z]\s*\d[A-Z]\d)\b", clean, re.I)
-        num_match = re.search(r"\b(\d{1,5})\s+[A-Za-z]", clean)
-        if p_match:
-            listings.append({
-                "street_num": num_match.group(1) if num_match else "",
-                "postal": pc_match.group(1).replace(" ", "").upper() if pc_match else "",
-                "phone": format_phone(p_match.group(1)),
-                "hours": "",
-            })
-    return listings
+        rows.append({
+            "street_num": extract_street_number(cells[1]),
+            "city": cells[2].strip().lower(),
+            "province": normalize_province(cells[3]),
+            "postal": postal,
+            "phone": format_phone(cells[6]),
+            "hours": format_hours(cells[7] if len(cells) > 7 else ""),
+        })
+    return rows
 
 
-def enrich_all_records(records: list, brand: dict) -> list:
+def enrich_records(records: list, directory_url: str) -> list:
     for rec in records:
         rec.setdefault("opening_hours", "")
-    city_keys = sorted({(r["city"], r["province"]) for r in records if r.get("city") and r.get("province")})
-    city_cache: dict[tuple[str, str], list[dict]] = {}
 
-    with requests.Session() as session:
-        session.headers.update(HEADERS)
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            future_map = {pool.submit(lookup_city_listings, session, brand["yp_query"], c, p): (c, p) for c, p in city_keys}
-            for fut in as_completed(future_map):
-                city_cache[future_map[fut]] = fut.result()
-
+    dir_rows = fetch_directory_rows(directory_url)
     for rec in records:
-        candidates = city_cache.get((rec.get("city", ""), rec.get("province", "")), [])
-        if not candidates:
-            continue
         rec_postal = (rec.get("postal_code") or "").replace(" ", "").upper()
         rec_num = extract_street_number(rec.get("address") or "")
-        best = next((c for c in candidates if rec_postal and c["postal"] == rec_postal), None)
-        if not best:
-            best = next((c for c in candidates if rec_num and c["street_num"] == rec_num), None)
-        if not best and len(candidates) == 1:
-            best = candidates[0]
-        if best:
-            if best["phone"] and not rec.get("phone"):
-                rec["phone"] = best["phone"]
-            if best["hours"] and not rec.get("opening_hours"):
-                rec["opening_hours"] = best["hours"]
+        rec_city = (rec.get("city") or "").strip().lower()
+        rec_prov = (rec.get("province") or "").strip().upper()
+
+        match = next((r for r in dir_rows if rec_postal and r["postal"] == rec_postal), None)
+        if not match:
+            match = next(
+                (r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city and rec_num and r["street_num"] == rec_num),
+                None,
+            )
+        if not match:
+            city_matches = [r for r in dir_rows if r["province"] == rec_prov and r["city"] == rec_city]
+            if len(city_matches) == 1:
+                match = city_matches[0]
+
+        if match:
+            if match["phone"]:
+                rec["phone"] = match["phone"]
+            if match["hours"]:
+                rec["opening_hours"] = match["hours"]
+
     return records
 
 
@@ -222,7 +195,7 @@ def main() -> None:
         records = fetch_from_alltheplaces_stats(brand)
         if not records:
             raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
-        records = enrich_all_records(records, brand)
+        records = enrich_records(records, brand["directory_url"])
         phones = sum(1 for r in records if r.get("phone"))
         hours = sum(1 for r in records if r.get("opening_hours"))
         print(f"{brand['brand_name']}: {len(records)} stores | {phones} phones | {hours} hours")
