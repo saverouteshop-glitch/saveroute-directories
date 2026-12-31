@@ -1,7 +1,6 @@
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import glob
 import json
-import os
 import re
 import time
 import urllib.parse
@@ -23,6 +22,11 @@ def format_phone(raw_phone: str) -> str:
         digits = digits[1:]
     return f"{digits[:3]}-{digits[3:6]}-{digits[6:]}" if len(digits) == 10 else (raw_phone or "").strip()
 
+def clean_url(url: str) -> str:
+    val = (url or "").strip()
+    val = re.sub(r"^https?://https?://", "https://", val, flags=re.I)
+    return val
+
 def extract_street_number(address: str) -> str:
     m = re.search(r"\b(\d{1,6})\b", address or "")
     return m.group(1) if m else ""
@@ -42,13 +46,35 @@ def parse_hours_from_text(text: str) -> str:
             seen_d[k] = re.sub(r"\s+", " ", h).strip()
     return "; ".join(f"{k}: {v}" for k, v in seen_d.items())
 
-def enrich_record(session: requests.Session, rec: dict) -> bool:
-    rec.setdefault("opening_hours", "")
-    if rec.get("phone"):
-        rec["phone"] = format_phone(rec["phone"])
+def normalize_record_fields(rec: dict) -> bool:
+    changed = False
 
-    if rec.get("phone") and rec.get("opening_hours"):
-        return False
+    # Copy "hours" -> "opening_hours" if needed
+    existing_hours = (rec.get("opening_hours") or rec.get("hours") or "").strip()
+    if rec.get("opening_hours") != existing_hours:
+        rec["opening_hours"] = existing_hours
+        changed = True
+
+    if rec.get("phone"):
+        formatted = format_phone(rec["phone"])
+        if formatted != rec["phone"]:
+            rec["phone"] = formatted
+            changed = True
+
+    for url_key in ("website", "source_url"):
+        if rec.get(url_key):
+            fixed = clean_url(rec[url_key])
+            if fixed != rec[url_key]:
+                rec[url_key] = fixed
+                changed = True
+
+    return changed
+
+def enrich_record(session: requests.Session, rec: dict) -> bool:
+    changed = normalize_record_fields(rec)
+
+    if rec.get("phone") and rec.get("opening_hours") and len((rec.get("postal_code") or "").replace(" ", "")) == 6:
+        return changed
 
     brand = (rec.get("branch_name") or rec.get("business") or rec.get("brand") or rec.get("name") or "").strip()
     city = (rec.get("city") or "").strip()
@@ -58,7 +84,7 @@ def enrich_record(session: requests.Session, rec: dict) -> bool:
     postal = (rec.get("postal_code") or "").replace(" ", "").upper()
 
     if not (brand and city):
-        return False
+        return changed
 
     q_what = urllib.parse.quote(brand)
     q_where = urllib.parse.quote(f"{city} {prov}".strip())
@@ -67,13 +93,12 @@ def enrich_record(session: requests.Session, rec: dict) -> bool:
     try:
         resp = session.get(f"{JINA_PREFIX}{yp_url}", timeout=TIMEOUT)
         if not resp.ok or len(resp.text) < 300:
-            return False
+            return changed
     except Exception:
-        return False
+        return changed
 
     brand_token = re.split(r"[\s\-/]+", brand.lower())[0]
     lines = resp.text.splitlines()
-    changed = False
 
     for idx, line in enumerate(lines):
         if brand_token and brand_token not in line.lower():
@@ -81,7 +106,7 @@ def enrich_record(session: requests.Session, rec: dict) -> bool:
         window = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 12)])
         win_compact_pc = re.sub(r"\s+", "", window).upper()
 
-        matched = bool(postal and postal in win_compact_pc) or bool(
+        matched = bool(len(postal) == 6 and postal in win_compact_pc) or bool(
             street_num and re.search(rf"\b{re.escape(street_num)}\b", window)
         )
         if not matched:
@@ -91,6 +116,12 @@ def enrich_record(session: requests.Session, rec: dict) -> bool:
             pm = re.search(r"(\d{3}[\-\.\s]\d{3}[\-\.\s]\d{4})", window)
             if pm:
                 rec["phone"] = format_phone(pm.group(1))
+                changed = True
+
+        if len(postal) < 6:
+            pcm = re.search(r"\b([A-Z]\d[A-Z]\s*\d[A-Z]\d)\b", window, re.I)
+            if pcm:
+                rec["postal_code"] = pcm.group(1).replace(" ", "").upper()
                 changed = True
 
         if not rec.get("opening_hours"):
@@ -108,7 +139,6 @@ def main() -> None:
     files = sorted(
         set(glob.glob("data/*-businesses.json") + glob.glob("data/*/*-businesses.json"))
     )
-    # Skip multi-part SDM chunks if sdm-businesses.json is handled separately
     files = [f for f in files if not re.search(r"sdm-businesses-\d+\.json$", f)]
 
     print(f"Found {len(files)} directory JSON files to check.", flush=True)
@@ -130,15 +160,17 @@ def main() -> None:
             before_phones = sum(1 for r in records if r.get("phone"))
             before_hours = sum(1 for r in records if r.get("opening_hours"))
 
+            any_changed = False
             with ThreadPoolExecutor(max_workers=5) as pool:
                 futures = [pool.submit(enrich_record, session, r) for r in records]
                 for fut in as_completed(futures):
-                    fut.result()
+                    if fut.result():
+                        any_changed = True
 
             after_phones = sum(1 for r in records if r.get("phone"))
             after_hours = sum(1 for r in records if r.get("opening_hours"))
 
-            if after_phones > before_phones or after_hours > before_hours:
+            if any_changed:
                 with open(path, "w", encoding="utf-8") as f:
                     json.dump(records, f, indent=2, ensure_ascii=False)
                 print(
