@@ -32,6 +32,7 @@ jobs:
 
       - name: Run Atlantic Superstore & Dominion refresh script
         run: python scripts/refresh_atlantic_dominion.py
+
       - name: Run Sobeys & Foodland refresh script
         run: python scripts/refresh_empire_grocery.py
 
