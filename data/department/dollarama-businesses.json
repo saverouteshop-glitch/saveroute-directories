@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "512 Bloor Street West",
     "postal_code": "M5S1Y3",
-    "phone": "416 532-0334",
+    "phone": "416-532-0334",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6653846,
-    "longitude": -79.4106267
+    "longitude": -79.4106267,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -18,10 +19,11 @@
     "province": "ON",
     "address": "178 Princess Street",
     "postal_code": "K7L1B1",
-    "phone": "613 549-2049",
+    "phone": "613-549-2049",
     "source_url": "https://www.dollarama.com/",
     "latitude": 44.2318887,
-    "longitude": -76.4852041
+    "longitude": -76.4852041,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -30,10 +32,11 @@
     "province": "ON",
     "address": "24 Lebovic Avenue",
     "postal_code": "M1L4V9",
-    "phone": "",
+    "phone": "416-288-1984",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7231363,
-    "longitude": -79.2935275
+    "longitude": -79.2935275,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -42,10 +45,11 @@
     "province": "ON",
     "address": "1300 Bath Road",
     "postal_code": "K7M4X4",
-    "phone": "613 547-0401",
+    "phone": "613-547-0401",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/kingston-1300-bath-rd",
     "latitude": 44.239223,
-    "longitude": -76.5451515
+    "longitude": -76.5451515,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -54,10 +58,11 @@
     "province": "ON",
     "address": "690 Gardiners Road",
     "postal_code": "",
-    "phone": "",
+    "phone": "613-384-5680",
     "source_url": "https://www.openstreetmap.org/node/469657387",
     "latitude": 44.2472214,
-    "longitude": -76.5663889
+    "longitude": -76.5663889,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/473925934",
     "latitude": 44.2657733,
-    "longitude": -76.4965943
+    "longitude": -76.4965943,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -78,10 +84,11 @@
     "province": "ON",
     "address": "730 Yonge Street",
     "postal_code": "M4Y2B7",
-    "phone": "",
+    "phone": "416-924-1064",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6688113,
-    "longitude": -79.3868468
+    "longitude": -79.3868468,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -90,10 +97,11 @@
     "province": "ON",
     "address": "75 Nipissing Road",
     "postal_code": "",
-    "phone": "",
+    "phone": "905-875-9895",
     "source_url": "https://www.openstreetmap.org/node/724833088",
     "latitude": 43.5196504,
-    "longitude": -79.873819
+    "longitude": -79.873819,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -102,10 +110,11 @@
     "province": "AB",
     "address": "12432 Symons Valley Road NW",
     "postal_code": "T3P0A3",
-    "phone": "403 730-0365",
+    "phone": "403-730-0365",
     "source_url": "https://www.openstreetmap.org/node/822386695",
     "latitude": 51.1619089,
-    "longitude": -114.123216
+    "longitude": -114.123216,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -117,7 +126,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/verdun-4470-rue-wellington",
     "latitude": 45.4593886,
-    "longitude": -73.5671774
+    "longitude": -73.5671774,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1018802896",
     "latitude": 43.6897858,
-    "longitude": -79.3950031
+    "longitude": -79.3950031,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -141,7 +152,8 @@
     "phone": "",
     "source_url": "http://www.dollarama.ca/",
     "latitude": 43.9031405,
-    "longitude": -78.8436359
+    "longitude": -78.8436359,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -153,7 +165,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7047955,
-    "longitude": -79.3745843
+    "longitude": -79.3745843,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -162,10 +175,11 @@
     "province": "BC",
     "address": "450 Lansdowne Street",
     "postal_code": "V2C1Y3",
-    "phone": "250 372-0810",
+    "phone": "250-372-0810",
     "source_url": "https://www.openstreetmap.org/node/1397209921",
     "latitude": 50.677348,
-    "longitude": -120.330239
+    "longitude": -120.330239,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -177,7 +191,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1506330738",
     "latitude": 43.4130464,
-    "longitude": -80.3243728
+    "longitude": -80.3243728,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -189,7 +204,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.5686868,
-    "longitude": -79.5687501
+    "longitude": -79.5687501,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -198,10 +214,11 @@
     "province": "ON",
     "address": "2435 Appleby Line",
     "postal_code": "L7L0B6",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/burlington-2435-appleby-line?utm_source=openstreetmaps",
     "latitude": 43.404854,
-    "longitude": -79.8038142
+    "longitude": -79.8038142,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -213,7 +230,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-8888-country-hills/",
     "latitude": 51.1538155,
-    "longitude": -114.2168316
+    "longitude": -114.2168316,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -222,10 +240,11 @@
     "province": "QC",
     "address": "2101 Avenue Dollard",
     "postal_code": "H8N1S2",
-    "phone": "514 366-4076",
+    "phone": "514-366-4076",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.4329383,
-    "longitude": -73.6354878
+    "longitude": -73.6354878,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -237,7 +256,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/kamloops-1055-hillside-dr/",
     "latitude": 50.6637607,
-    "longitude": -120.3706073
+    "longitude": -120.3706073,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -249,7 +269,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 44.6980066,
-    "longitude": -63.687813
+    "longitude": -63.687813,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -258,10 +279,11 @@
     "province": "ON",
     "address": "330 Farmers Market Road",
     "postal_code": "N2V0A5",
-    "phone": "",
+    "phone": "519-746-3474",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/waterloo-330-farmers-market-rd",
     "latitude": 43.5115742,
-    "longitude": -80.5503607
+    "longitude": -80.5503607,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -273,7 +295,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2081580014",
     "latitude": 44.389445,
-    "longitude": -79.688112
+    "longitude": -79.688112,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -285,7 +308,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2089070289",
     "latitude": 53.6007284,
-    "longitude": -113.5392595
+    "longitude": -113.5392595,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -297,7 +321,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2158239435",
     "latitude": 43.7348691,
-    "longitude": -79.2593743
+    "longitude": -79.2593743,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -309,7 +334,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.7642274,
-    "longitude": -71.3686755
+    "longitude": -71.3686755,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -321,7 +347,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2348433630",
     "latitude": 46.7868972,
-    "longitude": -71.355255
+    "longitude": -71.355255,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7158614,
-    "longitude": -79.55371
+    "longitude": -79.55371,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -345,7 +373,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2368842031",
     "latitude": 48.4018256,
-    "longitude": -71.0598125
+    "longitude": -71.0598125,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -354,10 +383,11 @@
     "province": "ON",
     "address": "363 Kent Street West",
     "postal_code": "K9V2Z7",
-    "phone": "705 328-1190",
+    "phone": "705-328-1190",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/lindsay-363-kent-st-w",
     "latitude": 44.3494129,
-    "longitude": -78.7547091
+    "longitude": -78.7547091,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -369,7 +399,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/north-york-1881-leslie-st/",
     "latitude": 43.7565627,
-    "longitude": -79.360183
+    "longitude": -79.360183,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -378,10 +409,11 @@
     "province": "QC",
     "address": "2313 Rue Sainte-Catherine Ouest",
     "postal_code": "H3H1N2",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/montreal-2313-st-catherine-street-west",
     "latitude": 45.4900747,
-    "longitude": -73.5838874
+    "longitude": -73.5838874,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -390,10 +422,11 @@
     "province": "ON",
     "address": "21 Vaughan Road",
     "postal_code": "M6G2N2",
-    "phone": "416 653-2984",
+    "phone": "416-653-2984",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6825154,
-    "longitude": -79.418309
+    "longitude": -79.418309,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -405,7 +438,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2539219201",
     "latitude": 45.0687928,
-    "longitude": -64.4404602
+    "longitude": -64.4404602,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -417,7 +451,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2637707171",
     "latitude": 43.2526391,
-    "longitude": -79.8105967
+    "longitude": -79.8105967,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -429,7 +464,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 49.1177585,
-    "longitude": -122.6710578
+    "longitude": -122.6710578,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -441,7 +477,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.5194718,
-    "longitude": -79.6395061
+    "longitude": -79.6395061,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -450,10 +487,11 @@
     "province": "NS",
     "address": "5201 Duke Street",
     "postal_code": "B3J1N9",
-    "phone": "902 442-0252",
+    "phone": "902-442-0252",
     "source_url": "https://www.openstreetmap.org/node/2713222732",
     "latitude": 44.6494304,
-    "longitude": -63.5766997
+    "longitude": -63.5766997,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -465,7 +503,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2713240982",
     "latitude": 44.6592825,
-    "longitude": -63.6043023
+    "longitude": -63.6043023,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -474,10 +513,11 @@
     "province": "NB",
     "address": "424 Coverdale Road",
     "postal_code": "E1B3K3",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.0645606,
-    "longitude": -64.7999803
+    "longitude": -64.7999803,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -489,7 +529,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2955192111",
     "latitude": 45.4839151,
-    "longitude": -73.8586009
+    "longitude": -73.8586009,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -501,7 +542,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2955195450",
     "latitude": 45.5069986,
-    "longitude": -73.8227732
+    "longitude": -73.8227732,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -510,10 +552,11 @@
     "province": "ON",
     "address": "910 Dundas Street West",
     "postal_code": "L1P1P7",
-    "phone": "905 668-3837",
+    "phone": "905-668-3837",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/whitby-910-dundas-st-w",
     "latitude": 43.8760532,
-    "longitude": -78.9635892
+    "longitude": -78.9635892,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -522,10 +565,11 @@
     "province": "ON",
     "address": "460 Country Road 17",
     "postal_code": "K6A2R2",
-    "phone": "613 632-6099",
+    "phone": "613-632-6099",
     "source_url": "https://www.dollarama.com",
     "latitude": 45.5921176,
-    "longitude": -74.597459
+    "longitude": -74.597459,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -537,7 +581,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2997100730",
     "latitude": 43.8635155,
-    "longitude": -79.4844794
+    "longitude": -79.4844794,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -546,10 +591,11 @@
     "province": "QC",
     "address": "7250 Boulevard Taschereau",
     "postal_code": "J4W1M9",
-    "phone": "450 672-1840",
+    "phone": "450-672-1840",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.4606566,
-    "longitude": -73.4672161
+    "longitude": -73.4672161,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -558,10 +604,11 @@
     "province": "QC",
     "address": "2065 Boulevard Marcel-Laurin",
     "postal_code": "H4R1K4",
-    "phone": "514 332-7400",
+    "phone": "514-332-7400",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.5191627,
-    "longitude": -73.7013699
+    "longitude": -73.7013699,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -570,10 +617,11 @@
     "province": "ON",
     "address": "3730 Lake Shore Boulevard West",
     "postal_code": "M8W1N6",
-    "phone": "416 253-5921",
+    "phone": "416-253-5921",
     "source_url": "https://www.openstreetmap.org/node/3072438101",
     "latitude": 43.593687,
-    "longitude": -79.5408231
+    "longitude": -79.5408231,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -585,7 +633,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7571042,
-    "longitude": -79.3126085
+    "longitude": -79.3126085,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -597,7 +646,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3174916002",
     "latitude": 49.305849,
-    "longitude": -123.0369205
+    "longitude": -123.0369205,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -609,7 +659,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3183057235",
     "latitude": 49.9341331,
-    "longitude": -97.1214469
+    "longitude": -97.1214469,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -618,10 +669,11 @@
     "province": "ON",
     "address": "96 Spadina Avenue",
     "postal_code": "M5V2J6",
-    "phone": "416 640-0540",
+    "phone": "416-640-0540",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6465886,
-    "longitude": -79.3957909
+    "longitude": -79.3957909,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -633,7 +685,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3283165976",
     "latitude": 43.7972389,
-    "longitude": -79.426199
+    "longitude": -79.426199,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -642,10 +695,11 @@
     "province": "QC",
     "address": "1616 Rue Sainte-Catherine Ouest",
     "postal_code": "H3H1L7",
-    "phone": "514 904-2814",
+    "phone": "514-904-2814",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.4943616,
-    "longitude": -73.578346
+    "longitude": -73.578346,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -657,7 +711,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/toronto-45-overlea-blvd",
     "latitude": 43.7058262,
-    "longitude": -79.3456467
+    "longitude": -79.3456467,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -666,10 +721,11 @@
     "province": "ON",
     "address": "800 Lansdowne Avenue",
     "postal_code": "M6H4K3",
-    "phone": "416 649-0023",
+    "phone": "416-649-0023",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/toronto-800-lansdowne-ave",
     "latitude": 43.6656518,
-    "longitude": -79.4461741
+    "longitude": -79.4461741,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -678,10 +734,11 @@
     "province": "NL",
     "address": "430 Topsail Road",
     "postal_code": "A1E4N1",
-    "phone": "709 747-4300",
+    "phone": "709-747-4300",
     "source_url": "https://www.dollarama.com/",
     "latitude": 47.5352445,
-    "longitude": -52.7498068
+    "longitude": -52.7498068,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -690,10 +747,11 @@
     "province": "ON",
     "address": "110 Concert Way",
     "postal_code": "L4N6N5",
-    "phone": "705 735-0616",
+    "phone": "705-735-0616",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/barrie-110-concert-way",
     "latitude": 44.3371599,
-    "longitude": -79.6835616
+    "longitude": -79.6835616,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -702,10 +760,11 @@
     "province": "ON",
     "address": "3003 Danforth Avenue",
     "postal_code": "M4C1M9",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/toronto-3003-danforth-ave",
     "latitude": 43.6893312,
-    "longitude": -79.2909762
+    "longitude": -79.2909762,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -714,10 +773,11 @@
     "province": "QC",
     "address": "610 Boulevard du Saint-Maurice",
     "postal_code": "G9A3P6",
-    "phone": "819 697-3575",
+    "phone": "819-697-3575",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.3535712,
-    "longitude": -72.5455993
+    "longitude": -72.5455993,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -729,7 +789,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.3658537,
-    "longitude": -72.5099508
+    "longitude": -72.5099508,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -741,7 +802,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.3239353,
-    "longitude": -72.562823
+    "longitude": -72.562823,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -753,7 +815,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 52.3193844,
-    "longitude": -106.584881
+    "longitude": -106.584881,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -765,7 +828,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3607600332",
     "latitude": 45.4463067,
-    "longitude": -75.7341162
+    "longitude": -75.7341162,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -777,7 +841,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3628188529",
     "latitude": 53.5410818,
-    "longitude": -113.5810866
+    "longitude": -113.5810866,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -786,10 +851,11 @@
     "province": "QC",
     "address": "161 230 Ouest",
     "postal_code": "",
-    "phone": "418 856-2835",
+    "phone": "418-856-2835",
     "source_url": "https://www.openstreetmap.org/node/3730822572",
     "latitude": 47.358889,
-    "longitude": -70.055346
+    "longitude": -70.055346,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -801,7 +867,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 49.1709508,
-    "longitude": -123.1819739
+    "longitude": -123.1819739,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -813,7 +880,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3788397084",
     "latitude": 45.5046983,
-    "longitude": -73.3842109
+    "longitude": -73.3842109,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -825,7 +893,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3868183538",
     "latitude": 45.4802076,
-    "longitude": -74.2879969
+    "longitude": -74.2879969,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -834,10 +903,11 @@
     "province": "ON",
     "address": "170 North Queen Street",
     "postal_code": "M9C1A8",
-    "phone": "416 621-1681",
+    "phone": "416-621-1681",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6188329,
-    "longitude": -79.5590078
+    "longitude": -79.5590078,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -849,7 +919,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3922322520",
     "latitude": 43.6300674,
-    "longitude": -79.5186387
+    "longitude": -79.5186387,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -861,7 +932,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3927674685",
     "latitude": 44.215568,
-    "longitude": -79.46315
+    "longitude": -79.46315,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -873,7 +945,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3940824159",
     "latitude": 43.6065127,
-    "longitude": -79.6516407
+    "longitude": -79.6516407,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -885,7 +958,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/brossard-7485-blvd-grande-allee",
     "latitude": 45.4572139,
-    "longitude": -73.4185061
+    "longitude": -73.4185061,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -894,10 +968,11 @@
     "province": "BC",
     "address": "110-9751 Bridgeport Road",
     "postal_code": "V6X1S3",
-    "phone": "604 233-1045",
+    "phone": "604-233-1045",
     "source_url": "https://www.openstreetmap.org/node/4019129591",
     "latitude": 49.1929169,
-    "longitude": -123.1149671
+    "longitude": -123.1149671,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4112033311",
     "latitude": 50.9883716,
-    "longitude": -114.042915
+    "longitude": -114.042915,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -921,7 +997,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4116835440",
     "latitude": 51.0830575,
-    "longitude": -113.9840388
+    "longitude": -113.9840388,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -933,7 +1010,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4213238295",
     "latitude": 43.6495195,
-    "longitude": -79.4232778
+    "longitude": -79.4232778,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -945,7 +1023,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/vancouver-540-granville-st",
     "latitude": 49.2840701,
-    "longitude": -123.115464
+    "longitude": -123.115464,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -957,7 +1036,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/",
     "latitude": 49.2043524,
-    "longitude": -123.139495
+    "longitude": -123.139495,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -969,7 +1049,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7235104,
-    "longitude": -79.3001365
+    "longitude": -79.3001365,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -981,7 +1062,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4306410280",
     "latitude": 45.5541658,
-    "longitude": -73.5972815
+    "longitude": -73.5972815,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -990,10 +1072,11 @@
     "province": "ON",
     "address": "777 Bay Street",
     "postal_code": "M5B2C8",
-    "phone": "416 593-9566",
+    "phone": "416-593-9566",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6604264,
-    "longitude": -79.3847808
+    "longitude": -79.3847808,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1002,10 +1085,11 @@
     "province": "BC",
     "address": "6200 McKay Avenue",
     "postal_code": "V5H4L7",
-    "phone": "778 330-9022",
+    "phone": "778-330-9022",
     "source_url": "https://www.openstreetmap.org/node/4320533271",
     "latitude": 49.2268392,
-    "longitude": -123.0036247
+    "longitude": -123.0036247,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1014,10 +1098,11 @@
     "province": "QC",
     "address": "8114 Rue Saint-Denis",
     "postal_code": "H2P2G6",
-    "phone": "514 383-0241",
+    "phone": "514-383-0241",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.5425752,
-    "longitude": -73.629665
+    "longitude": -73.629665,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1026,10 +1111,11 @@
     "province": "ON",
     "address": "700 Queenston Road",
     "postal_code": "L8G1A3",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/hamilton-700-queenston-rd?utm_source=openstreetmaps",
     "latitude": 43.2278933,
-    "longitude": -79.7721015
+    "longitude": -79.7721015,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1038,10 +1124,11 @@
     "province": "BC",
     "address": "668 Seymour Street",
     "postal_code": "V6B3K4",
-    "phone": "604 662-7543",
+    "phone": "604-662-7543",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/vancouver-668-seymour-st",
     "latitude": 49.2822016,
-    "longitude": -123.116302
+    "longitude": -123.116302,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1053,7 +1140,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4393650234",
     "latitude": 44.9780321,
-    "longitude": -63.5048117
+    "longitude": -63.5048117,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1062,10 +1150,11 @@
     "province": "ON",
     "address": "1076 Rutherford Road",
     "postal_code": "L6A1S2",
-    "phone": "289 304-5971",
+    "phone": "289-304-5971",
     "source_url": "https://www.dollarama.com/en-CA/",
     "latitude": 43.8457203,
-    "longitude": -79.4698913
+    "longitude": -79.4698913,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1077,7 +1166,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4402725302",
     "latitude": 45.4940479,
-    "longitude": -73.5583648
+    "longitude": -73.5583648,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1086,10 +1176,11 @@
     "province": "BC",
     "address": "555 West 12th Avenue",
     "postal_code": "V5Z3X7",
-    "phone": "604 709-3472",
+    "phone": "604-709-3472",
     "source_url": "https://www.dollarama.com/",
     "latitude": 49.2607864,
-    "longitude": -123.1168332
+    "longitude": -123.1168332,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1098,10 +1189,11 @@
     "province": "AB",
     "address": "100 Ranch Market Hall",
     "postal_code": "T1P0A6",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/4512601492",
     "latitude": 51.0398405,
-    "longitude": -113.3777639
+    "longitude": -113.3777639,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1110,10 +1202,11 @@
     "province": "AB",
     "address": "232 8 Avenue SW",
     "postal_code": "T2P1B5",
-    "phone": "403 263-2056",
+    "phone": "403-263-2056",
     "source_url": "https://www.dollarama.com/en-CA/",
     "latitude": 51.0457736,
-    "longitude": -114.067136
+    "longitude": -114.067136,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1125,7 +1218,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4549997122",
     "latitude": 44.6794691,
-    "longitude": -63.5393523
+    "longitude": -63.5393523,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1137,7 +1231,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4680287594",
     "latitude": 44.7518051,
-    "longitude": -63.6417403
+    "longitude": -63.6417403,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1149,7 +1244,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4698350165",
     "latitude": 44.6613614,
-    "longitude": -63.6564924
+    "longitude": -63.6564924,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1161,7 +1257,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4731382319",
     "latitude": 45.5294977,
-    "longitude": -73.5157984
+    "longitude": -73.5157984,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1170,10 +1267,11 @@
     "province": "ON",
     "address": "900 Tower Street South",
     "postal_code": "N1N3N7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/fergus-900-tower-st-s",
     "latitude": 43.6960176,
-    "longitude": -80.3644262
+    "longitude": -80.3644262,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1185,7 +1283,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/vancouver-1779-comox-st",
     "latitude": 49.2884312,
-    "longitude": -123.139041
+    "longitude": -123.139041,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1197,7 +1296,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4881717752",
     "latitude": 44.7159288,
-    "longitude": -63.6757979
+    "longitude": -63.6757979,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1209,7 +1309,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4897492063",
     "latitude": 45.9882191,
-    "longitude": -66.6291969
+    "longitude": -66.6291969,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1218,10 +1319,11 @@
     "province": "NS",
     "address": "100 Gale Terrace",
     "postal_code": "B3B0B7",
-    "phone": "902 468-1937",
+    "phone": "902-468-1937",
     "source_url": "https://www.dollarama.com/en-CA/locations/ns/dartmouth-100-gale-terrace/",
     "latitude": 44.6978862,
-    "longitude": -63.5664966
+    "longitude": -63.5664966,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1233,7 +1335,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4954869655",
     "latitude": 44.6553031,
-    "longitude": -63.5316264
+    "longitude": -63.5316264,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1245,7 +1348,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4957714304",
     "latitude": 49.230881,
-    "longitude": -123.090433
+    "longitude": -123.090433,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1257,7 +1361,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/vancouver-2606-commercial-dr/",
     "latitude": 49.2612188,
-    "longitude": -123.06952
+    "longitude": -123.06952,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1269,7 +1374,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/montreal-3912-rue-ontario-e",
     "latitude": 45.5484419,
-    "longitude": -73.542377
+    "longitude": -73.542377,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1281,7 +1387,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5112973782",
     "latitude": 44.735711,
-    "longitude": -63.6566788
+    "longitude": -63.6566788,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1293,7 +1400,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5218990611",
     "latitude": 51.1117109,
-    "longitude": -114.054212
+    "longitude": -114.054212,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1305,7 +1413,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5220570706",
     "latitude": 51.0700238,
-    "longitude": -113.933065
+    "longitude": -113.933065,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1317,7 +1426,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/brossard-9105-boul-taschereau/",
     "latitude": 45.4370249,
-    "longitude": -73.4731869
+    "longitude": -73.4731869,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1326,10 +1436,11 @@
     "province": "ON",
     "address": "36 Young Street",
     "postal_code": "L9R1P8",
-    "phone": "705 434-2049",
+    "phone": "705-434-2049",
     "source_url": "https://www.openstreetmap.org/node/5366870747",
     "latitude": 44.1494338,
-    "longitude": -79.8812279
+    "longitude": -79.8812279,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1341,7 +1452,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/guelph-222-silvercreek-pky-n",
     "latitude": 43.5430466,
-    "longitude": -80.2863215
+    "longitude": -80.2863215,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1350,10 +1462,11 @@
     "province": "AB",
     "address": "187 Highway 16A",
     "postal_code": "T7X4P9",
-    "phone": "780 960-8455",
+    "phone": "780-960-8455",
     "source_url": "https://www.openstreetmap.org/node/5400686170",
     "latitude": 53.5397458,
-    "longitude": -113.9298533
+    "longitude": -113.9298533,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1365,7 +1478,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5445941645",
     "latitude": 50.4515462,
-    "longitude": -104.6107252
+    "longitude": -104.6107252,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1377,7 +1491,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5538604537",
     "latitude": 51.0415333,
-    "longitude": -113.9166985
+    "longitude": -113.9166985,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1386,10 +1501,11 @@
     "province": "ON",
     "address": "50 Fourth Avenue",
     "postal_code": "L9W4P1",
-    "phone": "519 938-8403",
+    "phone": "519-938-8403",
     "source_url": "https://www.openstreetmap.org/node/5732707551",
     "latitude": 43.9255926,
-    "longitude": -80.0902749
+    "longitude": -80.0902749,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1401,7 +1517,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5866582530",
     "latitude": 46.8279284,
-    "longitude": -71.2771765
+    "longitude": -71.2771765,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1413,7 +1530,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5877050018",
     "latitude": 46.7297701,
-    "longitude": -71.2711108
+    "longitude": -71.2711108,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1422,10 +1540,11 @@
     "province": "AB",
     "address": "4213 70 Avenue",
     "postal_code": "T9V2X2",
-    "phone": "780 874-9058",
+    "phone": "780-874-9058",
     "source_url": "https://www.dollarama.com/",
     "latitude": 53.2759852,
-    "longitude": -110.047194
+    "longitude": -110.047194,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1437,7 +1556,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5981504955",
     "latitude": 44.6125675,
-    "longitude": -63.6195357
+    "longitude": -63.6195357,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1449,7 +1569,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5994058328",
     "latitude": 43.9552831,
-    "longitude": -79.2780771
+    "longitude": -79.2780771,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1458,10 +1579,11 @@
     "province": "QC",
     "address": "3817 Boulevard Saint-Laurent",
     "postal_code": "H2W1X9",
-    "phone": "514 845-4159",
+    "phone": "514-845-4159",
     "source_url": "dollarama.ca",
     "latitude": 45.5157168,
-    "longitude": -73.5763045
+    "longitude": -73.5763045,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1470,10 +1592,11 @@
     "province": "ON",
     "address": "1435 King Street West",
     "postal_code": "M6K1H9",
-    "phone": "416 532-0638",
+    "phone": "416-532-0638",
     "source_url": "https://www.openstreetmap.org/node/6184587345",
     "latitude": 43.6369419,
-    "longitude": -79.4365543
+    "longitude": -79.4365543,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1485,7 +1608,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6225599804",
     "latitude": 43.6645211,
-    "longitude": -79.3842423
+    "longitude": -79.3842423,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1494,10 +1618,11 @@
     "province": "ON",
     "address": "500 Rexdale Boulevard",
     "postal_code": "M9W6K5",
-    "phone": "416 798-4589",
+    "phone": "416-798-4589",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7198189,
-    "longitude": -79.5992374
+    "longitude": -79.5992374,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1509,7 +1634,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6348253691",
     "latitude": 51.1700966,
-    "longitude": -114.1466032
+    "longitude": -114.1466032,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1521,7 +1647,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6370888043",
     "latitude": 43.7590705,
-    "longitude": -79.5193207
+    "longitude": -79.5193207,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1533,7 +1660,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/montreal-2857-av-van-horne",
     "latitude": 45.5088531,
-    "longitude": -73.6257525
+    "longitude": -73.6257525,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1542,10 +1670,11 @@
     "province": "ON",
     "address": "150 West Drive",
     "postal_code": "L6T4P9",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/brampton-150-west-dr",
     "latitude": 43.7072445,
-    "longitude": -79.7336023
+    "longitude": -79.7336023,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1557,7 +1686,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6548017326",
     "latitude": 45.40587,
-    "longitude": -74.0346736
+    "longitude": -74.0346736,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1566,10 +1696,11 @@
     "province": "ON",
     "address": "100 City Centre Drive",
     "postal_code": "L5B1M7",
-    "phone": "905 279-2543",
+    "phone": "905-279-2543",
     "source_url": "https://www.openstreetmap.org/node/6550393498",
     "latitude": 43.5939844,
-    "longitude": -79.6426448
+    "longitude": -79.6426448,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1581,7 +1712,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/",
     "latitude": 43.1317845,
-    "longitude": -79.2256271
+    "longitude": -79.2256271,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1590,10 +1722,11 @@
     "province": "ON",
     "address": "1111 Elgin Street West",
     "postal_code": "K9A5H7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/6606201781",
     "latitude": 43.9702883,
-    "longitude": -78.1979616
+    "longitude": -78.1979616,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1605,7 +1738,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6754373645",
     "latitude": 45.4009291,
-    "longitude": -74.1370748
+    "longitude": -74.1370748,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1617,7 +1751,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6779597721",
     "latitude": 53.56383,
-    "longitude": -113.8830091
+    "longitude": -113.8830091,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1629,7 +1764,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6791677785",
     "latitude": 56.2369128,
-    "longitude": -120.8432136
+    "longitude": -120.8432136,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1641,7 +1777,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6812169244",
     "latitude": 50.703627,
-    "longitude": -113.9468758
+    "longitude": -113.9468758,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1653,7 +1790,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7015547849",
     "latitude": 42.4047825,
-    "longitude": -82.1833863
+    "longitude": -82.1833863,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1665,7 +1803,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/brossard-9550-boul-leduc/",
     "latitude": 45.4432814,
-    "longitude": -73.4337434
+    "longitude": -73.4337434,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1674,10 +1813,11 @@
     "province": "ON",
     "address": "632 Yonge Street",
     "postal_code": "L4N4E6",
-    "phone": "705 726-6726",
+    "phone": "705-726-6726",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/barrie-632-yonge-st",
     "latitude": 44.3554527,
-    "longitude": -79.6471103
+    "longitude": -79.6471103,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1686,10 +1826,11 @@
     "province": "QC",
     "address": "80 Boulevard Don-Quichotte",
     "postal_code": "J7V6L7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/7201344355",
     "latitude": 45.3880822,
-    "longitude": -73.9631732
+    "longitude": -73.9631732,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1701,7 +1842,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7237183571",
     "latitude": 43.7133259,
-    "longitude": -80.3918804
+    "longitude": -80.3918804,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1710,10 +1852,11 @@
     "province": "ON",
     "address": "8265 Financial Drive",
     "postal_code": "L6Y1M1",
-    "phone": "905 457-0953",
+    "phone": "905-457-0953",
     "source_url": "https://www.openstreetmap.org/node/7249184935",
     "latitude": 43.6348809,
-    "longitude": -79.7894896
+    "longitude": -79.7894896,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1722,10 +1865,11 @@
     "province": "NB",
     "address": "121 Trinity Drive",
     "postal_code": "E1G2J7",
-    "phone": "506 389-8161",
+    "phone": "506-389-8161",
     "source_url": "https://www.openstreetmap.org/node/7301239268",
     "latitude": 46.1168646,
-    "longitude": -64.834054
+    "longitude": -64.834054,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1737,7 +1881,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/montreal-4590-rue-saint-denis",
     "latitude": 45.5244213,
-    "longitude": -73.5843011
+    "longitude": -73.5843011,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1749,7 +1894,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7379619005",
     "latitude": 45.3812132,
-    "longitude": -74.0188658
+    "longitude": -74.0188658,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1761,7 +1907,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7502966149",
     "latitude": 42.9832581,
-    "longitude": -81.2901662
+    "longitude": -81.2901662,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1773,7 +1920,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7757647284",
     "latitude": 45.8642369,
-    "longitude": -72.4996792
+    "longitude": -72.4996792,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1782,10 +1930,11 @@
     "province": "BC",
     "address": "1800 Tranquille Road",
     "postal_code": "V2B3L9",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/7872428870",
     "latitude": 50.7006686,
-    "longitude": -120.3947269
+    "longitude": -120.3947269,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1794,10 +1943,11 @@
     "province": "ON",
     "address": "1488 Queen Street West",
     "postal_code": "M6K1M4",
-    "phone": "416 516-5414",
+    "phone": "416-516-5414",
     "source_url": "https://www.openstreetmap.org/node/7932371737",
     "latitude": 43.6405223,
-    "longitude": -79.4376279
+    "longitude": -79.4376279,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1806,10 +1956,11 @@
     "province": "AB",
     "address": "5211 Ray Nelson Drive",
     "postal_code": "T9V0A7",
-    "phone": "780 875-1586",
+    "phone": "780-875-1586",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/lloydminster-5211-44th-st",
     "latitude": 53.2768532,
-    "longitude": -110.0106758
+    "longitude": -110.0106758,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1821,7 +1972,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8750911452",
     "latitude": 45.851299,
-    "longitude": -73.226981
+    "longitude": -73.226981,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1830,10 +1982,11 @@
     "province": "AB",
     "address": "901 64 Avenue NE",
     "postal_code": "T2E7P4",
-    "phone": "587 230-4051",
+    "phone": "587-230-4051",
     "source_url": "https://www.openstreetmap.org/node/8796945781",
     "latitude": 51.1093295,
-    "longitude": -114.0429792
+    "longitude": -114.0429792,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1842,10 +1995,11 @@
     "province": "AB",
     "address": "618 5 Avenue SW",
     "postal_code": "T2P0M6",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-618-5th-ave-sw",
     "latitude": 51.0488372,
-    "longitude": -114.0742907
+    "longitude": -114.0742907,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1854,10 +2008,11 @@
     "province": "QC",
     "address": "656 Boulevard Saint-Jean-Baptiste",
     "postal_code": "J6R2A3",
-    "phone": "450 692-2031",
+    "phone": "450-692-2031",
     "source_url": "https://www.openstreetmap.org/node/8908369324",
     "latitude": 45.3206825,
-    "longitude": -73.7382181
+    "longitude": -73.7382181,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1866,10 +2021,11 @@
     "province": "QC",
     "address": "3 Rue de l'Aqueduc",
     "postal_code": "G6P1L4",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/8952517887",
     "latitude": 46.0594147,
-    "longitude": -71.9696076
+    "longitude": -71.9696076,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1881,7 +2037,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8955302455",
     "latitude": 51.0563346,
-    "longitude": -113.9845756
+    "longitude": -113.9845756,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1893,7 +2050,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8984022677",
     "latitude": 45.3958426,
-    "longitude": -74.0551441
+    "longitude": -74.0551441,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1905,7 +2063,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9154899327",
     "latitude": 49.7000211,
-    "longitude": -123.153434
+    "longitude": -123.153434,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1917,7 +2076,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9187423349",
     "latitude": 45.6092764,
-    "longitude": -74.608227
+    "longitude": -74.608227,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1929,7 +2089,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9193193964",
     "latitude": 43.0668527,
-    "longitude": -79.1252066
+    "longitude": -79.1252066,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1941,7 +2102,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9212608379",
     "latitude": 45.4862592,
-    "longitude": -73.6266338
+    "longitude": -73.6266338,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1950,10 +2112,11 @@
     "province": "QC",
     "address": "2675 105e Avenue",
     "postal_code": "G1P1P8",
-    "phone": "819 536-5575",
+    "phone": "819-536-5575",
     "source_url": "https://www.openstreetmap.org/node/9254054148",
     "latitude": 46.5180745,
-    "longitude": -72.7413907
+    "longitude": -72.7413907,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1962,10 +2125,11 @@
     "province": "QC",
     "address": "2650 Avenue de Grand-Mère",
     "postal_code": "G9T2L4",
-    "phone": "819 538-7028",
+    "phone": "819-538-7028",
     "source_url": "https://www.openstreetmap.org/node/9344258826",
     "latitude": 46.602844,
-    "longitude": -72.71213
+    "longitude": -72.71213,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1974,10 +2138,11 @@
     "province": "BC",
     "address": "1150 Terminal Avenue North",
     "postal_code": "V9S5L6",
-    "phone": "250 714-0739",
+    "phone": "250-714-0739",
     "source_url": "https://www.openstreetmap.org/node/9347685316",
     "latitude": 49.1836736,
-    "longitude": -123.9536156
+    "longitude": -123.9536156,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1986,10 +2151,11 @@
     "province": "QC",
     "address": "2000 Boulevard Louis-Fréchette",
     "postal_code": "J3T1M9",
-    "phone": "819 293-6697",
+    "phone": "819-293-6697",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/nicolet-200-2000-boul-frechette-galeries-nicolet",
     "latitude": 46.2401422,
-    "longitude": -72.5979567
+    "longitude": -72.5979567,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -1998,10 +2164,11 @@
     "province": "AB",
     "address": "2500 4 Street SW",
     "postal_code": "T2S1X6",
-    "phone": "403 441-2157",
+    "phone": "403-441-2157",
     "source_url": "https://www.dollarama.com/en-CA/",
     "latitude": 51.0301424,
-    "longitude": -114.071315
+    "longitude": -114.071315,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2013,7 +2180,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9807554646",
     "latitude": 45.398104,
-    "longitude": -71.9206282
+    "longitude": -71.9206282,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2022,10 +2190,11 @@
     "province": "SK",
     "address": "400 King Street",
     "postal_code": "S4A2B4",
-    "phone": "306 634-2505",
+    "phone": "306-634-2505",
     "source_url": "https://www.dollarama.com/en-CA/locations/sk/estevan-400-king-st",
     "latitude": 49.145631,
-    "longitude": -102.9767651
+    "longitude": -102.9767651,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2037,7 +2206,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9950141268",
     "latitude": 45.6857007,
-    "longitude": -73.8969584
+    "longitude": -73.8969584,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2049,7 +2219,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/10117646171",
     "latitude": 42.3107398,
-    "longitude": -83.01042
+    "longitude": -83.01042,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2061,7 +2232,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/nanaimo-111-648-terminal-ave",
     "latitude": 49.1652606,
-    "longitude": -123.9334072
+    "longitude": -123.9334072,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2070,10 +2242,11 @@
     "province": "BC",
     "address": "9014 152 Street",
     "postal_code": "",
-    "phone": "",
+    "phone": "604-495-9983",
     "source_url": "https://www.openstreetmap.org/node/10588756003",
     "latitude": 49.1679677,
-    "longitude": -122.7997983
+    "longitude": -122.7997983,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2082,10 +2255,11 @@
     "province": "ON",
     "address": "12 Vodden Street East",
     "postal_code": "L6V1M2",
-    "phone": "905 457-7964",
+    "phone": "905-457-7964",
     "source_url": "https://www.dollarama.com",
     "latitude": 43.6940275,
-    "longitude": -79.7689271
+    "longitude": -79.7689271,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2097,7 +2271,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/10690869381",
     "latitude": 45.4108518,
-    "longitude": -71.8512464
+    "longitude": -71.8512464,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2106,10 +2281,11 @@
     "province": "QC",
     "address": "2600 Rue Ontario Est",
     "postal_code": "H2K4K4",
-    "phone": "514 524-4290",
+    "phone": "514-524-4290",
     "source_url": "https://www.openstreetmap.org/node/10735257521",
     "latitude": 45.5334093,
-    "longitude": -73.5509922
+    "longitude": -73.5509922,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2118,10 +2294,11 @@
     "province": "QC",
     "address": "114 Boulevard Saint-Benoît Ouest",
     "postal_code": "G5J2E7",
-    "phone": "418 629-4491",
+    "phone": "418-629-4491",
     "source_url": "https://www.openstreetmap.org/node/10780575079",
     "latitude": 48.4655007,
-    "longitude": -67.4324532
+    "longitude": -67.4324532,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2130,10 +2307,11 @@
     "province": "SK",
     "address": "147 Gibson Bend",
     "postal_code": "S7V0V2",
-    "phone": "306 382-6289",
+    "phone": "306-382-6289",
     "source_url": "https://www.dollarama.com/en-CA/locations/sk/saskatoon-147-gibson-bend",
     "latitude": 52.1335786,
-    "longitude": -106.55084
+    "longitude": -106.55084,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2145,7 +2323,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/10858938774",
     "latitude": 53.5324001,
-    "longitude": -113.6164242
+    "longitude": -113.6164242,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2154,10 +2333,11 @@
     "province": "NB",
     "address": "40 Rue Principale",
     "postal_code": "",
-    "phone": "506 854-6331",
+    "phone": "506-854-6331",
     "source_url": "https://www.openstreetmap.org/node/11020544969",
     "latitude": 46.0927722,
-    "longitude": -64.7574745
+    "longitude": -64.7574745,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2166,10 +2346,11 @@
     "province": "QC",
     "address": "971 Avenue Nordique",
     "postal_code": "G1C7S8",
-    "phone": "418 660-2554",
+    "phone": "418-660-2554",
     "source_url": "https://www.dollarama.com",
     "latitude": 46.890843,
-    "longitude": -71.1905019
+    "longitude": -71.1905019,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2181,7 +2362,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11073037713",
     "latitude": 49.1320919,
-    "longitude": -122.8930065
+    "longitude": -122.8930065,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2193,7 +2375,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11083383416",
     "latitude": 45.4917615,
-    "longitude": -73.4790114
+    "longitude": -73.4790114,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2205,7 +2388,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11108976531",
     "latitude": 52.3723295,
-    "longitude": -113.7985407
+    "longitude": -113.7985407,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2214,10 +2398,11 @@
     "province": "NS",
     "address": "441 LaHave Street",
     "postal_code": "B4V3A2",
-    "phone": "902 543-3303",
+    "phone": "902-543-3303",
     "source_url": "https://www.openstreetmap.org/node/11162034480",
     "latitude": 44.3784922,
-    "longitude": -64.5167888
+    "longitude": -64.5167888,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2226,10 +2411,11 @@
     "province": "QC",
     "address": "8261 Boulevard Saint-Michel",
     "postal_code": "H1Z3E2",
-    "phone": "514 593-9982",
+    "phone": "514-593-9982",
     "source_url": "https://www.openstreetmap.org/node/11238404974",
     "latitude": 45.565247,
-    "longitude": -73.6118893
+    "longitude": -73.6118893,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2241,7 +2427,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11248528959",
     "latitude": 45.7492301,
-    "longitude": -73.6059611
+    "longitude": -73.6059611,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2253,7 +2440,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11248719802",
     "latitude": 45.7216691,
-    "longitude": -73.6631821
+    "longitude": -73.6631821,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2265,7 +2453,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11296494752",
     "latitude": 49.1654121,
-    "longitude": -122.661488
+    "longitude": -122.661488,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2277,7 +2466,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11336801151",
     "latitude": 46.5491009,
-    "longitude": -80.8763282
+    "longitude": -80.8763282,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2289,7 +2479,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11380215776",
     "latitude": 45.5674461,
-    "longitude": -73.6536153
+    "longitude": -73.6536153,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2298,10 +2489,11 @@
     "province": "QC",
     "address": "100 1re Rue",
     "postal_code": "G6G4Y2",
-    "phone": "418 335-6665",
+    "phone": "418-335-6665",
     "source_url": "https://www.openstreetmap.org/node/11452203334",
     "latitude": 46.0990736,
-    "longitude": -71.2895478
+    "longitude": -71.2895478,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2313,7 +2505,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11508856336",
     "latitude": 49.2174208,
-    "longitude": -122.597315
+    "longitude": -122.597315,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2325,7 +2518,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11529386867",
     "latitude": 49.1634664,
-    "longitude": -122.6380826
+    "longitude": -122.6380826,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2334,10 +2528,11 @@
     "province": "ON",
     "address": "815 St. Clair Street",
     "postal_code": "N7M5J7",
-    "phone": "519 358-7603",
+    "phone": "519-358-7603",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/chatham-815-st-clair-st/",
     "latitude": 42.4321904,
-    "longitude": -82.2204674
+    "longitude": -82.2204674,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2349,7 +2544,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11679041656",
     "latitude": 50.0207334,
-    "longitude": -66.8827286
+    "longitude": -66.8827286,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2361,7 +2557,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11736598373",
     "latitude": 45.4585624,
-    "longitude": -73.3114558
+    "longitude": -73.3114558,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2373,7 +2570,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11811175365",
     "latitude": 49.2220321,
-    "longitude": -122.6727784
+    "longitude": -122.6727784,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2385,7 +2583,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11811224571",
     "latitude": 49.2207989,
-    "longitude": -122.6547331
+    "longitude": -122.6547331,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2397,7 +2596,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11848085960",
     "latitude": 50.9493199,
-    "longitude": -114.0857634
+    "longitude": -114.0857634,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2409,7 +2609,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/verdun-4041-rue-wellington",
     "latitude": 45.463281,
-    "longitude": -73.5671108
+    "longitude": -73.5671108,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2418,10 +2619,11 @@
     "province": "ON",
     "address": "150 Government Road West",
     "postal_code": "",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/kirkland-lake-150-government-rd-w",
     "latitude": 48.1479292,
-    "longitude": -80.0458698
+    "longitude": -80.0458698,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2430,10 +2632,11 @@
     "province": "QC",
     "address": "6188 Boulevard Newman",
     "postal_code": "H8N3E4",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/12158805789",
     "latitude": 45.4493471,
-    "longitude": -73.6091863
+    "longitude": -73.6091863,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2445,7 +2648,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-1440-52-st-ne",
     "latitude": 51.0629559,
-    "longitude": -113.9565126
+    "longitude": -113.9565126,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2457,7 +2661,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12604212249",
     "latitude": 45.2673504,
-    "longitude": -73.6124068
+    "longitude": -73.6124068,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2469,7 +2674,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12739976401",
     "latitude": 46.1715428,
-    "longitude": -62.652428
+    "longitude": -62.652428,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2481,7 +2687,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/westbank-2130-louie-dr",
     "latitude": 49.8416689,
-    "longitude": -119.6123105
+    "longitude": -119.6123105,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2490,10 +2697,11 @@
     "province": "QC",
     "address": "3750 Boulevard de la Côte-Vertu",
     "postal_code": "H4R1P8",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/13131959512",
     "latitude": 45.491364,
-    "longitude": -73.7060971
+    "longitude": -73.7060971,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2505,7 +2713,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/brooks-927-2-st-w",
     "latitude": 50.5785589,
-    "longitude": -111.89898
+    "longitude": -111.89898,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2514,10 +2723,11 @@
     "province": "QC",
     "address": "505 Avenue Bethany",
     "postal_code": "J8H4A6",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com",
     "latitude": 45.6391343,
-    "longitude": -74.3259053
+    "longitude": -74.3259053,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2529,7 +2739,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13324207564",
     "latitude": 43.0437734,
-    "longitude": -81.2296068
+    "longitude": -81.2296068,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2541,7 +2752,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13448785288",
     "latitude": 52.3714881,
-    "longitude": -114.9086562
+    "longitude": -114.9086562,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2553,7 +2765,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13537157132",
     "latitude": 45.4669192,
-    "longitude": -73.5432857
+    "longitude": -73.5432857,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2565,7 +2778,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13547453329",
     "latitude": 43.7275396,
-    "longitude": -79.2905593
+    "longitude": -79.2905593,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2577,7 +2791,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13594582038",
     "latitude": 53.5130837,
-    "longitude": -113.317403
+    "longitude": -113.317403,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2586,10 +2801,11 @@
     "province": "AB",
     "address": "And 30 Avenue SW",
     "postal_code": "T6W2P5",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/edmonton-30-ave-sw-and-james-mowatt-trail",
     "latitude": 53.4061069,
-    "longitude": -113.5386397
+    "longitude": -113.5386397,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2601,7 +2817,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13894786807",
     "latitude": 45.6418992,
-    "longitude": -73.5040345
+    "longitude": -73.5040345,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2613,7 +2830,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13923857773",
     "latitude": 50.2823634,
-    "longitude": -119.2725879
+    "longitude": -119.2725879,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2622,10 +2840,11 @@
     "province": "QC",
     "address": "1900 Rue Belvédère Sud",
     "postal_code": "J1H5W7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/node/13965253576",
     "latitude": 45.3764607,
-    "longitude": -71.8926032
+    "longitude": -71.8926032,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2634,10 +2853,11 @@
     "province": "AB",
     "address": "1131 Mayor Magrath Drive S",
     "postal_code": "T1K2P9",
-    "phone": "403 320-2552",
+    "phone": "403-320-2552",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/lethbridge-3717-mayor-magrath-dr-s",
     "latitude": 49.6573843,
-    "longitude": -112.7884927
+    "longitude": -112.7884927,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2649,7 +2869,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/14111809679",
     "latitude": 45.4972199,
-    "longitude": -73.4094061
+    "longitude": -73.4094061,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2661,7 +2882,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/",
     "latitude": 51.058831,
-    "longitude": -114.209455
+    "longitude": -114.209455,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2673,7 +2895,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/",
     "latitude": 50.930404,
-    "longitude": -113.97311
+    "longitude": -113.97311,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2685,7 +2908,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/",
     "latitude": 51.155567,
-    "longitude": -113.93804
+    "longitude": -113.93804,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2697,7 +2921,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/",
     "latitude": 51.090199,
-    "longitude": -114.053159
+    "longitude": -114.053159,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2706,10 +2931,11 @@
     "province": "AB",
     "address": "5720 Silver Springs Boulevard NW",
     "postal_code": "T3B4N7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-5720silver-springs-blvd-nw/",
     "latitude": 51.1054233,
-    "longitude": -114.1881666
+    "longitude": -114.1881666,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2718,10 +2944,11 @@
     "province": "ON",
     "address": "4975 Dundas Street West",
     "postal_code": "M9A1B6",
-    "phone": "416 239-3574",
+    "phone": "416-239-3574",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.6471725,
-    "longitude": -79.5296785
+    "longitude": -79.5296785,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2733,7 +2960,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/94385463",
     "latitude": 49.1815072,
-    "longitude": -97.9396923
+    "longitude": -97.9396923,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2745,7 +2973,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/95321182",
     "latitude": 49.8371819,
-    "longitude": -99.9612672
+    "longitude": -99.9612672,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2757,7 +2986,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/97931944",
     "latitude": 43.2429417,
-    "longitude": -79.8226269
+    "longitude": -79.8226269,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2769,7 +2999,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/112757728",
     "latitude": 43.6408727,
-    "longitude": -79.4339274
+    "longitude": -79.4339274,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2781,7 +3012,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 43.7069776,
-    "longitude": -79.3899564
+    "longitude": -79.3899564,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2790,10 +3022,11 @@
     "province": "ON",
     "address": "61 King Street East",
     "postal_code": "N2G2K4",
-    "phone": "519 584-7254",
+    "phone": "519-584-7254",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/kitchener-61-king-st-e",
     "latitude": 43.4491745,
-    "longitude": -80.4884643
+    "longitude": -80.4884643,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2802,10 +3035,11 @@
     "province": "ON",
     "address": "3464 Lake Shore Boulevard West",
     "postal_code": "M8W1N4",
-    "phone": "416 536-1477",
+    "phone": "416-536-1477",
     "source_url": "https://www.openstreetmap.org/way/139204811",
     "latitude": 43.5954201,
-    "longitude": -79.5307709
+    "longitude": -79.5307709,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2817,7 +3051,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/160546126",
     "latitude": 43.4473966,
-    "longitude": -80.57491
+    "longitude": -80.57491,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2826,10 +3061,11 @@
     "province": "QC",
     "address": "41 Boulevard de la Gappe",
     "postal_code": "J8T0B5",
-    "phone": "819 246-3395",
+    "phone": "819-246-3395",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/gatineau-41-boul-de-la-gappe",
     "latitude": 45.4642087,
-    "longitude": -75.7188349
+    "longitude": -75.7188349,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2838,10 +3074,11 @@
     "province": "ON",
     "address": "39 Front Street",
     "postal_code": "N7G1Y5",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/way/183513405",
     "latitude": 42.9594522,
-    "longitude": -81.6233486
+    "longitude": -81.6233486,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2850,10 +3087,11 @@
     "province": "ON",
     "address": "140 Richmond Street",
     "postal_code": "N7M1N9",
-    "phone": "519 354-9864",
+    "phone": "519-354-9864",
     "source_url": "https://www.dollarama.com/",
     "latitude": 42.3975408,
-    "longitude": -82.1869945
+    "longitude": -82.1869945,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2862,10 +3100,11 @@
     "province": "AB",
     "address": "62 Thevenaz Ind. Drive",
     "postal_code": "T4S0B6",
-    "phone": "403 887-6165",
+    "phone": "403-887-6165",
     "source_url": "https://www.dollarama.com/",
     "latitude": 52.3054828,
-    "longitude": -114.0708039
+    "longitude": -114.0708039,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2877,7 +3116,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/288859784",
     "latitude": 49.0508498,
-    "longitude": -122.3179044
+    "longitude": -122.3179044,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2889,7 +3129,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/291933327",
     "latitude": 51.7975494,
-    "longitude": -114.6402275
+    "longitude": -114.6402275,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2901,7 +3142,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/bc/vancouver-2201-kingsway",
     "latitude": 49.2437196,
-    "longitude": -123.0611692
+    "longitude": -123.0611692,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2913,7 +3155,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/304034004",
     "latitude": 47.7247366,
-    "longitude": -53.2390307
+    "longitude": -53.2390307,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2925,7 +3168,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.383902,
-    "longitude": -72.5467189
+    "longitude": -72.5467189,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2937,7 +3181,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/346333224",
     "latitude": 44.6741148,
-    "longitude": -63.4931909
+    "longitude": -63.4931909,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2946,10 +3191,11 @@
     "province": "QC",
     "address": "396 Boulevard Jessop",
     "postal_code": "G5L1N1",
-    "phone": "418 721-6440",
+    "phone": "418-721-6440",
     "source_url": "https://www.openstreetmap.org/way/346667575",
     "latitude": 48.4662225,
-    "longitude": -68.5172271
+    "longitude": -68.5172271,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2961,7 +3207,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/365995687",
     "latitude": 45.4909516,
-    "longitude": -73.6733981
+    "longitude": -73.6733981,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2973,7 +3220,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 53.4776512,
-    "longitude": -113.3728651
+    "longitude": -113.3728651,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2982,10 +3230,11 @@
     "province": "ON",
     "address": "1850 Riverside Drive",
     "postal_code": "P4R1N7",
-    "phone": "705 264-2198",
+    "phone": "705-264-2198",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/timmins-1850-riverside-dr",
     "latitude": 48.4730274,
-    "longitude": -81.3926484
+    "longitude": -81.3926484,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -2994,10 +3243,11 @@
     "province": "ON",
     "address": "1279 University Avenue West",
     "postal_code": "N9A5T2",
-    "phone": "519 253-9489",
+    "phone": "519-253-9489",
     "source_url": "https://www.openstreetmap.org/way/440927334",
     "latitude": 42.3130077,
-    "longitude": -83.0537928
+    "longitude": -83.0537928,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3006,10 +3256,11 @@
     "province": "QC",
     "address": "247 Boulevard des Grives",
     "postal_code": "J9A0C7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/qc/gatineau-247-boul-des-grives",
     "latitude": 45.4338468,
-    "longitude": -75.7804335
+    "longitude": -75.7804335,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3018,10 +3269,11 @@
     "province": "NS",
     "address": "660 Westville Road",
     "postal_code": "B2H5E5",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/",
     "latitude": 45.5774926,
-    "longitude": -62.6648962
+    "longitude": -62.6648962,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3030,10 +3282,11 @@
     "province": "ON",
     "address": "3013 Old Highway 69 North",
     "postal_code": "P3N1R8",
-    "phone": "705 897-4774",
+    "phone": "705-897-4774",
     "source_url": "https://www.openstreetmap.org/way/518323164",
     "latitude": 46.6110732,
-    "longitude": -81.0080287
+    "longitude": -81.0080287,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3042,10 +3295,11 @@
     "province": "ON",
     "address": "110 Place-d'Orléans Drive",
     "postal_code": "K1C2L9",
-    "phone": "613 590-1603",
+    "phone": "613-590-1603",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/orleans-110-place-dorleans-dr",
     "latitude": 45.4784922,
-    "longitude": -75.5145568
+    "longitude": -75.5145568,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3057,7 +3311,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/553445150",
     "latitude": 50.0495417,
-    "longitude": -110.6894306
+    "longitude": -110.6894306,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3069,7 +3324,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/orleans-2272-tenth-line-rd",
     "latitude": 45.4516633,
-    "longitude": -75.4846057
+    "longitude": -75.4846057,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3081,7 +3337,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/fr-CA/localisateur/qc/gatineau-181-rue-principale/",
     "latitude": 45.3974129,
-    "longitude": -75.8368378
+    "longitude": -75.8368378,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3090,10 +3347,11 @@
     "province": "MB",
     "address": "69 Thompson Dr.",
     "postal_code": "R8N1Z7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/way/637962759",
     "latitude": 55.7445781,
-    "longitude": -97.8521506
+    "longitude": -97.8521506,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3105,7 +3363,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/ottawa-1777-tenth-line-rd",
     "latitude": 45.4663502,
-    "longitude": -75.4893183
+    "longitude": -75.4893183,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3117,7 +3376,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/675264018",
     "latitude": 49.8887235,
-    "longitude": -119.398892
+    "longitude": -119.398892,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3129,7 +3389,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/airdrie-300-veterans-blvd-ne",
     "latitude": 51.3022065,
-    "longitude": -114.0076408
+    "longitude": -114.0076408,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3141,7 +3402,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/airdrie-2781-main-street-sw",
     "latitude": 51.2643554,
-    "longitude": -114.0078818
+    "longitude": -114.0078818,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3150,10 +3412,11 @@
     "province": "AB",
     "address": "300 Village Avenue",
     "postal_code": "T1S1Z6",
-    "phone": "",
+    "phone": "403-938-3940",
     "source_url": "https://www.openstreetmap.org/way/744613224",
     "latitude": 50.7178466,
-    "longitude": -113.9842087
+    "longitude": -113.9842087,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3165,7 +3428,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/902367872",
     "latitude": 43.9496731,
-    "longitude": -78.2828913
+    "longitude": -78.2828913,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3174,10 +3438,11 @@
     "province": "ON",
     "address": "1665 Regional Highway 2",
     "postal_code": "L1E2R7",
-    "phone": "905 725-2624",
+    "phone": "905-725-2624",
     "source_url": "https://www.openstreetmap.org/way/1038110323",
     "latitude": 43.9097127,
-    "longitude": -78.7853306
+    "longitude": -78.7853306,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3186,10 +3451,11 @@
     "province": "SK",
     "address": "930 Centennial Boulevard",
     "postal_code": "S0K4S4",
-    "phone": "306 384-9497",
+    "phone": "306-384-9497",
     "source_url": "https://www.dollarama.com/en-CA/locations/sk/warman-930-centennial-blvd",
     "latitude": 52.3385404,
-    "longitude": -106.5768833
+    "longitude": -106.5768833,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3198,10 +3464,11 @@
     "province": "ON",
     "address": "2680 Simcoe Street North",
     "postal_code": "L1L0R1",
-    "phone": "905 432-0036",
+    "phone": "905-432-0036",
     "source_url": "https://www.dollarama.com/en-CA/locations/on/oshawa-2680-simcoe-st-n",
     "latitude": 43.9647072,
-    "longitude": -78.9057745
+    "longitude": -78.9057745,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3213,7 +3480,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1197577978",
     "latitude": 49.8433008,
-    "longitude": -97.2187897
+    "longitude": -97.2187897,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3222,10 +3490,11 @@
     "province": "AB",
     "address": "5235 Northland Drive NW",
     "postal_code": "T2L2J8",
-    "phone": "403 286-1534",
+    "phone": "403-286-1534",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-5235-northland-dr-nw",
     "latitude": 51.1001401,
-    "longitude": -114.1438081
+    "longitude": -114.1438081,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3237,7 +3506,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1257279228",
     "latitude": 51.1604306,
-    "longitude": -114.160312
+    "longitude": -114.160312,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3246,10 +3516,11 @@
     "province": "AB",
     "address": "102 Hawthorn Way",
     "postal_code": "T9E0B1",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/way/1266568159",
     "latitude": 53.2664468,
-    "longitude": -113.5998247
+    "longitude": -113.5998247,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3261,7 +3532,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1291524252",
     "latitude": 53.437077,
-    "longitude": -113.6105567
+    "longitude": -113.6105567,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3270,10 +3542,11 @@
     "province": "AB",
     "address": "900 Shantz Drive",
     "postal_code": "",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/way/1298274959",
     "latitude": 51.6687596,
-    "longitude": -114.1426723
+    "longitude": -114.1426723,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3285,7 +3558,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1324675546",
     "latitude": 46.895799,
-    "longitude": -71.3146617
+    "longitude": -71.3146617,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3297,7 +3571,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1341973551",
     "latitude": 45.3711125,
-    "longitude": -63.3025249
+    "longitude": -63.3025249,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3309,7 +3584,8 @@
     "phone": "",
     "source_url": "https://www.dollarama.com/",
     "latitude": 46.3726127,
-    "longitude": -72.5594136
+    "longitude": -72.5594136,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3321,7 +3597,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1370763280",
     "latitude": 53.5426959,
-    "longitude": -113.6470824
+    "longitude": -113.6470824,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3333,7 +3610,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1386645990",
     "latitude": 51.1274567,
-    "longitude": -114.0694902
+    "longitude": -114.0694902,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3342,10 +3620,11 @@
     "province": "AB",
     "address": "1632 14 Avenue NW",
     "postal_code": "T2N1M7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-1632-14-ave-nw",
     "latitude": 51.0657823,
-    "longitude": -114.0988755
+    "longitude": -114.0988755,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3354,10 +3633,11 @@
     "province": "AB",
     "address": "3630 Brentwood Road NW",
     "postal_code": "T2L1K8",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.dollarama.com/en-CA/locations/ab/calgary-3630-brentwood-rd-nw",
     "latitude": 51.0861668,
-    "longitude": -114.1269981
+    "longitude": -114.1269981,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3369,7 +3649,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1501536495",
     "latitude": 51.0529795,
-    "longitude": -115.3117244
+    "longitude": -115.3117244,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3381,7 +3662,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1511789326",
     "latitude": 53.6006606,
-    "longitude": -113.5537013
+    "longitude": -113.5537013,
+    "opening_hours": ""
   },
   {
     "business": "Dollarama",
@@ -3390,9 +3672,10 @@
     "province": "NL",
     "address": "75 Kelsey Drive",
     "postal_code": "A1B0C7",
-    "phone": "888 365-4266",
+    "phone": "888-365-4266",
     "source_url": "https://www.openstreetmap.org/relation/3836667",
     "latitude": 47.5527748,
-    "longitude": -52.7830831
+    "longitude": -52.7830831,
+    "opening_hours": ""
   }
 ]

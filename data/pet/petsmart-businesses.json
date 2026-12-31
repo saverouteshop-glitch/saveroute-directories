@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "7 Clair Road West",
     "postal_code": "N1L0A6",
-    "phone": "",
+    "phone": "519-748-1889",
     "source_url": "https://www.openstreetmap.org/node/1358009574",
     "latitude": 43.5008636,
-    "longitude": -80.1904131
+    "longitude": -80.1904131,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -18,10 +19,11 @@
     "province": "AB",
     "address": "3221 Sunridge Way NE",
     "postal_code": "T1Y7M4",
-    "phone": "403 250-1526",
+    "phone": "403-250-1526",
     "source_url": "https://www.petsmart.ca/store-locator/store/?storeID=1201",
     "latitude": 51.0679484,
-    "longitude": -113.991432
+    "longitude": -113.991432,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.petsmart.ca",
     "latitude": 49.1145192,
-    "longitude": -122.665421
+    "longitude": -122.665421,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -42,10 +45,11 @@
     "province": "NB",
     "address": "79 Wyse Street",
     "postal_code": "E1G5R1",
-    "phone": "506 855-7718",
+    "phone": "506-855-7718",
     "source_url": "http://stores.petsmart.com/2263",
     "latitude": 46.1189085,
-    "longitude": -64.8241091
+    "longitude": -64.8241091,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -57,7 +61,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3500013767",
     "latitude": 43.4034053,
-    "longitude": -79.8022536
+    "longitude": -79.8022536,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -66,10 +71,11 @@
     "province": "ON",
     "address": "13239 Yonge Street",
     "postal_code": "L4E1B6",
-    "phone": "905 773-0959",
+    "phone": "905-773-0959",
     "source_url": "http://stores.petsmart.com/2546",
     "latitude": 43.9514934,
-    "longitude": -79.4541702
+    "longitude": -79.4541702,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3768369413",
     "latitude": 48.7754267,
-    "longitude": -123.7042518
+    "longitude": -123.7042518,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -90,10 +97,11 @@
     "province": "BC",
     "address": "120-9751 Bridgeport Road",
     "postal_code": "V6X1S3",
-    "phone": "604 233-1348",
+    "phone": "604-233-1348",
     "source_url": "https://www.openstreetmap.org/node/4019129592",
     "latitude": 49.1929202,
-    "longitude": -123.1147215
+    "longitude": -123.1147215,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -105,7 +113,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4474233789",
     "latitude": 51.040137,
-    "longitude": -113.9146787
+    "longitude": -113.9146787,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -117,7 +126,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4695721112",
     "latitude": 44.7515983,
-    "longitude": -63.6464939
+    "longitude": -63.6464939,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -126,10 +136,11 @@
     "province": "BC",
     "address": "5771 Marine Way",
     "postal_code": "V5J0A6",
-    "phone": "604 435-7742",
+    "phone": "604-435-7742",
     "source_url": "https://www.openstreetmap.org/node/5008747010",
     "latitude": 49.2001644,
-    "longitude": -122.9771041
+    "longitude": -122.9771041,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -141,7 +152,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5044026243",
     "latitude": 49.2675779,
-    "longitude": -123.113413
+    "longitude": -123.113413,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -153,7 +165,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5155100923",
     "latitude": 44.7023287,
-    "longitude": -63.5670895
+    "longitude": -63.5670895,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5458194270",
     "latitude": 53.5424497,
-    "longitude": -113.8750303
+    "longitude": -113.8750303,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -174,10 +188,11 @@
     "province": "BC",
     "address": "6200 McKay Avenue",
     "postal_code": "V5H4L7",
-    "phone": "604 454-1360",
+    "phone": "604-454-1360",
     "source_url": "https://www.openstreetmap.org/node/5570346979",
     "latitude": 49.2271532,
-    "longitude": -123.00339
+    "longitude": -123.00339,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -189,7 +204,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5607825533",
     "latitude": 43.769167,
-    "longitude": -79.4125357
+    "longitude": -79.4125357,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -198,10 +214,11 @@
     "province": "AB",
     "address": "4107 80 Avenue",
     "postal_code": "T9V0X9",
-    "phone": "780 875-4384",
+    "phone": "780-875-4384",
     "source_url": "https://www.petsmart.com/",
     "latitude": 53.2760407,
-    "longitude": -110.0610869
+    "longitude": -110.0610869,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -210,10 +227,11 @@
     "province": "ON",
     "address": "1095 Maple Avenue",
     "postal_code": "L9T0A5",
-    "phone": "905 876-3695",
+    "phone": "905-876-3695",
     "source_url": "http://www.petsmart.ca",
     "latitude": 43.537958,
-    "longitude": -79.8730882
+    "longitude": -79.8730882,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -222,10 +240,11 @@
     "province": "ON",
     "address": "690 Gardiners Road",
     "postal_code": "K7M3X9",
-    "phone": "613 384-0021",
+    "phone": "613-384-0021",
     "source_url": "https://www.openstreetmap.org/node/6368138085",
     "latitude": 44.2479893,
-    "longitude": -76.5665224
+    "longitude": -76.5665224,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -234,10 +253,11 @@
     "province": "ON",
     "address": "1890 Major MacKenzie Drive West",
     "postal_code": "L6A4R9",
-    "phone": "905 417-9095",
+    "phone": "905-417-9095",
     "source_url": "https://www.petsmart.ca/stores/ca/on/maple-store3032.html?",
     "latitude": 43.8583542,
-    "longitude": -79.5017675
+    "longitude": -79.5017675,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -249,7 +269,8 @@
     "phone": "",
     "source_url": "https://www.petsmart.ca/stores/ca/on/guelph-store2032.html",
     "latitude": 43.5415133,
-    "longitude": -80.2805957
+    "longitude": -80.2805957,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -261,7 +282,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8915077424",
     "latitude": 49.0470346,
-    "longitude": -122.784902
+    "longitude": -122.784902,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -270,10 +292,11 @@
     "province": "SK",
     "address": "3020 Meadows Parkway",
     "postal_code": "S7V0H5",
-    "phone": "306 242-3520",
+    "phone": "306-242-3520",
     "source_url": "https://www.petsmart.ca/stores/ca/sk/saskatoon-store2741.html",
     "latitude": 52.0907111,
-    "longitude": -106.5328174
+    "longitude": -106.5328174,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -282,10 +305,11 @@
     "province": "BC",
     "address": "2860 Bentall Street",
     "postal_code": "V5M4H4",
-    "phone": "604 434-1522",
+    "phone": "604-434-1522",
     "source_url": "https://www.openstreetmap.org/node/12306483396",
     "latitude": 49.2586194,
-    "longitude": -123.0316604
+    "longitude": -123.0316604,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -294,10 +318,11 @@
     "province": "AB",
     "address": "3721 Mayor Magrath Drive S",
     "postal_code": "T1K8A8",
-    "phone": "403 320-5613",
+    "phone": "403-320-5613",
     "source_url": "https://www.openstreetmap.org/node/14088719334",
     "latitude": 49.6571658,
-    "longitude": -112.7885763
+    "longitude": -112.7885763,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -306,10 +331,11 @@
     "province": "ON",
     "address": "1211",
     "postal_code": "L8H2V4",
-    "phone": "905 393-6195",
+    "phone": "905-393-6195",
     "source_url": "https://www.openstreetmap.org/node/14192299004",
     "latitude": 43.2525416,
-    "longitude": -79.810334
+    "longitude": -79.810334,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -318,10 +344,11 @@
     "province": "AB",
     "address": "13680 50 St NW",
     "postal_code": "T5A4Y3",
-    "phone": "780 456-0910",
+    "phone": "780-456-0910",
     "source_url": "https://www.petsmart.ca/",
     "latitude": 53.5963735,
-    "longitude": -113.4144441
+    "longitude": -113.4144441,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/187871973",
     "latitude": 43.9388184,
-    "longitude": -78.8471885
+    "longitude": -78.8471885,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -345,7 +373,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/321818792",
     "latitude": 53.4650528,
-    "longitude": -113.4934809
+    "longitude": -113.4934809,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -357,7 +386,8 @@
     "phone": "",
     "source_url": "https://stores.petsmart.com",
     "latitude": 53.479061,
-    "longitude": -113.3751934
+    "longitude": -113.3751934,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -369,7 +399,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/739828957",
     "latitude": 50.7053054,
-    "longitude": -113.9768497
+    "longitude": -113.9768497,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -378,10 +409,11 @@
     "province": "NS",
     "address": "12 Millett Drive",
     "postal_code": "",
-    "phone": "902 938-0022",
+    "phone": "902-938-0022",
     "source_url": "https://www.openstreetmap.org/way/998066762",
     "latitude": 45.0672237,
-    "longitude": -64.4384714
+    "longitude": -64.4384714,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -390,10 +422,11 @@
     "province": "ON",
     "address": "115 Murphy Road",
     "postal_code": "L3V0B5",
-    "phone": "705 298-0137",
+    "phone": "705-298-0137",
     "source_url": "https://www.petsmart.ca/",
     "latitude": 44.6126571,
-    "longitude": -79.4481802
+    "longitude": -79.4481802,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -405,7 +438,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1341973546",
     "latitude": 45.3705658,
-    "longitude": -63.301221
+    "longitude": -63.301221,
+    "opening_hours": ""
   },
   {
     "business": "PetSmart",
@@ -417,6 +451,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1431049136",
     "latitude": 45.0241433,
-    "longitude": -74.745611
+    "longitude": -74.745611,
+    "opening_hours": ""
   }
 ]

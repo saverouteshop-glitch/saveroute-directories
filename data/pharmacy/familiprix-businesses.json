@@ -10,7 +10,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.2717959,
-    "longitude": -72.5066405
+    "longitude": -72.5066405,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -23,7 +24,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.7674554,
-    "longitude": -73.4459311
+    "longitude": -73.4459311,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -36,7 +38,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.7727101,
-    "longitude": -71.3157681
+    "longitude": -71.3157681,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -45,12 +48,13 @@
     "province": "QC",
     "address": "76 Boulevard Bellerose Est",
     "postal_code": "H7K1S7",
-    "phone": "450 933-5414",
+    "phone": "450-933-5414",
     "website": "http://www.familiprix.com/bellerose",
     "source_url": "http://www.familiprix.com/bellerose",
     "hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.6137172,
-    "longitude": -73.7305815
+    "longitude": -73.7305815,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -59,12 +63,13 @@
     "province": "QC",
     "address": "371 Rue Brassard",
     "postal_code": "",
-    "phone": "450 833-5202",
+    "phone": "450-833-5202",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-We 09:00-17:30; Th-Fr 09:00-20:00; Sa 09:00-16:30",
     "latitude": 46.6750324,
-    "longitude": -73.9169773
+    "longitude": -73.9169773,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -73,11 +78,12 @@
     "province": "QC",
     "address": "731 Rue Galt Ouest",
     "postal_code": "J1H1Z1",
-    "phone": "819 822-2442",
+    "phone": "819-822-2442",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.3945883,
-    "longitude": -71.8965593
+    "longitude": -71.8965593,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -86,11 +92,12 @@
     "province": "QC",
     "address": "496 Boulevard de l'Atrium",
     "postal_code": "G1H7H1",
-    "phone": "418 627-3363",
+    "phone": "418-627-3363",
     "website": "https://www.familiprix.com/fr/pharmacies/camille-rouillard-maxime-faguy-et-mathieu-labonte-0d4a06d0-0763-4bff-b99d-295bc81c1c44",
     "source_url": "https://www.familiprix.com/fr/pharmacies/camille-rouillard-maxime-faguy-et-mathieu-labonte-0d4a06d0-0763-4bff-b99d-295bc81c1c44",
     "latitude": 46.8452501,
-    "longitude": -71.26697
+    "longitude": -71.26697,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -99,12 +106,13 @@
     "province": "QC",
     "address": "955 Avenue Nordique",
     "postal_code": "G1C7S8",
-    "phone": "418 667-1330",
+    "phone": "418-667-1330",
     "website": "http://www.familiprix.com",
     "source_url": "http://www.familiprix.com",
     "hours": "Su 10:00-17:00; Mo-We 09:00-20:00; Th-Fr 09:00-21:00; Sa 09:00-17:00",
     "latitude": 46.8906118,
-    "longitude": -71.1923466
+    "longitude": -71.1923466,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -113,12 +121,13 @@
     "province": "QC",
     "address": "927 Rachel Est;Rue Rachel Est",
     "postal_code": "H2J2J2",
-    "phone": "514 524-0482",
+    "phone": "514-524-0482",
     "website": "https://www.familiprix.com/fr/pharmacies/emilie-antoun-67b7d2ea-86d4-4e4b-aec7-538ecefb880c",
     "source_url": "https://www.familiprix.com/fr/pharmacies/emilie-antoun-67b7d2ea-86d4-4e4b-aec7-538ecefb880c",
     "hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su off",
     "latitude": 45.5247243,
-    "longitude": -73.5756545
+    "longitude": -73.5756545,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -131,7 +140,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.4710125,
-    "longitude": -73.4660493
+    "longitude": -73.4660493,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -144,7 +154,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5138595,
-    "longitude": -73.9766018
+    "longitude": -73.9766018,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -157,7 +168,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5625221,
-    "longitude": -73.903694
+    "longitude": -73.903694,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -166,12 +178,13 @@
     "province": "QC",
     "address": "9105 Boulevard Taschereau",
     "postal_code": "J4Y3B8",
-    "phone": "450 907-7555",
+    "phone": "450-907-7555",
     "website": "https://www.familiprix.com/fr/pharmacies/danielle-hebert-et-walid-khoder-97d4059b-4800-490a-9325-ad0c0c44212d",
     "source_url": "https://www.familiprix.com/fr/pharmacies/danielle-hebert-et-walid-khoder-97d4059b-4800-490a-9325-ad0c0c44212d",
     "hours": "Mo-Fr 09:00-21:00, Sa-Su 09:00-17:00",
     "latitude": 45.4370711,
-    "longitude": -73.4726899
+    "longitude": -73.4726899,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -184,7 +197,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.3653186,
-    "longitude": -72.5107823
+    "longitude": -72.5107823,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -193,12 +207,13 @@
     "province": "QC",
     "address": "5647 Avenue du Parc",
     "postal_code": "H2V4H2",
-    "phone": "514 276-9353",
+    "phone": "514-276-9353",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Th 09:00-20:00; Fr 09:00-19:00; Sa closed; Su 10:00-19:00",
     "latitude": 45.5231358,
-    "longitude": -73.603922
+    "longitude": -73.603922,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -211,7 +226,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.435196,
-    "longitude": -75.733324
+    "longitude": -75.733324,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -224,7 +240,8 @@
     "website": "https://www.familiprix.com/fr/pharmacies/safia-kacimi-f1312a81-607e-4157-92e8-b30e33793f12",
     "source_url": "https://www.familiprix.com/fr/pharmacies/safia-kacimi-f1312a81-607e-4157-92e8-b30e33793f12",
     "latitude": 45.4574988,
-    "longitude": -73.4180934
+    "longitude": -73.4180934,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -233,12 +250,13 @@
     "province": "QC",
     "address": "1600 Avenue Dollard",
     "postal_code": "H8N1T6",
-    "phone": "514 363-7500",
+    "phone": "514-363-7500",
     "website": "http://www.familiprix.com/",
     "source_url": "http://www.familiprix.com/",
     "hours": "Mo-Fr 08:00-20:00, Sa-Su 09:00-17:00",
     "latitude": 45.427785,
-    "longitude": -73.6295545
+    "longitude": -73.6295545,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -252,7 +270,8 @@
     "source_url": "http://www.familiprix.com",
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4787229,
-    "longitude": -73.5591198
+    "longitude": -73.5591198,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -261,12 +280,13 @@
     "province": "QC",
     "address": "1811 Chemin Sainte-Angélique",
     "postal_code": "J7T2X9",
-    "phone": "450 455-4331",
+    "phone": "450-455-4331",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-17:00",
     "latitude": 45.4006471,
-    "longitude": -74.1363147
+    "longitude": -74.1363147,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -275,11 +295,12 @@
     "province": "QC",
     "address": "156 Rue Queen",
     "postal_code": "J1M1J9",
-    "phone": "819 565-5868",
+    "phone": "819-565-5868",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.3684141,
-    "longitude": -71.8564671
+    "longitude": -71.8564671,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -293,7 +314,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-16:00",
     "latitude": 45.5977233,
-    "longitude": -76.4873967
+    "longitude": -76.4873967,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -302,12 +324,13 @@
     "province": "QC",
     "address": "3883 Rue Ontario Est",
     "postal_code": "H1W1S7",
-    "phone": "514 522-1147",
+    "phone": "514-522-1147",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:30-19:00; Sa 10:00-16:00",
     "latitude": 45.5482066,
-    "longitude": -73.5429714
+    "longitude": -73.5429714,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -320,7 +343,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.2988077,
-    "longitude": -72.5408292
+    "longitude": -72.5408292,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -329,11 +353,12 @@
     "province": "QC",
     "address": "503 Avenue Daignault",
     "postal_code": "G0C1K0",
-    "phone": "418 689-1503",
+    "phone": "418-689-1503",
     "website": "https://www.familiprix.com/fr/pharmacies/sonnie-albert-giroux-52c1f5d8-c2b0-45e9-86fc-7e1b447f6911",
     "source_url": "https://www.familiprix.com/fr/pharmacies/sonnie-albert-giroux-52c1f5d8-c2b0-45e9-86fc-7e1b447f6911",
     "latitude": 48.3514873,
-    "longitude": -64.669961
+    "longitude": -64.669961,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -342,12 +367,13 @@
     "province": "QC",
     "address": "1235 Boulevard De Périgny",
     "postal_code": "J3L1W7",
-    "phone": "450 447-3377",
+    "phone": "450-447-3377",
     "website": "https://www.familiprix.com/fr/pharmacies/marc-etienne-cloutier-david-rousseau-et-marc-antoine-fortin-2d1d58f6-232a-43ea-a6b2-7449711cc861",
     "source_url": "https://www.familiprix.com/fr/pharmacies/marc-etienne-cloutier-david-rousseau-et-marc-antoine-fortin-2d1d58f6-232a-43ea-a6b2-7449711cc861",
     "hours": "Mo-Tu 08:30-20:00; We-Fr 08:30-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4469436,
-    "longitude": -73.2875401
+    "longitude": -73.2875401,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -361,7 +387,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00",
     "latitude": 45.5562447,
-    "longitude": -73.5705062
+    "longitude": -73.5705062,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -374,7 +401,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.7583152,
-    "longitude": -72.5000688
+    "longitude": -72.5000688,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -387,7 +415,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.7040673,
-    "longitude": -71.0739182
+    "longitude": -71.0739182,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -396,12 +425,13 @@
     "province": "QC",
     "address": "10520 Boulevard Sainte-Anne",
     "postal_code": "G0A3C0",
-    "phone": "418 827-3722",
+    "phone": "418-827-3722",
     "website": "https://www.familiprix.com/fr/pharmacies/maxime-faguy-et-mathieu-labonte-3e941966-cb28-4808-82f4-b829990b94b7",
     "source_url": "https://www.familiprix.com/fr/pharmacies/maxime-faguy-et-mathieu-labonte-3e941966-cb28-4808-82f4-b829990b94b7",
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-16:00",
     "latitude": 47.027819,
-    "longitude": -70.9150279
+    "longitude": -70.9150279,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -414,7 +444,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.2272227,
-    "longitude": -72.6186623
+    "longitude": -72.6186623,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -427,7 +458,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.6344741,
-    "longitude": -72.9632679
+    "longitude": -72.9632679,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -436,12 +468,13 @@
     "province": "QC",
     "address": "2261 Rue King Ouest",
     "postal_code": "J1J2G2",
-    "phone": "819 569-6304",
+    "phone": "819-569-6304",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Sa,Su 09:00-17:00; Mo-Fr 08:30-20:00",
     "latitude": 45.4002586,
-    "longitude": -71.9284666
+    "longitude": -71.9284666,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -450,12 +483,13 @@
     "province": "QC",
     "address": "405 Rue Principale",
     "postal_code": "J0C1M0",
-    "phone": "819 399-2020",
+    "phone": "819-399-2020",
     "website": "https://www.familiprix.com/fr/pharmacies/isabelle-fleurent-c2c09ef1-0a7f-44b8-ba3e-db21cd514401",
     "source_url": "https://www.familiprix.com/fr/pharmacies/isabelle-fleurent-c2c09ef1-0a7f-44b8-ba3e-db21cd514401",
     "hours": "Su 10:00-13:00; Mo-Tu, Fr 09:00-19:00; We-Th 09:00-21:00; Sa 09:00-16:00",
     "latitude": 46.1092882,
-    "longitude": -72.3752855
+    "longitude": -72.3752855,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -468,7 +502,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.0528188,
-    "longitude": -72.3916454
+    "longitude": -72.3916454,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -481,7 +516,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.6904119,
-    "longitude": -73.782316
+    "longitude": -73.782316,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -490,12 +526,13 @@
     "province": "QC",
     "address": "105 Boulevard Don-Quichotte",
     "postal_code": "J7V6H6",
-    "phone": "514 453-7676",
+    "phone": "514-453-7676",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Su 08:00-15:00",
     "latitude": 45.3879411,
-    "longitude": -73.9602265
+    "longitude": -73.9602265,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -508,7 +545,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 48.4213176,
-    "longitude": -71.0722805
+    "longitude": -71.0722805,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -521,7 +559,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.1910981,
-    "longitude": -72.7535481
+    "longitude": -72.7535481,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -534,7 +573,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.9019793,
-    "longitude": -72.514002
+    "longitude": -72.514002,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -547,7 +587,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.6003062,
-    "longitude": -73.8014762
+    "longitude": -73.8014762,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -561,7 +602,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 08:30-20:30; Sa-Su 08:30-16:30",
     "latitude": 45.7142199,
-    "longitude": -73.6534521
+    "longitude": -73.6534521,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -575,7 +617,8 @@
     "source_url": "https://www.familiprix.com/fr/pharmacies/pierre-yves-hebert-et-yves-ferlatte-d8d235a5-b63a-4fe9-8647-9ca25395b4cf",
     "hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-17:00",
     "latitude": 46.8094945,
-    "longitude": -71.2445145
+    "longitude": -71.2445145,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -588,7 +631,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.3901439,
-    "longitude": -74.0540152
+    "longitude": -74.0540152,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -601,7 +645,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5111828,
-    "longitude": -73.6147586
+    "longitude": -73.6147586,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -610,12 +655,13 @@
     "province": "QC",
     "address": "5480 Avenue Victoria",
     "postal_code": "H3W2P8",
-    "phone": "514 735-1383",
+    "phone": "514-735-1383",
     "website": "https://www.familiprix.com/en/pharmacies/najib-el-hallak-et-walid-khoder-71a337e4-efda-47ab-84ec-ec388c3997b5",
     "source_url": "https://www.familiprix.com/en/pharmacies/najib-el-hallak-et-walid-khoder-71a337e4-efda-47ab-84ec-ec388c3997b5",
     "hours": "Mo-Fr 09:00-19:00, Sa 10:00-17:00",
     "latitude": 45.4913611,
-    "longitude": -73.6312963
+    "longitude": -73.6312963,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -629,7 +675,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-15:00",
     "latitude": 46.3528842,
-    "longitude": -72.5467729
+    "longitude": -72.5467729,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -642,7 +689,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.3614097,
-    "longitude": -72.5917706
+    "longitude": -72.5917706,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -655,7 +703,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.555309,
-    "longitude": -72.7396118
+    "longitude": -72.7396118,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -664,12 +713,13 @@
     "province": "QC",
     "address": "3495 Rue Hochelaga",
     "postal_code": "H1W1H6",
-    "phone": "514 524-3613",
+    "phone": "514-524-3613",
     "website": "https://www.familiprix.com/fr/pharmacies/jean-maurice-weibel-0bd89ee5-e8ee-44c0-8721-73f67d2caa9b?section=lab",
     "source_url": "https://www.familiprix.com/fr/pharmacies/jean-maurice-weibel-0bd89ee5-e8ee-44c0-8721-73f67d2caa9b?section=lab",
     "hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00",
     "latitude": 45.5462028,
-    "longitude": -73.5520637
+    "longitude": -73.5520637,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -682,7 +732,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.6128114,
-    "longitude": -72.6976953
+    "longitude": -72.6976953,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -691,11 +742,12 @@
     "province": "QC",
     "address": "450 Avenue de Saint-Georges",
     "postal_code": "G9T7E8",
-    "phone": "",
+    "phone": "819-533-3939",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.6227813,
-    "longitude": -72.6543445
+    "longitude": -72.6543445,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -708,7 +760,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 47.975885,
-    "longitude": -66.9402696
+    "longitude": -66.9402696,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -721,7 +774,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.4427501,
-    "longitude": -72.7706948
+    "longitude": -72.7706948,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -735,7 +789,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-We,Fr 09:00-18:00; Th 09:00-21:00; Sa 09:00-17:00",
     "latitude": 46.4187437,
-    "longitude": -73.0133528
+    "longitude": -73.0133528,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -748,7 +803,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5520157,
-    "longitude": -73.615959
+    "longitude": -73.615959,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -757,12 +813,13 @@
     "province": "QC",
     "address": "45 Rue Saint-Patrice Est",
     "postal_code": "J1X1T5",
-    "phone": "819 843-1773",
+    "phone": "819-843-1773",
     "website": "https://www.familiprix.com/fr/pharmacies/mac-pherson-anacreon-andy-quang-ngo-et-sebastien-sam-yue-chi-5adf9360-5610-4d0f-adea-77d237d7b6ed",
     "source_url": "https://www.familiprix.com/fr/pharmacies/mac-pherson-anacreon-andy-quang-ngo-et-sebastien-sam-yue-chi-5adf9360-5610-4d0f-adea-77d237d7b6ed",
     "hours": "Mo-Fr 08:30-21:00; Sa-Su 09:00-18:00",
     "latitude": 45.2658004,
-    "longitude": -72.1448833
+    "longitude": -72.1448833,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -775,7 +832,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.4229581,
-    "longitude": -73.6423021
+    "longitude": -73.6423021,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -789,7 +847,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
     "latitude": 45.57247,
-    "longitude": -72.5229607
+    "longitude": -72.5229607,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -802,7 +861,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.4719923,
-    "longitude": -73.6047534
+    "longitude": -73.6047534,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -815,7 +875,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.4884291,
-    "longitude": -73.4807602
+    "longitude": -73.4807602,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -829,7 +890,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4532867,
-    "longitude": -73.5939023
+    "longitude": -73.5939023,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -838,11 +900,12 @@
     "province": "QC",
     "address": "2398 Avenue Maufils",
     "postal_code": "G1J4K3",
-    "phone": "418 661-3774",
+    "phone": "418-661-3774",
     "website": "https://www.familiprix.com/fr/pharmacies/pierre-olivier-bertrand-et-felicia-arguin-94c1f741-61de-4789-ab37-0f19cf408efe",
     "source_url": "https://www.familiprix.com/fr/pharmacies/pierre-olivier-bertrand-et-felicia-arguin-94c1f741-61de-4789-ab37-0f19cf408efe",
     "latitude": 46.8423919,
-    "longitude": -71.2286058
+    "longitude": -71.2286058,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -855,7 +918,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5314101,
-    "longitude": -73.5983691
+    "longitude": -73.5983691,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -868,7 +932,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.2815156,
-    "longitude": -72.1853128
+    "longitude": -72.1853128,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -881,7 +946,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 48.4371431,
-    "longitude": -71.0668299
+    "longitude": -71.0668299,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -894,7 +960,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.8046444,
-    "longitude": -71.2306316
+    "longitude": -71.2306316,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -907,7 +974,8 @@
     "website": "https://www.familiprix.com/fr/pharmacies/mariana-dramilarakis-807f0bc6-5756-44be-aaff-0e077e3c05d1",
     "source_url": "https://www.familiprix.com/fr/pharmacies/mariana-dramilarakis-807f0bc6-5756-44be-aaff-0e077e3c05d1",
     "latitude": 45.4635454,
-    "longitude": -73.4534473
+    "longitude": -73.4534473,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -920,7 +988,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5326993,
-    "longitude": -73.7068776
+    "longitude": -73.7068776,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -933,7 +1002,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5336431,
-    "longitude": -73.6657262
+    "longitude": -73.6657262,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -942,11 +1012,12 @@
     "province": "QC",
     "address": "373 Rue Principale",
     "postal_code": "J8H3L1",
-    "phone": "450 562-0522",
+    "phone": "450-562-0522",
     "website": "https://www.familiprix.com/fr/pharmacies/mathieu-sabourin-et-ariane-gravel-f00afa00-0f18-4e75-a315-eabb1978e50c",
     "source_url": "https://www.familiprix.com/fr/pharmacies/mathieu-sabourin-et-ariane-gravel-f00afa00-0f18-4e75-a315-eabb1978e50c",
     "latitude": 45.6560538,
-    "longitude": -74.3423933
+    "longitude": -74.3423933,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -960,7 +1031,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:30-18:00; Sa 10:00-16:00",
     "latitude": 45.888055,
-    "longitude": -73.1509237
+    "longitude": -73.1509237,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -973,7 +1045,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5246172,
-    "longitude": -73.7129173
+    "longitude": -73.7129173,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -986,7 +1059,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5490097,
-    "longitude": -73.6720477
+    "longitude": -73.6720477,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -999,7 +1073,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5926171,
-    "longitude": -73.2084784
+    "longitude": -73.2084784,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1012,7 +1087,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.5532845,
-    "longitude": -73.6259201
+    "longitude": -73.6259201,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1021,11 +1097,12 @@
     "province": "QC",
     "address": "860 Rue King Est",
     "postal_code": "J1G1C9",
-    "phone": "819 820-1234",
+    "phone": "819-820-1234",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.4076025,
-    "longitude": -71.8702787
+    "longitude": -71.8702787,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1034,11 +1111,12 @@
     "province": "QC",
     "address": "429 Boulevard Chabot",
     "postal_code": "G0A4L0",
-    "phone": "418 277-2500",
+    "phone": "418-277-2500",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.755635,
-    "longitude": -72.2708818
+    "longitude": -72.2708818,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1047,12 +1125,13 @@
     "province": "QC",
     "address": "9200 Boulevard Lacordaire",
     "postal_code": "H1R2B7",
-    "phone": "514 321-3222",
+    "phone": "514-321-3222",
     "website": "https://www.familiprix.com/fr/pharmacies/michael-attia-b2e0dc5e-3b0e-4602-a26c-c35820b5ec0f",
     "source_url": "https://www.familiprix.com/fr/pharmacies/michael-attia-b2e0dc5e-3b0e-4602-a26c-c35820b5ec0f",
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 45.5963084,
-    "longitude": -73.6092478
+    "longitude": -73.6092478,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1061,11 +1140,12 @@
     "province": "QC",
     "address": "175 Rue Racine",
     "postal_code": "G2B1E5",
-    "phone": "418 842-3627",
+    "phone": "418-842-3627",
     "website": "https://www.familiprix.com/",
     "source_url": "https://www.familiprix.com/",
     "latitude": 46.8529325,
-    "longitude": -71.3574493
+    "longitude": -71.3574493,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1074,11 +1154,12 @@
     "province": "QC",
     "address": "75 Boulevard Charest Est",
     "postal_code": "G1K3G4",
-    "phone": "418 529-5335",
+    "phone": "418-529-5335",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.8114041,
-    "longitude": -71.2295728
+    "longitude": -71.2295728,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1091,7 +1172,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.5046806,
-    "longitude": -72.729211
+    "longitude": -72.729211,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1100,12 +1182,13 @@
     "province": "QC",
     "address": "219 Rue Saint-Paul",
     "postal_code": "J5Z2H9",
-    "phone": "450 704-4868",
+    "phone": "450-704-4868",
     "website": "http://www.familiprix.com/fr/trouver-succursale/m-bourget-et-m-c-martel-/5a6316b0-cc32-4afe-beab-ced3acb3393b",
     "source_url": "http://www.familiprix.com/fr/trouver-succursale/m-bourget-et-m-c-martel-/5a6316b0-cc32-4afe-beab-ced3acb3393b",
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-17:00",
     "latitude": 45.7570674,
-    "longitude": -73.4791596
+    "longitude": -73.4791596,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1119,7 +1202,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00",
     "latitude": 46.5037057,
-    "longitude": -72.8279284
+    "longitude": -72.8279284,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1132,7 +1216,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.4365844,
-    "longitude": -71.0205243
+    "longitude": -71.0205243,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1146,7 +1231,8 @@
     "source_url": "https://https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00",
     "latitude": 46.4186332,
-    "longitude": -72.5867109
+    "longitude": -72.5867109,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1155,11 +1241,12 @@
     "province": "QC",
     "address": "28 Rue Saint Jean Baptiste",
     "postal_code": "G0J1J0",
-    "phone": "418 756-5033",
+    "phone": "418-756-5033",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 48.3552838,
-    "longitude": -67.2252359
+    "longitude": -67.2252359,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1172,7 +1259,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 48.5879235,
-    "longitude": -72.329038
+    "longitude": -72.329038,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1185,7 +1273,8 @@
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 46.3851061,
-    "longitude": -75.9820068
+    "longitude": -75.9820068,
+    "opening_hours": ""
   },
   {
     "business": "Familiprix",
@@ -1194,10 +1283,11 @@
     "province": "QC",
     "address": "77 8e Rue",
     "postal_code": "J0K1B0",
-    "phone": "450 754-2822",
+    "phone": "450-754-2822",
     "website": "https://https://familiprix.com",
     "source_url": "https://https://familiprix.com",
     "latitude": 45.9647088,
-    "longitude": -73.4724686
+    "longitude": -73.4724686,
+    "opening_hours": ""
   }
 ]

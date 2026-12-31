@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "690 Gardiners Road",
     "postal_code": "",
-    "phone": "",
+    "phone": "613-634-7700",
     "source_url": "https://www.openstreetmap.org/node/469657386",
     "latitude": 44.2469733,
-    "longitude": -76.5663719
+    "longitude": -76.5663719,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2637913439",
     "latitude": 49.2194822,
-    "longitude": -122.670496
+    "longitude": -122.670496,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.jysk.ca/store-signup-whitby",
     "latitude": 43.8683207,
-    "longitude": -78.9019646
+    "longitude": -78.9019646,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "250 Trunk Road",
     "postal_code": "",
-    "phone": "",
+    "phone": "888-696-5975",
     "source_url": "https://www.openstreetmap.org/node/3768369498",
     "latitude": 48.7754413,
-    "longitude": -123.7033726
+    "longitude": -123.7033726,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -54,10 +58,11 @@
     "province": "BC",
     "address": "3331 Jacombs Road",
     "postal_code": "V6V1Z6",
-    "phone": "",
+    "phone": "888-696-5975",
     "source_url": "https://www.openstreetmap.org/node/4019011040",
     "latitude": 49.1900447,
-    "longitude": -123.08078
+    "longitude": -123.08078,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6629576589",
     "latitude": 43.0671641,
-    "longitude": -79.124464
+    "longitude": -79.124464,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -78,10 +84,11 @@
     "province": "BC",
     "address": "3200 Island Highway North",
     "postal_code": "V9T1W1",
-    "phone": "844 238-1718",
+    "phone": "844-238-1718",
     "source_url": "https://www.jysk.ca/store-signup-nanaimo",
     "latitude": 49.2060309,
-    "longitude": -124.0041071
+    "longitude": -124.0041071,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -90,10 +97,11 @@
     "province": "ON",
     "address": "135 Dundas Street East",
     "postal_code": "K8V1L1",
-    "phone": "888 696-5975",
+    "phone": "888-696-5975",
     "source_url": "https://www.jysk.ca/store-signup-trenton-quinte-west",
     "latitude": 44.1045936,
-    "longitude": -77.5673101
+    "longitude": -77.5673101,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -102,10 +110,11 @@
     "province": "QC",
     "address": "2930 Boulevard des Récollets",
     "postal_code": "G9A6J2",
-    "phone": "819 238-1718",
+    "phone": "819-238-1718",
     "source_url": "https://www.jysk.ca/",
     "latitude": 46.3316456,
-    "longitude": -72.5731948
+    "longitude": -72.5731948,
+    "opening_hours": ""
   },
   {
     "business": "JYSK",
@@ -114,9 +123,10 @@
     "province": "ON",
     "address": "2085 Tenth Line Road",
     "postal_code": "K4A4C5",
-    "phone": "888 696-5975",
+    "phone": "888-696-5975",
     "source_url": "https://www.jysk.ca/store-signup-orleans",
     "latitude": 45.4582915,
-    "longitude": -75.4850929
+    "longitude": -75.4850929,
+    "opening_hours": ""
   }
 ]

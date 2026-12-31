@@ -6,10 +6,11 @@
     "province": "QC",
     "address": "1044 Boulevard du Grand Heron",
     "postal_code": "J7Y5K8",
-    "phone": "",
+    "phone": "450-432-4863",
     "source_url": "https://www.openstreetmap.org/node/2679187320",
     "latitude": 45.7602539,
-    "longitude": -74.0195003
+    "longitude": -74.0195003,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -18,10 +19,11 @@
     "province": "ON",
     "address": "1650 Victoria Street East",
     "postal_code": "L1N9L4",
-    "phone": "905 576-4959",
+    "phone": "905-576-4959",
     "source_url": "https://www.bouclair.com/pages/store/thickson-ridge-power-centre",
     "latitude": 43.8679888,
-    "longitude": -78.9030931
+    "longitude": -78.9030931,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -30,10 +32,11 @@
     "province": "QC",
     "address": "4200 Boulevard des Récollets",
     "postal_code": "G9A6K9",
-    "phone": "819 370-1717",
+    "phone": "819-370-1717",
     "source_url": "https://www.bouclair.com/en/",
     "latitude": 46.3275867,
-    "longitude": -72.568428
+    "longitude": -72.568428,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -42,10 +45,11 @@
     "province": "ON",
     "address": "120 Park Place Boulevard",
     "postal_code": "L4N6P1",
-    "phone": "705 739-6767",
+    "phone": "705-739-6767",
     "source_url": "https://www.bouclair.com/en/Barrie.html",
     "latitude": 44.338069,
-    "longitude": -79.6820007
+    "longitude": -79.6820007,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -57,7 +61,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8989899410",
     "latitude": 45.4022153,
-    "longitude": -74.0510658
+    "longitude": -74.0510658,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -66,10 +71,11 @@
     "province": "QC",
     "address": "1040 Rue Wellington",
     "postal_code": "H3C1V6",
-    "phone": "514 458-9948",
+    "phone": "514-458-9948",
     "source_url": "https://www.openstreetmap.org/node/11783289010",
     "latitude": 45.4935614,
-    "longitude": -73.5570305
+    "longitude": -73.5570305,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -78,10 +84,11 @@
     "province": "QC",
     "address": "2101 Avenue Dollard",
     "postal_code": "H8N1S2",
-    "phone": "514 365-7337",
+    "phone": "514-365-7337",
     "source_url": "https://www.openstreetmap.org/node/11920236133",
     "latitude": 45.4324016,
-    "longitude": -73.6340946
+    "longitude": -73.6340946,
+    "opening_hours": ""
   },
   {
     "business": "Bouclair",
@@ -90,9 +97,10 @@
     "province": "QC",
     "address": "503 Boulevard des Promenades",
     "postal_code": "J3V6A8",
-    "phone": "450 461-3738",
+    "phone": "450-461-3738",
     "source_url": "https://www.openstreetmap.org/node/13200047019",
     "latitude": 45.504558,
-    "longitude": -73.3762937
+    "longitude": -73.3762937,
+    "opening_hours": ""
   }
 ]

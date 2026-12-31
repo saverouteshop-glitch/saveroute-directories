@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "195 Yonge Street",
     "postal_code": "M5B1M4",
-    "phone": "416 941-9185",
+    "phone": "416-941-9185",
     "source_url": "https://www.openstreetmap.org/node/400926974",
     "latitude": 43.6531966,
-    "longitude": -79.3794568
+    "longitude": -79.3794568,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -18,10 +19,11 @@
     "province": "QC",
     "address": "9650 Boulevard Leduc",
     "postal_code": "J4Y0B3",
-    "phone": "",
+    "phone": "450-443-5546",
     "source_url": "https://www.openstreetmap.org/node/452590080",
     "latitude": 45.4416274,
-    "longitude": -73.4348081
+    "longitude": -73.4348081,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -30,10 +32,11 @@
     "province": "AB",
     "address": "3221 Sunridge Way NE",
     "postal_code": "T1Y7M4",
-    "phone": "403 250-2461",
+    "phone": "403-250-2461",
     "source_url": "https://www.homesense.ca/en/storelocator?store=25",
     "latitude": 51.0678961,
-    "longitude": -113.99011
+    "longitude": -113.99011,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -42,10 +45,11 @@
     "province": "ON",
     "address": "1783 Stone Church Road East",
     "postal_code": "L8J0B4",
-    "phone": "905 578-7549",
+    "phone": "905-578-7549",
     "source_url": "https://www.openstreetmap.org/node/1949277297",
     "latitude": 43.1953639,
-    "longitude": -79.8097838
+    "longitude": -79.8097838,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -54,10 +58,11 @@
     "province": "ON",
     "address": "1 Bass Pro Mills Drive",
     "postal_code": "L4K5W4",
-    "phone": "905 660-0595",
+    "phone": "905-660-0595",
     "source_url": "https://www.openstreetmap.org/node/2607408279",
     "latitude": 43.8261943,
-    "longitude": -79.5365745
+    "longitude": -79.5365745,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -66,10 +71,11 @@
     "province": "BC",
     "address": "19800 Lougheed Highway",
     "postal_code": "V3Y2W1",
-    "phone": "",
+    "phone": "604-465-4330",
     "source_url": "https://www.openstreetmap.org/node/2637913437",
     "latitude": 49.2197485,
-    "longitude": -122.671237
+    "longitude": -122.671237,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.homesense.ca/",
     "latitude": 45.63035,
-    "longitude": -73.8469219
+    "longitude": -73.8469219,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3424000175",
     "latitude": 43.8674241,
-    "longitude": -78.9033189
+    "longitude": -78.9033189,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -102,10 +110,11 @@
     "province": "BC",
     "address": "493 Robson Street",
     "postal_code": "V6B6L9",
-    "phone": "604 683-4406",
+    "phone": "604-683-4406",
     "source_url": "https://www.homesense.ca/",
     "latitude": 49.2801005,
-    "longitude": -123.117519
+    "longitude": -123.117519,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -117,7 +126,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4540106144",
     "latitude": 43.6693012,
-    "longitude": -79.3922211
+    "longitude": -79.3922211,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -126,10 +136,11 @@
     "province": "BC",
     "address": "101 Schoolhouse Street",
     "postal_code": "V3K4X8",
-    "phone": "604 523-2210",
+    "phone": "604-523-2210",
     "source_url": "https://www.homesense.ca/",
     "latitude": 49.2331569,
-    "longitude": -122.849662
+    "longitude": -122.849662,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -141,7 +152,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6368138099",
     "latitude": 44.2452907,
-    "longitude": -76.5644516
+    "longitude": -76.5644516,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -150,10 +162,11 @@
     "province": "ON",
     "address": "2445 Appleby Line",
     "postal_code": "L7L0B6",
-    "phone": "905 332-7878",
+    "phone": "905-332-7878",
     "source_url": "https://www.openstreetmap.org/node/7059201034",
     "latitude": 43.4060485,
-    "longitude": -79.8037909
+    "longitude": -79.8037909,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -162,10 +175,11 @@
     "province": "ON",
     "address": "100 Park Place Boulevard",
     "postal_code": "L4N6P8",
-    "phone": "705 792-1737",
+    "phone": "705-792-1737",
     "source_url": "https://www.homesense.ca/en/storelocator?store=106&chain=90",
     "latitude": 44.3396893,
-    "longitude": -79.6829511
+    "longitude": -79.6829511,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -174,10 +188,11 @@
     "province": "NB",
     "address": "107 Trinity Drive",
     "postal_code": "E1G2J7",
-    "phone": "506 860-6700",
+    "phone": "506-860-6700",
     "source_url": "https://www.openstreetmap.org/node/7301239269",
     "latitude": 46.1177595,
-    "longitude": -64.833533
+    "longitude": -64.833533,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -189,7 +204,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11215559340",
     "latitude": 45.5300402,
-    "longitude": -73.5165489
+    "longitude": -73.5165489,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -201,7 +217,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13000091529",
     "latitude": 43.5101273,
-    "longitude": -79.6294983
+    "longitude": -79.6294983,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -213,7 +230,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/14349873318",
     "latitude": 43.5178676,
-    "longitude": -79.8755892
+    "longitude": -79.8755892,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -222,10 +240,11 @@
     "province": "ON",
     "address": "221 Glendale Avenue",
     "postal_code": "L2T2K9",
-    "phone": "905 684-3657",
+    "phone": "905-684-3657",
     "source_url": "https://www.homesense.ca/en/index.asp",
     "latitude": 43.1358353,
-    "longitude": -79.2221894
+    "longitude": -79.2221894,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -237,7 +256,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/173999405",
     "latitude": 44.6465183,
-    "longitude": -63.6718594
+    "longitude": -63.6718594,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -249,7 +269,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/178230070",
     "latitude": 44.6972262,
-    "longitude": -63.5663785
+    "longitude": -63.5663785,
+    "opening_hours": ""
   },
   {
     "business": "HomeSense",
@@ -258,9 +279,10 @@
     "province": "ON",
     "address": "509 Bayfield Street",
     "postal_code": "",
-    "phone": "705 726-6663",
+    "phone": "705-726-6663",
     "source_url": "https://www.homesense.ca/en/storelocator?store=12",
     "latitude": 44.4147133,
-    "longitude": -79.7091595
+    "longitude": -79.7091595,
+    "opening_hours": ""
   }
 ]

@@ -9,7 +9,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/196695436",
     "latitude": 51.1064546,
-    "longitude": -114.1619808
+    "longitude": -114.1619808,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/252763320",
     "latitude": 51.1270894,
-    "longitude": -114.072393
+    "longitude": -114.072393,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -30,10 +32,11 @@
     "province": "BC",
     "address": "3410 Kingsway",
     "postal_code": "V5R5L4",
-    "phone": "604 439-0090",
+    "phone": "604-439-0090",
     "source_url": "https://www.safeway.ca/",
     "latitude": 49.2320932,
-    "longitude": -123.0330707
+    "longitude": -123.0330707,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "8870;8860 152 Street",
     "postal_code": "V3R4E4",
-    "phone": "604 589-4774",
+    "phone": "604-589-4774",
     "source_url": "https://www.openstreetmap.org/node/1102694560",
     "latitude": 49.1633251,
-    "longitude": -122.800668
+    "longitude": -122.800668,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -54,10 +58,11 @@
     "province": "AB",
     "address": "1818 Centre Street N",
     "postal_code": "",
-    "phone": "403 276-3313",
+    "phone": "403-276-3313",
     "source_url": "https://www.openstreetmap.org/node/1224822251",
     "latitude": 51.0684031,
-    "longitude": -114.060757
+    "longitude": -114.060757,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1872933806",
     "latitude": 50.5726196,
-    "longitude": -111.903031
+    "longitude": -111.903031,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.safeway.ca/store/safeway-terrace/",
     "latitude": 54.5160675,
-    "longitude": -128.5915035
+    "longitude": -128.5915035,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3636138563",
     "latitude": 53.5024046,
-    "longitude": -113.6297876
+    "longitude": -113.6297876,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -102,10 +110,11 @@
     "province": "BC",
     "address": "8475 Granville Street",
     "postal_code": "V6P4Z9",
-    "phone": "604 261-1204",
+    "phone": "604-261-1204",
     "source_url": "https://www.safeway.ca/stores/safeway-marpole",
     "latitude": 49.2093,
-    "longitude": -123.1408989
+    "longitude": -123.1408989,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -114,10 +123,11 @@
     "province": "AB",
     "address": "1200 37 Street SW",
     "postal_code": "T3C1S2",
-    "phone": "403 246-0003",
+    "phone": "403-246-0003",
     "source_url": "https://www.openstreetmap.org/node/4389270497",
     "latitude": 51.0433799,
-    "longitude": -114.13976
+    "longitude": -114.13976,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -126,10 +136,11 @@
     "province": "AB",
     "address": "5211 Ray Nelson Drive",
     "postal_code": "T9V0A7",
-    "phone": "780 875-3448",
+    "phone": "780-875-3448",
     "source_url": "https://www.safeway.ca/",
     "latitude": 53.2767536,
-    "longitude": -110.014401
+    "longitude": -110.014401,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -138,10 +149,11 @@
     "province": "BC",
     "address": "1611 Davie Street",
     "postal_code": "",
-    "phone": "604 669-8313",
+    "phone": "604-669-8313",
     "source_url": "https://www.safeway.ca/stores/safeway-davie-street",
     "latitude": 49.2855022,
-    "longitude": -123.138734
+    "longitude": -123.138734,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -150,10 +162,11 @@
     "province": "BC",
     "address": "2101 Lahb Avenue",
     "postal_code": "V6L0B9",
-    "phone": "",
+    "phone": "604-731-5331",
     "source_url": "https://www.openstreetmap.org/node/8473229177",
     "latitude": 49.2486073,
-    "longitude": -123.1539021
+    "longitude": -123.1539021,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9708365867",
     "latitude": 49.2910954,
-    "longitude": -123.135242
+    "longitude": -123.135242,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -174,10 +188,11 @@
     "province": "AB",
     "address": "9710 170 Street NW",
     "postal_code": "T5T3K5",
-    "phone": "780 486-4242",
+    "phone": "780-486-4242",
     "source_url": "https://www.openstreetmap.org/node/9724802554",
     "latitude": 53.5342089,
-    "longitude": -113.6182267
+    "longitude": -113.6182267,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -186,10 +201,11 @@
     "province": "AB",
     "address": "99 Crowfoot Crescent NW",
     "postal_code": "T3G2L5",
-    "phone": "403 239-9000",
+    "phone": "403-239-9000",
     "source_url": "https://www.safeway.ca/stores/safeway-crowfoot/",
     "latitude": 51.1262627,
-    "longitude": -114.2010407
+    "longitude": -114.2010407,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -198,10 +214,11 @@
     "province": "AB",
     "address": "410 10 Street NW",
     "postal_code": "T2N1V9",
-    "phone": "403 270-3054",
+    "phone": "403-270-3054",
     "source_url": "https://www.safeway.ca/stores/safeway-kensington",
     "latitude": 51.0561862,
-    "longitude": -114.0852275
+    "longitude": -114.0852275,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -210,10 +227,11 @@
     "province": "AB",
     "address": "10930 82 Avenue North-west",
     "postal_code": "T6G0S8",
-    "phone": "780 433-6930",
+    "phone": "780-433-6930",
     "source_url": "https://www.safeway.ca",
     "latitude": 53.5187943,
-    "longitude": -113.5135254
+    "longitude": -113.5135254,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -222,10 +240,11 @@
     "province": "MB",
     "address": "1625 Kenaston Boulevard",
     "postal_code": "R3P2M4",
-    "phone": "204 488-9404",
+    "phone": "204-488-9404",
     "source_url": "https://www.safeway.ca/",
     "latitude": 49.8258523,
-    "longitude": -97.2014662
+    "longitude": -97.2014662,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -234,10 +253,11 @@
     "province": "BC",
     "address": "990 West King Edward Avenue",
     "postal_code": "",
-    "phone": "604 733-0073",
+    "phone": "604-733-0073",
     "source_url": "https://www.safeway.ca/stores/safeway-king-edward-mall",
     "latitude": 49.2484372,
-    "longitude": -123.1265466
+    "longitude": -123.1265466,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -246,10 +266,11 @@
     "province": "MB",
     "address": "285 Marion Street",
     "postal_code": "R2H0T8",
-    "phone": "204 237-6824",
+    "phone": "204-237-6824",
     "source_url": "https://www.safeway.ca/stores/safeway-marion-and-braemar",
     "latitude": 49.8821928,
-    "longitude": -97.1147107
+    "longitude": -97.1147107,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -261,7 +282,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/96666915",
     "latitude": 49.879459,
-    "longitude": -97.1484617
+    "longitude": -97.1484617,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -273,7 +295,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/110340952",
     "latitude": 49.885658,
-    "longitude": -119.4893455
+    "longitude": -119.4893455,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -282,10 +305,11 @@
     "province": "AB",
     "address": "813 11 Avenue SW",
     "postal_code": "T2R0E6",
-    "phone": "403 264-1375",
+    "phone": "403-264-1375",
     "source_url": "https://www.safeway.ca",
     "latitude": 51.0423535,
-    "longitude": -114.0801055
+    "longitude": -114.0801055,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -294,10 +318,11 @@
     "province": "BC",
     "address": "11200 8 Street",
     "postal_code": "V1G3R4",
-    "phone": "250 782-2253",
+    "phone": "250-782-2253",
     "source_url": "https://www.openstreetmap.org/way/184829668",
     "latitude": 55.7485551,
-    "longitude": -120.2217562
+    "longitude": -120.2217562,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -306,10 +331,11 @@
     "province": "AB",
     "address": "524 Elbow Drive SW",
     "postal_code": "T2S2H6",
-    "phone": "403 228-6141",
+    "phone": "403-228-6141",
     "source_url": "https://www.safeway.ca/",
     "latitude": 51.0303014,
-    "longitude": -114.0726549
+    "longitude": -114.0726549,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -318,10 +344,11 @@
     "province": "BC",
     "address": "4300 32 Street",
     "postal_code": "V1T9H2",
-    "phone": "250 542-2627",
+    "phone": "250-542-2627",
     "source_url": "https://www.openstreetmap.org/way/229032123",
     "latitude": 50.2754835,
-    "longitude": -119.2755506
+    "longitude": -119.2755506,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://www.safeway.ca/find-a-store/store/4912-safeway-fraser-crossing",
     "latitude": 49.1025832,
-    "longitude": -122.6441112
+    "longitude": -122.6441112,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -342,10 +370,11 @@
     "province": "BC",
     "address": "1780 East Broadway",
     "postal_code": "V5N1W3",
-    "phone": "604 873-0225",
+    "phone": "604-873-0225",
     "source_url": "https://www.safeway.ca/stores/safeway-broadway-and-commercial",
     "latitude": 49.2618075,
-    "longitude": -123.0686023
+    "longitude": -123.0686023,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -357,7 +386,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/299565467",
     "latitude": 50.0328827,
-    "longitude": -110.6851731
+    "longitude": -110.6851731,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -366,10 +396,11 @@
     "province": "AB",
     "address": "2304 109 Street NW",
     "postal_code": "T6J5E5",
-    "phone": "780 430-4278",
+    "phone": "780-430-4278",
     "source_url": "https://www.safeway.ca/stores/safeway-heritage/",
     "latitude": 53.4547201,
-    "longitude": -113.5098483
+    "longitude": -113.5098483,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -381,7 +412,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/558940762",
     "latitude": 53.5403622,
-    "longitude": -113.9800044
+    "longitude": -113.9800044,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -393,7 +425,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/932653660",
     "latitude": 53.5423155,
-    "longitude": -113.9127565
+    "longitude": -113.9127565,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -402,10 +435,11 @@
     "province": "AB",
     "address": "10940 23 Avenue NW",
     "postal_code": "T6J7J9",
-    "phone": "825 202-7639",
+    "phone": "825-202-7639",
     "source_url": "https://www.openstreetmap.org/way/1215705589",
     "latitude": 53.4545464,
-    "longitude": -113.5120734
+    "longitude": -113.5120734,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -414,10 +448,11 @@
     "province": "AB",
     "address": "375 Aspen Glen Landing SW",
     "postal_code": "T3H0N5",
-    "phone": "403 217-5521",
+    "phone": "403-217-5521",
     "source_url": "https://www.openstreetmap.org/way/1358522940",
     "latitude": 51.0410148,
-    "longitude": -114.2088605
+    "longitude": -114.2088605,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -426,10 +461,11 @@
     "province": "AB",
     "address": "1632 14 Avenue NW",
     "postal_code": "T2N1M7",
-    "phone": "403 210-0002",
+    "phone": "403-210-0002",
     "source_url": "https://www.openstreetmap.org/way/1421446011",
     "latitude": 51.0656871,
-    "longitude": -114.1029977
+    "longitude": -114.1029977,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -438,10 +474,11 @@
     "province": "BC",
     "address": "650 West 41st Avenue",
     "postal_code": "",
-    "phone": "236 480-9992",
+    "phone": "236-480-9992",
     "source_url": "https://www.openstreetmap.org/way/1528267432",
     "latitude": 49.2309914,
-    "longitude": -123.1173648
+    "longitude": -123.1173648,
+    "opening_hours": ""
   },
   {
     "business": "Safeway",
@@ -453,6 +490,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1529266684",
     "latitude": 53.5389431,
-    "longitude": -113.4250545
+    "longitude": -113.4250545,
+    "opening_hours": ""
   }
 ]

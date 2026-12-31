@@ -6,10 +6,11 @@
     "province": "QC",
     "address": "810 Boulevard Bona-Dussault",
     "postal_code": "G0A4B0",
-    "phone": "",
+    "phone": "418-268-6444",
     "source_url": "https://www.openstreetmap.org/node/3129204958",
     "latitude": 46.6791261,
-    "longitude": -72.0452386
+    "longitude": -72.0452386,
+    "opening_hours": ""
   },
   {
     "business": "NAPA Auto Parts",
@@ -18,10 +19,11 @@
     "province": "QC",
     "address": "2166 Route Lagueux",
     "postal_code": "G7A1A7",
-    "phone": "",
+    "phone": "418-831-0171",
     "source_url": "https://www.openstreetmap.org/node/3931051495",
     "latitude": 46.6715791,
-    "longitude": -71.339169
+    "longitude": -71.339169,
+    "opening_hours": ""
   },
   {
     "business": "NAPA Auto Parts",
@@ -30,10 +32,11 @@
     "province": "QC",
     "address": "440 Rue Principale",
     "postal_code": "J8H1Y3",
-    "phone": "450 562-2471",
+    "phone": "450-562-2471",
     "source_url": "https://www.napacanada.com/fr/qc/lachute/store/1006034",
     "latitude": 45.656322,
-    "longitude": -74.3367926
+    "longitude": -74.3367926,
+    "opening_hours": ""
   },
   {
     "business": "NAPA Auto Parts",
@@ -42,9 +45,10 @@
     "province": "AB",
     "address": "605 Main Avenue East",
     "postal_code": "",
-    "phone": "",
+    "phone": "403-638-2222",
     "source_url": "https://www.openstreetmap.org/way/1575177021",
     "latitude": 51.7947011,
-    "longitude": -114.6296193
+    "longitude": -114.6296193,
+    "opening_hours": ""
   }
 ]

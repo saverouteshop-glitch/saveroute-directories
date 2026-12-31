@@ -6,11 +6,12 @@
     "province": "ON",
     "address": "347 Roncesvalles Avenue",
     "postal_code": "M6R2M8",
-    "phone": "416 535-1169",
+    "phone": "416-535-1169",
     "website": "https://www.pollockshomehardware.ca/",
     "source_url": "https://www.pollockshomehardware.ca/",
     "latitude": 43.6495311,
-    "longitude": -79.4501155
+    "longitude": -79.4501155,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -19,11 +20,12 @@
     "province": "QC",
     "address": "1011 Rue Poiré",
     "postal_code": "G0R1Z0",
-    "phone": "418 856-2828",
+    "phone": "418-856-2828",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 47.3628795,
-    "longitude": -70.0350369
+    "longitude": -70.0350369,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -32,12 +34,13 @@
     "province": "ON",
     "address": "1372 Queen Street West",
     "postal_code": "M6K1L7",
-    "phone": "416 535-7542",
+    "phone": "416-535-7542",
     "website": "https://www.homehardware.ca/en/store/18621",
     "source_url": "https://www.homehardware.ca/en/store/18621",
     "hours": "Mo-Sa 09:00-18:00; Su 10:00-16:00",
     "latitude": 43.6414418,
-    "longitude": -79.4330876
+    "longitude": -79.4330876,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -50,7 +53,8 @@
     "website": "https://www.homehardware.ca/en/store/25026",
     "source_url": "https://www.homehardware.ca/en/store/25026",
     "latitude": 45.4796879,
-    "longitude": -74.2966546
+    "longitude": -74.2966546,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -63,7 +67,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 48.5409368,
-    "longitude": -71.6607888
+    "longitude": -71.6607888,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -77,7 +82,8 @@
     "source_url": "https://www.homehardware.ca/en/store/12057",
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:30-16:00",
     "latitude": 46.3275276,
-    "longitude": -79.4658629
+    "longitude": -79.4658629,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -91,7 +97,8 @@
     "source_url": "https://www.homehardware.ca/en/store/12463",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 11:00-16:00",
     "latitude": 43.5156885,
-    "longitude": -79.6243945
+    "longitude": -79.6243945,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -104,7 +111,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 46.8886613,
-    "longitude": -71.2674914
+    "longitude": -71.2674914,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -113,12 +121,13 @@
     "province": "ON",
     "address": "290 College Street",
     "postal_code": "M5T1S2",
-    "phone": "416 922-1158",
+    "phone": "416-922-1158",
     "website": "https://www.homehardware.ca/en/store/13817?utm_source=openstreetmaps",
     "source_url": "https://www.homehardware.ca/en/store/13817?utm_source=openstreetmaps",
     "hours": "Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00",
     "latitude": 43.6579066,
-    "longitude": -79.40137
+    "longitude": -79.40137,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -127,11 +136,12 @@
     "province": "NS",
     "address": "250 Sackville Drive",
     "postal_code": "B4C2R4",
-    "phone": "",
+    "phone": "902-864-0000",
     "website": "https://www.homehardware.ca/en/store/30568",
     "source_url": "https://www.homehardware.ca/en/store/30568",
     "latitude": 44.7593433,
-    "longitude": -63.6705893
+    "longitude": -63.6705893,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -140,12 +150,13 @@
     "province": "ON",
     "address": "13544 Loyalist Parkway",
     "postal_code": "K0K2T0",
-    "phone": "613 476-7497",
+    "phone": "613-476-7497",
     "website": "https://www.homehardware.ca/en/store/14821",
     "source_url": "https://www.homehardware.ca/en/store/14821",
     "hours": "Mo-Fr 07:00-18:00; Sa 07:30-17:00; Su 10:00-16:00",
     "latitude": 43.995533,
-    "longitude": -77.1771755
+    "longitude": -77.1771755,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -154,11 +165,12 @@
     "province": "QC",
     "address": "960 Rue Principale",
     "postal_code": "J0T2C0",
-    "phone": "819 424-3911",
+    "phone": "819-424-3911",
     "website": "https://www.homehardware.ca/en/store/25319",
     "source_url": "https://www.homehardware.ca/en/store/25319",
     "latitude": 46.3087351,
-    "longitude": -74.2081315
+    "longitude": -74.2081315,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -167,12 +179,13 @@
     "province": "QC",
     "address": "4299 Boulevard Saint-Laurent",
     "postal_code": "H2W1Z4",
-    "phone": "514 845-3543",
+    "phone": "514-845-3543",
     "website": "https://www.homehardware.ca/en/store/16970",
     "source_url": "https://www.homehardware.ca/en/store/16970",
     "hours": "Mo-We 08:30-18:00; Th-Fr 08:30-20:00; Sa 08:00-17:00; Su 10:00-17:00",
     "latitude": 45.5189426,
-    "longitude": -73.5833482
+    "longitude": -73.5833482,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -181,12 +194,13 @@
     "province": "BC",
     "address": "12 Empire Street",
     "postal_code": "V0H1V5",
-    "phone": "250 495-7300",
+    "phone": "250-495-7300",
     "website": "https://osoyooshbc.com/",
     "source_url": "https://osoyooshbc.com/",
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00",
     "latitude": 49.038147,
-    "longitude": -119.493518
+    "longitude": -119.493518,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -195,12 +209,13 @@
     "province": "BC",
     "address": "1053 Davie Street",
     "postal_code": "V6E1M5",
-    "phone": "604 695-0801",
+    "phone": "604-695-0801",
     "website": "https://www.homehardware.ca/en/store/51996",
     "source_url": "https://www.homehardware.ca/en/store/51996",
     "hours": "Mo-Sa 09:00-18:00; Su 10:00-18:00",
     "latitude": 49.2800904,
-    "longitude": -123.130492
+    "longitude": -123.130492,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -209,12 +224,13 @@
     "province": "ON",
     "address": "44 Meredith Street",
     "postal_code": "P0P1H0",
-    "phone": "705 282-2433",
+    "phone": "705-282-2433",
     "website": "https://www.homehardware.ca/en/store/16051",
     "source_url": "https://www.homehardware.ca/en/store/16051",
     "hours": "Mo-Sa 08:30-17:30",
     "latitude": 45.9162798,
-    "longitude": -82.4642283
+    "longitude": -82.4642283,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -228,7 +244,8 @@
     "source_url": "https://www.homehardware.ca/en/store/53493",
     "hours": "Mo-Sa 08:30-17:00; Su 10:00-16:00",
     "latitude": 49.4915296,
-    "longitude": -117.2955818
+    "longitude": -117.2955818,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -241,7 +258,8 @@
     "website": "https://www.homehardware.ca/en/store/18095",
     "source_url": "https://www.homehardware.ca/en/store/18095",
     "latitude": 44.0038294,
-    "longitude": -79.6781651
+    "longitude": -79.6781651,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -250,11 +268,12 @@
     "province": "NB",
     "address": "257 Restigouche Road",
     "postal_code": "E2V2H1",
-    "phone": "",
+    "phone": "506-446-6824",
     "website": "https://www.homehardware.ca/en/store/31996",
     "source_url": "https://www.homehardware.ca/en/store/31996",
     "latitude": 45.840295,
-    "longitude": -66.497313
+    "longitude": -66.497313,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -263,12 +282,13 @@
     "province": "ON",
     "address": "840 Innisfil Beach Road",
     "postal_code": "L9S2C3",
-    "phone": "705 431-0129",
+    "phone": "705-431-0129",
     "website": "https://www.homehardware.ca/en/store/16035",
     "source_url": "https://www.homehardware.ca/en/store/16035",
     "hours": "Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00",
     "latitude": 44.3165295,
-    "longitude": -79.5425119
+    "longitude": -79.5425119,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -282,7 +302,8 @@
     "source_url": "https://www.homehardware.ca/en/store/54813",
     "hours": "Mo-Sa 08:30-18:00",
     "latitude": 51.1780018,
-    "longitude": -115.5725524
+    "longitude": -115.5725524,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -291,12 +312,13 @@
     "province": "BC",
     "address": "201 Campbell Avenue",
     "postal_code": "V0E2S0",
-    "phone": "250 837-2185",
+    "phone": "250-837-2185",
     "website": "https://www.homehardware.ca/en/store/53215",
     "source_url": "https://www.homehardware.ca/en/store/53215",
     "hours": "Mo-Fr 07:00-17:30; Sa 08:00-17:30; Su 10:00-16:00",
     "latitude": 50.9997744,
-    "longitude": -118.1972915
+    "longitude": -118.1972915,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -305,12 +327,13 @@
     "province": "ON",
     "address": "432 Bloor Street West",
     "postal_code": "M5S1X5",
-    "phone": "416 922-7043",
+    "phone": "416-922-7043",
     "website": "https://www.homehardware.ca/en/store/12691",
     "source_url": "https://www.homehardware.ca/en/store/12691",
     "hours": "Mo-Sa 10:00-18:00",
     "latitude": 43.6658332,
-    "longitude": -79.4084292
+    "longitude": -79.4084292,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -319,12 +342,13 @@
     "province": "QC",
     "address": "1704 Chemin Sainte-Angélique",
     "postal_code": "J7T2X8",
-    "phone": "450 455-8109",
+    "phone": "450-455-8109",
     "website": "https://www.homehardware.ca/en/store/24444",
     "source_url": "https://www.homehardware.ca/en/store/24444",
     "hours": "Mo-Fr 09:00-17:30; Sa,Su 09:00-17:00",
     "latitude": 45.398653,
-    "longitude": -74.1319218
+    "longitude": -74.1319218,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -337,7 +361,8 @@
     "website": "https://www.homehardware.ca/en/store/10136",
     "source_url": "https://www.homehardware.ca/en/store/10136",
     "latitude": 42.6656338,
-    "longitude": -81.2127239
+    "longitude": -81.2127239,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -350,7 +375,8 @@
     "website": "https://www.homehardware.ca/en/store/12578",
     "source_url": "https://www.homehardware.ca/en/store/12578",
     "latitude": 43.9128666,
-    "longitude": -80.8710841
+    "longitude": -80.8710841,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -363,7 +389,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.9234139,
-    "longitude": -62.5382964
+    "longitude": -62.5382964,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -372,11 +399,12 @@
     "province": "QC",
     "address": "136 Route 303",
     "postal_code": "J0X2P0",
-    "phone": "819 453-7621",
+    "phone": "819-453-7621",
     "website": "https://www.homehardware.ca/en/store/16815",
     "source_url": "https://www.homehardware.ca/en/store/16815",
     "latitude": 45.8472305,
-    "longitude": -76.4103134
+    "longitude": -76.4103134,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -385,12 +413,13 @@
     "province": "BC",
     "address": "1926 Coutlee Avenue",
     "postal_code": "",
-    "phone": "250 378-4215",
+    "phone": "250-378-4215",
     "website": "https://www.homehardware.ca/en/store/57382",
     "source_url": "https://www.homehardware.ca/en/store/57382",
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su off",
     "latitude": 50.1093398,
-    "longitude": -120.7904722
+    "longitude": -120.7904722,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -403,7 +432,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 45.7303761,
-    "longitude": -74.4843603
+    "longitude": -74.4843603,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -412,11 +442,12 @@
     "province": "ON",
     "address": "1089 Bay Street",
     "postal_code": "N0E1M0",
-    "phone": "519 586-7336",
+    "phone": "519-586-7336",
     "website": "https://www.homehardware.ca/en/store/12772",
     "source_url": "https://www.homehardware.ca/en/store/12772",
     "latitude": 42.628205,
-    "longitude": -80.453991
+    "longitude": -80.453991,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -425,12 +456,13 @@
     "province": "ON",
     "address": "3098 Falconbridge Highway",
     "postal_code": "P3L1P5",
-    "phone": "705 693-2216",
+    "phone": "705-693-2216",
     "website": "https://www.homehardware.ca/en/store/18647",
     "source_url": "https://www.homehardware.ca/en/store/18647",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-16:00",
     "latitude": 46.5492913,
-    "longitude": -80.8753262
+    "longitude": -80.8753262,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -444,7 +476,8 @@
     "source_url": "https://www.homehardware.ca/en/store/32748",
     "hours": "Mo-Fr 08:00-17:00",
     "latitude": 46.2112788,
-    "longitude": -59.9558791
+    "longitude": -59.9558791,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -458,7 +491,8 @@
     "source_url": "https://www.homehardware.ca/en/store/11190",
     "hours": "08:00-21:00",
     "latitude": 43.1514246,
-    "longitude": -79.2148456
+    "longitude": -79.2148456,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -471,7 +505,8 @@
     "website": "https://www.homehardware.ca/en/store/18312",
     "source_url": "https://www.homehardware.ca/en/store/18312",
     "latitude": 43.2297727,
-    "longitude": -79.7769209
+    "longitude": -79.7769209,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -480,12 +515,13 @@
     "province": "AB",
     "address": "5002 51 Avenue",
     "postal_code": "",
-    "phone": "403 742-3385",
+    "phone": "403-742-3385",
     "website": "https://www.homehardware.ca/en/store/57374",
     "source_url": "https://www.homehardware.ca/en/store/57374",
     "hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00",
     "latitude": 52.3278162,
-    "longitude": -112.705979
+    "longitude": -112.705979,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -494,12 +530,13 @@
     "province": "QC",
     "address": "651 10e Avenue",
     "postal_code": "J0Y2M0",
-    "phone": "819 737-8336",
+    "phone": "819-737-8336",
     "website": "https://www.homehardware.ca/en/store/24216",
     "source_url": "https://www.homehardware.ca/en/store/24216",
     "hours": "Mo-We 08:30-18:00, Th-Fr 08:30-21:00, Sa 09:00-17:00",
     "latitude": 48.3903811,
-    "longitude": -77.2429489
+    "longitude": -77.2429489,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -508,12 +545,13 @@
     "province": "BC",
     "address": "3338 Port Washington Road",
     "postal_code": "V0N2M1",
-    "phone": "250 629-3455",
+    "phone": "250-629-3455",
     "website": "https://www.homehardware.ca/en/store/54619",
     "source_url": "https://www.homehardware.ca/en/store/54619",
     "hours": "Mo-Fr 08:00-15:00; Sa 09:00-15:00",
     "latitude": 48.8070167,
-    "longitude": -123.2934931
+    "longitude": -123.2934931,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -522,12 +560,13 @@
     "province": "QC",
     "address": "185 Rue Principale",
     "postal_code": "J9H6J9",
-    "phone": "819 332-7370",
+    "phone": "819-332-7370",
     "website": "https://www.homehardware.ca/en/store/25775",
     "source_url": "https://www.homehardware.ca/en/store/25775",
     "hours": "Sa-Su 08:00-17:00; Mo-We 08:00-18:00; Th-Fr 08:00-21:00",
     "latitude": 45.3965722,
-    "longitude": -75.8346872
+    "longitude": -75.8346872,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -536,11 +575,12 @@
     "province": "ON",
     "address": "413 Fifth Avenue",
     "postal_code": "P0K1N0",
-    "phone": "705 273-1890",
+    "phone": "705-273-1890",
     "website": "https://www.homehardware.ca/en/store/10916",
     "source_url": "https://www.homehardware.ca/en/store/10916",
     "latitude": 48.5352043,
-    "longitude": -80.4656215
+    "longitude": -80.4656215,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -549,12 +589,13 @@
     "province": "AB",
     "address": "521 4 Avenue Southeast",
     "postal_code": "T1A2N5",
-    "phone": "403 527-8770",
+    "phone": "403-527-8770",
     "website": "https://www.homehardware.ca/en/store/51899",
     "source_url": "https://www.homehardware.ca/en/store/51899",
     "hours": "Mo-Fr 09:00-17:00; Sa 09:00-16:00",
     "latitude": 50.0356879,
-    "longitude": -110.6769902
+    "longitude": -110.6769902,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -563,12 +604,13 @@
     "province": "QC",
     "address": "665 Rue Notre-Dame Ouest",
     "postal_code": "G6P6S8",
-    "phone": "819 752-4511",
+    "phone": "819-752-4511",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 10:00-16:00",
     "latitude": 46.055493,
-    "longitude": -71.9769381
+    "longitude": -71.9769381,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -577,12 +619,13 @@
     "province": "QC",
     "address": "4570 Avenue Arseneault",
     "postal_code": "G9H1V8",
-    "phone": "819 233-2363",
+    "phone": "819-233-2363",
     "website": "https://www.homehardware.ca/en/store/25000",
     "source_url": "https://www.homehardware.ca/en/store/25000",
     "hours": "Mo-We 08:00-17:00; Th-Fr 08:00-18:00; Sa 08:00-17:00",
     "latitude": 46.2739394,
-    "longitude": -72.5075917
+    "longitude": -72.5075917,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -591,11 +634,12 @@
     "province": "BC",
     "address": "128 Commercial Crescent",
     "postal_code": "V0C2W0",
-    "phone": "",
+    "phone": "250-242-4338",
     "website": "https://www.homehardware.ca/en/store/52099",
     "source_url": "https://www.homehardware.ca/en/store/52099",
     "latitude": 55.1233959,
-    "longitude": -120.9917479
+    "longitude": -120.9917479,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -604,11 +648,12 @@
     "province": "QC",
     "address": "1216 Boulevard de la Gabelle",
     "postal_code": "G0X2P0",
-    "phone": "819 535-5575",
+    "phone": "819-535-5575",
     "website": "https://www.homehardware.ca/en/store/25301",
     "source_url": "https://www.homehardware.ca/en/store/25301",
     "latitude": 46.4481264,
-    "longitude": -72.7717743
+    "longitude": -72.7717743,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -617,11 +662,12 @@
     "province": "ON",
     "address": "15th Line",
     "postal_code": "N0B2R0",
-    "phone": "519 655-2014",
+    "phone": "519-655-2014",
     "website": "https://www.homehardware.ca/en/store/18249",
     "source_url": "https://www.homehardware.ca/en/store/18249",
     "latitude": 43.3293865,
-    "longitude": -80.8081221
+    "longitude": -80.8081221,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -630,11 +676,12 @@
     "province": "QC",
     "address": "2480 Rue Laflèche",
     "postal_code": "J0K3G0",
-    "phone": "819 268-2031",
+    "phone": "819-268-2031",
     "website": "https://www.homehardware.ca/en/store/26200",
     "source_url": "https://www.homehardware.ca/en/store/26200",
     "latitude": 46.4122008,
-    "longitude": -73.014719
+    "longitude": -73.014719,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -643,12 +690,13 @@
     "province": "ON",
     "address": "17 King Street",
     "postal_code": "",
-    "phone": "705 424-9511",
+    "phone": "705-424-9511",
     "website": "https://www.homehardware.ca/en/store/15704",
     "source_url": "https://www.homehardware.ca/en/store/15704",
     "hours": "Mo-Sa 08:00-17:00",
     "latitude": 44.3210863,
-    "longitude": -79.8858958
+    "longitude": -79.8858958,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -657,11 +705,12 @@
     "province": "QC",
     "address": "361 Rue Sainte-Anne",
     "postal_code": "G0X2J0",
-    "phone": "418 325-2020",
+    "phone": "418-325-2020",
     "website": "https://www.homehardware.ca/en/store/24606",
     "source_url": "https://www.homehardware.ca/en/store/24606",
     "latitude": 46.5709618,
-    "longitude": -72.2031686
+    "longitude": -72.2031686,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -675,7 +724,8 @@
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Sa 10:00-16:00",
     "latitude": 46.1311817,
-    "longitude": -64.7714262
+    "longitude": -64.7714262,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -684,12 +734,13 @@
     "province": "BC",
     "address": "3223 Woodsdale Road",
     "postal_code": "V4V1X7",
-    "phone": "778 480-8030",
+    "phone": "778-480-8030",
     "website": "https://www.homehardware.ca/en/store/52269",
     "source_url": "https://www.homehardware.ca/en/store/52269",
     "hours": "Mo-Sa 08:00-18:00",
     "latitude": 50.0489668,
-    "longitude": -119.4022516
+    "longitude": -119.4022516,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -702,7 +753,8 @@
     "website": "https://www.homehardware.ca/en/store/50487",
     "source_url": "https://www.homehardware.ca/en/store/50487",
     "latitude": 49.320857,
-    "longitude": -123.0708014
+    "longitude": -123.0708014,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -715,7 +767,8 @@
     "website": "https://www.homehardware.ca/en/store/26103",
     "source_url": "https://www.homehardware.ca/en/store/26103",
     "latitude": 45.6266769,
-    "longitude": -73.9743235
+    "longitude": -73.9743235,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -724,12 +777,13 @@
     "province": "BC",
     "address": "17700 56 Avenue",
     "postal_code": "V3S1C7",
-    "phone": "604 579-0343",
+    "phone": "604-579-0343",
     "website": "https://www.homehardware.ca/en/store/52502",
     "source_url": "https://www.homehardware.ca/en/store/52502",
     "hours": "Mo-Sa 08:00-19:00; Su 09:00-17:00",
     "latitude": 49.103662,
-    "longitude": -122.7329002
+    "longitude": -122.7329002,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -738,12 +792,13 @@
     "province": "ON",
     "address": "718 King Street East",
     "postal_code": "N3H3N9",
-    "phone": "519 653-4663",
+    "phone": "519-653-4663",
     "website": "https://www.homehardware.ca/en/store/18477",
     "source_url": "https://www.homehardware.ca/en/store/18477",
     "hours": "Mo-Fr 08:00-18:00; Sa 09:00-17:00; Su 11:00-16:00; PH off",
     "latitude": 43.3955392,
-    "longitude": -80.3581251
+    "longitude": -80.3581251,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -752,12 +807,13 @@
     "province": "SK",
     "address": "111 Jasper Street",
     "postal_code": "",
-    "phone": "306 662-2144",
+    "phone": "306-662-2144",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 49.9089372,
-    "longitude": -109.4787303
+    "longitude": -109.4787303,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -766,12 +822,13 @@
     "province": "ON",
     "address": "259 Grange Road",
     "postal_code": "N1E6R5",
-    "phone": "519 823-2280",
+    "phone": "519-823-2280",
     "website": "https://www.homehardware.ca/store/15275",
     "source_url": "https://www.homehardware.ca/store/15275",
     "hours": "Su 10:00-17:00; Mo-Fr 08:00-19:00; Sa 09:00-17:00",
     "latitude": 43.5575647,
-    "longitude": -80.2296294
+    "longitude": -80.2296294,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -784,7 +841,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 42.5519909,
-    "longitude": -81.9765846
+    "longitude": -81.9765846,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -793,11 +851,12 @@
     "province": "NB",
     "address": "189 Water Street",
     "postal_code": "E5B1A9",
-    "phone": "506 529-3158",
+    "phone": "506-529-3158",
     "website": "https://www.homehardware.ca/en/store/32308",
     "source_url": "https://www.homehardware.ca/en/store/32308",
     "latitude": 45.0737696,
-    "longitude": -67.0533648
+    "longitude": -67.0533648,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -810,7 +869,8 @@
     "website": "http://www.sceneplus.ca/homehardware",
     "source_url": "http://www.sceneplus.ca/homehardware",
     "latitude": 53.889235,
-    "longitude": -119.1161884
+    "longitude": -119.1161884,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -823,7 +883,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 49.6186726,
-    "longitude": -125.0309057
+    "longitude": -125.0309057,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -832,12 +893,13 @@
     "province": "ON",
     "address": "470 Charlemagne Boulevard",
     "postal_code": "K4A1S2",
-    "phone": "613 834-1616",
+    "phone": "613-834-1616",
     "website": "https://www.homehardware.ca/en/store/16742",
     "source_url": "https://www.homehardware.ca/en/store/16742",
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 09:00-17:00",
     "latitude": 45.4674761,
-    "longitude": -75.4898192
+    "longitude": -75.4898192,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -846,12 +908,13 @@
     "province": "ON",
     "address": "202350 County Road 109",
     "postal_code": "L9W7N1",
-    "phone": "519 928-3370",
+    "phone": "519-928-3370",
     "website": "https://www.homehardware.ca/en/store/18257",
     "source_url": "https://www.homehardware.ca/en/store/18257",
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-15:00",
     "latitude": 43.8733839,
-    "longitude": -80.3118516
+    "longitude": -80.3118516,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -860,11 +923,12 @@
     "province": "ON",
     "address": "262 Weber Street North",
     "postal_code": "N2J3H6",
-    "phone": "519 886-2950",
+    "phone": "519-886-2950",
     "website": "https://www.homehardware.ca/en/store/11255",
     "source_url": "https://www.homehardware.ca/en/store/11255",
     "latitude": 43.4795431,
-    "longitude": -80.5197863
+    "longitude": -80.5197863,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -877,7 +941,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 50.78109,
-    "longitude": -101.287496
+    "longitude": -101.287496,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -890,7 +955,8 @@
     "website": "https://www.homehardware.ca/en/store/37081",
     "source_url": "https://www.homehardware.ca/en/store/37081",
     "latitude": 44.6993791,
-    "longitude": -63.6018608
+    "longitude": -63.6018608,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -904,7 +970,8 @@
     "source_url": "https://www.homehardware.ca",
     "hours": "closed",
     "latitude": 49.2162344,
-    "longitude": -122.6035707
+    "longitude": -122.6035707,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -917,7 +984,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.9432039,
-    "longitude": -63.5367051
+    "longitude": -63.5367051,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -930,7 +998,8 @@
     "website": "https://www.homehardware.ca/en/store/55801",
     "source_url": "https://www.homehardware.ca/en/store/55801",
     "latitude": 51.267869,
-    "longitude": -113.9954807
+    "longitude": -113.9954807,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -943,7 +1012,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.6707829,
-    "longitude": -63.4911258
+    "longitude": -63.4911258,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -952,12 +1022,13 @@
     "province": "ON",
     "address": "125 King Road",
     "postal_code": "L4E1A5",
-    "phone": "905 773-5428",
+    "phone": "905-773-5428",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 08:30-20:00; Sa 09:00-17:30; Su 10:00-16:00",
     "latitude": 43.9429729,
-    "longitude": -79.4589133
+    "longitude": -79.4589133,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -970,7 +1041,8 @@
     "website": "https://www.homehardware.ca/en/store/10411",
     "source_url": "https://www.homehardware.ca/en/store/10411",
     "latitude": 45.6035815,
-    "longitude": -76.4907121
+    "longitude": -76.4907121,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -983,7 +1055,8 @@
     "website": "https://www.homehardware.ca/en/store/55461",
     "source_url": "https://www.homehardware.ca/en/store/55461",
     "latitude": 50.7113261,
-    "longitude": -120.3327958
+    "longitude": -120.3327958,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -992,11 +1065,12 @@
     "province": "NB",
     "address": "2463 Mountain Road",
     "postal_code": "E1G2J5",
-    "phone": "506 856-8100",
+    "phone": "506-856-8100",
     "website": "https://www.homehardware.ca/en/store/30534",
     "source_url": "https://www.homehardware.ca/en/store/30534",
     "latitude": 46.1301213,
-    "longitude": -64.8737409
+    "longitude": -64.8737409,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1009,7 +1083,8 @@
     "website": "https://www.homehardware.ca/en/store/30770",
     "source_url": "https://www.homehardware.ca/en/store/30770",
     "latitude": 46.5560495,
-    "longitude": -66.1262898
+    "longitude": -66.1262898,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1022,7 +1097,8 @@
     "website": "https://www.homehardware.ca/en/store/11873",
     "source_url": "https://www.homehardware.ca/en/store/11873",
     "latitude": 46.5019736,
-    "longitude": -81.0060965
+    "longitude": -81.0060965,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1031,12 +1107,13 @@
     "province": "ON",
     "address": "120 Craig Street",
     "postal_code": "",
-    "phone": "613 445-2171",
+    "phone": "613-445-2171",
     "website": "https://www.homehardware.ca/en/store/18980",
     "source_url": "https://www.homehardware.ca/en/store/18980",
     "hours": "Mo-Fr 08:00-18:00; Sa 08:30-17:00; Su 10:00-16:00",
     "latitude": 45.2573706,
-    "longitude": -75.3711864
+    "longitude": -75.3711864,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1050,7 +1127,8 @@
     "source_url": "https://www.homehardware.ca/en/store/25961",
     "hours": "Mo-We 08:00-18:00; Th,Fr 08:00-21:00; Sa,Su 09:00-17:00",
     "latitude": 45.4982824,
-    "longitude": -73.6257905
+    "longitude": -73.6257905,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1063,7 +1141,8 @@
     "website": "https://www.homehardware.ca/en/store/25848",
     "source_url": "https://www.homehardware.ca/en/store/25848",
     "latitude": 46.595144,
-    "longitude": -71.1985746
+    "longitude": -71.1985746,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1076,7 +1155,8 @@
     "website": "https://www.homehardware.ca/en/store/25791",
     "source_url": "https://www.homehardware.ca/en/store/25791",
     "latitude": 46.7603194,
-    "longitude": -70.9514106
+    "longitude": -70.9514106,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1089,7 +1169,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.7463584,
-    "longitude": -65.5154389
+    "longitude": -65.5154389,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1102,7 +1183,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.7453969,
-    "longitude": -65.51499
+    "longitude": -65.51499,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1111,11 +1193,12 @@
     "province": "BC",
     "address": "1248 5th Avenue",
     "postal_code": "V0E2Z0",
-    "phone": "250 566-4256",
+    "phone": "250-566-4256",
     "website": "https://www.homehardware.ca/en/store/52146",
     "source_url": "https://www.homehardware.ca/en/store/52146",
     "latitude": 52.8323156,
-    "longitude": -119.2660145
+    "longitude": -119.2660145,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1124,11 +1207,12 @@
     "province": "SK",
     "address": "230 Franklin Street",
     "postal_code": "S0L2N0",
-    "phone": "306 867-8224",
+    "phone": "306-867-8224",
     "website": "https://www.homehardware.ca/en/store/56077",
     "source_url": "https://www.homehardware.ca/en/store/56077",
     "latitude": 51.4869461,
-    "longitude": -107.0544365
+    "longitude": -107.0544365,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1141,7 +1225,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 45.0723481,
-    "longitude": -77.8636122
+    "longitude": -77.8636122,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1150,11 +1235,12 @@
     "province": "NS",
     "address": "39 Main Street",
     "postal_code": "B0P1P0",
-    "phone": "902 684-3343",
+    "phone": "902-684-3343",
     "website": "https://www.homehardware.ca/en/store/30209",
     "source_url": "https://www.homehardware.ca/en/store/30209",
     "latitude": 45.0674817,
-    "longitude": -64.1802481
+    "longitude": -64.1802481,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1163,11 +1249,12 @@
     "province": "ON",
     "address": "725 Steeles Street",
     "postal_code": "L9V3M7",
-    "phone": "519 925-3991",
+    "phone": "519-925-3991",
     "website": "https://www.homehardware.ca/en/store/10071",
     "source_url": "https://www.homehardware.ca/en/store/10071",
     "latitude": 44.0854647,
-    "longitude": -80.1903127
+    "longitude": -80.1903127,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1180,7 +1267,8 @@
     "website": "https://www.homehardware.ca/en/store/50534",
     "source_url": "https://www.homehardware.ca/en/store/50534",
     "latitude": 53.510722,
-    "longitude": -113.320873
+    "longitude": -113.320873,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1193,7 +1281,8 @@
     "website": "https://www.homehardware.ca/en/store/31205",
     "source_url": "https://www.homehardware.ca/en/store/31205",
     "latitude": 47.7262626,
-    "longitude": -53.2390402
+    "longitude": -53.2390402,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1202,12 +1291,13 @@
     "province": "AB",
     "address": "14 Spruce Park Drive",
     "postal_code": "T1P1J2",
-    "phone": "403 934-3802",
+    "phone": "403-934-3802",
     "website": "https://www.homehardware.ca/en/store/54716",
     "source_url": "https://www.homehardware.ca/en/store/54716",
     "hours": "Mo-Fr 08:00-20:00; Sa,Su 08:00-18:00",
     "latitude": 51.0350607,
-    "longitude": -113.3882294
+    "longitude": -113.3882294,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1220,7 +1310,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 53.9903702,
-    "longitude": -111.2681023
+    "longitude": -111.2681023,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1229,12 +1320,13 @@
     "province": "SK",
     "address": "107 Brown Street",
     "postal_code": "S0J1L0",
-    "phone": "306 425-4000",
+    "phone": "306-425-4000",
     "website": "https://www.homehardware.ca/en/store/56603",
     "source_url": "https://www.homehardware.ca/en/store/56603",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00",
     "latitude": 55.0997332,
-    "longitude": -105.3019517
+    "longitude": -105.3019517,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1243,11 +1335,12 @@
     "province": "QC",
     "address": "6 1e Avenue Est",
     "postal_code": "G0E1T0",
-    "phone": "418 797-2980",
+    "phone": "418-797-2980",
     "website": "https://www.homehardware.ca/en/store/26234",
     "source_url": "https://www.homehardware.ca/en/store/26234",
     "latitude": 49.2292983,
-    "longitude": -65.7287915
+    "longitude": -65.7287915,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1261,7 +1354,8 @@
     "source_url": "https://www.homehardware.ca/en/store/11637",
     "hours": "Mo-Fr 07:00-18:00; Sa 08:00-17:00; Su 08:00-16:00",
     "latitude": 44.134163,
-    "longitude": -79.3204045
+    "longitude": -79.3204045,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1274,7 +1368,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 42.2935206,
-    "longitude": -82.7121302
+    "longitude": -82.7121302,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1283,12 +1378,13 @@
     "province": "ON",
     "address": "1955 Mosley Street",
     "postal_code": "L9Z1Y8",
-    "phone": "705 429-2960",
+    "phone": "705-429-2960",
     "website": "https://www.homehardware.ca/en/store/10217",
     "source_url": "https://www.homehardware.ca/en/store/10217",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su 09:00-16:00",
     "latitude": 44.4732238,
-    "longitude": -80.0774548
+    "longitude": -80.0774548,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1302,7 +1398,8 @@
     "source_url": "https://www.homehardware.ca/en/store/10827",
     "hours": "07:30-21:00",
     "latitude": 43.0976314,
-    "longitude": -79.5375034
+    "longitude": -79.5375034,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1315,7 +1412,8 @@
     "website": "https://www.homehardware.ca/en/store/53867",
     "source_url": "https://www.homehardware.ca/en/store/53867",
     "latitude": 49.3474924,
-    "longitude": -124.44542
+    "longitude": -124.44542,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1324,12 +1422,13 @@
     "province": "NS",
     "address": "130 Vista Drive",
     "postal_code": "B0K1S0",
-    "phone": "902 752-1500",
+    "phone": "902-752-1500",
     "website": "https://www.homehardware.ca/en/",
     "source_url": "https://www.homehardware.ca/en/",
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-17:00",
     "latitude": 45.5707333,
-    "longitude": -62.667501
+    "longitude": -62.667501,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1342,7 +1441,8 @@
     "website": "https://www.homehardware.ca/en/store/54156",
     "source_url": "https://www.homehardware.ca/en/store/54156",
     "latitude": 53.9905203,
-    "longitude": -122.786023
+    "longitude": -122.786023,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1355,7 +1455,8 @@
     "website": "https://www.homehardware.ca/en/store/13150",
     "source_url": "https://www.homehardware.ca/en/store/13150",
     "latitude": 44.8990531,
-    "longitude": -76.0275964
+    "longitude": -76.0275964,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1368,7 +1469,8 @@
     "website": "https://www.homehardware.ca/en/store/18419",
     "source_url": "https://www.homehardware.ca/en/store/18419",
     "latitude": 42.3877224,
-    "longitude": -82.164789
+    "longitude": -82.164789,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1377,11 +1479,12 @@
     "province": "ON",
     "address": "178 Water Street",
     "postal_code": "K0L2H0",
-    "phone": "705 652-0909",
+    "phone": "705-652-0909",
     "website": "https://www.homehardware.ca/en/store/18574",
     "source_url": "https://www.homehardware.ca/en/store/18574",
     "latitude": 44.4214213,
-    "longitude": -78.2713689
+    "longitude": -78.2713689,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1394,7 +1497,8 @@
     "website": "https://www.homehardware.ca/en/store/12455",
     "source_url": "https://www.homehardware.ca/en/store/12455",
     "latitude": 42.1121075,
-    "longitude": -83.0957115
+    "longitude": -83.0957115,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1403,11 +1507,12 @@
     "province": "ON",
     "address": "900 Alexander Siversky Street",
     "postal_code": "K6A3N4",
-    "phone": "613 632-4663",
+    "phone": "613-632-4663",
     "website": "https://www.homehardware.ca/en/store/12015",
     "source_url": "https://www.homehardware.ca/en/store/12015",
     "latitude": 45.5944331,
-    "longitude": -74.601784
+    "longitude": -74.601784,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1416,12 +1521,13 @@
     "province": "ON",
     "address": "109 Mission Road",
     "postal_code": "P0S1K0",
-    "phone": "705 856-2218",
+    "phone": "705-856-2218",
     "website": "https://www.homehardware.ca/en/store/17081",
     "source_url": "https://www.homehardware.ca/en/store/17081",
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-16:30",
     "latitude": 47.984911,
-    "longitude": -84.7796426
+    "longitude": -84.7796426,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1430,11 +1536,12 @@
     "province": "ON",
     "address": "230 Bayfield Road",
     "postal_code": "N0M1L0",
-    "phone": "519 482-3995",
+    "phone": "519-482-3995",
     "website": "https://www.homehardware.ca/store/18794",
     "source_url": "https://www.homehardware.ca/store/18794",
     "latitude": 43.6115284,
-    "longitude": -81.5413295
+    "longitude": -81.5413295,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1447,7 +1554,8 @@
     "website": "https://www.homehardware.ca/en/store/12293",
     "source_url": "https://www.homehardware.ca/en/store/12293",
     "latitude": 47.8426992,
-    "longitude": -83.4020429
+    "longitude": -83.4020429,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1460,7 +1568,8 @@
     "website": "https://www.homehardware.ca/en/store/52104",
     "source_url": "https://www.homehardware.ca/en/store/52104",
     "latitude": 50.1024458,
-    "longitude": -102.631306
+    "longitude": -102.631306,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1473,7 +1582,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 50.0416291,
-    "longitude": -110.67117
+    "longitude": -110.67117,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1482,11 +1592,12 @@
     "province": "SK",
     "address": "10354 8th Avenue",
     "postal_code": "S0K2A0",
-    "phone": "",
+    "phone": "306-682-5565",
     "website": "https://www.homehardware.ca/en/store/54449",
     "source_url": "https://www.homehardware.ca/en/store/54449",
     "latitude": 52.2010847,
-    "longitude": -105.1069808
+    "longitude": -105.1069808,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1495,12 +1606,13 @@
     "province": "AB",
     "address": "135 South Avenue",
     "postal_code": "T7X3A5",
-    "phone": "780 962-2575",
+    "phone": "780-962-2575",
     "website": "https://www.homehardware.ca/en/store/50160",
     "source_url": "https://www.homehardware.ca/en/store/50160",
     "hours": "Mo-Fr 07:00-19:00; Sa 08:00-17:00",
     "latitude": 53.5395746,
-    "longitude": -113.9002562
+    "longitude": -113.9002562,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1513,7 +1625,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 47.4731586,
-    "longitude": -55.8289432
+    "longitude": -55.8289432,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1526,7 +1639,8 @@
     "website": "https://www.homehardware.ca/en/store/16946",
     "source_url": "https://www.homehardware.ca/en/store/16946",
     "latitude": 43.073105,
-    "longitude": -81.8337961
+    "longitude": -81.8337961,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1535,11 +1649,12 @@
     "province": "YT",
     "address": "1001 Centennial Avenue",
     "postal_code": "Y0A1C0",
-    "phone": "867 536-7417",
+    "phone": "867-536-7417",
     "website": "https://www.homehardware.ca/en/store/51912",
     "source_url": "https://www.homehardware.ca/en/store/51912",
     "latitude": 60.0603443,
-    "longitude": -128.7166551
+    "longitude": -128.7166551,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1548,12 +1663,13 @@
     "province": "AB",
     "address": "2802 50 Avenue",
     "postal_code": "T9V2S3",
-    "phone": "780 875-7762",
+    "phone": "780-875-7762",
     "website": "https://www.homehardware.ca/en/store/53841",
     "source_url": "https://www.homehardware.ca/en/store/53841",
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-18:00; Su off",
     "latitude": 53.2626652,
-    "longitude": -110.0069284
+    "longitude": -110.0069284,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1566,7 +1682,8 @@
     "website": "https://www.homehardware.ca/en/store/53663",
     "source_url": "https://www.homehardware.ca/en/store/53663",
     "latitude": 53.366094,
-    "longitude": -113.7299589
+    "longitude": -113.7299589,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1575,11 +1692,12 @@
     "province": "ON",
     "address": "40 Brunetville Road",
     "postal_code": "P5N2E7",
-    "phone": "705 335-2228",
+    "phone": "705-335-2228",
     "website": "https://www.homehardware.ca/en/store/11899",
     "source_url": "https://www.homehardware.ca/en/store/11899",
     "latitude": 49.4207021,
-    "longitude": -82.418479
+    "longitude": -82.418479,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1588,12 +1706,13 @@
     "province": "ON",
     "address": "693 South Pelham Road",
     "postal_code": "L3C3C9",
-    "phone": "905 734-9641",
+    "phone": "905-734-9641",
     "website": "https://www.homehardware.ca/en/store/12073",
     "source_url": "https://www.homehardware.ca/en/store/12073",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00; PH off",
     "latitude": 43.008319,
-    "longitude": -79.286293
+    "longitude": -79.286293,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1602,11 +1721,12 @@
     "province": "ON",
     "address": "250 The East Mall",
     "postal_code": "M9B3Y8",
-    "phone": "416 234-0601",
+    "phone": "416-234-0601",
     "website": "https://www.homehardware.ca/en/store/13469",
     "source_url": "https://www.homehardware.ca/en/store/13469",
     "latitude": 43.6311176,
-    "longitude": -79.5555968
+    "longitude": -79.5555968,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1615,12 +1735,13 @@
     "province": "ON",
     "address": "1380 Fourth Avenue",
     "postal_code": "L2S0B8",
-    "phone": "905 688-5520",
+    "phone": "905-688-5520",
     "website": "https://www.homehardware.ca/en/store/18516",
     "source_url": "https://www.homehardware.ca/en/store/18516",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su off",
     "latitude": 43.1542778,
-    "longitude": -79.2890738
+    "longitude": -79.2890738,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1629,12 +1750,13 @@
     "province": "BC",
     "address": "785 Ross Way",
     "postal_code": "V0R1X0",
-    "phone": "250 247-8157",
+    "phone": "250-247-8157",
     "website": "https://www.homehardware.ca/en/store/51831",
     "source_url": "https://www.homehardware.ca/en/store/51831",
     "hours": "Mo-Fr 07:30-17:00; Sa 08:30-17:00; Su 09:00-16:30",
     "latitude": 49.1744677,
-    "longitude": -123.8481082
+    "longitude": -123.8481082,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1648,7 +1770,8 @@
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 07:30-17:00",
     "latitude": 45.6031893,
-    "longitude": -79.3903108
+    "longitude": -79.3903108,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1657,12 +1780,13 @@
     "province": "BC",
     "address": "1217 Cariboo Avenue",
     "postal_code": "V0K1K0",
-    "phone": "250 459-2544",
+    "phone": "250-459-2544",
     "website": "https://www.homehardware.ca/en/store/51742",
     "source_url": "https://www.homehardware.ca/en/store/51742",
     "hours": "Mo-Fr 08:00-17:00; Sa 08:30-17:00",
     "latitude": 51.0891939,
-    "longitude": -121.590623
+    "longitude": -121.590623,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1675,7 +1799,8 @@
     "website": "https://www.homehardware.ca/en/store/31263",
     "source_url": "https://www.homehardware.ca/en/store/31263",
     "latitude": 48.8659931,
-    "longitude": -53.9914591
+    "longitude": -53.9914591,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1688,7 +1813,8 @@
     "website": "https://www.homehardware.ca/en/store/32617",
     "source_url": "https://www.homehardware.ca/en/store/32617",
     "latitude": 46.1551261,
-    "longitude": -65.8903966
+    "longitude": -65.8903966,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1701,7 +1827,8 @@
     "website": "https://www.homehardware.ca/en/store/53176",
     "source_url": "https://www.homehardware.ca/en/store/53176",
     "latitude": 58.506952,
-    "longitude": -117.1502849
+    "longitude": -117.1502849,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1714,7 +1841,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 46.0069132,
-    "longitude": -67.2340655
+    "longitude": -67.2340655,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1727,7 +1855,8 @@
     "website": "https://www.homehardware.ca/en/store/56001",
     "source_url": "https://www.homehardware.ca/en/store/56001",
     "latitude": 52.4633235,
-    "longitude": -113.7302754
+    "longitude": -113.7302754,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1736,12 +1865,13 @@
     "province": "QC",
     "address": "1716 Chemin Sullivan",
     "postal_code": "J9P1M5",
-    "phone": "819 825-3070",
+    "phone": "819-825-3070",
     "website": "https://volumat.com/",
     "source_url": "https://volumat.com/",
     "hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00",
     "latitude": 48.1081066,
-    "longitude": -77.8134904
+    "longitude": -77.8134904,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1750,12 +1880,13 @@
     "province": "AB",
     "address": "5101 49 Avenue",
     "postal_code": "",
-    "phone": "403 845-3550",
+    "phone": "403-845-3550",
     "website": "https://www.homehardware.ca/en/store/50021",
     "source_url": "https://www.homehardware.ca/en/store/50021",
     "hours": "Mo-Fr 08:00-18:00, Sa 09:00-16:00",
     "latitude": 52.3724768,
-    "longitude": -114.9216744
+    "longitude": -114.9216744,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1768,7 +1899,8 @@
     "website": "https://www.homehardware.ca/en/store/50754",
     "source_url": "https://www.homehardware.ca/en/store/50754",
     "latitude": 56.2445467,
-    "longitude": -120.8625213
+    "longitude": -120.8625213,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1781,7 +1913,8 @@
     "website": "https://www.homehardware.ca/en/store/16873",
     "source_url": "https://www.homehardware.ca/en/store/16873",
     "latitude": 46.3657187,
-    "longitude": -79.9234757
+    "longitude": -79.9234757,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1790,11 +1923,12 @@
     "province": "ON",
     "address": "7275 Main Street East",
     "postal_code": "",
-    "phone": "705 428-2648",
+    "phone": "705-428-2648",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 44.4196563,
-    "longitude": -80.0890342
+    "longitude": -80.0890342,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1807,7 +1941,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 48.3478523,
-    "longitude": -53.8758991
+    "longitude": -53.8758991,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1821,7 +1956,8 @@
     "source_url": "https://www.homehardware.ca/en/store/52201",
     "hours": "Mo-Fr 07:30-19:00; Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 52.3394587,
-    "longitude": -106.5768576
+    "longitude": -106.5768576,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1834,7 +1970,8 @@
     "website": "https://www.homehardware.ca/en/store/18532",
     "source_url": "https://www.homehardware.ca/en/store/18532",
     "latitude": 42.4138688,
-    "longitude": -82.1806992
+    "longitude": -82.1806992,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1847,7 +1984,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 49.060983,
-    "longitude": -81.0269648
+    "longitude": -81.0269648,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1860,7 +1998,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 54.1297231,
-    "longitude": -114.399923
+    "longitude": -114.399923,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1869,12 +2008,13 @@
     "province": "ON",
     "address": "119 Main Street",
     "postal_code": "P0R1L0",
-    "phone": "705 842-2435",
+    "phone": "705-842-2435",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 08:30-17:30, Sa 08:30-15:00",
     "latitude": 46.2542532,
-    "longitude": -83.5574477
+    "longitude": -83.5574477,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1887,7 +2027,8 @@
     "website": "https://www.homehardware.ca/en/store/14392",
     "source_url": "https://www.homehardware.ca/en/store/14392",
     "latitude": 44.4235409,
-    "longitude": -78.2724164
+    "longitude": -78.2724164,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1900,7 +2041,8 @@
     "website": "https://www.homehardware.ca/en/store/56190",
     "source_url": "https://www.homehardware.ca/en/store/56190",
     "latitude": 55.7108726,
-    "longitude": -116.9049948
+    "longitude": -116.9049948,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1909,11 +2051,12 @@
     "province": "NS",
     "address": "245 Robie Street",
     "postal_code": "B2N5N6",
-    "phone": "902 843-4211",
+    "phone": "902-843-4211",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 45.3710755,
-    "longitude": -63.3051199
+    "longitude": -63.3051199,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1922,12 +2065,13 @@
     "province": "AB",
     "address": "124 2 Street West",
     "postal_code": "",
-    "phone": "403 362-2062",
+    "phone": "403-362-2062",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 08:30-17:30; Sa-Su 09:00-17:00",
     "latitude": 50.5653702,
-    "longitude": -111.89908
+    "longitude": -111.89908,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1936,12 +2080,13 @@
     "province": "AB",
     "address": "10921 100 Street",
     "postal_code": "T8V1R6",
-    "phone": "780 532-2092",
+    "phone": "780-532-2092",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Fr 07:00-18:00, Sa 08:00-17:00, Su 10:00-17:00",
     "latitude": 55.1797236,
-    "longitude": -118.7931213
+    "longitude": -118.7931213,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1954,7 +2099,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 53.7596404,
-    "longitude": -112.7850066
+    "longitude": -112.7850066,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1967,7 +2113,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 49.1937374,
-    "longitude": -98.0725429
+    "longitude": -98.0725429,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1976,12 +2123,13 @@
     "province": "AB",
     "address": "4813 50 Avenue",
     "postal_code": "T0C2J0",
-    "phone": "403 843-2526",
+    "phone": "403-843-2526",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "hours": "Mo-Sa 08:00-18:00; Su 10:00-16:00",
     "latitude": 52.6393548,
-    "longitude": -114.2350644
+    "longitude": -114.2350644,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -1994,7 +2142,8 @@
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 45.3294929,
-    "longitude": -79.2147615
+    "longitude": -79.2147615,
+    "opening_hours": ""
   },
   {
     "business": "Home Hardware",
@@ -2007,6 +2156,7 @@
     "website": "https://www.homehardware.ca/en/store/25806",
     "source_url": "https://www.homehardware.ca/en/store/25806",
     "latitude": 45.7524271,
-    "longitude": -73.4701067
+    "longitude": -73.4701067,
+    "opening_hours": ""
   }
 ]

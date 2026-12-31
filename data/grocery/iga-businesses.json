@@ -6,10 +6,11 @@
     "province": "QC",
     "address": "90 Boulevard d'Anjou",
     "postal_code": "",
-    "phone": "",
+    "phone": "450-692-3446",
     "source_url": "https://www.openstreetmap.org/node/166959611",
     "latitude": 45.3596381,
-    "longitude": -73.7334332
+    "longitude": -73.7334332,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -18,10 +19,11 @@
     "province": "QC",
     "address": "1777 Route 132",
     "postal_code": "",
-    "phone": "",
+    "phone": "450-929-0405",
     "source_url": "https://www.openstreetmap.org/node/286081650",
     "latitude": 45.6690317,
-    "longitude": -73.4309054
+    "longitude": -73.4309054,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/345874896",
     "latitude": 46.8044654,
-    "longitude": -71.2309819
+    "longitude": -71.2309819,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "489 Robson Street",
     "postal_code": "V6B6L9",
-    "phone": "604 684-5714",
+    "phone": "604-684-5714",
     "source_url": "https://www.igastoresbc.com/find-a-store/vancouver-robson-st-iga",
     "latitude": 49.2800788,
-    "longitude": -123.1174613
+    "longitude": -123.1174613,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -54,10 +58,11 @@
     "province": "QC",
     "address": "825 Rue Saint-Charles Ouest",
     "postal_code": "J4K2V1",
-    "phone": "",
+    "phone": "450-677-5238",
     "source_url": "https://www.openstreetmap.org/node/648756291",
     "latitude": 45.529166,
-    "longitude": -73.5144558
+    "longitude": -73.5144558,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/716066236",
     "latitude": 45.4837424,
-    "longitude": -73.804649
+    "longitude": -73.804649,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -78,10 +84,11 @@
     "province": "QC",
     "address": "318 Boulevard Saint-Luc",
     "postal_code": "",
-    "phone": "450 359-4110",
+    "phone": "450-359-4110",
     "source_url": "https://www.openstreetmap.org/node/766186724",
     "latitude": 45.3571758,
-    "longitude": -73.2994233
+    "longitude": -73.2994233,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -90,10 +97,11 @@
     "province": "BC",
     "address": "909 Burrard Street",
     "postal_code": "V6Z2N2",
-    "phone": "604 605-0612",
+    "phone": "604-605-0612",
     "source_url": "https://www.igastoresbc.com/find-a-store/vancouver-burrard-st-iga",
     "latitude": 49.2822136,
-    "longitude": -123.124929
+    "longitude": -123.124929,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -105,7 +113,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1564768777",
     "latitude": 45.4951695,
-    "longitude": -73.8776618
+    "longitude": -73.8776618,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -114,10 +123,11 @@
     "province": "QC",
     "address": "999 Avenue de Bourgogne",
     "postal_code": "G1W4S6",
-    "phone": "418 658-6472",
+    "phone": "418-658-6472",
     "source_url": "http://www.coopstefoy.com",
     "latitude": 46.7653425,
-    "longitude": -71.309234
+    "longitude": -71.309234,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.iga.net/",
     "latitude": 45.3045854,
-    "longitude": -73.2311162
+    "longitude": -73.2311162,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -141,7 +152,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1736468498",
     "latitude": 46.7310469,
-    "longitude": -71.2674254
+    "longitude": -71.2674254,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -153,7 +165,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1740597659",
     "latitude": 45.45931,
-    "longitude": -73.8637444
+    "longitude": -73.8637444,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1768238807",
     "latitude": 45.4374002,
-    "longitude": -73.6875573
+    "longitude": -73.6875573,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -177,7 +191,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1777377214",
     "latitude": 45.9025344,
-    "longitude": -72.473895
+    "longitude": -72.473895,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -186,10 +201,11 @@
     "province": "QC",
     "address": "30 Rue Maple",
     "postal_code": "J0V1J0",
-    "phone": "819 242-6888",
+    "phone": "819-242-6888",
     "source_url": "https://iga.net",
     "latitude": 45.6241348,
-    "longitude": -74.594485
+    "longitude": -74.594485,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -201,7 +217,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1792565840",
     "latitude": 45.5780696,
-    "longitude": -73.2152702
+    "longitude": -73.2152702,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -213,7 +230,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2151276112",
     "latitude": 45.4933329,
-    "longitude": -73.6390601
+    "longitude": -73.6390601,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -222,10 +240,11 @@
     "province": "QC",
     "address": "10505 Boulevard Sainte-Anne",
     "postal_code": "G0A3C0",
-    "phone": "418 827-2828",
+    "phone": "418-827-2828",
     "source_url": "https://www.iga.net/en/contact/find_a_store/0041_iga_extra_chouinard_fils_inc/",
     "latitude": 47.0285426,
-    "longitude": -70.9156297
+    "longitude": -70.9156297,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -234,10 +253,11 @@
     "province": "QC",
     "address": "969 Avenue Nordique",
     "postal_code": "G1C7S8",
-    "phone": "418 667-5700",
+    "phone": "418-667-5700",
     "source_url": "https://www.iga.net/",
     "latitude": 46.8907914,
-    "longitude": -71.1911664
+    "longitude": -71.1911664,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -246,10 +266,11 @@
     "province": "QC",
     "address": "9105 Boulevard Taschereau",
     "postal_code": "J4Y3B8",
-    "phone": "450 444-8747",
+    "phone": "450-444-8747",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8226-supermarche-picard-inc-",
     "latitude": 45.4365772,
-    "longitude": -73.4729415
+    "longitude": -73.4729415,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -258,10 +279,11 @@
     "province": "ON",
     "address": "1500 Rue Atwater",
     "postal_code": "",
-    "phone": "514 933-0995",
+    "phone": "514-933-0995",
     "source_url": "https://www.iga.net/en/find_a_store/store/8253-iga-atwater",
     "latitude": 45.489267,
-    "longitude": -73.586156
+    "longitude": -73.586156,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -273,7 +295,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2766009131",
     "latitude": 45.5140136,
-    "longitude": -73.9775126
+    "longitude": -73.9775126,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -285,7 +308,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2778690136",
     "latitude": 45.5567151,
-    "longitude": -73.6682722
+    "longitude": -73.6682722,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -297,7 +321,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2793652864",
     "latitude": 45.8409053,
-    "longitude": -73.4153188
+    "longitude": -73.4153188,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -309,7 +334,8 @@
     "phone": "",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/0396",
     "latitude": 45.4520949,
-    "longitude": -73.5937735
+    "longitude": -73.5937735,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -318,10 +344,11 @@
     "province": "QC",
     "address": "339 Avenue Sainte-Brigitte",
     "postal_code": "G0A3K0",
-    "phone": "418 825-3282",
+    "phone": "418-825-3282",
     "source_url": "https://www.openstreetmap.org/node/3089897430",
     "latitude": 46.9934241,
-    "longitude": -71.2022872
+    "longitude": -71.2022872,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -330,10 +357,11 @@
     "province": "QC",
     "address": "1305 Rue Sainte-Marguerite",
     "postal_code": "G8Z1W1",
-    "phone": "819 379-6622",
+    "phone": "819-379-6622",
     "source_url": "https://www.openstreetmap.org/node/3504347336",
     "latitude": 46.3428038,
-    "longitude": -72.5559432
+    "longitude": -72.5559432,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -345,7 +373,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/3515562518",
     "latitude": 46.3111426,
-    "longitude": -74.2090755
+    "longitude": -74.2090755,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -354,10 +383,11 @@
     "province": "QC",
     "address": "850 7e Avenue",
     "postal_code": "G9T2B8",
-    "phone": "819 533-4553",
+    "phone": "819-533-4553",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/0252",
     "latitude": 46.6135363,
-    "longitude": -72.696665
+    "longitude": -72.696665,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -366,10 +396,11 @@
     "province": "QC",
     "address": "3700 Rue du Campanile",
     "postal_code": "G1X4G6",
-    "phone": "418 914-2411",
+    "phone": "418-914-2411",
     "source_url": "https://www.openstreetmap.org/node/4106965790",
     "latitude": 46.7617609,
-    "longitude": -71.3335949
+    "longitude": -71.3335949,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -381,7 +412,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4173174377",
     "latitude": 45.3114914,
-    "longitude": -73.2667176
+    "longitude": -73.2667176,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -390,10 +422,11 @@
     "province": "QC",
     "address": "1324 Boulevard Talbot",
     "postal_code": "G7H4B8",
-    "phone": "418 549-9751",
+    "phone": "418-549-9751",
     "source_url": "https://www.openstreetmap.org/node/4188493453",
     "latitude": 48.407096,
-    "longitude": -71.0572404
+    "longitude": -71.0572404,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -405,7 +438,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4204613810",
     "latitude": 45.7169632,
-    "longitude": -73.6961874
+    "longitude": -73.6961874,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -417,7 +451,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4409660850",
     "latitude": 48.0277576,
-    "longitude": -65.2601036
+    "longitude": -65.2601036,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -429,7 +464,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4452605265",
     "latitude": 46.7805344,
-    "longitude": -71.2896723
+    "longitude": -71.2896723,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -438,10 +474,11 @@
     "province": "QC",
     "address": "1869 Chemin Sainte-Angélique",
     "postal_code": "J7T2X9",
-    "phone": "450 455-6165",
+    "phone": "450-455-6165",
     "source_url": "https://www.iga.net/",
     "latitude": 45.400819,
-    "longitude": -74.1378789
+    "longitude": -74.1378789,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -450,10 +487,11 @@
     "province": "QC",
     "address": "1395 Rue l'Annonciation Sud",
     "postal_code": "J0T1T0",
-    "phone": "819 275-3521",
+    "phone": "819-275-3521",
     "source_url": "https://www.openstreetmap.org/node/4557911792",
     "latitude": 46.4006708,
-    "longitude": -74.8669029
+    "longitude": -74.8669029,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -465,7 +503,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4600975586",
     "latitude": 45.7221401,
-    "longitude": -73.6192357
+    "longitude": -73.6192357,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -477,7 +516,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4627334877",
     "latitude": 45.6963403,
-    "longitude": -73.8062326
+    "longitude": -73.8062326,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -489,7 +529,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4679324244",
     "latitude": 45.8779465,
-    "longitude": -72.4863314
+    "longitude": -72.4863314,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -501,7 +542,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4749877050",
     "latitude": 45.3217879,
-    "longitude": -73.7398004
+    "longitude": -73.7398004,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -513,7 +555,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4956995745",
     "latitude": 45.6684729,
-    "longitude": -73.8676109
+    "longitude": -73.8676109,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -525,7 +568,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4971473321",
     "latitude": 45.4860055,
-    "longitude": -73.4645339
+    "longitude": -73.4645339,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -537,7 +581,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5217244801",
     "latitude": 45.5175759,
-    "longitude": -73.7150229
+    "longitude": -73.7150229,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -546,10 +591,11 @@
     "province": "QC",
     "address": "1130 Rue Saint-Cyrille",
     "postal_code": "G8M4J7",
-    "phone": "418 274-2009",
+    "phone": "418-274-2009",
     "source_url": "https://www.openstreetmap.org/node/5667173823",
     "latitude": 48.8373175,
-    "longitude": -72.5305269
+    "longitude": -72.5305269,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -561,7 +607,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6047675092",
     "latitude": 45.4594654,
-    "longitude": -74.1424432
+    "longitude": -74.1424432,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -573,7 +620,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6131425584",
     "latitude": 45.8372455,
-    "longitude": -72.4344785
+    "longitude": -72.4344785,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -585,7 +633,8 @@
     "phone": "",
     "source_url": "https://www.iga.ca",
     "latitude": 46.7342337,
-    "longitude": -79.0644995
+    "longitude": -79.0644995,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -597,7 +646,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6666746456",
     "latitude": 45.5117653,
-    "longitude": -73.8157301
+    "longitude": -73.8157301,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -609,7 +659,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6751176065",
     "latitude": 45.4789163,
-    "longitude": -74.2879815
+    "longitude": -74.2879815,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -618,10 +669,11 @@
     "province": "QC",
     "address": "4500 Rue Wellington",
     "postal_code": "",
-    "phone": "514 766-7540",
+    "phone": "514-766-7540",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8366-iga-verdun-wellington",
     "latitude": 45.4590386,
-    "longitude": -73.5672051
+    "longitude": -73.5672051,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -633,7 +685,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6960991760",
     "latitude": 45.4681712,
-    "longitude": -73.540089
+    "longitude": -73.540089,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -645,7 +698,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7234131815",
     "latitude": 46.0505274,
-    "longitude": -71.9354874
+    "longitude": -71.9354874,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -654,10 +708,11 @@
     "province": "QC",
     "address": "412 Route 117",
     "postal_code": "J8E2X5",
-    "phone": "819 681-0330",
+    "phone": "819-681-0330",
     "source_url": "https://www.openstreetmap.org/node/7286924929",
     "latitude": 46.1172721,
-    "longitude": -74.5726252
+    "longitude": -74.5726252,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -666,10 +721,11 @@
     "province": "QC",
     "address": "960 Chemin Herron",
     "postal_code": "H9S1B3",
-    "phone": "514 633-0007",
+    "phone": "514-633-0007",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8247-marche-toppetta",
     "latitude": 45.4463646,
-    "longitude": -73.7460212
+    "longitude": -73.7460212,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -678,10 +734,11 @@
     "province": "QC",
     "address": "249 Boulevard Harwood",
     "postal_code": "J7V1Y3",
-    "phone": "450 455-1230",
+    "phone": "450-455-1230",
     "source_url": "https://www.igafamilleviau.com/",
     "latitude": 45.382736,
-    "longitude": -74.0151461
+    "longitude": -74.0151461,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -690,10 +747,11 @@
     "province": "QC",
     "address": "1005 Boulevard du Grand Heron",
     "postal_code": "J7Y3P2",
-    "phone": "450 438-5214",
+    "phone": "450-438-5214",
     "source_url": "https://www.iga.net/",
     "latitude": 45.7609631,
-    "longitude": -74.0152896
+    "longitude": -74.0152896,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -705,7 +763,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7430331073",
     "latitude": 45.4776723,
-    "longitude": -73.5831614
+    "longitude": -73.5831614,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -717,7 +776,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7430902092",
     "latitude": 45.4553257,
-    "longitude": -73.5760819
+    "longitude": -73.5760819,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -726,10 +786,11 @@
     "province": "QC",
     "address": "1155 Rue Jarry Est",
     "postal_code": "H2P1W9",
-    "phone": "514 725-9323",
+    "phone": "514-725-9323",
     "source_url": "https://www.iga.net/en/find_a_store/store/0569-iga-famille-deziel-jarry",
     "latitude": 45.5489022,
-    "longitude": -73.6248925
+    "longitude": -73.6248925,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -741,7 +802,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7599001519",
     "latitude": 45.4586953,
-    "longitude": -73.3123938
+    "longitude": -73.3123938,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -753,7 +815,8 @@
     "phone": "",
     "source_url": "https://www.iga.net/en/find_a_store/store/8238-marche-ouimette-fille-et-fils-inc-",
     "latitude": 45.4892674,
-    "longitude": -72.303587
+    "longitude": -72.303587,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -765,7 +828,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7778785250",
     "latitude": 48.3899619,
-    "longitude": -77.2453791
+    "longitude": -77.2453791,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -774,10 +838,11 @@
     "province": "QC",
     "address": "110 Boulevard Don-Quichotte",
     "postal_code": "J7V6L7",
-    "phone": "514 453-3027",
+    "phone": "514-453-3027",
     "source_url": "https://www.openstreetmap.org/node/8063313601",
     "latitude": 45.3868481,
-    "longitude": -73.961402
+    "longitude": -73.961402,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -789,7 +854,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8330308786",
     "latitude": 45.5883235,
-    "longitude": -73.3477739
+    "longitude": -73.3477739,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -798,10 +864,11 @@
     "province": "QC",
     "address": "860 Avenue Gabriel-Brissette",
     "postal_code": "J0K1A0",
-    "phone": "450 836-3775",
+    "phone": "450-836-3775",
     "source_url": "https://www.openstreetmap.org/node/8713493475",
     "latitude": 46.0872822,
-    "longitude": -73.197417
+    "longitude": -73.197417,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -813,7 +880,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/8996548496",
     "latitude": 45.8511181,
-    "longitude": -73.2273493
+    "longitude": -73.2273493,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -825,7 +893,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9176498917",
     "latitude": 45.4114712,
-    "longitude": -74.030081
+    "longitude": -74.030081,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -834,10 +903,11 @@
     "province": "QC",
     "address": "3950 Rue King Ouest",
     "postal_code": "J1L1P6",
-    "phone": "819 563-5172",
+    "phone": "819-563-5172",
     "source_url": "https://www.openstreetmap.org/node/9240649640",
     "latitude": 45.38798,
-    "longitude": -71.9577646
+    "longitude": -71.9577646,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -846,10 +916,11 @@
     "province": "QC",
     "address": "5290 Rue Molson",
     "postal_code": "H1Y0C5",
-    "phone": "514 528-9100",
+    "phone": "514-528-9100",
     "source_url": "https://www.iga.net",
     "latitude": 45.5436803,
-    "longitude": -73.5764757
+    "longitude": -73.5764757,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -861,7 +932,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9376372300",
     "latitude": 47.4072513,
-    "longitude": -61.8923592
+    "longitude": -61.8923592,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -873,7 +945,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9382481624",
     "latitude": 50.2284433,
-    "longitude": -66.3891704
+    "longitude": -66.3891704,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -882,10 +955,11 @@
     "province": "QC",
     "address": "2000 Boulevard Louis-Fréchette",
     "postal_code": "J3T1M9",
-    "phone": "819 293-6937",
+    "phone": "819-293-6937",
     "source_url": "https://www.iga.ca/stores/8115-supermarche-clement-nicolet-inc-",
     "latitude": 46.2406274,
-    "longitude": -72.5986257
+    "longitude": -72.5986257,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -897,7 +971,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9685385603",
     "latitude": 45.6985873,
-    "longitude": -73.9211094
+    "longitude": -73.9211094,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/9692237235",
     "latitude": 46.0261544,
-    "longitude": -73.0974102
+    "longitude": -73.0974102,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -918,10 +994,11 @@
     "province": "QC",
     "address": "5501 Chemin de la Côte-Saint-Luc",
     "postal_code": "H3X2C6",
-    "phone": "514 488-6805",
+    "phone": "514-488-6805",
     "source_url": "https://www.iga.net/en/find_a_store/store/7927-iga-marche-d-alimentation-bernier-inc-",
     "latitude": 45.4790999,
-    "longitude": -73.6260641
+    "longitude": -73.6260641,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -933,7 +1010,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/10675451794",
     "latitude": 47.8252766,
-    "longitude": -69.5543179
+    "longitude": -69.5543179,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -945,7 +1023,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11248719803",
     "latitude": 45.7211204,
-    "longitude": -73.6620095
+    "longitude": -73.6620095,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -957,7 +1036,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11537466458",
     "latitude": 45.5254053,
-    "longitude": -73.7833467
+    "longitude": -73.7833467,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -969,7 +1049,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12482370988",
     "latitude": 46.7950232,
-    "longitude": -71.175023
+    "longitude": -71.175023,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -981,7 +1062,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12488384927",
     "latitude": 46.3549219,
-    "longitude": -72.6183695
+    "longitude": -72.6183695,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -993,7 +1075,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12499046035",
     "latitude": 45.8537979,
-    "longitude": -74.0189866
+    "longitude": -74.0189866,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1002,10 +1085,11 @@
     "province": "QC",
     "address": "1580 Chemin Saint-Louis",
     "postal_code": "G1S1G6",
-    "phone": "418 527-7758",
+    "phone": "418-527-7758",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8034-alimentation-raymond-rousseau-inc-",
     "latitude": 46.7867134,
-    "longitude": -71.2473464
+    "longitude": -71.2473464,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1017,7 +1101,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12503262061",
     "latitude": 45.2689743,
-    "longitude": -74.1312531
+    "longitude": -74.1312531,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1029,7 +1114,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12518135056",
     "latitude": 46.8179334,
-    "longitude": -71.3325268
+    "longitude": -71.3325268,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1038,10 +1124,11 @@
     "province": "QC",
     "address": "5680 Boulevard des Laurentides",
     "postal_code": "H7K2K2",
-    "phone": "450 625-1591",
+    "phone": "450-625-1591",
     "source_url": "https://iga.net/",
     "latitude": 45.6282075,
-    "longitude": -73.7530314
+    "longitude": -73.7530314,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1050,10 +1137,11 @@
     "province": "QC",
     "address": "2240 Rue King Est",
     "postal_code": "J1G5G8",
-    "phone": "819 566-8282",
+    "phone": "819-566-8282",
     "source_url": "https://www.openstreetmap.org/node/13168520714",
     "latitude": 45.4116651,
-    "longitude": -71.8396153
+    "longitude": -71.8396153,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1062,10 +1150,11 @@
     "province": "QC",
     "address": "465 Avenue Bethany",
     "postal_code": "J8H4H3",
-    "phone": "450 562-6882",
+    "phone": "450-562-6882",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8264-iga-s--albert-inc-",
     "latitude": 45.6410217,
-    "longitude": -74.3274627
+    "longitude": -74.3274627,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1074,10 +1163,11 @@
     "province": "QC",
     "address": "900 Boulevard Lionel-Groulx",
     "postal_code": "J1L0H5",
-    "phone": "819 575-2121",
+    "phone": "819-575-2121",
     "source_url": "https://www.openstreetmap.org/node/13337693905",
     "latitude": 45.4120953,
-    "longitude": -71.9423792
+    "longitude": -71.9423792,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1086,10 +1176,11 @@
     "province": "QC",
     "address": "3373 Rue de l'Hêtrière",
     "postal_code": "G3A0M2",
-    "phone": "418 872-4113",
+    "phone": "418-872-4113",
     "source_url": "https://igadessources.com/",
     "latitude": 46.7634498,
-    "longitude": -71.371982
+    "longitude": -71.371982,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1101,7 +1192,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/14323891224",
     "latitude": 46.8570133,
-    "longitude": -71.4113975
+    "longitude": -71.4113975,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1113,7 +1205,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/14364303320",
     "latitude": 45.5531825,
-    "longitude": -73.6261135
+    "longitude": -73.6261135,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1122,10 +1215,11 @@
     "province": "QC",
     "address": "395 Avenue Sirois",
     "postal_code": "G5L8R2",
-    "phone": "418 724-2244",
+    "phone": "418-724-2244",
     "source_url": "https://www.openstreetmap.org/way/31550865",
     "latitude": 48.4350185,
-    "longitude": -68.5243635
+    "longitude": -68.5243635,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1134,10 +1228,11 @@
     "province": "AB",
     "address": "318 Marten Street",
     "postal_code": "T1L1B4",
-    "phone": "403 762-5378",
+    "phone": "403-762-5378",
     "source_url": "https://west.iga.ca/stores/iga-banff",
     "latitude": 51.1793414,
-    "longitude": -115.5717074
+    "longitude": -115.5717074,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1149,7 +1244,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/33816364",
     "latitude": 46.8090433,
-    "longitude": -71.2591034
+    "longitude": -71.2591034,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1161,7 +1257,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/71366861",
     "latitude": 46.3829701,
-    "longitude": -72.5448791
+    "longitude": -72.5448791,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1173,7 +1270,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/88313290",
     "latitude": 45.5315897,
-    "longitude": -75.4952453
+    "longitude": -75.4952453,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1182,10 +1280,11 @@
     "province": "QC",
     "address": "375 Boulevard Jessop",
     "postal_code": "G5L1M8",
-    "phone": "418 723-1982",
+    "phone": "418-723-1982",
     "source_url": "https://www.openstreetmap.org/way/94053968",
     "latitude": 48.4642895,
-    "longitude": -68.515897
+    "longitude": -68.515897,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1197,7 +1296,8 @@
     "phone": "",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8207",
     "latitude": 45.4633364,
-    "longitude": -73.4547261
+    "longitude": -73.4547261,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1206,10 +1306,11 @@
     "province": "QC",
     "address": "1130 Boulevard Saint-Joseph",
     "postal_code": "J8Z1T3",
-    "phone": "",
+    "phone": "819-772-7774",
     "source_url": "https://www.openstreetmap.org/way/192000674",
     "latitude": 45.4724217,
-    "longitude": -75.7379877
+    "longitude": -75.7379877,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1218,10 +1319,11 @@
     "province": "QC",
     "address": "1233 Boulevard Louis-XIV",
     "postal_code": "G2L1L9",
-    "phone": "418 628-2525",
+    "phone": "418-628-2525",
     "source_url": "http://iga.net",
     "latitude": 46.8728578,
-    "longitude": -71.2544621
+    "longitude": -71.2544621,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1233,7 +1335,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/246847505",
     "latitude": 46.5932476,
-    "longitude": -71.2048171
+    "longitude": -71.2048171,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1242,10 +1345,11 @@
     "province": "BC",
     "address": "1195 5th Avenue",
     "postal_code": "V0E2Z0",
-    "phone": "250 566-4331",
+    "phone": "250-566-4331",
     "source_url": "http://www.marketplaceiga.com/our-stores/valemount-iga.aspx",
     "latitude": 52.8318044,
-    "longitude": -119.2639726
+    "longitude": -119.2639726,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1254,10 +1358,11 @@
     "province": "QC",
     "address": "680 Avenue Chaussé",
     "postal_code": "J9X4B9",
-    "phone": "819 762-2992",
+    "phone": "819-762-2992",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8553-marche-belanger-inc-",
     "latitude": 48.2254081,
-    "longitude": -79.0071648
+    "longitude": -79.0071648,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1269,7 +1374,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/278280963",
     "latitude": 45.4320524,
-    "longitude": -75.7791884
+    "longitude": -75.7791884,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1278,10 +1384,11 @@
     "province": "QC",
     "address": "1500 Rue Trudel",
     "postal_code": "G9N8K8",
-    "phone": "819 536-4141",
+    "phone": "819-536-4141",
     "source_url": "https://www.openstreetmap.org/way/317035869",
     "latitude": 46.5569285,
-    "longitude": -72.746801
+    "longitude": -72.746801,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1293,7 +1400,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/430889672",
     "latitude": 48.6549845,
-    "longitude": -72.4604401
+    "longitude": -72.4604401,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1302,10 +1410,11 @@
     "province": "AB",
     "address": "4920 1 Street West",
     "postal_code": "T0L0T0",
-    "phone": "403 625-2555",
+    "phone": "403-625-2555",
     "source_url": "https://west.iga.ca/stores/iga-claresholm",
     "latitude": 50.0256183,
-    "longitude": -113.581316
+    "longitude": -113.581316,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1317,7 +1426,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/445938311",
     "latitude": 45.5058967,
-    "longitude": -75.6119433
+    "longitude": -75.6119433,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1329,7 +1439,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/479615894",
     "latitude": 48.3496613,
-    "longitude": -64.6806972
+    "longitude": -64.6806972,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1341,7 +1452,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/516881665",
     "latitude": 51.3025533,
-    "longitude": -116.9685534
+    "longitude": -116.9685534,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1353,7 +1465,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/560625035",
     "latitude": 50.0411369,
-    "longitude": -110.6705441
+    "longitude": -110.6705441,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1362,10 +1475,11 @@
     "province": "QC",
     "address": "6185 Chemin de Saint-Élie",
     "postal_code": "J1R0L1",
-    "phone": "819 565-8555",
+    "phone": "819-565-8555",
     "source_url": "https://www.openstreetmap.org/way/674223634",
     "latitude": 45.3943553,
-    "longitude": -72.0138263
+    "longitude": -72.0138263,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1377,7 +1491,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/824573998",
     "latitude": 46.3315212,
-    "longitude": -72.595725
+    "longitude": -72.595725,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1389,7 +1504,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1044388680",
     "latitude": 56.9224291,
-    "longitude": -117.6319918
+    "longitude": -117.6319918,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1401,7 +1517,8 @@
     "phone": "",
     "source_url": "https://www.iga.net/fr/recherche_de_magasin/magasin/8286-marche-iga-extra-famille-julien-inc-",
     "latitude": 48.2419191,
-    "longitude": -79.0403448
+    "longitude": -79.0403448,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1413,7 +1530,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1501536490",
     "latitude": 51.0536161,
-    "longitude": -115.3145029
+    "longitude": -115.3145029,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1425,7 +1543,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1501536494",
     "latitude": 51.0535615,
-    "longitude": -115.3129137
+    "longitude": -115.3129137,
+    "opening_hours": ""
   },
   {
     "business": "IGA",
@@ -1437,6 +1556,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1528627026",
     "latitude": 45.2727949,
-    "longitude": -72.9867101
+    "longitude": -72.9867101,
+    "opening_hours": ""
   }
 ]

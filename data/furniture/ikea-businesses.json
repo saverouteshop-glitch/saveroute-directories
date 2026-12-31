@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "386 Yonge Street",
     "postal_code": "M5B0A5",
-    "phone": "866 866-4532",
+    "phone": "866-866-4532",
     "source_url": "https://www.ikea.com/ca/en/stores/toronto-downtown/",
     "latitude": 43.6591782,
-    "longitude": -79.3824519
+    "longitude": -79.3824519,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/4955376239",
     "latitude": 45.9169593,
-    "longitude": -66.6240985
+    "longitude": -66.6240985,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.ikea.com/ca/fr/stores/centre-de-planification-et-de-commande/centre-de-planification-et-de-commande-ikea-vaudreuil-puba73d9040/",
     "latitude": 45.3971964,
-    "longitude": -74.0569368
+    "longitude": -74.0569368,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "3320 Jacombs Road",
     "postal_code": "V6V1Z6",
-    "phone": "",
+    "phone": "866-866-4532",
     "source_url": "https://www.ikea.com/ca/en/stores/richmond/",
     "latitude": 49.1891582,
-    "longitude": -123.079729
+    "longitude": -123.079729,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -57,7 +61,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12765929228",
     "latitude": 46.2209471,
-    "longitude": -63.0795963
+    "longitude": -63.0795963,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -66,10 +71,11 @@
     "province": "ON",
     "address": "1065 Plains Road East",
     "postal_code": "L7T4K1",
-    "phone": "866 866-4532",
+    "phone": "866-866-4532",
     "source_url": "https://www.ikea.com/ca/en/",
     "latitude": 43.3281585,
-    "longitude": -79.8291465
+    "longitude": -79.8291465,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/28866206",
     "latitude": 53.443539,
-    "longitude": -113.4892119
+    "longitude": -113.4892119,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -90,10 +97,11 @@
     "province": "ON",
     "address": "1475 The Queensway",
     "postal_code": "M8Z1T3",
-    "phone": "866 866-4532",
+    "phone": "866-866-4532",
     "source_url": "https://www.ikea.com/ca/en/",
     "latitude": 43.6182466,
-    "longitude": -79.5345153
+    "longitude": -79.5345153,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -105,7 +113,8 @@
     "phone": "",
     "source_url": "https://www.ikea.com/ca/en/stores/vaughan/",
     "latitude": 43.7872929,
-    "longitude": -79.5293806
+    "longitude": -79.5293806,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -114,10 +123,11 @@
     "province": "ON",
     "address": "15 Provost Drive",
     "postal_code": "M2K2X9",
-    "phone": "416 222-4532",
+    "phone": "416-222-4532",
     "source_url": "https://www.ikea.com/ca/en/stores/north-york/",
     "latitude": 43.7675535,
-    "longitude": -79.3690142
+    "longitude": -79.3690142,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.ikea.com/ca/en/stores/boucherville/",
     "latitude": 45.5726348,
-    "longitude": -73.4011358
+    "longitude": -73.4011358,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -138,10 +149,11 @@
     "province": "BC",
     "address": "1000 Lougheed Highway",
     "postal_code": "V3K3T5",
-    "phone": "866 313-4532",
+    "phone": "866-313-4532",
     "source_url": "https://www.ikea.com/ca/en/stores/coquitlam/",
     "latitude": 49.2346348,
-    "longitude": -122.8667201
+    "longitude": -122.8667201,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -153,7 +165,8 @@
     "phone": "",
     "source_url": "https://www.ikea.com/ca/en/stores/ottawa",
     "latitude": 45.3504895,
-    "longitude": -75.7837595
+    "longitude": -75.7837595,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -162,10 +175,11 @@
     "province": "NS",
     "address": "645 Cutler Avenue",
     "postal_code": "B3B0M2",
-    "phone": "866 866-4532",
+    "phone": "866-866-4532",
     "source_url": "https://www.ikea.com/",
     "latitude": 44.7130136,
-    "longitude": -63.5577032
+    "longitude": -63.5577032,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -177,7 +191,8 @@
     "phone": "",
     "source_url": "https://www.ikea.com/ca/en/stores/quebec/",
     "latitude": 46.7765467,
-    "longitude": -71.3481943
+    "longitude": -71.3481943,
+    "opening_hours": ""
   },
   {
     "business": "IKEA",
@@ -189,6 +204,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/746486527",
     "latitude": 42.9348246,
-    "longitude": -81.2796411
+    "longitude": -81.2796411,
+    "opening_hours": ""
   }
 ]

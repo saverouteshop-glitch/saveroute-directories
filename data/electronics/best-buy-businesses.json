@@ -10,7 +10,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 44.2485872,
-    "longitude": -76.5665302
+    "longitude": -76.5665302,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -19,12 +20,13 @@
     "province": "QC",
     "address": "3140 Rue Masson",
     "postal_code": "H1Y1X8",
-    "phone": "514 374-3843",
+    "phone": "514-374-3843",
     "website": "https://stores.bestbuy.ca/en-ca/qc/montreal/3140-masson-st",
     "source_url": "https://stores.bestbuy.ca/en-ca/qc/montreal/3140-masson-st",
     "hours": "Mo-We 11:00-17:00; Fr 10:30-17:00; Sa 11:30-17:00; Su 12:00-17:00; Th 10:00-17:00",
     "latitude": 45.5496155,
-    "longitude": -73.5738027
+    "longitude": -73.5738027,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -33,11 +35,12 @@
     "province": "NS",
     "address": "119 Gale Terrace",
     "postal_code": "B3B0C4",
-    "phone": "",
+    "phone": "902-468-0075",
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 44.6972719,
-    "longitude": -63.5635636
+    "longitude": -63.5635636,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -50,7 +53,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 50.6969302,
-    "longitude": -120.3588294
+    "longitude": -120.3588294,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -59,12 +63,13 @@
     "province": "BC",
     "address": "798 Granville Street",
     "postal_code": "V6Z3C3",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://www.bestbuy.ca/en-ca",
     "source_url": "https://www.bestbuy.ca/en-ca",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 49.2814531,
-    "longitude": -123.119255
+    "longitude": -123.119255,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -73,12 +78,13 @@
     "province": "ON",
     "address": "6075 Mavis Road",
     "postal_code": "L5R4G6",
-    "phone": "",
+    "phone": "905-501-7467",
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 43.6144927,
-    "longitude": -79.6969648
+    "longitude": -79.6969648,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -87,11 +93,12 @@
     "province": "ON",
     "address": "225 High Tech Road",
     "postal_code": "L4B0A6",
-    "phone": "905 695-3906",
+    "phone": "905-695-3906",
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "latitude": 43.8419651,
-    "longitude": -79.4174433
+    "longitude": -79.4174433,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -100,12 +107,13 @@
     "province": "ON",
     "address": "28 Pinebush Road",
     "postal_code": "N1R8K5",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/on/cambridge/28-pinebush-rd",
     "source_url": "https://stores.bestbuy.ca/en-ca/on/cambridge/28-pinebush-rd",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.4125053,
-    "longitude": -80.3254141
+    "longitude": -80.3254141,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -114,12 +122,13 @@
     "province": "ON",
     "address": "14 Martindale Crescent",
     "postal_code": "L9K1J9",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://bestbuy.ca",
     "source_url": "https://bestbuy.ca",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.2297871,
-    "longitude": -79.9404932
+    "longitude": -79.9404932,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -133,7 +142,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
     "latitude": 43.7251052,
-    "longitude": -79.4495529
+    "longitude": -79.4495529,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -142,12 +152,13 @@
     "province": "QC",
     "address": "3090 Boulevard de la Gare",
     "postal_code": "J7V0H1",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/qc/vaudreuil-dorion/3090-boul-de-la-gare",
     "source_url": "https://stores.bestbuy.ca/en-ca/qc/vaudreuil-dorion/3090-boul-de-la-gare",
     "hours": "Mo-Fr 10:00-20:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.39805,
-    "longitude": -74.0547064
+    "longitude": -74.0547064,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -160,7 +171,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 53.5406479,
-    "longitude": -113.624729
+    "longitude": -113.624729,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -173,7 +185,8 @@
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "latitude": 49.121924,
-    "longitude": -122.6643376
+    "longitude": -122.6643376,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -187,7 +200,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00",
     "latitude": 50.9784858,
-    "longitude": -114.043482
+    "longitude": -114.043482,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -196,12 +210,13 @@
     "province": "BC",
     "address": "2271 Harvey Avenue",
     "postal_code": "V1Y6H2",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/bc/kelowna/2271-harvey-ave-unit-1403",
     "source_url": "https://stores.bestbuy.ca/en-ca/bc/kelowna/2271-harvey-ave-unit-1403",
     "hours": "Su 10:00-18:00; Sa,Mo-We 10:00-19:00; Th-Fr 10:00-20:00",
     "latitude": 49.8792078,
-    "longitude": -119.4385711
+    "longitude": -119.4385711,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -210,12 +225,13 @@
     "province": "AB",
     "address": "7501 Ray Nelson Drive",
     "postal_code": "T9V0X9",
-    "phone": "780 874-9996",
+    "phone": "780-874-9996",
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su 11:00-18:00",
     "latitude": 53.2760693,
-    "longitude": -110.055513
+    "longitude": -110.055513,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -228,7 +244,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 46.8290109,
-    "longitude": -71.3006717
+    "longitude": -71.3006717,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -237,12 +254,13 @@
     "province": "ON",
     "address": "80 Concert Way",
     "postal_code": "L4N6N5",
-    "phone": "705 797-5330",
+    "phone": "705-797-5330",
     "website": "https://stores.bestbuy.ca/en-ca/on/barrie/80-concert-way-unit-2",
     "source_url": "https://stores.bestbuy.ca/en-ca/on/barrie/80-concert-way-unit-2",
     "hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
     "latitude": 44.3384338,
-    "longitude": -79.684057
+    "longitude": -79.684057,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -255,7 +273,8 @@
     "website": "https://www-ssl.bestbuy.ca",
     "source_url": "https://www-ssl.bestbuy.ca",
     "latitude": 46.3268331,
-    "longitude": -72.5672257
+    "longitude": -72.5672257,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -264,12 +283,13 @@
     "province": "BC",
     "address": "6200 McKay Avenue",
     "postal_code": "V5H4L7",
-    "phone": "778 452-2250",
+    "phone": "778-452-2250",
     "website": "https://bestbuy.ca/",
     "source_url": "https://bestbuy.ca/",
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 49.2268156,
-    "longitude": -123.0033814
+    "longitude": -123.0033814,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -278,12 +298,13 @@
     "province": "ON",
     "address": "65 Dundas Street West",
     "postal_code": "M5G2C3",
-    "phone": "416 642-8321",
+    "phone": "416-642-8321",
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "hours": "Mo-Tu, Th-Sa 10:00-21:00; Su, We 11:00-19:00",
     "latitude": 43.65573,
-    "longitude": -79.3828685
+    "longitude": -79.3828685,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -297,7 +318,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 43.151563,
-    "longitude": -79.2700129
+    "longitude": -79.2700129,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -306,11 +328,12 @@
     "province": "NS",
     "address": "56 Mason Lane",
     "postal_code": "B2S1K1",
-    "phone": "902 883-1535",
+    "phone": "902-883-1535",
     "website": "https://stores.bestbuy.ca/en-ca/ns/elmsdale/56-mason-lane-unit-10",
     "source_url": "https://stores.bestbuy.ca/en-ca/ns/elmsdale/56-mason-lane-unit-10",
     "latitude": 44.9781577,
-    "longitude": -63.506059
+    "longitude": -63.506059,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -319,12 +342,13 @@
     "province": "BC",
     "address": "45805 Luckakuck Way",
     "postal_code": "V2R5S3",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/bc/chilliwack/45805-luckakuck-way-unit-109",
     "source_url": "https://stores.bestbuy.ca/en-ca/bc/chilliwack/45805-luckakuck-way-unit-109",
     "hours": "Mo-Sa 11:00-19:00, Su 11:00-18:00",
     "latitude": 49.1448117,
-    "longitude": -121.9582769
+    "longitude": -121.9582769,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -338,7 +362,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Fr 10:00-21:00; Sa 09:00-20:00; Su 10:00-18:00",
     "latitude": 45.504808,
-    "longitude": -73.5679814
+    "longitude": -73.5679814,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -352,7 +377,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-We 10:00-18:00; Th-Fr 10:00-21:00; Sa-Su 10:00-17:00",
     "latitude": 45.5487643,
-    "longitude": -73.5424939
+    "longitude": -73.5424939,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -365,7 +391,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 49.501711,
-    "longitude": -115.0625545
+    "longitude": -115.0625545,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -374,12 +401,13 @@
     "province": "BC",
     "address": "2220 Cambie Street",
     "postal_code": "",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/bc/vancouver/2220-cambie-st",
     "source_url": "https://stores.bestbuy.ca/en-ca/bc/vancouver/2220-cambie-st",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 49.2655438,
-    "longitude": -123.114317
+    "longitude": -123.114317,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -388,11 +416,12 @@
     "province": "AB",
     "address": "4250 137 Ave NW",
     "postal_code": "T5Y2W7",
-    "phone": "780 406-6581",
+    "phone": "780-406-6581",
     "website": "https://www.bestbuy.ca/",
     "source_url": "https://www.bestbuy.ca/",
     "latitude": 53.5990886,
-    "longitude": -113.4076381
+    "longitude": -113.4076381,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -401,12 +430,13 @@
     "province": "ON",
     "address": "1735 Richmond Street",
     "postal_code": "N5X3Y2",
-    "phone": "519 963-8494",
+    "phone": "519-963-8494",
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.0283194,
-    "longitude": -81.2850025
+    "longitude": -81.2850025,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -415,11 +445,12 @@
     "province": "AB",
     "address": "5001 19 Street",
     "postal_code": "T4R3R1",
-    "phone": "403 314-5645",
+    "phone": "403-314-5645",
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 52.231548,
-    "longitude": -113.8180586
+    "longitude": -113.8180586,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -432,7 +463,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 45.5374564,
-    "longitude": -73.6057419
+    "longitude": -73.6057419,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -441,12 +473,13 @@
     "province": "AB",
     "address": "901 17 Avenue SW",
     "postal_code": "T2T0A4",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://www.bestbuy.ca/en-ca",
     "source_url": "https://www.bestbuy.ca/en-ca",
     "hours": "Sa 10:00-21:00; Fr 08:00-21:00; Su-Th 10:00-20:00",
     "latitude": 51.0376298,
-    "longitude": -114.08215
+    "longitude": -114.08215,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -455,11 +488,12 @@
     "province": "AB",
     "address": "5207 48 Street",
     "postal_code": "T4T0B1",
-    "phone": "403 845-3937",
+    "phone": "403-845-3937",
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 52.3789081,
-    "longitude": -114.9156638
+    "longitude": -114.9156638,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -472,7 +506,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 44.6864454,
-    "longitude": -63.5590896
+    "longitude": -63.5590896,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -485,7 +520,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 45.3710528,
-    "longitude": -63.3029903
+    "longitude": -63.3029903,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -498,7 +534,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 49.0954084,
-    "longitude": -116.5119354
+    "longitude": -116.5119354,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -507,11 +544,12 @@
     "province": "BC",
     "address": "9600 93 Avenue",
     "postal_code": "V1J5Z2",
-    "phone": "250 785-2480",
+    "phone": "250-785-2480",
     "website": "https://stores.bestbuy.ca/en-ca/bc/fort-st-john/9600-93-ave",
     "source_url": "https://stores.bestbuy.ca/en-ca/bc/fort-st-john/9600-93-ave",
     "latitude": 56.2382131,
-    "longitude": -120.8430055
+    "longitude": -120.8430055,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -525,7 +563,8 @@
     "source_url": "https://www.bestbuy.ca",
     "hours": "Mo-Sa 10:00-21:00, Su 10:00-19:00",
     "latitude": 53.4467,
-    "longitude": -113.4881001
+    "longitude": -113.4881001,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -538,7 +577,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 46.1123975,
-    "longitude": -64.830189
+    "longitude": -64.830189,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -547,12 +587,13 @@
     "province": "AB",
     "address": "3319 26 Avenue NE",
     "postal_code": "T1Y6L4",
-    "phone": "403 717-1000",
+    "phone": "403-717-1000",
     "website": "https://stores.bestbuy.ca/en-ca/ab/calgary/3319-%E2%80%93-26th-avenue-ne",
     "source_url": "https://stores.bestbuy.ca/en-ca/ab/calgary/3319-%E2%80%93-26th-avenue-ne",
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 51.0770933,
-    "longitude": -113.9876733
+    "longitude": -113.9876733,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -565,7 +606,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 43.5242465,
-    "longitude": -80.232195
+    "longitude": -80.232195,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -574,12 +616,13 @@
     "province": "QC",
     "address": "920 Boulevard Maloney Ouest",
     "postal_code": "J8T3R6",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/qc/gatineau/920-maloney-blvd-w",
     "source_url": "https://stores.bestbuy.ca/en-ca/qc/gatineau/920-maloney-blvd-w",
     "hours": "Mo-Fr 11:00-19:00; Sa-Su 10:00-17:00",
     "latitude": 45.477706,
-    "longitude": -75.6918068
+    "longitude": -75.6918068,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -592,7 +635,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 42.2565374,
-    "longitude": -82.9668422
+    "longitude": -82.9668422,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -601,12 +645,13 @@
     "province": "AB",
     "address": "10304 109 Street NW",
     "postal_code": "T5J1M3",
-    "phone": "866 237-8289",
+    "phone": "866-237-8289",
     "website": "https://stores.bestbuy.ca/en-ca/ab/edmonton/10304-109th-st-nw",
     "source_url": "https://stores.bestbuy.ca/en-ca/ab/edmonton/10304-109th-st-nw",
     "hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
     "latitude": 53.5451031,
-    "longitude": -113.5097174
+    "longitude": -113.5097174,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -619,7 +664,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 50.0029719,
-    "longitude": -110.65108
+    "longitude": -110.65108,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -632,7 +678,8 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 44.6468426,
-    "longitude": -63.6716777
+    "longitude": -63.6716777,
+    "opening_hours": ""
   },
   {
     "business": "Best Buy",
@@ -645,6 +692,7 @@
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 49.1672645,
-    "longitude": -123.1382694
+    "longitude": -123.1382694,
+    "opening_hours": ""
   }
 ]

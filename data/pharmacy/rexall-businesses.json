@@ -6,12 +6,13 @@
     "province": "AB",
     "address": "11625 Elbow Drive SW",
     "postal_code": "T2W1G8",
-    "phone": "403 281-7333",
+    "phone": "403-281-7333",
     "website": "https://www.rexall.ca/storelocator/store/7282",
     "source_url": "https://www.rexall.ca/storelocator/store/7282",
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 50.9491876,
-    "longitude": -114.0859971
+    "longitude": -114.0859971,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -20,12 +21,13 @@
     "province": "ON",
     "address": "250 Wincott Drive",
     "postal_code": "M9R2R5",
-    "phone": "416 248-1735",
+    "phone": "416-248-1735",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "hours": "Mo-Fr 08:00-22:00; Sa 09:00-22:00; Su 10:00-22:00",
     "latitude": 43.6797074,
-    "longitude": -79.5463636
+    "longitude": -79.5463636,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -34,12 +36,13 @@
     "province": "ON",
     "address": "539 Parliament Street",
     "postal_code": "M4X1P7",
-    "phone": "416 926-1658",
+    "phone": "416-926-1658",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "hours": "08:00-22:00",
     "latitude": 43.6660203,
-    "longitude": -79.3684761
+    "longitude": -79.3684761,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -48,12 +51,13 @@
     "province": "ON",
     "address": "3402 Yonge Street",
     "postal_code": "M4N2M9",
-    "phone": "416 544-0746",
+    "phone": "416-544-0746",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "hours": "Mo-Fr 08:00-21:00; Sa 09:00-18:00",
     "latitude": 43.7330121,
-    "longitude": -79.4044708
+    "longitude": -79.4044708,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -66,7 +70,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.8314407,
-    "longitude": -79.1218079
+    "longitude": -79.1218079,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -79,7 +84,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 53.5447817,
-    "longitude": -113.9067221
+    "longitude": -113.9067221,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -88,12 +94,13 @@
     "province": "ON",
     "address": "350 Conestoga Boulevard",
     "postal_code": "N1R7L7",
-    "phone": "519 620-8228",
+    "phone": "519-620-8228",
     "website": "https://www.rexall.ca/storelocator/store/8169",
     "source_url": "https://www.rexall.ca/storelocator/store/8169",
     "hours": "Mo-Th 08:00-20:00; Fr 08:00-17:00; Sa 09:00-17:00; Su 09:00-15:00",
     "latitude": 43.3902983,
-    "longitude": -80.3150226
+    "longitude": -80.3150226,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -102,11 +109,12 @@
     "province": "ON",
     "address": "63 Wellesley Street East",
     "postal_code": "",
-    "phone": "416 924-7760",
+    "phone": "416-924-7760",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.6655689,
-    "longitude": -79.3811759
+    "longitude": -79.3811759,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -119,7 +127,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 53.5325073,
-    "longitude": -113.60386
+    "longitude": -113.60386,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -132,7 +141,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.6547729,
-    "longitude": -79.7442004
+    "longitude": -79.7442004,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -145,7 +155,8 @@
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 49.1982409,
-    "longitude": -122.779802
+    "longitude": -122.779802,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -154,11 +165,12 @@
     "province": "ON",
     "address": "447 Main St. E.",
     "postal_code": "L8N1K1",
-    "phone": "905 522-3078",
+    "phone": "905-522-3078",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.2510408,
-    "longitude": -79.8522118
+    "longitude": -79.8522118,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -172,7 +184,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Sa 09:00-18:00; Su 09:00-16:00",
     "latitude": 50.322369,
-    "longitude": -122.806458
+    "longitude": -122.806458,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -185,7 +198,8 @@
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.650622,
-    "longitude": -79.3870133
+    "longitude": -79.3870133,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -194,11 +208,12 @@
     "province": "ON",
     "address": "234 Parkdale Avenue North",
     "postal_code": "L8H5X5",
-    "phone": "905 547-2174",
+    "phone": "905-547-2174",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "latitude": 43.2429818,
-    "longitude": -79.7889588
+    "longitude": -79.7889588,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -212,7 +227,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "08:00-22:00",
     "latitude": 53.5985231,
-    "longitude": -113.3870924
+    "longitude": -113.3870924,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -225,7 +241,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 51.1413364,
-    "longitude": -114.067829
+    "longitude": -114.067829,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -238,7 +255,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.6496473,
-    "longitude": -79.3832647
+    "longitude": -79.3832647,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -247,12 +265,13 @@
     "province": "BC",
     "address": "499 Granville Street",
     "postal_code": "V6C1T1",
-    "phone": "604 801-6991",
+    "phone": "604-801-6991",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "hours": "Mo-Fr 07:00-21:00; Sa,Su 09:00-20:00",
     "latitude": 49.2848663,
-    "longitude": -123.114852
+    "longitude": -123.114852,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -266,7 +285,8 @@
     "source_url": "https://www.rexall.ca/storelocator/store/7265/",
     "hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-18:00",
     "latitude": 53.5410768,
-    "longitude": -113.507023
+    "longitude": -113.507023,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -279,7 +299,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 53.5247204,
-    "longitude": -113.426873
+    "longitude": -113.426873,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -288,11 +309,12 @@
     "province": "NB",
     "address": "106 Main Street",
     "postal_code": "E4L4A7",
-    "phone": "506 536-2255",
+    "phone": "506-536-2255",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 45.8976908,
-    "longitude": -64.3685828
+    "longitude": -64.3685828,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -301,12 +323,13 @@
     "province": "ON",
     "address": "640 Mohawk Road West",
     "postal_code": "L9C1X6",
-    "phone": "905 389-6211",
+    "phone": "905-389-6211",
     "website": "https://www.rexall.ca/storelocator/store/1743",
     "source_url": "https://www.rexall.ca/storelocator/store/1743",
     "hours": "Mo-Sa 09:00-21:00; Su 09:00-18:00",
     "latitude": 43.2334662,
-    "longitude": -79.9086134
+    "longitude": -79.9086134,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -320,7 +343,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 09:00-20:00; Sa-Su 11:00-17:00",
     "latitude": 43.5583772,
-    "longitude": -80.2694215
+    "longitude": -80.2694215,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -329,12 +353,13 @@
     "province": "ON",
     "address": "4890 Dundas Street West",
     "postal_code": "M9A1B5",
-    "phone": "416 239-4567",
+    "phone": "416-239-4567",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 43.6494215,
-    "longitude": -79.5284106
+    "longitude": -79.5284106,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -343,12 +368,13 @@
     "province": "ON",
     "address": "2400 Guelph Line",
     "postal_code": "L7P4M7",
-    "phone": "905 335-5622",
+    "phone": "905-335-5622",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 43.3740438,
-    "longitude": -79.8356792
+    "longitude": -79.8356792,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -361,7 +387,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.1045549,
-    "longitude": -77.5689277
+    "longitude": -77.5689277,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -370,11 +397,12 @@
     "province": "ON",
     "address": "91 Cornelia Street West",
     "postal_code": "K7A5L3",
-    "phone": "",
+    "phone": "613-283-8500",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.9055595,
-    "longitude": -76.0297539
+    "longitude": -76.0297539,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -388,7 +416,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Su 08:00-21:00",
     "latitude": 44.2422688,
-    "longitude": -76.5157421
+    "longitude": -76.5157421,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -401,7 +430,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.2385337,
-    "longitude": -76.4857482
+    "longitude": -76.4857482,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -414,7 +444,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.1631099,
-    "longitude": -77.369259
+    "longitude": -77.369259,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -427,7 +458,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.3456325,
-    "longitude": -78.7479885
+    "longitude": -78.7479885,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -440,7 +472,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.3563632,
-    "longitude": -78.7541048
+    "longitude": -78.7541048,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -453,7 +486,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 45.0465753,
-    "longitude": -79.3177618
+    "longitude": -79.3177618,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -466,7 +500,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.3277437,
-    "longitude": -79.6195972
+    "longitude": -79.6195972,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -479,7 +514,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.3900602,
-    "longitude": -79.6927412
+    "longitude": -79.6927412,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -492,7 +528,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.3890422,
-    "longitude": -79.7028992
+    "longitude": -79.7028992,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -505,7 +542,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.4013108,
-    "longitude": -79.7034036
+    "longitude": -79.7034036,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -518,7 +556,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.6053397,
-    "longitude": -79.4235542
+    "longitude": -79.4235542,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -532,7 +571,8 @@
     "source_url": "https://www.rexall.ca/",
     "hours": "Mo-Fr 09:00-19:00; Sa,Su 09:00-17:00",
     "latitude": 51.0380066,
-    "longitude": -114.085899
+    "longitude": -114.085899,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -541,12 +581,13 @@
     "province": "AB",
     "address": "177 Pembina Avenue",
     "postal_code": "T7V2B2",
-    "phone": "780 865-2880",
+    "phone": "780-865-2880",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 53.398793,
-    "longitude": -117.5887899
+    "longitude": -117.5887899,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -560,7 +601,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "09:00-21:00",
     "latitude": 49.1808183,
-    "longitude": -122.8438494
+    "longitude": -122.8438494,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -569,12 +611,13 @@
     "province": "ON",
     "address": "10425 Kennedy Road",
     "postal_code": "",
-    "phone": "905 846-2828",
+    "phone": "905-846-2828",
     "website": "https://www.rexall.ca/storelocator/store/8177",
     "source_url": "https://www.rexall.ca/storelocator/store/8177",
     "hours": "Mo-Th 09:00-20:00; Fr 09:00-18:00; Sa 09:00-15:00",
     "latitude": 43.7245646,
-    "longitude": -79.7875222
+    "longitude": -79.7875222,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -587,7 +630,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.4920497,
-    "longitude": -79.8779423
+    "longitude": -79.8779423,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -600,7 +644,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 49.899195,
-    "longitude": -97.0275972
+    "longitude": -97.0275972,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -613,7 +658,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 49.887639,
-    "longitude": -97.1600988
+    "longitude": -97.1600988,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -622,12 +668,13 @@
     "province": "AB",
     "address": "11300 Tuscany Boulevard NW",
     "postal_code": "T3L2V7",
-    "phone": "403 208-1704",
+    "phone": "403-208-1704",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "hours": "09:00-22:00",
     "latitude": 51.1250047,
-    "longitude": -114.2479415
+    "longitude": -114.2479415,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -640,7 +687,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.6968123,
-    "longitude": -79.3694851
+    "longitude": -79.3694851,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -654,7 +702,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 08:00-22:00; Sa-Su 08:00-21:00",
     "latitude": 44.4083406,
-    "longitude": -79.705824
+    "longitude": -79.705824,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -667,7 +716,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 45.0445795,
-    "longitude": -79.3241059
+    "longitude": -79.3241059,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -680,7 +730,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.8672645,
-    "longitude": -79.228759
+    "longitude": -79.228759,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -693,7 +744,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.8943968,
-    "longitude": -78.8803889
+    "longitude": -78.8803889,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -706,7 +758,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 43.8720983,
-    "longitude": -79.7266631
+    "longitude": -79.7266631,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -715,11 +768,12 @@
     "province": "SK",
     "address": "1530 20th Street West",
     "postal_code": "S7M0Z6",
-    "phone": "306 652-6151",
+    "phone": "306-652-6151",
     "website": "https://rexall.ca/",
     "source_url": "https://rexall.ca/",
     "latitude": 52.1264367,
-    "longitude": -106.6938105
+    "longitude": -106.6938105,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -732,7 +786,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 46.4901638,
-    "longitude": -80.935215
+    "longitude": -80.935215,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -741,11 +796,12 @@
     "province": "ON",
     "address": "224 Highland Street",
     "postal_code": "K0M1S0",
-    "phone": "705 457-1112",
+    "phone": "705-457-1112",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 45.0461152,
-    "longitude": -78.508016
+    "longitude": -78.508016,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -754,12 +810,13 @@
     "province": "BC",
     "address": "17475 Highway 10",
     "postal_code": "",
-    "phone": "604 576-7823",
+    "phone": "604-576-7823",
     "website": "https://www.rexall.ca/",
     "source_url": "https://www.rexall.ca/",
     "hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00; PH 10:00-18:00",
     "latitude": 49.1045314,
-    "longitude": -122.7393725
+    "longitude": -122.7393725,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -772,7 +829,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.1088467,
-    "longitude": -79.5909226
+    "longitude": -79.5909226,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -781,12 +839,13 @@
     "province": "ON",
     "address": "123 Main Street",
     "postal_code": "N0B1T0",
-    "phone": "519 833-2333",
+    "phone": "519-833-2333",
     "website": "https://www.rexall.ca/storelocator/store/1339",
     "source_url": "https://www.rexall.ca/storelocator/store/1339",
     "hours": "Mo-Fr 08:00-20:00; Sa,Su 09:00-18:00",
     "latitude": 43.7709191,
-    "longitude": -80.0643114
+    "longitude": -80.0643114,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -795,12 +854,13 @@
     "province": "ON",
     "address": "110 Place-d'Orléans Drive",
     "postal_code": "K1C2L9",
-    "phone": "613 590-7540",
+    "phone": "613-590-7540",
     "website": "https://www.rexall.ca/storelocator/store/8151",
     "source_url": "https://www.rexall.ca/storelocator/store/8151",
     "hours": "Mo-Sa 09:00-20:00; Su 10:00-17:00",
     "latitude": 45.4782495,
-    "longitude": -75.5171264
+    "longitude": -75.5171264,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -814,7 +874,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Sa 09:00-22:00",
     "latitude": 50.9147356,
-    "longitude": -113.9604947
+    "longitude": -113.9604947,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -827,7 +888,8 @@
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "latitude": 44.8998989,
-    "longitude": -76.0214629
+    "longitude": -76.0214629,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -841,7 +903,8 @@
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Su 09:00-21:00",
     "latitude": 53.5302759,
-    "longitude": -114.002923
+    "longitude": -114.002923,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -850,12 +913,13 @@
     "province": "AB",
     "address": "4826 Ross (50) Street",
     "postal_code": "T4N1X4",
-    "phone": "403 342-6535",
+    "phone": "403-342-6535",
     "website": "https://www.rexall.ca",
     "source_url": "https://www.rexall.ca",
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 11:00-17:00",
     "latitude": 52.2693113,
-    "longitude": -113.8106637
+    "longitude": -113.8106637,
+    "opening_hours": ""
   },
   {
     "business": "Rexall",
@@ -864,11 +928,12 @@
     "province": "BC",
     "address": "88 West Pender Street",
     "postal_code": "V6B6N9",
-    "phone": "604 683-4244",
+    "phone": "604-683-4244",
     "website": "https://www.rexall.ca/storelocator/store/7182",
     "source_url": "https://www.rexall.ca/storelocator/store/7182",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 49.2798387,
-    "longitude": -123.1068143
+    "longitude": -123.1068143,
+    "opening_hours": ""
   }
 ]
