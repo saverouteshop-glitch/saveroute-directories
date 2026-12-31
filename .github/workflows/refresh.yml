@@ -35,6 +35,8 @@ jobs:
 
       - name: Enrich Sobeys directory
         run: python scripts/enrich_sobeys.py
+      - name: Enrich missing phone numbers and opening hours
+        run: python scripts/enrich_all_directories.py
 
       - name: Commit and push updated JSON files
         run: |
