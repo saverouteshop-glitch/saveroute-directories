@@ -73,7 +73,9 @@ def parse_yp_hours(raw_hours: object) -> str:
     return ""
 
 
-def lookup_city_listings(session: requests.Session, brand_query: str, city: str, province: str) -> list[dict]:
+def lookup_city_listings(
+    session: requests.Session, brand_query: str, city: str, province: str
+) -> list[dict]:
     q_term = urllib.parse.quote(brand_query)
     loc_term = urllib.parse.quote(f"{city} {province}")
     url = f"{YP_SEARCH_BASE}/{q_term}/{loc_term}"
@@ -87,7 +89,6 @@ def lookup_city_listings(session: requests.Session, brand_query: str, city: str,
 
     listings = []
 
-    # 1. Extract structured JSON-LD LocalBusiness / GroceryStore items from YellowPages results
     ld_blocks = re.findall(
         r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
         resp.text,
@@ -130,7 +131,6 @@ def lookup_city_listings(session: requests.Session, brand_query: str, city: str,
                     }
                 )
 
-    # 2. Also scan HTML listing cards for data-phone / tel links + address snippets
     card_blocks = re.findall(
         r'class="listing__content__wrapper"(.*?)</div>\s*</div>\s*</div>',
         resp.text,
@@ -161,15 +161,18 @@ def enrich_all_records(records: list, brand: dict) -> list:
     for rec in records:
         rec.setdefault("opening_hours", "")
 
-    # Group by (city, province) so we only make ~40 search requests instead of 63+
-    city_keys = sorted({(r["city"], r["province"]) for r in records if r.get("city") and r.get("province")})
+    city_keys = sorted(
+        {(r["city"], r["province"]) for r in records if r.get("city") and r.get("province")}
+    )
     city_cache: dict[tuple[str, str], list[dict]] = {}
 
     with requests.Session() as session:
         session.headers.update(HEADERS)
         with ThreadPoolExecutor(max_workers=6) as pool:
             future_map = {
-                pool.submit(lookup_city_listings, session, brand["yp_query"], city, prov): (city, prov)
+                pool.submit(
+                    lookup_city_listings, session, brand["yp_query"], city, prov
+                ): (city, prov)
                 for city, prov in city_keys
             }
             for fut in as_completed(future_map):
@@ -222,7 +225,10 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
         if isinstance(results, list):
             for entry in results:
                 name = entry.get("spider") or entry.get("name") or ""
-                if any(k in name.lower() for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")):
+                if any(
+                    k in name.lower()
+                    for k in ("loblaw", "superstore", "dominion", "newfoundland", "atlantic")
+                ):
                     spider_names.append(name)
 
     records = []
@@ -272,3 +278,6 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                     "postal_code": (props.get("addr:postcode") or "").strip(),
                     "phone": format_phone(props.get("phone") or ""),
                     "opening_hours": (props.get("opening_hours") or "").strip(),
+                    "website": (props.get("website") or "").strip(),
+                    "lat": round(float(coords[1]), 6),
+                    "lng": round(float(coords[0]), 6),
