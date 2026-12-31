@@ -33,8 +33,8 @@ jobs:
       - name: Run Atlantic Superstore & Dominion refresh script
         run: python scripts/refresh_atlantic_dominion.py
 
-      - name: Run Sobeys & Foodland refresh script
-        run: python scripts/refresh_empire_grocery.py
+      - name: Enrich Sobeys directory
+        run: python scripts/enrich_sobeys.py
 
       - name: Commit and push updated JSON files
         run: |
