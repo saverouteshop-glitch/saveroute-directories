@@ -6,12 +6,13 @@
     "province": "ON",
     "address": "3100 Dixie Road",
     "postal_code": "",
-    "phone": "905 279-8840",
+    "phone": "905-279-8840",
     "website": "https://freshco.com/",
     "source_url": "https://freshco.com/",
     "hours": "Mo-Su 07:00-21:00",
     "latitude": 43.6092143,
-    "longitude": -79.5858112
+    "longitude": -79.5858112,
+    "opening_hours": "Mo-Su 07:00-21:00"
   },
   {
     "business": "FreshCo",
@@ -20,12 +21,13 @@
     "province": "ON",
     "address": "1111 Weber Street East",
     "postal_code": "N2A2Y2",
-    "phone": "519 893-8003",
+    "phone": "519-893-8003",
     "website": "https://www.freshco.com/",
     "source_url": "https://www.freshco.com/",
     "hours": "Mo-Su 07:00-24:00",
     "latitude": 43.4345305,
-    "longitude": -80.4491321
+    "longitude": -80.4491321,
+    "opening_hours": "Mo-Su 07:00-24:00"
   },
   {
     "business": "FreshCo",
@@ -38,7 +40,8 @@
     "website": "https://www.freshco.com/stores/freshco-cobequid",
     "source_url": "https://www.freshco.com/stores/freshco-cobequid",
     "latitude": 44.7572291,
-    "longitude": -63.6604745
+    "longitude": -63.6604745,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -52,7 +55,8 @@
     "source_url": "https://www.freshco.com/stores/freshco-queenston-nash?utm_source=openstreetmaps",
     "hours": "Mo-Su 07:00-21:00",
     "latitude": 43.2284758,
-    "longitude": -79.7717729
+    "longitude": -79.7717729,
+    "opening_hours": "Mo-Su 07:00-21:00"
   },
   {
     "business": "FreshCo",
@@ -60,12 +64,13 @@
     "city": "Brampton",
     "province": "ON",
     "address": "10970 Airport Road",
-    "postal_code": "",
-    "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "postal_code": "L6R0E1",
+    "phone": "905-793-7481",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 43.7815809,
-    "longitude": -79.7493346
+    "longitude": -79.7493346,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -74,12 +79,13 @@
     "province": "ON",
     "address": "905 Rymal Road East",
     "postal_code": "L8W3M2",
-    "phone": "905 383-9930",
+    "phone": "905-383-9930",
     "website": "https://freshco.com/stores/freshco-rymal-upper-gage/",
     "source_url": "https://freshco.com/stores/freshco-rymal-upper-gage/",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.1930934,
-    "longitude": -79.8522329
+    "longitude": -79.8522329,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -89,10 +95,11 @@
     "address": "630 Peter Robertson Boulevard",
     "postal_code": "L6R1T4",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 43.7404734,
-    "longitude": -79.7601899
+    "longitude": -79.7601899,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -102,10 +109,11 @@
     "address": "2060 Symons Valley Parkway NW",
     "postal_code": "T3P0M9",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 51.1755949,
-    "longitude": -114.109711
+    "longitude": -114.109711,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -115,10 +123,11 @@
     "address": "500 Highway 97 North",
     "postal_code": "V1X4H9",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 49.8827439,
-    "longitude": -119.429301
+    "longitude": -119.429301,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -128,10 +137,11 @@
     "address": "875 St. David Street North",
     "postal_code": "N1M2W3",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 43.7135822,
-    "longitude": -80.3922531
+    "longitude": -80.3922531,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -140,12 +150,13 @@
     "province": "ON",
     "address": "981 Wonderland Road South",
     "postal_code": "N6K4L3",
-    "phone": "519 649-4584",
+    "phone": "519-649-4584",
     "website": "https://freshco.com/",
     "source_url": "https://freshco.com/",
     "hours": "Mo-Su 07:00-22:00; PH off",
     "latitude": 42.9416451,
-    "longitude": -81.2844847
+    "longitude": -81.2844847,
+    "opening_hours": "Mo-Su 07:00-22:00; PH off"
   },
   {
     "business": "FreshCo",
@@ -154,11 +165,12 @@
     "province": "ON",
     "address": "350 Spence Avenue",
     "postal_code": "K6A2Z6",
-    "phone": "613 632-3454",
+    "phone": "613-632-3454",
     "website": "https://freshco.com/e-flyer-signup/",
     "source_url": "https://freshco.com/e-flyer-signup/",
     "latitude": 45.5980867,
-    "longitude": -74.612731
+    "longitude": -74.612731,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -171,7 +183,8 @@
     "website": "https://www.freshco.com/stores/freshco-bedford",
     "source_url": "https://www.freshco.com/stores/freshco-bedford",
     "latitude": 44.7371948,
-    "longitude": -63.656304
+    "longitude": -63.656304,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -180,12 +193,13 @@
     "province": "ON",
     "address": "1565 Barton Street East",
     "postal_code": "L8H2Y3",
-    "phone": "905 545-5826",
+    "phone": "905-545-5826",
     "website": "https://www.freshco.com",
     "source_url": "https://www.freshco.com",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.2477378,
-    "longitude": -79.7953432
+    "longitude": -79.7953432,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -195,10 +209,11 @@
     "address": "10151 Number 3 Road",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 49.1394317,
-    "longitude": -123.1381215
+    "longitude": -123.1381215,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -207,12 +222,13 @@
     "province": "AB",
     "address": "20141 Lessard Road NW",
     "postal_code": "T6M1L9",
-    "phone": "825 394-6729",
+    "phone": "825-394-6729",
     "website": "https://www.freshco.com/stores/freshco-edgemont",
     "source_url": "https://www.freshco.com/stores/freshco-edgemont",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.47727,
-    "longitude": -113.67389
+    "longitude": -113.67389,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -221,12 +237,13 @@
     "province": "AB",
     "address": "16705 Rabbit Hill Road SW",
     "postal_code": "T6W5P4",
-    "phone": "825 394-6741",
+    "phone": "825-394-6741",
     "website": "https://www.freshco.com/stores/freshco-glenridding",
     "source_url": "https://www.freshco.com/stores/freshco-glenridding",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.4090892,
-    "longitude": -113.6117707
+    "longitude": -113.6117707,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -236,11 +253,12 @@
     "address": "8118 118 Avenue NW",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.5715642,
-    "longitude": -113.4662726
+    "longitude": -113.4662726,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -249,12 +267,13 @@
     "province": "MB",
     "address": "920 Jefferson Avenue",
     "postal_code": "R2P1W1",
-    "phone": "204 694-4125",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "204-694-4125",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Sa 07:00-22:00,Su 09:00-22:00",
     "latitude": 49.9449952,
-    "longitude": -97.1576817
+    "longitude": -97.1576817,
+    "opening_hours": "Mo-Sa 07:00-22:00,Su 09:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -263,12 +282,13 @@
     "province": "ON",
     "address": "70 Court Street North",
     "postal_code": "P7A4T8",
-    "phone": "807 345-2651",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "807-345-2651",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 48.4387183,
-    "longitude": -89.219566
+    "longitude": -89.219566,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -277,12 +297,13 @@
     "province": "ON",
     "address": "720 Westmount Road East",
     "postal_code": "N2E2M6",
-    "phone": "519 578-7851",
+    "phone": "519-578-7851",
     "website": "https://www.freshco.com/",
     "source_url": "https://www.freshco.com/",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.4185873,
-    "longitude": -80.5003249
+    "longitude": -80.5003249,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -291,12 +312,13 @@
     "province": "ON",
     "address": "9580 McCowan Road",
     "postal_code": "L3P3J3",
-    "phone": "905 887-4366",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "905-887-4366",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.8925677,
-    "longitude": -79.2930829
+    "longitude": -79.2930829,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -306,10 +328,11 @@
     "address": "731 Eastern Avenue",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 43.659267,
-    "longitude": -79.3302594
+    "longitude": -79.3302594,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -318,12 +341,13 @@
     "province": "ON",
     "address": "50 Market Street South",
     "postal_code": "N3S2E3",
-    "phone": "519 759-7952",
+    "phone": "519-759-7952",
     "website": "http://freshco.com",
     "source_url": "http://freshco.com",
     "hours": "Mo-Su 07:00-22:00",
     "latitude": 43.1354633,
-    "longitude": -80.2610723
+    "longitude": -80.2610723,
+    "opening_hours": "Mo-Su 07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -333,11 +357,12 @@
     "address": "2440 Dundas Street West",
     "postal_code": "M6P4A9",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 43.6581155,
-    "longitude": -79.452437
+    "longitude": -79.452437,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -347,10 +372,11 @@
     "address": "20201 Lougheed Highway",
     "postal_code": "V2X2P6",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 49.2208469,
-    "longitude": -122.6598698
+    "longitude": -122.6598698,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -359,12 +385,13 @@
     "province": "SK",
     "address": "302 33rd Street W",
     "postal_code": "S7L0T2",
-    "phone": "306 244-2250",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "306-244-2250",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 08:00-21:00",
     "latitude": 52.1443571,
-    "longitude": -106.6738187
+    "longitude": -106.6738187,
+    "opening_hours": "Mo-Su 08:00-21:00"
   },
   {
     "business": "FreshCo",
@@ -373,11 +400,12 @@
     "province": "ON",
     "address": "181 Brock Street",
     "postal_code": "K9H2P6",
-    "phone": "705 745-1113",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "705-745-1113",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 44.3067318,
-    "longitude": -78.3213329
+    "longitude": -78.3213329,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -387,11 +415,12 @@
     "address": "2011 111 St NW",
     "postal_code": "T6J4V9",
     "phone": "",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 53.4522446,
-    "longitude": -113.5151515
+    "longitude": -113.5151515,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -400,11 +429,12 @@
     "province": "ON",
     "address": "7205 Goreway Drive",
     "postal_code": "",
-    "phone": "905 677-0239",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "905-677-0239",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 43.718526,
-    "longitude": -79.6352568
+    "longitude": -79.6352568,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -413,12 +443,13 @@
     "province": "ON",
     "address": "2650 Simcoe Street North",
     "postal_code": "L1L0R1",
-    "phone": "905 436-9851",
+    "phone": "905-436-9851",
     "website": "https://freshco.com/stores/freshco-simcoe-winchester/",
     "source_url": "https://freshco.com/stores/freshco-simcoe-winchester/",
     "hours": "07:00-22:00",
     "latitude": 43.963917,
-    "longitude": -78.9062902
+    "longitude": -78.9062902,
+    "opening_hours": "07:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -427,12 +458,13 @@
     "province": "AB",
     "address": "2355 17 Street NW",
     "postal_code": "T6T0A5",
-    "phone": "780 395-2700",
+    "phone": "780-395-2700",
     "website": "https://freshco.com/stores/chalo-freshco-tamarack/",
     "source_url": "https://freshco.com/stores/chalo-freshco-tamarack/",
     "hours": "08:00-22:00",
     "latitude": 53.4545744,
-    "longitude": -113.3675827
+    "longitude": -113.3675827,
+    "opening_hours": "08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -441,12 +473,13 @@
     "province": "ON",
     "address": "920 Watters Road",
     "postal_code": "K4A0B4",
-    "phone": "613 841-9454",
+    "phone": "613-841-9454",
     "website": "https://www.freshco.com/stores/freshco-orleans",
     "source_url": "https://www.freshco.com/stores/freshco-orleans",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4829149,
-    "longitude": -75.4748729
+    "longitude": -75.4748729,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -455,11 +488,12 @@
     "province": "AB",
     "address": "100 38 Avenue NW",
     "postal_code": "T6K3L6",
-    "phone": "780 462-4424",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "780-462-4424",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "latitude": 53.4714319,
-    "longitude": -113.4516877
+    "longitude": -113.4516877,
+    "opening_hours": ""
   },
   {
     "business": "FreshCo",
@@ -468,12 +502,13 @@
     "province": "AB",
     "address": "3630 Brentwood Road NW",
     "postal_code": "T2L1K8",
-    "phone": "403 289-1424",
+    "phone": "403-289-1424",
     "website": "https://freshco.com/stores/freshco-brentwood/",
     "source_url": "https://freshco.com/stores/freshco-brentwood/",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 51.0853349,
-    "longitude": -114.1241555
+    "longitude": -114.1241555,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -482,12 +517,13 @@
     "province": "AB",
     "address": "182 Merganser Drive West",
     "postal_code": "T1X3G9",
-    "phone": "587 864-5142",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "587-864-5142",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 51.0372,
-    "longitude": -113.8472419
+    "longitude": -113.8472419,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "FreshCo",
@@ -496,11 +532,12 @@
     "province": "ON",
     "address": "19 Hanes Road",
     "postal_code": "P1H0K3",
-    "phone": "705 789-5881",
-    "website": "https://https://freshco.com",
-    "source_url": "https://https://freshco.com",
+    "phone": "705-789-5881",
+    "website": "https://freshco.com",
+    "source_url": "https://freshco.com",
     "hours": "Mo-Su 07:00-21:00",
     "latitude": 45.3380922,
-    "longitude": -79.2206694
+    "longitude": -79.2206694,
+    "opening_hours": "Mo-Su 07:00-21:00"
   }
 ]

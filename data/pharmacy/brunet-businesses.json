@@ -10,7 +10,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.5251088,
-    "longitude": -73.5208528
+    "longitude": -73.5208528,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -19,12 +20,13 @@
     "province": "QC",
     "address": "2780 Boulevard Masson",
     "postal_code": "G1P1J6",
-    "phone": "418 871-7402",
+    "phone": "418-871-7402",
     "website": "https://www.brunet.ca/localisateur-succursale/quebec-2780-boul-masson-bureau-110-g1p-1j6/5106/",
     "source_url": "https://www.brunet.ca/localisateur-succursale/quebec-2780-boul-masson-bureau-110-g1p-1j6/5106/",
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su off",
     "latitude": 46.8110491,
-    "longitude": -71.3206109
+    "longitude": -71.3206109,
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su off"
   },
   {
     "business": "Brunet",
@@ -37,7 +39,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.4779987,
-    "longitude": -73.5836113
+    "longitude": -73.5836113,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -46,12 +49,13 @@
     "province": "QC",
     "address": "383 Boulevard du Séminaire Nord",
     "postal_code": "J3B8C5",
-    "phone": "450 348-8888",
+    "phone": "450-348-8888",
     "website": "https://brunet.ca/",
     "source_url": "https://brunet.ca/",
     "hours": "Tu-Fr 09:00-21:00; Sa-Mo 09:00-17:00",
     "latitude": 45.3116215,
-    "longitude": -73.263815
+    "longitude": -73.263815,
+    "opening_hours": "Tu-Fr 09:00-21:00; Sa-Mo 09:00-17:00"
   },
   {
     "business": "Brunet",
@@ -60,11 +64,12 @@
     "province": "QC",
     "address": "7000 Avenue de la Plaza",
     "postal_code": "",
-    "phone": "450 742-4571",
+    "phone": "450-742-4571",
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 46.0170216,
-    "longitude": -73.1528274
+    "longitude": -73.1528274,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -73,11 +78,12 @@
     "province": "QC",
     "address": "80 Rue Saint-Germain Est",
     "postal_code": "G5L3H8",
-    "phone": "418 722-4555",
+    "phone": "418-722-4555",
     "website": "https://www.brunet.ca/localisateur-succursale/rimouski-80-rue-saint-germain-est-g5l-3h8/5014/",
     "source_url": "https://www.brunet.ca/localisateur-succursale/rimouski-80-rue-saint-germain-est-g5l-3h8/5014/",
     "latitude": 48.4525185,
-    "longitude": -68.5249788
+    "longitude": -68.5249788,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -86,12 +92,13 @@
     "province": "QC",
     "address": "1324 Boulevard Talbot",
     "postal_code": "G7H4B8",
-    "phone": "418 549-1516",
+    "phone": "418-549-1516",
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "hours": "Mo-Fr 08:30-21:00, Sa 09:00-17:00, Tu 10:00-17:00",
     "latitude": 48.4060812,
-    "longitude": -71.0583581
+    "longitude": -71.0583581,
+    "opening_hours": "Mo-Fr 08:30-21:00, Sa 09:00-17:00, Tu 10:00-17:00"
   },
   {
     "business": "Brunet",
@@ -105,7 +112,8 @@
     "source_url": "https://www.brunet.ca",
     "hours": "Mo-We 08:00-18:00; Th,Fr 08:00-20:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 46.8150371,
-    "longitude": -71.2216053
+    "longitude": -71.2216053,
+    "opening_hours": "Mo-We 08:00-18:00; Th,Fr 08:00-20:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Brunet",
@@ -114,12 +122,13 @@
     "province": "QC",
     "address": "210 Rue Marie-de-l'Incarnation",
     "postal_code": "G1N3G4",
-    "phone": "418 524-5268",
+    "phone": "418-524-5268",
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "hours": "Mo-We 09:00-19:00; Th,Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 46.8087083,
-    "longitude": -71.24622
+    "longitude": -71.24622,
+    "opening_hours": "Mo-We 09:00-19:00; Th,Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Brunet",
@@ -132,7 +141,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 46.8142204,
-    "longitude": -71.2643313
+    "longitude": -71.2643313,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -145,7 +155,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.4586842,
-    "longitude": -74.141259
+    "longitude": -74.141259,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -154,11 +165,12 @@
     "province": "QC",
     "address": "663 Boulevard Saint-Jean-Baptiste",
     "postal_code": "J6R2A3",
-    "phone": "450 699-0242",
+    "phone": "450-699-0242",
     "website": "https://www.brunet.ca/en/store-locator/mercier-663-saint-jean-baptiste-blvd-j6r-2a3/5138/",
     "source_url": "https://www.brunet.ca/en/store-locator/mercier-663-saint-jean-baptiste-blvd-j6r-2a3/5138/",
     "latitude": 45.3210034,
-    "longitude": -73.7402915
+    "longitude": -73.7402915,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -172,7 +184,8 @@
     "source_url": "https://www.brunet.ca",
     "hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-17:00",
     "latitude": 45.5244323,
-    "longitude": -73.5510528
+    "longitude": -73.5510528,
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-17:00"
   },
   {
     "business": "Brunet",
@@ -185,7 +198,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 46.3427676,
-    "longitude": -72.5545639
+    "longitude": -72.5545639,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -198,7 +212,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 46.5718144,
-    "longitude": -72.2009001
+    "longitude": -72.2009001,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -207,11 +222,12 @@
     "province": "QC",
     "address": "552 Rue Principale",
     "postal_code": "J8H1Y7",
-    "phone": "450 562-5271",
+    "phone": "450-562-5271",
     "website": "https://www.brunet.ca/localisateur-succursale/lachute-552-rue-principale-j8h-1y7/5044/",
     "source_url": "https://www.brunet.ca/localisateur-succursale/lachute-552-rue-principale-j8h-1y7/5044/",
     "latitude": 45.6569671,
-    "longitude": -74.3334289
+    "longitude": -74.3334289,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -224,7 +240,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.5867887,
-    "longitude": -73.6488019
+    "longitude": -73.6488019,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -237,7 +254,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.410947,
-    "longitude": -75.8400993
+    "longitude": -75.8400993,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -250,7 +268,8 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 46.8779835,
-    "longitude": -71.3228483
+    "longitude": -71.3228483,
+    "opening_hours": ""
   },
   {
     "business": "Brunet",
@@ -263,6 +282,7 @@
     "website": "https://www.brunet.ca",
     "source_url": "https://www.brunet.ca",
     "latitude": 45.856395,
-    "longitude": -73.2391894
+    "longitude": -73.2391894,
+    "opening_hours": ""
   }
 ]

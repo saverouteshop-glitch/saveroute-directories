@@ -6,12 +6,13 @@
     "province": "SK",
     "address": "206 Broadway St E",
     "postal_code": "S3N3K4",
-    "phone": "306 786-1961",
+    "phone": "306-786-1961",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1582",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.208297,
-    "longitude": -102.451017
+    "longitude": -102.451017,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -20,12 +21,13 @@
     "province": "SK",
     "address": "591-15th St E",
     "postal_code": "S6V1G3",
-    "phone": "306 953-8217",
+    "phone": "306-953-8217",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1581",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.19809,
-    "longitude": -105.738921
+    "longitude": -105.738921,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -34,12 +36,13 @@
     "province": "ON",
     "address": "9292 County Rd",
     "postal_code": "L4R4K4",
-    "phone": "705 526-5885",
+    "phone": "705-526-5885",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0569",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.738735,
-    "longitude": -79.914249
+    "longitude": -79.914249,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -48,12 +51,13 @@
     "province": "ON",
     "address": "4371 Walker Rd",
     "postal_code": "N8W3T6",
-    "phone": "519 972-3993",
+    "phone": "519-972-3993",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0567",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 42.256615,
-    "longitude": -82.968133
+    "longitude": -82.968133,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -62,12 +66,13 @@
     "province": "ON",
     "address": "201 Talbot St E",
     "postal_code": "N8H3X5",
-    "phone": "519 326-8289",
+    "phone": "519-326-8289",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0566",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.058734,
-    "longitude": -82.587042
+    "longitude": -82.587042,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -76,12 +81,13 @@
     "province": "ON",
     "address": "1063 Talbot St, Unit 50",
     "postal_code": "N5P1G4",
-    "phone": "519 637-7575",
+    "phone": "519-637-7575",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0551",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.779037,
-    "longitude": -81.167152
+    "longitude": -81.167152,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -90,12 +96,13 @@
     "province": "ON",
     "address": "791 St Clair St",
     "postal_code": "N7M5J7",
-    "phone": "519 436-0440",
+    "phone": "519-436-0440",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0562",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.432365,
-    "longitude": -82.218087
+    "longitude": -82.218087,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -104,12 +111,13 @@
     "province": "ON",
     "address": "25-45th St S",
     "postal_code": "L9Z1A7",
-    "phone": "705 429-8621",
+    "phone": "705-429-8621",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0512",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.473,
-    "longitude": -80.073922
+    "longitude": -80.073922,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -118,12 +126,13 @@
     "province": "ON",
     "address": "18120 Yonge St",
     "postal_code": "L3Y4V8",
-    "phone": "905 898-5766",
+    "phone": "905-898-5766",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1018",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 44.069854,
-    "longitude": -79.486278
+    "longitude": -79.486278,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -132,12 +141,13 @@
     "province": "ON",
     "address": "201 Oak Walk Blvd.",
     "postal_code": "L6H6M3",
-    "phone": "905 257-7533",
+    "phone": "905-257-7533",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1024",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.483851,
-    "longitude": -79.722327
+    "longitude": -79.722327,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -146,12 +156,13 @@
     "province": "ON",
     "address": "1972 Parkedale Ave",
     "postal_code": "K6V7N4",
-    "phone": "613 498-9889",
+    "phone": "613-498-9889",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1017",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.614024,
-    "longitude": -75.688765
+    "longitude": -75.688765,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -160,12 +171,13 @@
     "province": "ON",
     "address": "190 Richmond Rd",
     "postal_code": "K1Z6W6",
-    "phone": "613 722-9635",
+    "phone": "613-722-9635",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1009",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 45.394265,
-    "longitude": -75.747343
+    "longitude": -75.747343,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -174,12 +186,13 @@
     "province": "ON",
     "address": "30 Kingston Rd W",
     "postal_code": "L1T4K8",
-    "phone": "905 683-4545",
+    "phone": "905-683-4545",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1012",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.86088,
-    "longitude": -79.031486
+    "longitude": -79.031486,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -188,12 +201,13 @@
     "province": "ON",
     "address": "411 Louth St",
     "postal_code": "L2S4A2",
-    "phone": "905 984-6336",
+    "phone": "905-984-6336",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/0577",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.153881,
-    "longitude": -79.26656
+    "longitude": -79.26656,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -202,12 +216,13 @@
     "province": "ON",
     "address": "825 Don Mills Rd",
     "postal_code": "M3C1V4",
-    "phone": "416 391-2020",
+    "phone": "416-391-2020",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1077",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.722704,
-    "longitude": -79.337508
+    "longitude": -79.337508,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -216,12 +231,13 @@
     "province": "ON",
     "address": "4270 Innes Rd",
     "postal_code": "K4A5E6",
-    "phone": "613 837-7887",
+    "phone": "613-837-7887",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1071",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 45.457124,
-    "longitude": -75.495225
+    "longitude": -75.495225,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -230,12 +246,13 @@
     "province": "ON",
     "address": "200 Taunton Rd W",
     "postal_code": "L1R3H8",
-    "phone": "905 665-9460",
+    "phone": "905-665-9460",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1058",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.916054,
-    "longitude": -78.961875
+    "longitude": -78.961875,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -244,12 +261,13 @@
     "province": "ON",
     "address": "51 Gerry Fitzgerald Dr",
     "postal_code": "M3J3N4",
-    "phone": "416 665-1551",
+    "phone": "416-665-1551",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1033",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.784833,
-    "longitude": -79.471775
+    "longitude": -79.471775,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -258,12 +276,13 @@
     "province": "ON",
     "address": "15900 Bayview Ave",
     "postal_code": "L4G7Y3",
-    "phone": "905 713-6823",
+    "phone": "905-713-6823",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1030",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 44.022296,
-    "longitude": -79.449468
+    "longitude": -79.449468,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -272,12 +291,13 @@
     "province": "ON",
     "address": "1385 Harmony Rd N",
     "postal_code": "L1H7K5",
-    "phone": "905 723-6580",
+    "phone": "905-723-6580",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1043",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.94186,
-    "longitude": -78.843717
+    "longitude": -78.843717,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -286,12 +306,13 @@
     "province": "MB",
     "address": "2132 Mcphillips St",
     "postal_code": "R2V3C8",
-    "phone": "204 694-6046",
+    "phone": "204-694-6046",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1505",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.948726,
-    "longitude": -97.154585
+    "longitude": -97.154585,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -300,12 +321,13 @@
     "province": "ON",
     "address": "971 Carrick St",
     "postal_code": "P7B6L9",
-    "phone": "807 624-2170",
+    "phone": "807-624-2170",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1504",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 48.409694,
-    "longitude": -89.249999
+    "longitude": -89.249999,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -314,12 +336,13 @@
     "province": "MB",
     "address": "130 Provincial Trunk Hwy 12",
     "postal_code": "R5G1T4",
-    "phone": "204 320-5329",
+    "phone": "204-320-5329",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1503",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.542873,
-    "longitude": -96.690981
+    "longitude": -96.690981,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -328,12 +351,13 @@
     "province": "ON",
     "address": "825 Oxford St E",
     "postal_code": "N5Y3J8",
-    "phone": "519 435-0997",
+    "phone": "519-435-0997",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1091",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.001683,
-    "longitude": -81.227118
+    "longitude": -81.227118,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -342,12 +366,13 @@
     "province": "AB",
     "address": "11541 Kingsway Ave NW",
     "postal_code": "T5G3E8",
-    "phone": "780 482-2577",
+    "phone": "780-482-2577",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1502",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.564704,
-    "longitude": -113.521324
+    "longitude": -113.521324,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -356,12 +381,13 @@
     "province": "ON",
     "address": "3050 Argentia Rd",
     "postal_code": "L5N8E1",
-    "phone": "905 785-3535",
+    "phone": "905-785-3535",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1080",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.59565,
-    "longitude": -79.783966
+    "longitude": -79.783966,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -370,12 +396,13 @@
     "province": "MB",
     "address": "1035 Gateway Rd",
     "postal_code": "R2K4C1",
-    "phone": "204 663-2951",
+    "phone": "204-663-2951",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1512",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.928247,
-    "longitude": -97.070322
+    "longitude": -97.070322,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -384,12 +411,13 @@
     "province": "MB",
     "address": "1385 Sargent Ave",
     "postal_code": "R3E3P8",
-    "phone": "204 783-8964",
+    "phone": "204-783-8964",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1511",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.899249,
-    "longitude": -97.198948
+    "longitude": -97.198948,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -398,12 +426,13 @@
     "province": "MB",
     "address": "175 Cargill Rd",
     "postal_code": "R6W4A9",
-    "phone": "204 325-6377",
+    "phone": "204-325-6377",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1510",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.186243,
-    "longitude": -97.931947
+    "longitude": -97.931947,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -412,12 +441,13 @@
     "province": "MB",
     "address": "3193 Portage Ave",
     "postal_code": "R3K0W4",
-    "phone": "204 888-1580",
+    "phone": "204-888-1580",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1508",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.882753,
-    "longitude": -97.288354
+    "longitude": -97.288354,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -426,12 +456,13 @@
     "province": "MB",
     "address": "1578 Regent Ave W",
     "postal_code": "R2C3B4",
-    "phone": "204 663-9903",
+    "phone": "204-663-9903",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1506",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.894361,
-    "longitude": -97.0663
+    "longitude": -97.0663,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -440,12 +471,13 @@
     "province": "MB",
     "address": "80 Bison Dr",
     "postal_code": "R3T4Z7",
-    "phone": "204 261-8624",
+    "phone": "204-261-8624",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1509",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.800109,
-    "longitude": -97.163943
+    "longitude": -97.163943,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -454,12 +486,13 @@
     "province": "BC",
     "address": "1301 Lougheed Hwy",
     "postal_code": "V3K6P9",
-    "phone": "604 520-2210",
+    "phone": "604-520-2210",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1519",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.235613,
-    "longitude": -122.856105
+    "longitude": -122.856105,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -468,12 +501,13 @@
     "province": "BC",
     "address": "1105 Eaton Ctr 4700 Kingsway",
     "postal_code": "V5H4M1",
-    "phone": "604 430-0207",
+    "phone": "604-430-0207",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1518",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.227521,
-    "longitude": -123.001294
+    "longitude": -123.001294,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -482,12 +516,13 @@
     "province": "BC",
     "address": "350 SE Marine Dr",
     "postal_code": "V5X2S5",
-    "phone": "604 301-0332",
+    "phone": "604-301-0332",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1517",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.20906,
-    "longitude": -123.100052
+    "longitude": -123.100052,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -496,12 +531,13 @@
     "province": "MB",
     "address": "920 Victoria Ave",
     "postal_code": "R7A1A7",
-    "phone": "204 727-1988",
+    "phone": "204-727-1988",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1515",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.841562,
-    "longitude": -99.950696
+    "longitude": -99.950696,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -510,12 +546,13 @@
     "province": "BC",
     "address": "6435 Metral Dr",
     "postal_code": "V9T2L9",
-    "phone": "250 390-5690",
+    "phone": "250-390-5690",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1525",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.230313,
-    "longitude": -124.045936
+    "longitude": -124.045936,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -524,12 +561,13 @@
     "province": "BC",
     "address": "1424 Island Hwy",
     "postal_code": "V9W2E3",
-    "phone": "250 850-0734",
+    "phone": "250-850-0734",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1524",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.034103,
-    "longitude": -125.248378
+    "longitude": -125.248378,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -538,12 +576,13 @@
     "province": "MB",
     "address": "550 Kenaston Blvd",
     "postal_code": "R3N2A1",
-    "phone": "204 488-0737",
+    "phone": "204-488-0737",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1516",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.85644,
-    "longitude": -97.203706
+    "longitude": -97.203706,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -552,12 +591,13 @@
     "province": "MB",
     "address": "215 St Anne's Rd",
     "postal_code": "R2M2Z9",
-    "phone": "204 253-1790",
+    "phone": "204-253-1790",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1514",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.857322,
-    "longitude": -97.104253
+    "longitude": -97.104253,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -566,12 +606,13 @@
     "province": "BC",
     "address": "45779 Luckakuck Way",
     "postal_code": "V2R4E8",
-    "phone": "604 824-4280",
+    "phone": "604-824-4280",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1523",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.147926,
-    "longitude": -121.94651
+    "longitude": -121.94651,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -580,12 +621,13 @@
     "province": "BC",
     "address": "7550 King George Blvd",
     "postal_code": "V3W2T2",
-    "phone": "604 598-5283",
+    "phone": "604-598-5283",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1521",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.139663,
-    "longitude": -122.845258
+    "longitude": -122.845258,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -594,12 +636,13 @@
     "province": "BC",
     "address": "100-2210 Main St",
     "postal_code": "V2A5H8",
-    "phone": "250 770-8530",
+    "phone": "250-770-8530",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1532",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.47359,
-    "longitude": -119.580786
+    "longitude": -119.580786,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -608,12 +651,13 @@
     "province": "BC",
     "address": "5001 Anderson Way",
     "postal_code": "V1T9V1",
-    "phone": "250 541-8000",
+    "phone": "250-541-8000",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1531",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.284144,
-    "longitude": -119.271666
+    "longitude": -119.271666,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -622,12 +666,13 @@
     "province": "BC",
     "address": "3185 Grandview Hwy",
     "postal_code": "V5M2E9",
-    "phone": "604 436-6363",
+    "phone": "604-436-6363",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1520",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.258969,
-    "longitude": -123.036734
+    "longitude": -123.036734,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -636,12 +681,13 @@
     "province": "BC",
     "address": "910 Columbia St W",
     "postal_code": "V2C1L2",
-    "phone": "250 828-8439",
+    "phone": "250-828-8439",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1522",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.668281,
-    "longitude": -120.354449
+    "longitude": -120.354449,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -650,12 +696,13 @@
     "province": "YT",
     "address": "2270-2nd Ave",
     "postal_code": "Y1A1C8",
-    "phone": "867 456-2566",
+    "phone": "867-456-2566",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1530",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 60.727754,
-    "longitude": -135.062278
+    "longitude": -135.062278,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -664,12 +711,13 @@
     "province": "BC",
     "address": "835 Langford Pkwy",
     "postal_code": "V9B4V5",
-    "phone": "250 915-0005",
+    "phone": "250-915-0005",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1527",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 48.440711,
-    "longitude": -123.504335
+    "longitude": -123.504335,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -678,12 +726,13 @@
     "province": "AB",
     "address": "#100, 20 Heritage Meadows Way SE",
     "postal_code": "T2H0B5",
-    "phone": "587 538-3725",
+    "phone": "587-538-3725",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1539",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.986463,
-    "longitude": -114.041936
+    "longitude": -114.041936,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -692,12 +741,13 @@
     "province": "AB",
     "address": "1155 Windermere Way SW",
     "postal_code": "T6W2B6",
-    "phone": "780 430-0404",
+    "phone": "780-430-0404",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1538",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.437253,
-    "longitude": -113.617678
+    "longitude": -113.617678,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -706,12 +756,13 @@
     "province": "AB",
     "address": "11835 26 Ave SW",
     "postal_code": "T6W0C8",
-    "phone": "780 988-5491",
+    "phone": "780-988-5491",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1537",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.408318,
-    "longitude": -113.536993
+    "longitude": -113.536993,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -720,12 +771,13 @@
     "province": "SK",
     "address": "2901-8th St E",
     "postal_code": "S7H0V4",
-    "phone": "306 956-1446",
+    "phone": "306-956-1446",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1535",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 52.115735,
-    "longitude": -106.613642
+    "longitude": -106.613642,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -734,12 +786,13 @@
     "province": "BC",
     "address": "3000 Lougheed Hwy",
     "postal_code": "V3B1C5",
-    "phone": "778 941-7677",
+    "phone": "778-941-7677",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1526",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.274799,
-    "longitude": -122.794851
+    "longitude": -122.794851,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -748,12 +801,13 @@
     "province": "BC",
     "address": "757 Ryan Rd",
     "postal_code": "V9N3R6",
-    "phone": "250 898-2540",
+    "phone": "250-898-2540",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1528",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.697171,
-    "longitude": -124.986117
+    "longitude": -124.986117,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -762,12 +816,13 @@
     "province": "AB",
     "address": "12225 99th St",
     "postal_code": "T8V6X9",
-    "phone": "780 832-4965",
+    "phone": "780-832-4965",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1544",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 55.190907,
-    "longitude": -118.790751
+    "longitude": -118.790751,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -776,12 +831,13 @@
     "province": "AB",
     "address": "7020 4th St NW",
     "postal_code": "T2K1C4",
-    "phone": "403 276-5690",
+    "phone": "403-276-5690",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1545",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.11575,
-    "longitude": -114.069228
+    "longitude": -114.069228,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -790,12 +846,13 @@
     "province": "AB",
     "address": "3515 Mayor MaGrath Dr S",
     "postal_code": "T1K8A8",
-    "phone": "403 332-4815",
+    "phone": "403-332-4815",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1541",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.659065,
-    "longitude": -112.789139
+    "longitude": -112.789139,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -804,12 +861,13 @@
     "province": "AB",
     "address": "100 Country Village Rd NE",
     "postal_code": "T3K5Z2",
-    "phone": "587 538-3757",
+    "phone": "587-538-3757",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1543",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.162093,
-    "longitude": -114.069517
+    "longitude": -114.069517,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -818,12 +876,13 @@
     "province": "SK",
     "address": "15D 3806 Albert St",
     "postal_code": "S4S3R2",
-    "phone": "306 585-6049",
+    "phone": "306-585-6049",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1533",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.416876,
-    "longitude": -104.619874
+    "longitude": -104.619874,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -832,12 +891,13 @@
     "province": "SK",
     "address": "411 Confederation Dr",
     "postal_code": "S7L5C3",
-    "phone": "306 683-1795",
+    "phone": "306-683-1795",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1536",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 52.132577,
-    "longitude": -106.725614
+    "longitude": -106.725614,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -846,12 +906,13 @@
     "province": "AB",
     "address": "1792 Trans Canada Way SE",
     "postal_code": "T1B4C6",
-    "phone": "403 504-2895",
+    "phone": "403-504-2895",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1550",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.004074,
-    "longitude": -110.652383
+    "longitude": -110.652383,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -860,12 +921,13 @@
     "province": "BC",
     "address": "2332 160th St",
     "postal_code": "V3S9N6",
-    "phone": "604 541-3870",
+    "phone": "604-541-3870",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1551",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.043292,
-    "longitude": -122.775764
+    "longitude": -122.775764,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -874,12 +936,13 @@
     "province": "AB",
     "address": "7005 48th Ave",
     "postal_code": "T4V4W1",
-    "phone": "780 678-2990",
+    "phone": "780-678-2990",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1547",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.01609,
-    "longitude": -112.864076
+    "longitude": -112.864076,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -888,12 +951,13 @@
     "province": "AB",
     "address": "9711 23rd Ave NW",
     "postal_code": "T6N1K7",
-    "phone": "780 490-7562",
+    "phone": "780-490-7562",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1549",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.452163,
-    "longitude": -113.480911
+    "longitude": -113.480911,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -902,12 +966,13 @@
     "province": "AB",
     "address": "300 Veterans Blvd NE",
     "postal_code": "T4B3P2",
-    "phone": "403 948-1245",
+    "phone": "403-948-1245",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1540",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.300804,
-    "longitude": -114.010572
+    "longitude": -114.010572,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -916,12 +981,13 @@
     "province": "AB",
     "address": "Unit 100 3633 Westwinds Dr NE",
     "postal_code": "T3J5K3",
-    "phone": "587 538-3746",
+    "phone": "587-538-3746",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1542",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 51.109803,
-    "longitude": -113.971794
+    "longitude": -113.971794,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -930,12 +996,13 @@
     "province": "BC",
     "address": "14650 104th Ave",
     "postal_code": "V3R1M3",
-    "phone": "604 580-2387",
+    "phone": "604-580-2387",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1556",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.191022,
-    "longitude": -122.815997
+    "longitude": -122.815997,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -944,12 +1011,13 @@
     "province": "BC",
     "address": "4651 No 3 Rd",
     "postal_code": "V6X2C4",
-    "phone": "604 238-6802",
+    "phone": "604-238-6802",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1557",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.179319,
-    "longitude": -123.138493
+    "longitude": -123.138493,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -958,12 +1026,13 @@
     "province": "BC",
     "address": "19800 Lougheed Hwy Suite 201",
     "postal_code": "V3Y2W1",
-    "phone": "604 460-2320",
+    "phone": "604-460-2320",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1555",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.221287,
-    "longitude": -122.671706
+    "longitude": -122.671706,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -972,12 +1041,13 @@
     "province": "BC",
     "address": "2100 17th St N",
     "postal_code": "V1C7J1",
-    "phone": "250 421-8959",
+    "phone": "250-421-8959",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1553",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.529177,
-    "longitude": -115.752096
+    "longitude": -115.752096,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -986,12 +1056,13 @@
     "province": "AB",
     "address": "9 Haineault St",
     "postal_code": "T9H1R8",
-    "phone": "780 743-8718",
+    "phone": "780-743-8718",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1548",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 56.723333,
-    "longitude": -111.376451
+    "longitude": -111.376451,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1000,12 +1071,13 @@
     "province": "AB",
     "address": "#100  4700 130th Ave SE",
     "postal_code": "T2Z4E7",
-    "phone": "587 538-3740",
+    "phone": "587-538-3740",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1546",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.933525,
-    "longitude": -113.966849
+    "longitude": -113.966849,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1014,12 +1086,13 @@
     "province": "BC",
     "address": "2155 Ferry Ave",
     "postal_code": "V2N5E8",
-    "phone": "250 563-0369",
+    "phone": "250-563-0369",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1562",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.887271,
-    "longitude": -122.76931
+    "longitude": -122.76931,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1028,12 +1101,13 @@
     "province": "BC",
     "address": "291 Cowichan Way",
     "postal_code": "V9L4T8",
-    "phone": "250 737-2700",
+    "phone": "250-737-2700",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1563",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 48.774398,
-    "longitude": -123.704044
+    "longitude": -123.704044,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1042,12 +1116,13 @@
     "province": "BC",
     "address": "19851 Willowbrook Dr",
     "postal_code": "V2Y1A7",
-    "phone": "604 539-2400",
+    "phone": "604-539-2400",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1561",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.118418,
-    "longitude": -122.673377
+    "longitude": -122.673377,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1056,12 +1131,13 @@
     "province": "BC",
     "address": "32136 Lougheed Hwy",
     "postal_code": "V2V1A4",
-    "phone": "604 814-5420",
+    "phone": "604-814-5420",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1559",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.131169,
-    "longitude": -122.333672
+    "longitude": -122.333672,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1070,12 +1146,13 @@
     "province": "BC",
     "address": "8195 120 St",
     "postal_code": "V4C6P7",
-    "phone": "604 598-5280",
+    "phone": "604-598-5280",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1554",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.151634,
-    "longitude": -122.891631
+    "longitude": -122.891631,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1084,12 +1161,13 @@
     "province": "BC",
     "address": "3020 Louie Dr",
     "postal_code": "V4T3E1",
-    "phone": "250 768-4745",
+    "phone": "250-768-4745",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1552",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.835747,
-    "longitude": -119.621362
+    "longitude": -119.621362,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1098,12 +1176,13 @@
     "province": "AB",
     "address": "4410 17 St NW",
     "postal_code": "T6T0C1",
-    "phone": "780 392-0533",
+    "phone": "780-392-0533",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1569",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 53.480659,
-    "longitude": -113.374279
+    "longitude": -113.374279,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1112,12 +1191,13 @@
     "province": "AB",
     "address": "10-101 St Albert Trail",
     "postal_code": "T8N6L5",
-    "phone": "780 458-2748",
+    "phone": "780-458-2748",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1568",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.620834,
-    "longitude": -113.603821
+    "longitude": -113.603821,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1126,12 +1206,13 @@
     "province": "AB",
     "address": "100-410 Baseline Rd",
     "postal_code": "T8H2A7",
-    "phone": "780 400-8357",
+    "phone": "780-400-8357",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1567",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.542211,
-    "longitude": -113.293152
+    "longitude": -113.293152,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1140,12 +1221,13 @@
     "province": "AB",
     "address": "10-110 Jennifer Heil Way",
     "postal_code": "T7X3Z3",
-    "phone": "780 948-4742",
+    "phone": "780-948-4742",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1565",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.543698,
-    "longitude": -113.934477
+    "longitude": -113.934477,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1154,12 +1236,13 @@
     "province": "BC",
     "address": "333 Seymour Blvd",
     "postal_code": "V7J2J4",
-    "phone": "604 904-4828",
+    "phone": "604-904-4828",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1560",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.311432,
-    "longitude": -123.023787
+    "longitude": -123.023787,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1168,12 +1251,13 @@
     "province": "BC",
     "address": "2855 Gladwin Rd",
     "postal_code": "V2T6Y4",
-    "phone": "778 856-6000",
+    "phone": "778-856-6000",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1558",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.054021,
-    "longitude": -122.317572
+    "longitude": -122.317572,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1182,12 +1266,13 @@
     "province": "AB",
     "address": "10505 Southport Rd SW",
     "postal_code": "T2W3N2",
-    "phone": "403 523-9800",
+    "phone": "403-523-9800",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1574",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.961981,
-    "longitude": -114.074593
+    "longitude": -114.074593,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1196,12 +1281,13 @@
     "province": "AB",
     "address": "5251 Country Hills Blvd NW",
     "postal_code": "T3A5H8",
-    "phone": "587 538-3727",
+    "phone": "587-538-3727",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1575",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 51.138122,
-    "longitude": -114.162612
+    "longitude": -114.162612,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1210,12 +1296,13 @@
     "province": "AB",
     "address": "17303 Stony Plain Rd NW",
     "postal_code": "T5S1B5",
-    "phone": "780 508-6880",
+    "phone": "780-508-6880",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1573",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 53.539956,
-    "longitude": -113.621127
+    "longitude": -113.621127,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1224,12 +1311,13 @@
     "province": "AB",
     "address": "5031 44th St",
     "postal_code": "T9V0A6",
-    "phone": "780 875-0074",
+    "phone": "780-875-0074",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1571",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.276134,
-    "longitude": -110.008437
+    "longitude": -110.008437,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1238,12 +1326,13 @@
     "province": "AB",
     "address": "428 6th AVE S",
     "postal_code": "T2G0G7",
-    "phone": "825 513-9508",
+    "phone": "825-513-9508",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1590",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.047521,
-    "longitude": -114.053952
+    "longitude": -114.053952,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1252,12 +1341,13 @@
     "province": "BC",
     "address": "2280 Baron Rd",
     "postal_code": "V1X7W3",
-    "phone": "250 717-2550",
+    "phone": "250-717-2550",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1564",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.880991,
-    "longitude": -119.43167
+    "longitude": -119.43167,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1266,12 +1356,13 @@
     "province": "AB",
     "address": "4950 137 Ave NW",
     "postal_code": "T5Y2V4",
-    "phone": "780 508-0224",
+    "phone": "780-508-0224",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1566",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 53.599281,
-    "longitude": -113.411589
+    "longitude": -113.411589,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1280,12 +1371,13 @@
     "province": "AB",
     "address": "A-5016 51 Ave",
     "postal_code": "T4N4H5",
-    "phone": "403 302-5955",
+    "phone": "403-302-5955",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1579",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 52.269841,
-    "longitude": -113.817848
+    "longitude": -113.817848,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1294,12 +1386,13 @@
     "province": "AB",
     "address": "615-54 St SW",
     "postal_code": "T6X0L4",
-    "phone": "780 440-1618",
+    "phone": "780-440-1618",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2555",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.425865,
-    "longitude": -113.425946
+    "longitude": -113.425946,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1308,12 +1401,13 @@
     "province": "AB",
     "address": "5858 Signal Hill Ctr SW",
     "postal_code": "T3H3P8",
-    "phone": "587 538-2175",
+    "phone": "587-538-2175",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1577",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 51.021182,
-    "longitude": -114.167885
+    "longitude": -114.167885,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1322,12 +1416,13 @@
     "province": "ON",
     "address": "820 Main St E",
     "postal_code": "L9T0J4",
-    "phone": "905 864-6263",
+    "phone": "905-864-6263",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2810",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.525404,
-    "longitude": -79.866258
+    "longitude": -79.866258,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1336,12 +1431,13 @@
     "province": "AB",
     "address": "19655 Seton Way SE",
     "postal_code": "T3M2N9",
-    "phone": "587 538-3755",
+    "phone": "587-538-3755",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1586",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.87963,
-    "longitude": -113.95663
+    "longitude": -113.95663,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1350,12 +1446,13 @@
     "province": "ON",
     "address": "171 Guelph St",
     "postal_code": "L7G4A1",
-    "phone": "905 873-2992",
+    "phone": "905-873-2992",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2811",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.650436,
-    "longitude": -79.906364
+    "longitude": -79.906364,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1364,12 +1461,13 @@
     "province": "AB",
     "address": "12350 137th Ave NW",
     "postal_code": "T5L4X6",
-    "phone": "780 508-6878",
+    "phone": "780-508-6878",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1572",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 53.601532,
-    "longitude": -113.537165
+    "longitude": -113.537165,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1378,12 +1476,13 @@
     "province": "AB",
     "address": "4821 Calgary Trail NW",
     "postal_code": "T6H5W8",
-    "phone": "780 508-0030",
+    "phone": "780-508-0030",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1570",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 53.486037,
-    "longitude": -113.493423
+    "longitude": -113.493423,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1392,12 +1491,13 @@
     "province": "SK",
     "address": "2055 Prince Of Wales Dr",
     "postal_code": "S4V3A3",
-    "phone": "306 525-1550",
+    "phone": "306-525-1550",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1584",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.446424,
-    "longitude": -104.528666
+    "longitude": -104.528666,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1406,12 +1506,13 @@
     "province": "ON",
     "address": "626 Victoria St",
     "postal_code": "N7G3C1",
-    "phone": "519 246-6556",
+    "phone": "519-246-6556",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2823",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.967313,
-    "longitude": -81.633904
+    "longitude": -81.633904,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1420,12 +1521,13 @@
     "province": "ON",
     "address": "600 Murphy Rd",
     "postal_code": "N7S2X1",
-    "phone": "519 383-8228",
+    "phone": "519-383-8228",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2826",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 42.977451,
-    "longitude": -82.365468
+    "longitude": -82.365468,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1434,12 +1536,13 @@
     "province": "ON",
     "address": "1755 Brimley Rd",
     "postal_code": "M1P0A3",
-    "phone": "416 296-8989",
+    "phone": "416-296-8989",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2809",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.778037,
-    "longitude": -79.263086
+    "longitude": -79.263086,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1448,12 +1551,13 @@
     "province": "AB",
     "address": "100-15915 Macleod Trail SE",
     "postal_code": "T2Y3R9",
-    "phone": "403 873-0010",
+    "phone": "403-873-0010",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1578",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 50.909304,
-    "longitude": -114.067319
+    "longitude": -114.067319,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1462,12 +1566,13 @@
     "province": "AB",
     "address": "3575 20th Ave NE",
     "postal_code": "T1Y6R3",
-    "phone": "587 538-3736",
+    "phone": "587-538-3736",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1576",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 51.069886,
-    "longitude": -113.983809
+    "longitude": -113.983809,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1476,12 +1581,13 @@
     "province": "ON",
     "address": "1485 Lasalle Blvd",
     "postal_code": "P3A5H7",
-    "phone": "705 560-5858",
+    "phone": "705-560-5858",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2803",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 46.520311,
-    "longitude": -80.940669
+    "longitude": -80.940669,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1490,12 +1596,13 @@
     "province": "AB",
     "address": "110-3400 69 Street NW",
     "postal_code": "T3B2J8",
-    "phone": "403 288-8343",
+    "phone": "403-288-8343",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/3730",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.081187,
-    "longitude": -114.187435
+    "longitude": -114.187435,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1504,12 +1611,13 @@
     "province": "AB",
     "address": "19 Buffalo Run Close",
     "postal_code": "T3T0G3",
-    "phone": "403 770-9350",
+    "phone": "403-770-9350",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/3755",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.940429,
-    "longitude": -114.145719
+    "longitude": -114.145719,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1518,12 +1626,13 @@
     "province": "ON",
     "address": "875 Highland Rd W",
     "postal_code": "N2N2Y2",
-    "phone": "519 742-5151",
+    "phone": "519-742-5151",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2822",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.429334,
-    "longitude": -80.526218
+    "longitude": -80.526218,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1532,12 +1641,13 @@
     "province": "SK",
     "address": "4450 Rochdale Blvd",
     "postal_code": "S4X4N9",
-    "phone": "306 546-1448",
+    "phone": "306-546-1448",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1585",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.498282,
-    "longitude": -104.644187
+    "longitude": -104.644187,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1546,12 +1656,13 @@
     "province": "SK",
     "address": "30 Thatcher Dr E",
     "postal_code": "S6H7K8",
-    "phone": "306 692-4494",
+    "phone": "306-692-4494",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/1583",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.412442,
-    "longitude": -105.528456
+    "longitude": -105.528456,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1560,12 +1671,13 @@
     "province": "ON",
     "address": "481 Gibb St",
     "postal_code": "L1J1Z4",
-    "phone": "905 743-6226",
+    "phone": "905-743-6226",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2842",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.885151,
-    "longitude": -78.878071
+    "longitude": -78.878071,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1574,12 +1686,13 @@
     "province": "ON",
     "address": "760 Eagleson Rd",
     "postal_code": "K2M0A7",
-    "phone": "613 592-5701",
+    "phone": "613-592-5701",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2813",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 45.282945,
-    "longitude": -75.866724
+    "longitude": -75.866724,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1588,12 +1701,13 @@
     "province": "ON",
     "address": "2549 Weston Rd",
     "postal_code": "M9N2A7",
-    "phone": "416 246-0877",
+    "phone": "416-246-0877",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2800",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.709312,
-    "longitude": -79.533856
+    "longitude": -79.533856,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1602,12 +1716,13 @@
     "province": "ON",
     "address": "361 South Service Rd",
     "postal_code": "L3M4E8",
-    "phone": "905 309-7937",
+    "phone": "905-309-7937",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2806",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.204284,
-    "longitude": -79.591162
+    "longitude": -79.591162,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1616,12 +1731,13 @@
     "province": "ON",
     "address": "769 Borden Ave",
     "postal_code": "K9J0B6",
-    "phone": "705 760-9795",
+    "phone": "705-760-9795",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2831",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.281312,
-    "longitude": -78.333148
+    "longitude": -78.333148,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1630,12 +1746,13 @@
     "province": "ON",
     "address": "1205 Oxford St",
     "postal_code": "N6H1V9",
-    "phone": "519 474-7162",
+    "phone": "519-474-7162",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2812",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 42.976086,
-    "longitude": -81.322761
+    "longitude": -81.322761,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1644,12 +1761,13 @@
     "province": "ON",
     "address": "125 Queensway E",
     "postal_code": "N3Y4M5",
-    "phone": "519 428-5335",
+    "phone": "519-428-5335",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2818",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.848529,
-    "longitude": -80.293887
+    "longitude": -80.293887,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1658,12 +1776,13 @@
     "province": "ON",
     "address": "2430 Dougall Ave",
     "postal_code": "N8X1T2",
-    "phone": "519 250-0472",
+    "phone": "519-250-0472",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2827",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 42.289047,
-    "longitude": -83.022206
+    "longitude": -83.022206,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Real Canadian Superstore",
@@ -1672,11 +1791,12 @@
     "province": "ON",
     "address": "3045 Mavis Rd",
     "postal_code": "L5C1T7",
-    "phone": "905 896-8628",
+    "phone": "905-896-8628",
     "website": "https://www.realcanadiansuperstore.ca",
     "source_url": "https://www.realcanadiansuperstore.ca/store-locator/details/2841",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 43.567744,
-    "longitude": -79.633542
+    "longitude": -79.633542,
+    "opening_hours": "07:00 AM - 11:00 PM"
   }
 ]

@@ -26,7 +26,7 @@
     "hours": "Mo-We 11:00-17:00; Fr 10:30-17:00; Sa 11:30-17:00; Su 12:00-17:00; Th 10:00-17:00",
     "latitude": 45.5496155,
     "longitude": -73.5738027,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 11:00-17:00; Fr 10:30-17:00; Sa 11:30-17:00; Su 12:00-17:00; Th 10:00-17:00"
   },
   {
     "business": "Best Buy",
@@ -69,7 +69,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 49.2814531,
     "longitude": -123.119255,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -84,7 +84,7 @@
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 43.6144927,
     "longitude": -79.6969648,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -113,7 +113,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.4125053,
     "longitude": -80.3254141,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -128,7 +128,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.2297871,
     "longitude": -79.9404932,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -143,7 +143,7 @@
     "hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
     "latitude": 43.7251052,
     "longitude": -79.4495529,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00"
   },
   {
     "business": "Best Buy",
@@ -158,7 +158,7 @@
     "hours": "Mo-Fr 10:00-20:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.39805,
     "longitude": -74.0547064,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Best Buy",
@@ -167,7 +167,7 @@
     "province": "AB",
     "address": "17539 Stony Plain Road NW",
     "postal_code": "T5S2S1",
-    "phone": "",
+    "phone": "780-481-5798",
     "website": "https://www.bestbuy.ca",
     "source_url": "https://www.bestbuy.ca",
     "latitude": 53.5406479,
@@ -201,7 +201,7 @@
     "hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00",
     "latitude": 50.9784858,
     "longitude": -114.043482,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -216,7 +216,7 @@
     "hours": "Su 10:00-18:00; Sa,Mo-We 10:00-19:00; Th-Fr 10:00-20:00",
     "latitude": 49.8792078,
     "longitude": -119.4385711,
-    "opening_hours": ""
+    "opening_hours": "Su 10:00-18:00; Sa,Mo-We 10:00-19:00; Th-Fr 10:00-20:00"
   },
   {
     "business": "Best Buy",
@@ -231,7 +231,7 @@
     "hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su 11:00-18:00",
     "latitude": 53.2760693,
     "longitude": -110.055513,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -260,7 +260,7 @@
     "hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
     "latitude": 44.3384338,
     "longitude": -79.684057,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -289,7 +289,7 @@
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 49.2268156,
     "longitude": -123.0033814,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -304,7 +304,7 @@
     "hours": "Mo-Tu, Th-Sa 10:00-21:00; Su, We 11:00-19:00",
     "latitude": 43.65573,
     "longitude": -79.3828685,
-    "opening_hours": ""
+    "opening_hours": "Mo-Tu, Th-Sa 10:00-21:00; Su, We 11:00-19:00"
   },
   {
     "business": "Best Buy",
@@ -319,7 +319,7 @@
     "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 43.151563,
     "longitude": -79.2700129,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -348,7 +348,7 @@
     "hours": "Mo-Sa 11:00-19:00, Su 11:00-18:00",
     "latitude": 49.1448117,
     "longitude": -121.9582769,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 11:00-19:00, Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -363,7 +363,7 @@
     "hours": "Mo-Fr 10:00-21:00; Sa 09:00-20:00; Su 10:00-18:00",
     "latitude": 45.504808,
     "longitude": -73.5679814,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 09:00-20:00; Su 10:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -378,7 +378,7 @@
     "hours": "Mo-We 10:00-18:00; Th-Fr 10:00-21:00; Sa-Su 10:00-17:00",
     "latitude": 45.5487643,
     "longitude": -73.5424939,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 10:00-18:00; Th-Fr 10:00-21:00; Sa-Su 10:00-17:00"
   },
   {
     "business": "Best Buy",
@@ -407,7 +407,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 49.2655438,
     "longitude": -123.114317,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -436,7 +436,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 43.0283194,
     "longitude": -81.2850025,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -479,7 +479,7 @@
     "hours": "Sa 10:00-21:00; Fr 08:00-21:00; Su-Th 10:00-20:00",
     "latitude": 51.0376298,
     "longitude": -114.08215,
-    "opening_hours": ""
+    "opening_hours": "Sa 10:00-21:00; Fr 08:00-21:00; Su-Th 10:00-20:00"
   },
   {
     "business": "Best Buy",
@@ -564,7 +564,7 @@
     "hours": "Mo-Sa 10:00-21:00, Su 10:00-19:00",
     "latitude": 53.4467,
     "longitude": -113.4881001,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-21:00, Su 10:00-19:00"
   },
   {
     "business": "Best Buy",
@@ -593,7 +593,7 @@
     "hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
     "latitude": 51.0770933,
     "longitude": -113.9876733,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",
@@ -622,7 +622,7 @@
     "hours": "Mo-Fr 11:00-19:00; Sa-Su 10:00-17:00",
     "latitude": 45.477706,
     "longitude": -75.6918068,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa-Su 10:00-17:00"
   },
   {
     "business": "Best Buy",
@@ -651,7 +651,7 @@
     "hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
     "latitude": 53.5451031,
     "longitude": -113.5097174,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "Best Buy",

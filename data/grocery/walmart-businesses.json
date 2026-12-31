@@ -6,10 +6,11 @@
     "province": "AB",
     "address": "4721 70 Street",
     "postal_code": "T0C2L2",
-    "phone": "403 742-4404",
+    "phone": "403-742-4404",
     "source_url": "https://www.walmart.ca/en/stores-near-me/stettler-alberta-1034",
     "latitude": 52.3236879,
-    "longitude": -112.738394
+    "longitude": -112.738394,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -18,10 +19,11 @@
     "province": "ON",
     "address": "1002 Chemong Road",
     "postal_code": "K9H7E2",
-    "phone": "705 742-5090",
+    "phone": "705-742-5090",
     "source_url": "https://www.walmart.ca/en/stores-near-me/peterborough-ontario-3071",
     "latitude": 44.3245136,
-    "longitude": -78.3337556
+    "longitude": -78.3337556,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/alma-qc-5795",
     "latitude": 48.523683,
-    "longitude": -71.649829
+    "longitude": -71.649829,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -42,10 +45,11 @@
     "province": "ON",
     "address": "70 Bridgeport Road East",
     "postal_code": "N2J2J9",
-    "phone": "519 746-1378",
+    "phone": "519-746-1378",
     "source_url": "https://www.walmart.ca/en/stores-near-me/waterloo-centre-1156",
     "latitude": 43.4701267,
-    "longitude": -80.5161482
+    "longitude": -80.5161482,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -54,10 +58,11 @@
     "province": "AB",
     "address": "90 Highway 16A",
     "postal_code": "T7X4H4",
-    "phone": "780 962-9002",
+    "phone": "780-962-9002",
     "source_url": "https://www.walmart.ca/en/stores-near-me/spruce-grove-ab-3637",
     "latitude": 53.5392439,
-    "longitude": -113.9325972
+    "longitude": -113.9325972,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/chicoutimi-quebec-3017",
     "latitude": 48.4030349,
-    "longitude": -71.0571407
+    "longitude": -71.0571407,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -78,10 +84,11 @@
     "province": "NS",
     "address": "50 Market Street",
     "postal_code": "B2G3B4",
-    "phone": "902 867-1279",
+    "phone": "902-867-1279",
     "source_url": "https://www.walmart.ca/en/stores-near-me/antigonish-ns-1014",
     "latitude": 45.608416,
-    "longitude": -62.0144868
+    "longitude": -62.0144868,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/drummondville-quebec-3023",
     "latitude": 45.8946448,
-    "longitude": -72.5236189
+    "longitude": -72.5236189,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -102,10 +110,11 @@
     "province": "NS",
     "address": "6990 Mumford Road",
     "postal_code": "B3L4W4",
-    "phone": "902 454-7990",
+    "phone": "902-454-7990",
     "source_url": "https://www.walmart.ca/en/stores-near-me/halifax-centre-ns-3636",
     "latitude": 44.6463635,
-    "longitude": -63.6210126
+    "longitude": -63.6210126,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -114,10 +123,11 @@
     "province": "BC",
     "address": "1812 Vedder Way",
     "postal_code": "V2S8K1",
-    "phone": "604 854-3575",
+    "phone": "604-854-3575",
     "source_url": "https://www.walmart.ca/en/stores-near-me/abbotsford-east-3019",
     "latitude": 49.0351898,
-    "longitude": -122.2695433
+    "longitude": -122.2695433,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -126,10 +136,11 @@
     "province": "AB",
     "address": "5004 98 Avenue NW",
     "postal_code": "T6A0A1",
-    "phone": "780 466-2002",
+    "phone": "780-466-2002",
     "source_url": "https://www.walmart.ca/en/stores-near-me/e-edmonton-capilano-s-c-3026",
     "latitude": 53.5394609,
-    "longitude": -113.420813
+    "longitude": -113.420813,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -138,10 +149,11 @@
     "province": "NL",
     "address": "16 Murphy Square",
     "postal_code": "A2H1R4",
-    "phone": "709 634-2310",
+    "phone": "709-634-2310",
     "source_url": "https://www.walmart.ca/en/stores-near-me/corner-brook-newfoundland-3185",
     "latitude": 48.9601567,
-    "longitude": -57.9234871
+    "longitude": -57.9234871,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -150,10 +162,11 @@
     "province": "AB",
     "address": "8720 156 Street NW",
     "postal_code": "T5R5X1",
-    "phone": "780 483-4522",
+    "phone": "780-483-4522",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-meadowlark-1149",
     "latitude": 53.5202503,
-    "longitude": -113.5945506
+    "longitude": -113.5945506,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/nanaimo-british-columbia-3059",
     "latitude": 49.2373259,
-    "longitude": -124.0519775
+    "longitude": -124.0519775,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -177,7 +191,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/la-pocatiere-1173",
     "latitude": 47.3598978,
-    "longitude": -70.0556572
+    "longitude": -70.0556572,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -189,7 +204,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/longueuil-quebec-3052",
     "latitude": 45.5385633,
-    "longitude": -73.4735933
+    "longitude": -73.4735933,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -198,10 +214,11 @@
     "province": "NB",
     "address": "430 Connell Road",
     "postal_code": "E7M5R5",
-    "phone": "506 324-8099",
+    "phone": "506-324-8099",
     "source_url": "https://www.walmart.ca/en/stores-near-me/woodstock-nb-1043",
     "latitude": 46.1748079,
-    "longitude": -67.6039664
+    "longitude": -67.6039664,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -210,10 +227,11 @@
     "province": "BC",
     "address": "31956",
     "postal_code": "V2V0C6",
-    "phone": "604 820-0048",
+    "phone": "604-820-0048",
     "source_url": "https://www.walmart.ca/en/stores-near-me/mission-1119",
     "latitude": 49.1317432,
-    "longitude": -122.3410581
+    "longitude": -122.3410581,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -222,10 +240,11 @@
     "province": "ON",
     "address": "1942 Parkedale Avenue",
     "postal_code": "K6V7N4",
-    "phone": "613 342-9293",
+    "phone": "613-342-9293",
     "source_url": "https://www.walmart.ca/en/stores-near-me/brockville-ontario-3006",
     "latitude": 44.6155778,
-    "longitude": -75.6862119
+    "longitude": -75.6862119,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -234,10 +253,11 @@
     "province": "ON",
     "address": "300 Borough Drive",
     "postal_code": "M1P4P5",
-    "phone": "416 290-1916",
+    "phone": "416-290-1916",
     "source_url": "https://www.walmart.ca/en/stores-near-me/c-scarborough-ontario-3635",
     "latitude": 43.7771075,
-    "longitude": -79.2588702
+    "longitude": -79.2588702,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -246,10 +266,11 @@
     "province": "BC",
     "address": "9251 Alderbridge Way",
     "postal_code": "V6X0N1",
-    "phone": "604 288-4395",
+    "phone": "604-288-4395",
     "source_url": "https://www.walmart.ca/en/stores-near-me/richmond-n-bc-3652",
     "latitude": 49.177712,
-    "longitude": -123.1205729
+    "longitude": -123.1205729,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -258,10 +279,11 @@
     "province": "AB",
     "address": "16940 127 Street NW",
     "postal_code": "T6V1J6",
-    "phone": "780 457-4366",
+    "phone": "780-457-4366",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-nw-albany-1122",
     "latitude": 53.6317933,
-    "longitude": -113.542817
+    "longitude": -113.542817,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -270,10 +292,11 @@
     "province": "BC",
     "address": "3122 Mount Lehman Road",
     "postal_code": "V2T0C5",
-    "phone": "604 504-2080",
+    "phone": "604-504-2080",
     "source_url": "https://www.walmart.ca/en/stores-near-me/abbotsford-w-bc-1113",
     "latitude": 49.057944,
-    "longitude": -122.3766523
+    "longitude": -122.3766523,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -282,10 +305,11 @@
     "province": "AB",
     "address": "255",
     "postal_code": "T2A4X7",
-    "phone": "403 387-0850",
+    "phone": "403-387-0850",
     "source_url": "https://www.walmart.ca/en/stores-near-me/calgary-east-hills-1136",
     "latitude": 51.0387464,
-    "longitude": -113.9103237
+    "longitude": -113.9103237,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -297,7 +321,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/mascouche-supercentre-3149",
     "latitude": 45.7238932,
-    "longitude": -73.6121584
+    "longitude": -73.6121584,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -309,7 +334,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/lachenaie-qc-1085",
     "latitude": 45.7192068,
-    "longitude": -73.5018295
+    "longitude": -73.5018295,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -318,10 +344,11 @@
     "province": "QC",
     "address": "100 Boulevard Brien",
     "postal_code": "J6A5N4",
-    "phone": "450 654-8886",
+    "phone": "450-654-8886",
     "source_url": "https://www.walmart.ca/fr/magasins-pres-de-chez-moi/repentigny-quebec-3079",
     "latitude": 45.7440694,
-    "longitude": -73.4570689
+    "longitude": -73.4570689,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/surrey-sw-1207",
     "latitude": 49.1329813,
-    "longitude": -122.8923846
+    "longitude": -122.8923846,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -345,7 +373,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/montreal-hochelaga-1168",
     "latitude": 45.5808486,
-    "longitude": -73.5411639
+    "longitude": -73.5411639,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -354,10 +383,11 @@
     "province": "QC",
     "address": "2075 Boulevard Chomedey",
     "postal_code": "H7T0G5",
-    "phone": "450 681-1126",
+    "phone": "450-681-1126",
     "source_url": "https://www.walmart.ca/en/stores-near-me/c-laval-centre-laval-qc-3047",
     "latitude": 45.5602454,
-    "longitude": -73.7522447
+    "longitude": -73.7522447,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -366,10 +396,11 @@
     "province": "NB",
     "address": "125 Two Nations Crossing",
     "postal_code": "E3A0T3",
-    "phone": "506 444-9186",
+    "phone": "506-444-9186",
     "source_url": "https://www.walmart.ca/en/stores-near-me/fredericton-north-nb-1067",
     "latitude": 45.98852,
-    "longitude": -66.6265001
+    "longitude": -66.6265001,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -378,10 +409,11 @@
     "province": "QC",
     "address": "75 Rue Simonds Nord",
     "postal_code": "J2J2S3",
-    "phone": "450 777-8863",
+    "phone": "450-777-8863",
     "source_url": "https://www.walmart.ca/en/stores-near-me/granby-quebec-3035",
     "latitude": 45.416808,
-    "longitude": -72.7516287
+    "longitude": -72.7516287,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -390,10 +422,11 @@
     "province": "ON",
     "address": "3900 Innes Road",
     "postal_code": "K1W1K9",
-    "phone": "613 837-9399",
+    "phone": "613-837-9399",
     "source_url": "https://www.walmart.ca/en/stores-near-me/orleans-ottawa-on-3065",
     "latitude": 45.4508258,
-    "longitude": -75.508724
+    "longitude": -75.508724,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -402,10 +435,11 @@
     "province": "BC",
     "address": "4545 Central Boulevard",
     "postal_code": "V5H4J1",
-    "phone": "778 328-1120",
+    "phone": "778-328-1120",
     "source_url": "https://www.walmart.ca/en/stores-near-me/burnaby-sw-1213",
     "latitude": 49.2251642,
-    "longitude": -122.9998224
+    "longitude": -122.9998224,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -414,10 +448,11 @@
     "province": "ON",
     "address": "450 Industrial Avenue",
     "postal_code": "K1G0Z3",
-    "phone": "613 562-0500",
+    "phone": "613-562-0500",
     "source_url": "https://www.walmart.ca/en/stores-near-me/ottawa-east-on-1031",
     "latitude": 45.413469,
-    "longitude": -75.6495226
+    "longitude": -75.6495226,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -426,10 +461,11 @@
     "province": "ON",
     "address": "2277 Riverside Drive",
     "postal_code": "K1H7X6",
-    "phone": "613 737-6897",
+    "phone": "613-737-6897",
     "source_url": "https://www.walmart.ca/en/stores-near-me/ottawa-c-1200",
     "latitude": 45.3849742,
-    "longitude": -75.6789812
+    "longitude": -75.6789812,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -438,10 +474,11 @@
     "province": "ON",
     "address": "1980 Ogilvie Road",
     "postal_code": "K1J9L3",
-    "phone": "613 842-0111",
+    "phone": "613-842-0111",
     "source_url": "https://www.walmart.ca/en/stores-near-me/gloucester-1158",
     "latitude": 45.4315405,
-    "longitude": -75.611153
+    "longitude": -75.611153,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -450,10 +487,11 @@
     "province": "ON",
     "address": "1375 Baseline Road",
     "postal_code": "K2C3G1",
-    "phone": "613 224-2664",
+    "phone": "613-224-2664",
     "source_url": "https://www.walmart.ca/en/stores-near-me/ottawa-sw-on-1110",
     "latitude": 45.3632765,
-    "longitude": -75.7387631
+    "longitude": -75.7387631,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -462,10 +500,11 @@
     "province": "QC",
     "address": "51 De La Gappe Blvd",
     "postal_code": "J8T0B5",
-    "phone": "819 246-4633",
+    "phone": "819-246-4633",
     "source_url": "https://www.walmart.ca/en/stores-near-me/gatineau-west-qc-1086",
     "latitude": 45.4646513,
-    "longitude": -75.7194445
+    "longitude": -75.7194445,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -474,10 +513,11 @@
     "province": "QC",
     "address": "640 Boulevard Maloney Ouest",
     "postal_code": "J8T8K7",
-    "phone": "819 246-8808",
+    "phone": "819-246-8808",
     "source_url": "https://www.walmart.ca/fr/magasins-pres-de-chez-moi/gatineau-qc-3125",
     "latitude": 45.4811937,
-    "longitude": -75.6753328
+    "longitude": -75.6753328,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -486,10 +526,11 @@
     "province": "QC",
     "address": "35 Boulevard du Plateau",
     "postal_code": "J9A3G1",
-    "phone": "819 772-1911",
+    "phone": "819-772-1911",
     "source_url": "https://www.walmart.ca/en/stores-near-me/hull-qc-3143",
     "latitude": 45.4355704,
-    "longitude": -75.771364
+    "longitude": -75.771364,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -498,10 +539,11 @@
     "province": "ON",
     "address": "100 Bayshore Drive",
     "postal_code": "K2B8C1",
-    "phone": "613 828-5482",
+    "phone": "613-828-5482",
     "source_url": "https://www.walmart.ca/en/stores-near-me/bayshore-shopping-centre-ottawa-3066",
     "latitude": 45.3474186,
-    "longitude": -75.805601
+    "longitude": -75.805601,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -510,10 +552,11 @@
     "province": "ON",
     "address": "2210 Bank Street",
     "postal_code": "K1V1J5",
-    "phone": "613 247-1184",
+    "phone": "613-247-1184",
     "source_url": "https://www.walmart.ca/en/stores-near-me/s-ottawa-on-3131",
     "latitude": 45.3544665,
-    "longitude": -75.6541608
+    "longitude": -75.6541608,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -522,10 +565,11 @@
     "province": "ON",
     "address": "5357 Fernbank Road",
     "postal_code": "K2S0T7",
-    "phone": "613 831-2636",
+    "phone": "613-831-2636",
     "source_url": "https://www.walmart.ca/en/stores-near-me/kanata-south-on-1118",
     "latitude": 45.2752809,
-    "longitude": -75.8716276
+    "longitude": -75.8716276,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -534,10 +578,11 @@
     "province": "ON",
     "address": "3651 Strandherd Drive",
     "postal_code": "K2J4G8",
-    "phone": "613 823-8714",
+    "phone": "613-823-8714",
     "source_url": "https://www.walmart.ca/en/stores-near-me/barrhaven-ont-3638",
     "latitude": 45.2717324,
-    "longitude": -75.7402262
+    "longitude": -75.7402262,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -546,10 +591,11 @@
     "province": "QC",
     "address": "1935 Rue Sherbrooke",
     "postal_code": "J1X2T5",
-    "phone": "819 868-0471",
+    "phone": "819-868-0471",
     "source_url": "https://www.walmart.ca/fr/magasins-pres-de-chez-moi/magog-qc-1076",
     "latitude": 45.2819831,
-    "longitude": -72.1291319
+    "longitude": -72.1291319,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -558,10 +604,11 @@
     "province": "ON",
     "address": "150 McEwan Drive",
     "postal_code": "L7E2Y3",
-    "phone": "905 857-7004",
+    "phone": "905-857-7004",
     "source_url": "https://www.walmart.ca/en/stores-near-me/bolton-ont-5742",
     "latitude": 43.8646545,
-    "longitude": -79.7107239
+    "longitude": -79.7107239,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -570,10 +617,11 @@
     "province": "BC",
     "address": "2929 Barnet Highway",
     "postal_code": "V3B5R5",
-    "phone": "778 284-3310",
+    "phone": "778-284-3310",
     "source_url": "https://www.walmart.ca/en/stores-near-me/coquitlam-1208",
     "latitude": 49.2813609,
-    "longitude": -122.7990935
+    "longitude": -122.7990935,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -582,10 +630,11 @@
     "province": "QC",
     "address": "500",
     "postal_code": "J5A2S5",
-    "phone": "450 632-2192",
+    "phone": "450-632-2192",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-constants-quebec-3642",
     "latitude": 45.3901894,
-    "longitude": -73.5860909
+    "longitude": -73.5860909,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -594,10 +643,11 @@
     "province": "ON",
     "address": "3001 Richelieu Street",
     "postal_code": "K4K0B5",
-    "phone": "613 446-5730",
+    "phone": "613-446-5730",
     "source_url": "https://www.walmart.ca/en/stores-near-me/rockland-on-1060",
     "latitude": 45.5319661,
-    "longitude": -75.3063853
+    "longitude": -75.3063853,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -606,10 +656,11 @@
     "province": "ON",
     "address": "340 Colonnade Drive",
     "postal_code": "K0G1J0",
-    "phone": "613 258-6295",
+    "phone": "613-258-6295",
     "source_url": "https://www.walmart.ca/en/stores-near-me/kemptville-on-1047",
     "latitude": 45.0290447,
-    "longitude": -75.6286623
+    "longitude": -75.6286623,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -618,10 +669,11 @@
     "province": "ON",
     "address": "114 Lombard Street",
     "postal_code": "K7A5B8",
-    "phone": "613 284-0838",
+    "phone": "613-284-0838",
     "source_url": "https://www.walmart.ca/en/stores-near-me/smiths-falls-ont-5811",
     "latitude": 44.8925971,
-    "longitude": -76.0330013
+    "longitude": -76.0330013,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -630,10 +682,11 @@
     "province": "ON",
     "address": "450 McNeely Avenue",
     "postal_code": "K7C0A6",
-    "phone": "613 253-1319",
+    "phone": "613-253-1319",
     "source_url": "https://www.walmart.ca/en/stores-near-me/carleton-place-on-1075",
     "latitude": 45.1336424,
-    "longitude": -76.1259543
+    "longitude": -76.1259543,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -642,10 +695,11 @@
     "province": "ON",
     "address": "1550 Cameron Streeet",
     "postal_code": "K6A3S5",
-    "phone": "613 632-3455",
+    "phone": "613-632-3455",
     "source_url": "https://www.walmart.ca/en/stores-near-me/hawkesbury-1159",
     "latitude": 45.5935948,
-    "longitude": -74.6031892
+    "longitude": -74.6031892,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -654,10 +708,11 @@
     "province": "ON",
     "address": "420 Ninth Street",
     "postal_code": "K2J0B3",
-    "phone": "613 933-8366",
+    "phone": "613-933-8366",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cornwall-ontario-3020",
     "latitude": 45.024081,
-    "longitude": -74.7428281
+    "longitude": -74.7428281,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -666,10 +721,11 @@
     "province": "ON",
     "address": "980 O'Brien Road",
     "postal_code": "K7V3Z4",
-    "phone": "613 432-4676",
+    "phone": "613-432-4676",
     "source_url": "https://www.walmart.ca/en/stores-near-me/renfrew-ontario-3078",
     "latitude": 45.4796739,
-    "longitude": -76.6559767
+    "longitude": -76.6559767,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -681,7 +737,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/pembroke-on-3171",
     "latitude": 45.8181239,
-    "longitude": -77.0815743
+    "longitude": -77.0815743,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -690,10 +747,11 @@
     "province": "ON",
     "address": "1130 Midland Avenue",
     "postal_code": "K7P2X9",
-    "phone": "613 384-9071",
+    "phone": "613-384-9071",
     "source_url": "https://www.walmart.ca/en/stores-near-me/kingston-ontario-3043",
     "latitude": 44.2652836,
-    "longitude": -76.5724529
+    "longitude": -76.5724529,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -705,7 +763,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/napanee-on-1041",
     "latitude": 44.2621254,
-    "longitude": -76.9699351
+    "longitude": -76.9699351,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -714,10 +773,11 @@
     "province": "ON",
     "address": "274 Millenium Parkway",
     "postal_code": "K8N4Z5",
-    "phone": "613 966-9466",
+    "phone": "613-966-9466",
     "source_url": "https://www.walmart.ca/en/stores-near-me/belleville-on-3122",
     "latitude": 44.1963999,
-    "longitude": -77.3956755
+    "longitude": -77.3956755,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -726,10 +786,11 @@
     "province": "ON",
     "address": "470 2nd Dug Hill Road",
     "postal_code": "K8V5P7",
-    "phone": "613 394-2191",
+    "phone": "613-394-2191",
     "source_url": "https://www.walmart.ca/en/stores-near-me/trenton-on-3178",
     "latitude": 44.0944286,
-    "longitude": -77.6052292
+    "longitude": -77.6052292,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -738,10 +799,11 @@
     "province": "ON",
     "address": "73 Strathy Road",
     "postal_code": "K9A5J7",
-    "phone": "905 373-1239",
+    "phone": "905-373-1239",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cobourg-ontario-3133",
     "latitude": 43.9745761,
-    "longitude": -78.2015048
+    "longitude": -78.2015048,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -750,10 +812,11 @@
     "province": "ON",
     "address": "950 Lansdowne Street West",
     "postal_code": "K9J1Z9",
-    "phone": "705 876-9617",
+    "phone": "705-876-9617",
     "source_url": "https://www.walmart.ca/en/stores-near-me/peterbourough-s-1162",
     "latitude": 44.2839434,
-    "longitude": -78.3438563
+    "longitude": -78.3438563,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -762,10 +825,11 @@
     "province": "QC",
     "address": "3050 Boulevard de la Gare",
     "postal_code": "J7V0H1",
-    "phone": "450 510-3314",
+    "phone": "450-510-3314",
     "source_url": "https://www.walmart.ca/fr/store/1057",
     "latitude": 45.3955795,
-    "longitude": -74.0573843
+    "longitude": -74.0573843,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -777,7 +841,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-eustache-quebec-3089",
     "latitude": 45.5785522,
-    "longitude": -73.9208664
+    "longitude": -73.9208664,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -789,7 +854,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-jerome-qc-3190",
     "latitude": 45.7616374,
-    "longitude": -74.0178818
+    "longitude": -74.0178818,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -798,10 +864,11 @@
     "province": "QC",
     "address": "700 Autoroute Chomedey",
     "postal_code": "",
-    "phone": "450 969-3226",
+    "phone": "450-969-3226",
     "source_url": "https://www.walmart.ca/en/stores-near-me/w-laval-quebec-3189",
     "latitude": 45.5263346,
-    "longitude": -73.7845248
+    "longitude": -73.7845248,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -813,7 +880,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/levis-qc-3148",
     "latitude": 46.7959914,
-    "longitude": -71.1725033
+    "longitude": -71.1725033,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -822,10 +890,11 @@
     "province": "ON",
     "address": "1900 Major MacKenzie Drive West",
     "postal_code": "L6A4R9",
-    "phone": "905 417-3766",
+    "phone": "905-417-3766",
     "source_url": "https://www.walmart.ca/en/stores-near-me/vaughan-maple-on-1115",
     "latitude": 43.8603211,
-    "longitude": -79.5024436
+    "longitude": -79.5024436,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -834,10 +903,11 @@
     "province": "ON",
     "address": "5085 Mayfield Road",
     "postal_code": "L6R3S9",
-    "phone": "905 793-5478",
+    "phone": "905-793-5478",
     "source_url": "https://www.walmart.ca/en/stores-near-me/brampton-ne-1120",
     "latitude": 43.7731509,
-    "longitude": -79.7796557
+    "longitude": -79.7796557,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -846,10 +916,11 @@
     "province": "ON",
     "address": "35 Mapleview Drive",
     "postal_code": "L4N9H5",
-    "phone": "705 728-9122",
+    "phone": "705-728-9122",
     "source_url": "https://www.walmart.ca/en/stores-near-me/s-barrie-on-3123",
     "latitude": 44.3329178,
-    "longitude": -79.6873934
+    "longitude": -79.6873934,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -858,10 +929,11 @@
     "province": "AB",
     "address": "3700 Mayor Magrath Drive S",
     "postal_code": "",
-    "phone": "403 328-6277",
+    "phone": "403-328-6277",
     "source_url": "https://www.walmart.ca/en/stores-near-me/lethbridge-alberta-3048",
     "latitude": 49.6580372,
-    "longitude": -112.796741
+    "longitude": -112.796741,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -870,10 +942,11 @@
     "province": "QC",
     "address": "4520 Boulevard des Récollets",
     "postal_code": "G9A4N2",
-    "phone": "819 372-1949",
+    "phone": "819-372-1949",
     "source_url": "https://www.walmart.ca/en/stores-near-me/trois-riveres-quebec-3108",
     "latitude": 46.3248579,
-    "longitude": -72.565733
+    "longitude": -72.565733,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -882,10 +955,11 @@
     "province": "QC",
     "address": "150 Rue Piuze",
     "postal_code": "G4W4T2",
-    "phone": "418 566-4779",
+    "phone": "418-566-4779",
     "source_url": "https://www.walmart.ca/en/stores-near-me/matane-qc-1025",
     "latitude": 48.8436696,
-    "longitude": -67.5562273
+    "longitude": -67.5562273,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -897,7 +971,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/victoria-e-hillside-mall-1214",
     "latitude": 48.4472302,
-    "longitude": -123.3362723
+    "longitude": -123.3362723,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-kingsway-1182",
     "latitude": 53.5637695,
-    "longitude": -113.5058869
+    "longitude": -113.5058869,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -921,7 +997,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/montreal-marche-central-3180",
     "latitude": 45.534517,
-    "longitude": -73.6478948
+    "longitude": -73.6478948,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -930,10 +1007,11 @@
     "province": "ON",
     "address": "881 St. Clair Street",
     "postal_code": "N7M5J7",
-    "phone": "519 352-1142",
+    "phone": "519-352-1142",
     "source_url": "https://www.openstreetmap.org/node/11529633176",
     "latitude": 42.4346559,
-    "longitude": -82.2202724
+    "longitude": -82.2202724,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -942,10 +1020,11 @@
     "province": "ON",
     "address": "22 Pinebush Road",
     "postal_code": "N1R8K5",
-    "phone": "519 624-7467",
+    "phone": "519-624-7467",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cambridge-ontario-3152",
     "latitude": 43.4100901,
-    "longitude": -80.3270677
+    "longitude": -80.3270677,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -954,10 +1033,11 @@
     "province": "QC",
     "address": "6797 Boulevard Newman",
     "postal_code": "H8N3E4",
-    "phone": "514 368-2248",
+    "phone": "514-368-2248",
     "source_url": "https://www.walmart.ca/en/stores-near-me/lasalle-quebec-3046",
     "latitude": 45.4518578,
-    "longitude": -73.6102624
+    "longitude": -73.6102624,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -966,10 +1046,11 @@
     "province": "ON",
     "address": "16845 Highway 12",
     "postal_code": "L4R0A9",
-    "phone": "705 526-4754",
+    "phone": "705-526-4754",
     "source_url": "https://www.walmart.ca/en/stores-near-me/midland-ontario-3645",
     "latitude": 44.7290757,
-    "longitude": -79.8764973
+    "longitude": -79.8764973,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -978,10 +1059,11 @@
     "province": "AB",
     "address": "9701 78 Street",
     "postal_code": "T8S0A3",
-    "phone": "780 624-8911",
+    "phone": "780-624-8911",
     "source_url": "https://www.walmart.ca/en/stores-near-me/1068",
     "latitude": 56.2373126,
-    "longitude": -117.3379306
+    "longitude": -117.3379306,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -990,10 +1072,11 @@
     "province": "NS",
     "address": "65 Keltic Drive",
     "postal_code": "B1S1P4",
-    "phone": "902 562-3353",
+    "phone": "902-562-3353",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3100",
     "latitude": 46.1092789,
-    "longitude": -60.2261564
+    "longitude": -60.2261564,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1002,10 +1085,11 @@
     "province": "NS",
     "address": "116 King Street",
     "postal_code": "B2A3R7",
-    "phone": "902 794-6021",
+    "phone": "902-794-6021",
     "source_url": "https://www.walmart.ca/en/stores-near-me/1178",
     "latitude": 46.2132864,
-    "longitude": -60.2644354
+    "longitude": -60.2644354,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1014,10 +1098,11 @@
     "province": "ON",
     "address": "133 Highway 11",
     "postal_code": "P0J1P0",
-    "phone": "705 647-6344",
+    "phone": "705-647-6344",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3128",
     "latitude": 47.5326851,
-    "longitude": -79.6723154
+    "longitude": -79.6723154,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1026,10 +1111,11 @@
     "province": "ON",
     "address": "2416 Long Lake Road",
     "postal_code": "P3E0C5",
-    "phone": "705 523-1300",
+    "phone": "705-523-1300",
     "source_url": "https://www.walmart.ca/en/stores-near-me/1105",
     "latitude": 46.4401485,
-    "longitude": -81.0021753
+    "longitude": -81.0021753,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1038,10 +1124,11 @@
     "province": "ON",
     "address": "1349 Lasalle Boulevard",
     "postal_code": "P3A1Z2",
-    "phone": "705 566-3700",
+    "phone": "705-566-3700",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3097",
     "latitude": 46.520448,
-    "longitude": -80.9481593
+    "longitude": -80.9481593,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1050,10 +1137,11 @@
     "province": "ON",
     "address": "1500",
     "postal_code": "P1B2H3",
-    "phone": "705 472-1704",
+    "phone": "705-472-1704",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3063",
     "latitude": 46.3154119,
-    "longitude": -79.4398275
+    "longitude": -79.4398275,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1062,10 +1150,11 @@
     "province": "NS",
     "address": "80 Sydney Port Access Road",
     "postal_code": "B1P7H9",
-    "phone": "902 562-1110",
+    "phone": "902-562-1110",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3101",
     "latitude": 46.1516238,
-    "longitude": -60.147736
+    "longitude": -60.147736,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1074,10 +1163,11 @@
     "province": "NB",
     "address": "494",
     "postal_code": "E3Y1A3",
-    "phone": "506 473-6837",
+    "phone": "506-473-6837",
     "source_url": "https://www.walmart.ca/en/stores-near-me/grand-falls-nb-1013",
     "latitude": 47.0601013,
-    "longitude": -67.7531539
+    "longitude": -67.7531539,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1086,10 +1176,11 @@
     "province": "NB",
     "address": "450 Westmorland Road",
     "postal_code": "E2J4Z2",
-    "phone": "506 634-6600",
+    "phone": "506-634-6600",
     "source_url": "https://www.walmart.ca/en/stores-near-me/saint-john-new-brunswick-3091",
     "latitude": 45.3085426,
-    "longitude": -66.0196829
+    "longitude": -66.0196829,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1098,10 +1189,11 @@
     "province": "NB",
     "address": "900",
     "postal_code": "E2A6X2",
-    "phone": "506 546-0500",
+    "phone": "506-546-0500",
     "source_url": "https://www.walmart.ca/en/stores-near-me/3003",
     "latitude": 47.6271932,
-    "longitude": -65.6849205
+    "longitude": -65.6849205,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1110,10 +1202,11 @@
     "province": "QC",
     "address": "1600 Boulevard Royal",
     "postal_code": "G9N8S8",
-    "phone": "819 537-3113",
+    "phone": "819-537-3113",
     "source_url": "https://www.walmart.ca/en/stores-near-me/shawinigan-qc-3647",
     "latitude": 46.5531326,
-    "longitude": -72.7509164
+    "longitude": -72.7509164,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1122,10 +1215,11 @@
     "province": "NS",
     "address": "492 Highway 303",
     "postal_code": "B0V1A0",
-    "phone": "902 245-6020",
+    "phone": "902-245-6020",
     "source_url": "https://www.walmart.ca/en/stores-near-me/digby-ns-1017",
     "latitude": 44.5998829,
-    "longitude": -65.7734248
+    "longitude": -65.7734248,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1134,10 +1228,11 @@
     "province": "AB",
     "address": "700",
     "postal_code": "T8N7A5",
-    "phone": "780 458-1629",
+    "phone": "780-458-1629",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-albert-alberta-3087",
     "latitude": 53.6597271,
-    "longitude": -113.6350031
+    "longitude": -113.6350031,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1146,10 +1241,11 @@
     "province": "BC",
     "address": "1000 Lakeside Drive",
     "postal_code": "V1L5Z4",
-    "phone": "250 352-3782",
+    "phone": "250-352-3782",
     "source_url": "https://www.walmart.ca/en/stores-near-me/nelson-british-columbia-3060",
     "latitude": 49.4985182,
-    "longitude": -117.2899382
+    "longitude": -117.2899382,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1158,10 +1254,11 @@
     "province": "ON",
     "address": "102 Primeway Drive",
     "postal_code": "L3B0A1",
-    "phone": "905 735-3500",
+    "phone": "905-735-3500",
     "source_url": "https://www.walmart.ca/en/stores-near-me/welland-ontario-3110",
     "latitude": 43.0171153,
-    "longitude": -79.2270771
+    "longitude": -79.2270771,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1170,10 +1267,11 @@
     "province": "NB",
     "address": "1399 Regent Street",
     "postal_code": "E3C1A3",
-    "phone": "506 452-1511",
+    "phone": "506-452-1511",
     "source_url": "https://www.walmart.ca/en/stores-near-me/fredericton-new-brunswick-3032",
     "latitude": 45.9345223,
-    "longitude": -66.6637639
+    "longitude": -66.6637639,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1182,10 +1280,11 @@
     "province": "NB",
     "address": "621",
     "postal_code": "E2M4X5",
-    "phone": "506 693-1668",
+    "phone": "506-693-1668",
     "source_url": "https://www.walmart.ca/en/stores-near-me/saint-john-w-1175",
     "latitude": 45.2535472,
-    "longitude": -66.0924584
+    "longitude": -66.0924584,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1194,10 +1293,11 @@
     "province": "NB",
     "address": "200 Douglastown Boulevard",
     "postal_code": "E1V7T9",
-    "phone": "506 778-8224",
+    "phone": "506-778-8224",
     "source_url": "https://www.walmart.ca/en/stores-near-me/miramichi-nb-5833",
     "latitude": 47.0383544,
-    "longitude": -65.4924666
+    "longitude": -65.4924666,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1206,10 +1306,11 @@
     "province": "ON",
     "address": "525 Welland Avenue",
     "postal_code": "L2M6P3",
-    "phone": "905 685-4100",
+    "phone": "905-685-4100",
     "source_url": "https://www.walmart.ca/en/stores-near-me/e-st-catharines-lincoln-3088",
     "latitude": 43.1770237,
-    "longitude": -79.2116564
+    "longitude": -79.2116564,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1218,10 +1319,11 @@
     "province": "BC",
     "address": "9007 96A Street",
     "postal_code": "V1J7B6",
-    "phone": "250 261-5544",
+    "phone": "250-261-5544",
     "source_url": "https://www.walmart.ca/en/stores-near-me/fort-st-john-bc-3661",
     "latitude": 56.2363952,
-    "longitude": -120.8357443
+    "longitude": -120.8357443,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1230,10 +1332,11 @@
     "province": "QC",
     "address": "1505 Boulevard Firestone",
     "postal_code": "J6E9E5",
-    "phone": "450 752-5221",
+    "phone": "450-752-5221",
     "source_url": "https://www.walmart.ca/en/stores-near-me/joliette-quebec-3039",
     "latitude": 46.0370364,
-    "longitude": -73.4133413
+    "longitude": -73.4133413,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1242,10 +1345,11 @@
     "province": "QC",
     "address": "110",
     "postal_code": "G6S0P2",
-    "phone": "819 758-5136",
+    "phone": "819-758-5136",
     "source_url": "https://www.walmart.ca/en/stores-near-me/victoriaville-quebec-3739",
     "latitude": 46.0675043,
-    "longitude": -71.9282502
+    "longitude": -71.9282502,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1254,10 +1358,11 @@
     "province": "ON",
     "address": "420 Vansickle Road",
     "postal_code": "L2S0C7",
-    "phone": "905 687-9212",
+    "phone": "905-687-9212",
     "source_url": "https://www.walmart.ca/en/stores-near-me/w-st-catharines-on-3172",
     "latitude": 43.1516974,
-    "longitude": -79.267595
+    "longitude": -79.267595,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1266,10 +1371,11 @@
     "province": "QC",
     "address": "300 Rue Barkoff",
     "postal_code": "G8T2A3",
-    "phone": "819 379-2992",
+    "phone": "819-379-2992",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cap-de-la-madeleine-qc-3014",
     "latitude": 46.3715179,
-    "longitude": -72.5598308
+    "longitude": -72.5598308,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1278,10 +1384,11 @@
     "province": "AB",
     "address": "11050 103 Avenue",
     "postal_code": "T8V7H1",
-    "phone": "780 513-3740",
+    "phone": "780-513-3740",
     "source_url": "https://www.walmart.ca/en/stores-near-me/grande-prairie-ab-3147",
     "latitude": 55.1725856,
-    "longitude": -118.8289774
+    "longitude": -118.8289774,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1290,10 +1397,11 @@
     "province": "ON",
     "address": "221 Glendale Avenue",
     "postal_code": "L2T2K9",
-    "phone": "905 682-3003",
+    "phone": "905-682-3003",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-catharines-c-1164",
     "latitude": 43.1374503,
-    "longitude": -79.2230401
+    "longitude": -79.2230401,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1302,10 +1410,11 @@
     "province": "BC",
     "address": "1601 Marcolin Drive",
     "postal_code": "V1R4Y1",
-    "phone": "250 364-2688",
+    "phone": "250-364-2688",
     "source_url": "https://www.walmart.ca/en/stores-near-me/trail-bc-1011",
     "latitude": 49.0845162,
-    "longitude": -117.6205496
+    "longitude": -117.6205496,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1314,10 +1423,11 @@
     "province": "ON",
     "address": "750 Garrison Road",
     "postal_code": "L2A1N7",
-    "phone": "905 991-9971",
+    "phone": "905-991-9971",
     "source_url": "https://www.walmart.ca/en/stores-near-me/fort-erie-on-3649",
     "latitude": 42.9059018,
-    "longitude": -78.9435019
+    "longitude": -78.9435019,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1326,10 +1436,11 @@
     "province": "ON",
     "address": "7481 Oakwood Drive",
     "postal_code": "L2G0J5",
-    "phone": "905 371-3999",
+    "phone": "905-371-3999",
     "source_url": "https://www.walmart.ca/en/stores-near-me/niagara-falls-ontario-relo-3160",
     "latitude": 43.0677629,
-    "longitude": -79.118417
+    "longitude": -79.118417,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1338,10 +1449,11 @@
     "province": "QC",
     "address": "1935 Sherbrooke Street",
     "postal_code": "J1X2T5",
-    "phone": "819 868-0471",
+    "phone": "819-868-0471",
     "source_url": "https://www.walmart.ca/fr/magasins-pres-de-chez-moi/magog-qc-1076",
     "latitude": 45.2817636,
-    "longitude": -72.1292694
+    "longitude": -72.1292694,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1350,10 +1462,11 @@
     "province": "NL",
     "address": "42 Queen Street",
     "postal_code": "A2N3A7",
-    "phone": "709 643-5018",
+    "phone": "709-643-5018",
     "source_url": "https://www.walmart.ca/en/stores-near-me/stephenville-newfoundland-3095",
     "latitude": 48.5498875,
-    "longitude": -58.5740561
+    "longitude": -58.5740561,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1362,10 +1475,11 @@
     "province": "AB",
     "address": "1100 Table Mountain Street",
     "postal_code": "T0K1W0",
-    "phone": "403 627-1790",
+    "phone": "403-627-1790",
     "source_url": "https://www.walmart.ca/en/stores-near-me/pincher-creek-ab-1070",
     "latitude": 49.4991994,
-    "longitude": -113.9448397
+    "longitude": -113.9448397,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1374,10 +1488,11 @@
     "province": "BC",
     "address": "2100 Willowbrook Drive",
     "postal_code": "V1C7H2",
-    "phone": "250 489-3202",
+    "phone": "250-489-3202",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cranbrook-bc-3183",
     "latitude": 49.5312137,
-    "longitude": -115.7509872
+    "longitude": -115.7509872,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1386,10 +1501,11 @@
     "province": "NL",
     "address": "19 Cromer Avenue",
     "postal_code": "A2A1X3",
-    "phone": "709 489-5739",
+    "phone": "709-489-5739",
     "source_url": "https://www.walmart.ca/en/stores-near-me/grand-falls-newfoundland-3036",
     "latitude": 48.9481125,
-    "longitude": -55.6508024
+    "longitude": -55.6508024,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1398,10 +1514,11 @@
     "province": "QC",
     "address": "4520 Boulevard des Récollets",
     "postal_code": "G9A4N2",
-    "phone": "819 372-1181",
+    "phone": "819-372-1181",
     "source_url": "https://www.walmart.ca/en/stores-near-me/trois-riveres-quebec-3108",
     "latitude": 46.3247432,
-    "longitude": -72.5659694
+    "longitude": -72.5659694,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1410,10 +1527,11 @@
     "province": "NL",
     "address": "11 Shoal Harbour Drive",
     "postal_code": "A5A2C3",
-    "phone": "709 466-3014",
+    "phone": "709-466-3014",
     "source_url": "https://www.walmart.ca/en/stores-near-me/clarenville-nl-3018",
     "latitude": 48.1711779,
-    "longitude": -53.9872076
+    "longitude": -53.9872076,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1422,10 +1540,11 @@
     "province": "NL",
     "address": "90 Aberdeen Avenue",
     "postal_code": "A1A5N6",
-    "phone": "709 738-4350",
+    "phone": "709-738-4350",
     "source_url": "https://www.walmart.ca/en/stores-near-me/e-st-john-s-nl-3196",
     "latitude": 47.619834,
-    "longitude": -52.7151608
+    "longitude": -52.7151608,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1434,10 +1553,11 @@
     "province": "NL",
     "address": "120 Columbus Drive",
     "postal_code": "A1Y1B3",
-    "phone": "709 596-5009",
+    "phone": "709-596-5009",
     "source_url": "https://www.walmart.ca/en/stores-near-me/carbonear-nl-3015",
     "latitude": 47.7270177,
-    "longitude": -53.2439012
+    "longitude": -53.2439012,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1446,10 +1566,11 @@
     "province": "NL",
     "address": "272",
     "postal_code": "A0E2M0",
-    "phone": "709 279-3022",
+    "phone": "709-279-3022",
     "source_url": "https://www.walmart.ca/en/stores-near-me/marystown-nl-1026",
     "latitude": 47.1775587,
-    "longitude": -55.149024
+    "longitude": -55.149024,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1458,10 +1579,11 @@
     "province": "NL",
     "address": "75 Kelsey Drive",
     "postal_code": "A1B0C7",
-    "phone": "709 722-5094",
+    "phone": "709-722-5094",
     "source_url": "https://www.walmart.ca/en/stores-near-me/c-st-john-s-nl-3092",
     "latitude": 47.5550666,
-    "longitude": -52.7833131
+    "longitude": -52.7833131,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1473,7 +1595,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/montreal-st-laurent-1189",
     "latitude": 45.4920038,
-    "longitude": -73.7077146
+    "longitude": -73.7077146,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1482,10 +1605,11 @@
     "province": "AB",
     "address": "200 Ranch Market",
     "postal_code": "T1P0A8",
-    "phone": "403 934-3338",
+    "phone": "403-934-3338",
     "source_url": "https://www.openstreetmap.org/node/12536566213",
     "latitude": 51.0393629,
-    "longitude": -113.3817353
+    "longitude": -113.3817353,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1497,7 +1621,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/ste-hyacinthe-3137",
     "latitude": 45.6412062,
-    "longitude": -72.9783386
+    "longitude": -72.9783386,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1506,10 +1631,11 @@
     "province": "QC",
     "address": "480 Avenue Bethany",
     "postal_code": "J8H4H5",
-    "phone": "450 562-0255",
+    "phone": "450-562-0255",
     "source_url": "https://www.walmart.ca/fr/magasins-pres-de-chez-moi/lachute-store-3132",
     "latitude": 45.6378827,
-    "longitude": -74.3302017
+    "longitude": -74.3302017,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1521,7 +1647,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/13894782584",
     "latitude": 45.6540402,
-    "longitude": -73.5130665
+    "longitude": -73.5130665,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1530,10 +1657,11 @@
     "province": "QC",
     "address": "450 Boul Poliquin",
     "postal_code": "J3P7R5",
-    "phone": "450 743-2992",
+    "phone": "450-743-2992",
     "source_url": "https://www.walmart.ca/fr/store/1174",
     "latitude": 46.0246362,
-    "longitude": -73.1060261
+    "longitude": -73.1060261,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1545,7 +1673,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/quebec-city-capitale-3074",
     "latitude": 46.8338261,
-    "longitude": -71.3046392
+    "longitude": -71.3046392,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1554,10 +1683,11 @@
     "province": "ON",
     "address": "999 Upper Wentworth Street",
     "postal_code": "L9A4X5",
-    "phone": "905 548-9889",
+    "phone": "905-548-9889",
     "source_url": "https://www.walmart.ca/en/store/1128",
     "latitude": 43.2191178,
-    "longitude": -79.8606979
+    "longitude": -79.8606979,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1569,7 +1699,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/calgary-alberta-5726",
     "latitude": 51.1536502,
-    "longitude": -114.2133909
+    "longitude": -114.2133909,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1578,10 +1709,11 @@
     "province": "ON",
     "address": "50 Quarry Edge Drive",
     "postal_code": "L6V4K2",
-    "phone": "905 874-0112",
+    "phone": "905-874-0112",
     "source_url": "https://www.walmart.ca/en/stores-near-me/n-brampton-on-3130",
     "latitude": 43.7051316,
-    "longitude": -79.7835884
+    "longitude": -79.7835884,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1590,10 +1722,11 @@
     "province": "ON",
     "address": "165 North Queen Street",
     "postal_code": "M9C1A7",
-    "phone": "416 239-7090",
+    "phone": "416-239-7090",
     "source_url": "https://www.walmart.ca/en/stores-near-me/etobicoke-ontario-3031",
     "latitude": 43.6183846,
-    "longitude": -79.5541434
+    "longitude": -79.5541434,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1605,7 +1738,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/brossard-quebec-3007",
     "latitude": 45.4490111,
-    "longitude": -73.4390546
+    "longitude": -73.4390546,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1617,7 +1751,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/hull-qc-3143",
     "latitude": 45.4359312,
-    "longitude": -75.7708817
+    "longitude": -75.7708817,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1626,10 +1761,11 @@
     "province": "ON",
     "address": "255 Silver Linden Drive",
     "postal_code": "",
-    "phone": "905 747-0628",
+    "phone": "905-747-0628",
     "source_url": "https://www.walmart.ca/en/stores-near-me/richmond-hill-south-1116",
     "latitude": 43.8420247,
-    "longitude": -79.4160126
+    "longitude": -79.4160126,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1638,10 +1774,11 @@
     "province": "QC",
     "address": "4050 Boulevard Josaphat-Rancourt",
     "postal_code": "J1L3C6",
-    "phone": "819 823-8382",
+    "phone": "819-823-8382",
     "source_url": "https://www.walmart.ca/en/stores-near-me/sherbrooke-quebec-3086",
     "latitude": 45.4182835,
-    "longitude": -71.9637905
+    "longitude": -71.9637905,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1650,10 +1787,11 @@
     "province": "MB",
     "address": "1665 Kenaston Boulevard",
     "postal_code": "R3P2M4",
-    "phone": "204 488-1612",
+    "phone": "204-488-1612",
     "source_url": "https://www.walmart.ca/en/stores-near-me/sw-winnipg-manitoba-3177",
     "latitude": 49.8236667,
-    "longitude": -97.1987892
+    "longitude": -97.1987892,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1662,10 +1800,11 @@
     "province": "AB",
     "address": "13703 40 St NW",
     "postal_code": "T5Y3B5",
-    "phone": "780 476-4460",
+    "phone": "780-476-4460",
     "source_url": "https://www.walmart.ca/en/stores-near-me/ne-edmonton-londonderry-3028",
     "latitude": 53.6002548,
-    "longitude": -113.4013326
+    "longitude": -113.4013326,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1677,7 +1816,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/richmond-hill-on-3195",
     "latitude": 43.8774149,
-    "longitude": -79.4083558
+    "longitude": -79.4083558,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1689,7 +1829,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/pickering-ontario-3186",
     "latitude": 43.8441879,
-    "longitude": -79.0680859
+    "longitude": -79.0680859,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1698,10 +1839,11 @@
     "province": "SK",
     "address": "2150 Prince of Wales Drive",
     "postal_code": "S4V3A6",
-    "phone": "306 780-3700",
+    "phone": "306-780-3700",
     "source_url": "https://www.walmart.ca/en/stores-near-me/e-regina-sk-3179",
     "latitude": 50.4442151,
-    "longitude": -104.5347169
+    "longitude": -104.5347169,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1713,7 +1855,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/leduc-alberta-3657",
     "latitude": 53.2685569,
-    "longitude": -113.5704739
+    "longitude": -113.5704739,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1725,7 +1868,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/dartmouth-south-1176",
     "latitude": 44.6702857,
-    "longitude": -63.5009424
+    "longitude": -63.5009424,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1737,7 +1881,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cornwall-ontario-3020",
     "latitude": 45.0236633,
-    "longitude": -74.7430246
+    "longitude": -74.7430246,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1746,10 +1891,11 @@
     "province": "QC",
     "address": "415 Montée Industrielle-et-Commerciale",
     "postal_code": "G5M1Y1",
-    "phone": "418 722-1990",
+    "phone": "418-722-1990",
     "source_url": "https://www.walmart.ca/en/stores-near-me/rimouski-quebec-3198",
     "latitude": 48.4537698,
-    "longitude": -68.4976679
+    "longitude": -68.4976679,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1761,7 +1907,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/dartmouth-nova-scotia-3021",
     "latitude": 44.6975707,
-    "longitude": -63.5693708
+    "longitude": -63.5693708,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1773,7 +1920,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-foy-qc-3146",
     "latitude": 46.7822857,
-    "longitude": -71.3487114
+    "longitude": -71.3487114,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1785,7 +1933,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/moncton-west-nb-3659",
     "latitude": 46.1144305,
-    "longitude": -64.8294975
+    "longitude": -64.8294975,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1797,7 +1946,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/sackville-nova-scotia-3081",
     "latitude": 44.752729,
-    "longitude": -63.6434265
+    "longitude": -63.6434265,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1806,10 +1956,11 @@
     "province": "AB",
     "address": "1110 57 Avenue NE",
     "postal_code": "T2E7P4",
-    "phone": "403 730-0990",
+    "phone": "403-730-0990",
     "source_url": "https://www.walmart.ca/en/stores-near-me/n-calgary-deerfoot-mall-3013",
     "latitude": 51.1075383,
-    "longitude": -114.0377994
+    "longitude": -114.0377994,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1821,7 +1972,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/belleville-on-3122",
     "latitude": 44.1959373,
-    "longitude": -77.3959318
+    "longitude": -77.3959318,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1830,10 +1982,11 @@
     "province": "AB",
     "address": "2881 Main Street SW",
     "postal_code": "T4B3G5",
-    "phone": "403 945-1295",
+    "phone": "403-945-1295",
     "source_url": "https://www.walmart.ca/en/stores-near-me/airdrie-ab-1050",
     "latitude": 51.2624761,
-    "longitude": -114.0069075
+    "longitude": -114.0069075,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1842,10 +1995,11 @@
     "province": "AB",
     "address": "1801 South Railway Avenue",
     "postal_code": "T0J0Y0",
-    "phone": "403 820-7744",
+    "phone": "403-820-7744",
     "source_url": "https://www.walmart.ca/en/stores-near-me/drumheller-ab-1028",
     "latitude": 51.4499588,
-    "longitude": -112.6881689
+    "longitude": -112.6881689,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1854,10 +2008,11 @@
     "province": "AB",
     "address": "4705 130 Ave SE",
     "postal_code": "T2Z4J2",
-    "phone": "403 726-0430",
+    "phone": "403-726-0430",
     "source_url": "https://www.walmart.ca/en/stores-near-me/calgary-south-east-ab-3650",
     "latitude": 50.9293442,
-    "longitude": -113.9668112
+    "longitude": -113.9668112,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1869,7 +2024,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/guelph-s-1199",
     "latitude": 43.5231559,
-    "longitude": -80.2331092
+    "longitude": -80.2331092,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1878,10 +2034,11 @@
     "province": "BC",
     "address": "1055 Hillside Drive",
     "postal_code": "V2C2S5",
-    "phone": "250 374-1591",
+    "phone": "250-374-1591",
     "source_url": "https://www.walmart.ca/en/stores-near-me/kamloops-british-columbia-3040",
     "latitude": 50.6656553,
-    "longitude": -120.3706623
+    "longitude": -120.3706623,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1890,10 +2047,11 @@
     "province": "BC",
     "address": "3585 Grandview Highway",
     "postal_code": "",
-    "phone": "604 435-6905",
+    "phone": "604-435-6905",
     "source_url": "https://www.walmart.ca/en/stores-near-me/vancouver-bc-1104",
     "latitude": 49.2591815,
-    "longitude": -123.0269924
+    "longitude": -123.0269924,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1902,10 +2060,11 @@
     "province": "BC",
     "address": "39210 Discovery Way",
     "postal_code": "V8B0N1",
-    "phone": "604 815-4337",
+    "phone": "604-815-4337",
     "source_url": "https://www.walmart.ca/en/stores-near-me/squamish-bc-1015",
     "latitude": 49.7210408,
-    "longitude": -123.149498
+    "longitude": -123.149498,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1917,7 +2076,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/uxbridge-ontario-3653",
     "latitude": 44.0879823,
-    "longitude": -79.1326254
+    "longitude": -79.1326254,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1929,7 +2089,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/milton-on-1000",
     "latitude": 43.5425016,
-    "longitude": -79.8669487
+    "longitude": -79.8669487,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1938,10 +2099,11 @@
     "province": "ON",
     "address": "2525 St. Clair Avenue West",
     "postal_code": "M6N4Z5",
-    "phone": "416 763-7325",
+    "phone": "416-763-7325",
     "source_url": "https://www.walmart.ca/en/stores-near-me/toronto-stockyards-on-1004",
     "latitude": 43.667925,
-    "longitude": -79.484656
+    "longitude": -79.484656,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1950,10 +2112,11 @@
     "province": "ON",
     "address": "1500 Dundas Street East",
     "postal_code": "L4X1L4",
-    "phone": "905 615-1018",
+    "phone": "905-615-1018",
     "source_url": "https://www.walmart.ca/en/stores-near-me/mississauga-east-1126",
     "latitude": 43.6089982,
-    "longitude": -79.5774439
+    "longitude": -79.5774439,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1962,10 +2125,11 @@
     "province": "ON",
     "address": "9455 Mississauga Road",
     "postal_code": "L6X0B3",
-    "phone": "905 451-6307",
+    "phone": "905-451-6307",
     "source_url": "https://www.walmart.ca/en/stores-near-me/brampton-on-1079",
     "latitude": 43.6579026,
-    "longitude": -79.812494
+    "longitude": -79.812494,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1974,10 +2138,11 @@
     "province": "AB",
     "address": "4210 70 Avenue",
     "postal_code": "T9V2X3",
-    "phone": "780 875-4777",
+    "phone": "780-875-4777",
     "source_url": "https://www.walmart.ca/en/stores-near-me/lloydminster-ab-3168",
     "latitude": 53.2758757,
-    "longitude": -110.0495076
+    "longitude": -110.0495076,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1986,10 +2151,11 @@
     "province": "QC",
     "address": "51 Boulevard de la Gappe",
     "postal_code": "J8T0B5",
-    "phone": "819 246-4633",
+    "phone": "819-246-4633",
     "source_url": "https://www.walmart.ca/en/stores-near-me/gatineau-west-qc-1086",
     "latitude": 45.4647762,
-    "longitude": -75.7199846
+    "longitude": -75.7199846,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -1998,10 +2164,11 @@
     "province": "ON",
     "address": "700 Centre Street",
     "postal_code": "",
-    "phone": "905 709-4494",
+    "phone": "905-709-4494",
     "source_url": "https://www.walmart.ca/en/stores-near-me/thornhill-on-5831",
     "latitude": 43.8116386,
-    "longitude": -79.45117
+    "longitude": -79.45117,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2013,7 +2180,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-ab-1094",
     "latitude": 53.4386293,
-    "longitude": -113.5999643
+    "longitude": -113.5999643,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2022,10 +2190,11 @@
     "province": "ON",
     "address": "335 Farmers Market Road",
     "postal_code": "N2V0A4",
-    "phone": "519 746-6700",
+    "phone": "519-746-6700",
     "source_url": "https://www.walmart.ca/en/stores-near-me/waterloo-ontario-3156",
     "latitude": 43.5081955,
-    "longitude": -80.5480772
+    "longitude": -80.5480772,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2034,10 +2203,11 @@
     "province": "ON",
     "address": "100 The Boardwalk",
     "postal_code": "N2N0B1",
-    "phone": "519 745-1800",
+    "phone": "519-745-1800",
     "source_url": "https://www.walmart.ca/en/stores-near-me/waterloo-west-on-1111",
     "latitude": 43.4330634,
-    "longitude": -80.558204
+    "longitude": -80.558204,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2049,7 +2219,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/dryden-ontario-3024",
     "latitude": 49.7843386,
-    "longitude": -92.8117254
+    "longitude": -92.8117254,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2061,7 +2232,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/keswick-1012",
     "latitude": 44.2189178,
-    "longitude": -79.4481477
+    "longitude": -79.4481477,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2070,10 +2242,11 @@
     "province": "ON",
     "address": "2065 Fairview Street",
     "postal_code": "L7R0B4",
-    "phone": "905 637-3100",
+    "phone": "905-637-3100",
     "source_url": "https://www.walmart.ca/en/store/3141",
     "latitude": 43.3378322,
-    "longitude": -79.8120902
+    "longitude": -79.8120902,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2082,10 +2255,11 @@
     "province": "ON",
     "address": "2245 Islington Avenue",
     "postal_code": "M9W3W7",
-    "phone": "416 747-6499",
+    "phone": "416-747-6499",
     "source_url": "https://www.walmart.ca/en/stores-near-me/rexdale-on-3740",
     "latitude": 43.7138106,
-    "longitude": -79.553347
+    "longitude": -79.553347,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2097,7 +2271,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/calgary-deerfoot-ab-1089",
     "latitude": 50.9841021,
-    "longitude": -114.0461122
+    "longitude": -114.0461122,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2109,7 +2284,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/merritt-bc-1036",
     "latitude": 50.1215474,
-    "longitude": -120.752044
+    "longitude": -120.752044,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2121,7 +2297,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/victoria-b-c-relo-3109",
     "latitude": 48.4552817,
-    "longitude": -123.3737997
+    "longitude": -123.3737997,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2133,7 +2310,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/s-edmonton-alberta-3029",
     "latitude": 53.4401589,
-    "longitude": -113.481965
+    "longitude": -113.481965,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2145,7 +2323,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-romuald-qc-1045",
     "latitude": 46.7272217,
-    "longitude": -71.2754961
+    "longitude": -71.2754961,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2154,10 +2333,11 @@
     "province": "BC",
     "address": "2355 160 Street",
     "postal_code": "",
-    "phone": "604 541-9015",
+    "phone": "604-541-9015",
     "source_url": "https://www.walmart.ca/en/stores-near-me/surrey-bc-5853",
     "latitude": 49.0443647,
-    "longitude": -122.7816188
+    "longitude": -122.7816188,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2166,10 +2346,11 @@
     "province": "BC",
     "address": "4427 Yellowhead Highway",
     "postal_code": "V8G5L5",
-    "phone": "250 615-4728",
+    "phone": "250-615-4728",
     "source_url": "https://www.walmart.ca/en/stores-near-me/terrace-bc-5834",
     "latitude": 54.5106109,
-    "longitude": -128.5802173
+    "longitude": -128.5802173,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2181,7 +2362,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/st-georges-de-beauce-qc-1040",
     "latitude": 46.1284108,
-    "longitude": -70.6801303
+    "longitude": -70.6801303,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2190,10 +2372,11 @@
     "province": "YT",
     "address": "9021 Quartz Road",
     "postal_code": "Y1A4P9",
-    "phone": "867 667-2652",
+    "phone": "867-667-2652",
     "source_url": "https://www.walmart.ca/en/stores-near-me/whitehorse-yt-3191",
     "latitude": 60.7337445,
-    "longitude": -135.0705775
+    "longitude": -135.0705775,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2202,10 +2385,11 @@
     "province": "NS",
     "address": "713 Westville Road",
     "postal_code": "B2H2J6",
-    "phone": "902 928-0008",
+    "phone": "902-928-0008",
     "source_url": "https://www.walmart.ca/en/stores-near-me/new-glasgow-nova-scotia-3061",
     "latitude": 45.5802676,
-    "longitude": -62.6702311
+    "longitude": -62.6702311,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2217,7 +2401,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edson-ab-1048",
     "latitude": 53.5775527,
-    "longitude": -116.4491694
+    "longitude": -116.4491694,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2229,7 +2414,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/saskatoon-west-3083",
     "latitude": 52.1262764,
-    "longitude": -106.7625671
+    "longitude": -106.7625671,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2241,7 +2427,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/langley-bc-3158",
     "latitude": 49.1214613,
-    "longitude": -122.6612074
+    "longitude": -122.6612074,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2253,7 +2440,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/bradford-on-1101",
     "latitude": 44.1101173,
-    "longitude": -79.5977855
+    "longitude": -79.5977855,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2262,10 +2450,11 @@
     "province": "AB",
     "address": "3420 47 Avenue",
     "postal_code": "T4S0B6",
-    "phone": "403 887-7590",
+    "phone": "403-887-7590",
     "source_url": "https://www.walmart.ca/en/stores-near-me/sylvan-lake-ab-1102",
     "latitude": 52.3055813,
-    "longitude": -114.0637219
+    "longitude": -114.0637219,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2274,10 +2463,11 @@
     "province": "QC",
     "address": "1770 Rue du Sud",
     "postal_code": "J2K3G8",
-    "phone": "450 263-6006",
+    "phone": "450-263-6006",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cowansville-quebec-5839",
     "latitude": 45.1897764,
-    "longitude": -72.7581773
+    "longitude": -72.7581773,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2289,7 +2479,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/new-minas-ns-3738",
     "latitude": 45.0690924,
-    "longitude": -64.4527085
+    "longitude": -64.4527085,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2298,10 +2489,11 @@
     "province": "AB",
     "address": "2051 Strachan Road Southeast",
     "postal_code": "T1B0G4",
-    "phone": "403 504-4410",
+    "phone": "403-504-4410",
     "source_url": "https://www.walmart.ca/en/stores-near-me/medicine-hat-ab-3150",
     "latitude": 49.9933796,
-    "longitude": -110.6436718
+    "longitude": -110.6436718,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2313,7 +2505,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/saskatoon-south-5878",
     "latitude": 52.0882187,
-    "longitude": -106.6408814
+    "longitude": -106.6408814,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2325,7 +2518,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/spruce-grove-ab-3637",
     "latitude": 53.5390003,
-    "longitude": -113.9319545
+    "longitude": -113.9319545,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2334,10 +2528,11 @@
     "province": "BC",
     "address": "890 Rita Road",
     "postal_code": "V2J7J3",
-    "phone": "250 747-4464",
+    "phone": "250-747-4464",
     "source_url": "https://www.walmart.ca/en/stores-near-me/quesnel-b-c-3199",
     "latitude": 52.9653341,
-    "longitude": -122.4388479
+    "longitude": -122.4388479,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2349,7 +2544,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/scarborough-south-1117",
     "latitude": 43.7428425,
-    "longitude": -79.22362
+    "longitude": -79.22362,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2358,10 +2554,11 @@
     "province": "AB",
     "address": "775 Tamarack Way NW",
     "postal_code": "T6T1H9",
-    "phone": "587 983-6228",
+    "phone": "587-983-6228",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-se-1138",
     "latitude": 53.4790687,
-    "longitude": -113.3629995
+    "longitude": -113.3629995,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2370,10 +2567,11 @@
     "province": "ON",
     "address": "801 St David Street North",
     "postal_code": "N1M2K6",
-    "phone": "519 843-1591",
+    "phone": "519-843-1591",
     "source_url": "https://www.walmart.ca/en/stores-near-me/fergus-1130",
     "latitude": 43.7122348,
-    "longitude": -80.3898018
+    "longitude": -80.3898018,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2382,10 +2580,11 @@
     "province": "AB",
     "address": "110 Watt Common SW",
     "postal_code": "T6X1X2",
-    "phone": "780 670-3450",
+    "phone": "780-670-3450",
     "source_url": "https://www.walmart.ca/en/stores-near-me/edmonton-sse-1187",
     "latitude": 53.4221444,
-    "longitude": -113.4194231
+    "longitude": -113.4194231,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2394,10 +2593,11 @@
     "province": "ON",
     "address": "1870 Riverside Drive",
     "postal_code": "P4R1N7",
-    "phone": "705 267-6451",
+    "phone": "705-267-6451",
     "source_url": "https://www.walmart.ca/en/stores-near-me/timmins-ontario-3104",
     "latitude": 48.4749471,
-    "longitude": -81.3935517
+    "longitude": -81.3935517,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2409,7 +2609,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/halifax-nova-scotia-3138",
     "latitude": 44.6549313,
-    "longitude": -63.6751559
+    "longitude": -63.6751559,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2418,10 +2619,11 @@
     "province": "BC",
     "address": "2170 Louie Drive",
     "postal_code": "V4T3E5",
-    "phone": "250 768-2417",
+    "phone": "250-768-2417",
     "source_url": "https://www.walmart.ca/en/stores-near-me/westbank-bc-1093",
     "latitude": 49.841261,
-    "longitude": -119.6144752
+    "longitude": -119.6144752,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2430,10 +2632,11 @@
     "province": "NS",
     "address": "60 Pine Grove Road",
     "postal_code": "B4V4H2",
-    "phone": "902 543-8680",
+    "phone": "902-543-8680",
     "source_url": "https://www.walmart.ca/en/stores-near-me/bridgewater-ns-1003",
     "latitude": 44.4013504,
-    "longitude": -64.5332083
+    "longitude": -64.5332083,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2442,10 +2645,11 @@
     "province": "ON",
     "address": "100 Stonebridge Boulevard",
     "postal_code": "L9Z0C1",
-    "phone": "705 422-7100",
+    "phone": "705-422-7100",
     "source_url": "https://www.walmart.ca/en/stores-near-me/wasaga-beach-on-1087",
     "latitude": 44.5252464,
-    "longitude": -80.0037464
+    "longitude": -80.0037464,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2454,10 +2658,11 @@
     "province": "ON",
     "address": "8300 Highway 27",
     "postal_code": "L4H0R9",
-    "phone": "905 851-4648",
+    "phone": "905-851-4648",
     "source_url": "https://www.walmart.ca/en/stores-near-me/vaughan-w-on-1081",
     "latitude": 43.7863509,
-    "longitude": -79.6270122
+    "longitude": -79.6270122,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2466,10 +2671,11 @@
     "province": "ON",
     "address": "3600 Major MacKenzie Drive West",
     "postal_code": "L4H3T6",
-    "phone": "905 832-4060",
+    "phone": "905-832-4060",
     "source_url": "https://www.walmart.ca/en/stores-near-me/vaughan-nw-on-1095",
     "latitude": 43.8482725,
-    "longitude": -79.5554086
+    "longitude": -79.5554086,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2481,7 +2687,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/port-elgin-on-1059",
     "latitude": 44.4223329,
-    "longitude": -81.3950767
+    "longitude": -81.3950767,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2493,7 +2700,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/brampton-s-1188",
     "latitude": 43.6803055,
-    "longitude": -79.7209105
+    "longitude": -79.7209105,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2502,10 +2710,11 @@
     "province": "AB",
     "address": "5235 Northland Drive NW",
     "postal_code": "T2L2K1",
-    "phone": "403 247-8585",
+    "phone": "403-247-8585",
     "source_url": "https://www.walmart.ca/en/store/3011",
     "latitude": 51.0970506,
-    "longitude": -114.1438268
+    "longitude": -114.1438268,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2514,10 +2723,11 @@
     "province": "ON",
     "address": "680",
     "postal_code": "L1J0B5",
-    "phone": "905 438-1400",
+    "phone": "905-438-1400",
     "source_url": "https://www.walmart.ca/en/stores-near-me/oshawa-east-on-1056",
     "latitude": 43.8811915,
-    "longitude": -78.8823694
+    "longitude": -78.8823694,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2529,7 +2739,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/scarborough-east-on-3111",
     "latitude": 43.7979015,
-    "longitude": -79.200701
+    "longitude": -79.200701,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2538,10 +2749,11 @@
     "province": "ON",
     "address": "1900 Eglinton Avenue East",
     "postal_code": "M1L2L9",
-    "phone": "416 615-2027",
+    "phone": "416-615-2027",
     "source_url": "https://www.walmart.ca/en/stores-near-me/w-scarborough-on-3159",
     "latitude": 43.728346,
-    "longitude": -79.295457
+    "longitude": -79.295457,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2550,10 +2762,11 @@
     "province": "ON",
     "address": "900 Dufferin Street",
     "postal_code": "M6H4A9",
-    "phone": "416 537-2561",
+    "phone": "416-537-2561",
     "source_url": "https://www.walmart.ca/en/stores-near-me/toronto-dufferin-mall-3106",
     "latitude": 43.656254,
-    "longitude": -79.4354805
+    "longitude": -79.4354805,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2562,10 +2775,11 @@
     "province": "ON",
     "address": "1105 Wellington Road",
     "postal_code": "N6E1V4",
-    "phone": "519 681-7500",
+    "phone": "519-681-7500",
     "source_url": "https://www.walmart.ca/en/stores-near-me/s-london-white-oaks-mall-3051",
     "latitude": 42.9324139,
-    "longitude": -81.2244667
+    "longitude": -81.2244667,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2577,7 +2791,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/okotoks-ab-5708",
     "latitude": 50.7037665,
-    "longitude": -113.9715573
+    "longitude": -113.9715573,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2589,7 +2804,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/salmon-arm-1100",
     "latitude": 50.6944986,
-    "longitude": -119.3185596
+    "longitude": -119.3185596,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2601,7 +2817,8 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/vaughan-on-3174",
     "latitude": 43.7979771,
-    "longitude": -79.5386535
+    "longitude": -79.5386535,
+    "opening_hours": ""
   },
   {
     "business": "Walmart",
@@ -2613,6 +2830,7 @@
     "phone": "",
     "source_url": "https://www.walmart.ca/en/stores-near-me/cap-de-la-madeleine-qc-3014",
     "latitude": 46.3719081,
-    "longitude": -72.5599919
+    "longitude": -72.5599919,
+    "opening_hours": ""
   }
 ]

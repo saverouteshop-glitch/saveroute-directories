@@ -6,11 +6,12 @@
     "province": "ON",
     "address": "2288 Dundas Street West",
     "postal_code": "M6R1X3",
-    "phone": "416 536-4423",
+    "phone": "416-536-4423",
     "website": "https://www.kaltire.com/en/locations/?store=867-toronto-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=867-toronto-store",
     "latitude": 43.6553488,
-    "longitude": -79.4515907
+    "longitude": -79.4515907,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -20,11 +21,12 @@
     "address": "434 Sixth Street",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00",
     "latitude": 49.2113321,
-    "longitude": -122.918307
+    "longitude": -122.918307,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00"
   },
   {
     "business": "Kal Tire",
@@ -32,12 +34,13 @@
     "city": "Kamloops",
     "province": "BC",
     "address": "1032 Victoria Street",
-    "postal_code": "V2C",
+    "postal_code": "V2C2C4",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 50.674072,
-    "longitude": -120.314881
+    "longitude": -120.314881,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -46,12 +49,13 @@
     "province": "AB",
     "address": "155 Crowfoot Way NW",
     "postal_code": "T3G3P7",
-    "phone": "403 225-0173",
+    "phone": "403-225-0173",
     "website": "https://www.kaltire.com/en/locations/?store=635-calgary-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=635-calgary-store",
     "hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-17:00",
     "latitude": 51.1259448,
-    "longitude": -114.208756
+    "longitude": -114.208756,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Kal Tire",
@@ -61,10 +65,11 @@
     "address": "4704 Macleod Trail SW",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 51.0105456,
-    "longitude": -114.0664178
+    "longitude": -114.0664178,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -72,12 +77,13 @@
     "city": "Surrey",
     "province": "BC",
     "address": "16139 Fraser Highway",
-    "postal_code": "",
+    "postal_code": "V4N0G2",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.1561601,
-    "longitude": -122.774912
+    "longitude": -122.774912,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -87,10 +93,11 @@
     "address": "1830 Marine Drive",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.3241409,
-    "longitude": -123.1192532
+    "longitude": -123.1192532,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -100,10 +107,11 @@
     "address": "715 Speedvale Avenue West",
     "postal_code": "N1K1E6",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 43.5325396,
-    "longitude": -80.304386
+    "longitude": -80.304386,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -112,12 +120,13 @@
     "province": "BC",
     "address": "440 Brooksbank Avenue",
     "postal_code": "",
-    "phone": "604 985-4221",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "phone": "604-985-4221",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-17:00",
     "latitude": 49.3099571,
-    "longitude": -123.0400298
+    "longitude": -123.0400298,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Kal Tire",
@@ -127,10 +136,11 @@
     "address": "2633 Number 5 Road",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.1936691,
-    "longitude": -123.0918877
+    "longitude": -123.0918877,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -140,10 +150,11 @@
     "address": "4890 Canoe Pass Way",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.0392884,
-    "longitude": -123.0892558
+    "longitude": -123.0892558,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -156,7 +167,8 @@
     "website": "https://www.kaltire.com/en/locations/?store=714-saskatoon-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=714-saskatoon-store",
     "latitude": 52.1299593,
-    "longitude": -106.6708249
+    "longitude": -106.6708249,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -165,11 +177,12 @@
     "province": "AB",
     "address": "4241 139 Avenue NW",
     "postal_code": "T5Y2W8",
-    "phone": "780 476-2227",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "phone": "780-476-2227",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 53.5996745,
-    "longitude": -113.409148
+    "longitude": -113.409148,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -178,12 +191,13 @@
     "province": "BC",
     "address": "20140 98 Avenue",
     "postal_code": "V1M2D1",
-    "phone": "604 882-3911",
+    "phone": "604-882-3911",
     "website": "https://www.kaltire.com/",
     "source_url": "https://www.kaltire.com/",
     "hours": "Mo-Fr 07:30-06:00; Sa 08:00-05:00; Su off",
     "latitude": 49.1804685,
-    "longitude": -122.6637616
+    "longitude": -122.6637616,
+    "opening_hours": "Mo-Fr 07:30-06:00; Sa 08:00-05:00; Su off"
   },
   {
     "business": "Kal Tire",
@@ -193,10 +207,11 @@
     "address": "2790 Arbutus Street",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.2612817,
-    "longitude": -123.152677
+    "longitude": -123.152677,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -206,10 +221,11 @@
     "address": "2580 Saskatchewan Avenue West",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.9736206,
-    "longitude": -98.3383283
+    "longitude": -98.3383283,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -219,10 +235,11 @@
     "address": "11 East Lake Way NE",
     "postal_code": "T4A2J4",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 51.2908684,
-    "longitude": -113.9970729
+    "longitude": -113.9970729,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -232,10 +249,11 @@
     "address": "10107 West Bypass",
     "postal_code": "V1J8C7",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 56.2474501,
-    "longitude": -120.8727789
+    "longitude": -120.8727789,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -245,10 +263,11 @@
     "address": "1142 Webbwood Drive",
     "postal_code": "P3C3B7",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 46.4700845,
-    "longitude": -81.0306939
+    "longitude": -81.0306939,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -257,12 +276,13 @@
     "province": "AB",
     "address": "7373 11 Street SE",
     "postal_code": "T2H2S1",
-    "phone": "403 212-2361",
+    "phone": "403-212-2361",
     "website": "https://www.kaltire.com/en/stores/locations/?StoreID=631",
     "source_url": "https://www.kaltire.com/en/stores/locations/?StoreID=631",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su off",
     "latitude": 50.9880677,
-    "longitude": -114.0412039
+    "longitude": -114.0412039,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su off"
   },
   {
     "business": "Kal Tire",
@@ -271,11 +291,12 @@
     "province": "AB",
     "address": "8005 102 Avenue",
     "postal_code": "T8S1S9",
-    "phone": "780 624-5686",
+    "phone": "780-624-5686",
     "website": "https://www.kaltire.com/locations/peace-river/kal-tire-peace-river-640/",
     "source_url": "https://www.kaltire.com/locations/peace-river/kal-tire-peace-river-640/",
     "latitude": 56.2304577,
-    "longitude": -117.332463
+    "longitude": -117.332463,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -285,10 +306,11 @@
     "address": "1343 McPhillips Street",
     "postal_code": "R2X2M1",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.9394267,
-    "longitude": -97.1592647
+    "longitude": -97.1592647,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -297,11 +319,12 @@
     "province": "SK",
     "address": "930 Melville Street",
     "postal_code": "S7T4M2",
-    "phone": "306 665-5080",
+    "phone": "306-665-5080",
     "website": "https://www.kaltire.com/locations/saskatoon/kal-tire-stonebridge-saskatoon-sk-719/",
     "source_url": "https://www.kaltire.com/locations/saskatoon/kal-tire-stonebridge-saskatoon-sk-719/",
     "latitude": 52.0833814,
-    "longitude": -106.6475423
+    "longitude": -106.6475423,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -310,12 +333,13 @@
     "province": "MB",
     "address": "8 Highway 52 West",
     "postal_code": "R5G1X7",
-    "phone": "204 326-6039",
+    "phone": "204-326-6039",
     "website": "https://www.kaltire.com/locations/steinbach/kal-tire-steinbach-mb-296/",
     "source_url": "https://www.kaltire.com/locations/steinbach/kal-tire-steinbach-mb-296/",
     "hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
     "latitude": 49.5305909,
-    "longitude": -96.6925897
+    "longitude": -96.6925897,
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00"
   },
   {
     "business": "Kal Tire",
@@ -325,10 +349,11 @@
     "address": "429 West 1st Street",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 54.0144572,
-    "longitude": -124.0191062
+    "longitude": -124.0191062,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -337,12 +362,13 @@
     "province": "AB",
     "address": "5375 68 Avenue SE",
     "postal_code": "T2C4A7",
-    "phone": "403 236-7171",
+    "phone": "403-236-7171",
     "website": "https://www.kaltire.com/",
     "source_url": "https://www.kaltire.com/",
     "hours": "Mo-Fr 08:00-17:00",
     "latitude": 50.993458,
-    "longitude": -113.9558779
+    "longitude": -113.9558779,
+    "opening_hours": "Mo-Fr 08:00-17:00"
   },
   {
     "business": "Kal Tire",
@@ -352,10 +378,11 @@
     "address": "2671 Box Springs Close Northwest",
     "postal_code": "T1C0C8",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 50.065803,
-    "longitude": -110.7349053
+    "longitude": -110.7349053,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -365,10 +392,11 @@
     "address": "4826 Elliott Street",
     "postal_code": "V4K2X8",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 49.09064,
-    "longitude": -123.0822927
+    "longitude": -123.0822927,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -377,12 +405,13 @@
     "province": "AB",
     "address": "5925 43 Street",
     "postal_code": "T9V2S6",
-    "phone": "780 875-9842",
+    "phone": "780-875-9842",
     "website": "https://www.kaltire.com/",
     "source_url": "https://www.kaltire.com/",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su closed",
     "latitude": 53.2765566,
-    "longitude": -110.033189
+    "longitude": -110.033189,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su closed"
   },
   {
     "business": "Kal Tire",
@@ -392,10 +421,11 @@
     "address": "Boundary Road",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 53.8412435,
-    "longitude": -122.732564
+    "longitude": -122.732564,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -405,10 +435,11 @@
     "address": "606 Vernon Street",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 50.5483454,
-    "longitude": -119.1384776
+    "longitude": -119.1384776,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -417,12 +448,13 @@
     "province": "AB",
     "address": "5002 48 Street",
     "postal_code": "T0C2L0",
-    "phone": "403 742-3311",
+    "phone": "403-742-3311",
     "website": "https://www.kaltire.com/en/stores/locations/?StoreID=647",
     "source_url": "https://www.kaltire.com/en/stores/locations/?StoreID=647",
     "hours": "Mo-Sa 08:00-17:00; Su off",
     "latitude": 52.32634,
-    "longitude": -112.7025489
+    "longitude": -112.7025489,
+    "opening_hours": "Mo-Sa 08:00-17:00; Su off"
   },
   {
     "business": "Kal Tire",
@@ -431,12 +463,13 @@
     "province": "AB",
     "address": "104 3 Street East",
     "postal_code": "",
-    "phone": "403 362-8888",
+    "phone": "403-362-8888",
     "website": "https://www.kaltire.com/en/locations/?store=646-brooks-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=646-brooks-store",
     "hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
     "latitude": 50.5633182,
-    "longitude": -111.8923252
+    "longitude": -111.8923252,
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00"
   },
   {
     "business": "Kal Tire",
@@ -445,11 +478,12 @@
     "province": "AB",
     "address": "4315 44 Street",
     "postal_code": "T4T1A4",
-    "phone": "403 845-3633",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "phone": "403-845-3633",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 52.3666374,
-    "longitude": -114.9044875
+    "longitude": -114.9044875,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -458,12 +492,13 @@
     "province": "AB",
     "address": "851 Tamarack Way NW",
     "postal_code": "T6T0N3",
-    "phone": "825 468-2291",
+    "phone": "825-468-2291",
     "website": "https://www.kaltire.com/en/stores/locations/?StoreID=768",
     "source_url": "https://www.kaltire.com/en/stores/locations/?StoreID=768",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00",
     "latitude": 53.4803463,
-    "longitude": -113.3651644
+    "longitude": -113.3651644,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00"
   },
   {
     "business": "Kal Tire",
@@ -473,10 +508,11 @@
     "address": "26670 114 Avenue",
     "postal_code": "T7X6H1",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 53.5645572,
-    "longitude": -113.7714015
+    "longitude": -113.7714015,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -486,10 +522,11 @@
     "address": "1001 Laut Avenue",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 51.4235256,
-    "longitude": -114.0316528
+    "longitude": -114.0316528,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -499,10 +536,11 @@
     "address": "14720 Yellowhead Trail NW",
     "postal_code": "T5L3C5",
     "phone": "",
-    "website": "https://https://kaltire.com",
-    "source_url": "https://https://kaltire.com",
+    "website": "https://kaltire.com",
+    "source_url": "https://kaltire.com",
     "latitude": 53.5825566,
-    "longitude": -113.5748571
+    "longitude": -113.5748571,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -511,11 +549,12 @@
     "province": "BC",
     "address": "1816 Canyon Street",
     "postal_code": "V0B1G5",
-    "phone": "250 428-5396",
+    "phone": "250-428-5396",
     "website": "https://www.kaltire.com/en/locations/?store=069-creston-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=069-creston-store",
     "latitude": 49.0957988,
-    "longitude": -116.503623
+    "longitude": -116.503623,
+    "opening_hours": ""
   },
   {
     "business": "Kal Tire",
@@ -524,11 +563,12 @@
     "province": "ON",
     "address": "1284 Trim Road",
     "postal_code": "K4A3P7",
-    "phone": "343 528-1139",
+    "phone": "343-528-1139",
     "website": "https://www.kaltire.com/en/locations/?store=762-ottawa-store",
     "source_url": "https://www.kaltire.com/en/locations/?store=762-ottawa-store",
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00",
     "latitude": 45.4901063,
-    "longitude": -75.4798689
+    "longitude": -75.4798689,
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00"
   }
 ]

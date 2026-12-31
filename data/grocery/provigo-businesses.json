@@ -6,12 +6,13 @@
     "province": "QC",
     "address": "1275, av. des Canadiens de Montréal, 200",
     "postal_code": "H3B5E8",
-    "phone": "514 934-1261",
+    "phone": "514-934-1261",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7297",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.496439,
-    "longitude": -73.570662
+    "longitude": -73.570662,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -20,12 +21,13 @@
     "province": "QC",
     "address": "1111 boul Jutras Est",
     "postal_code": "G6S1C1",
-    "phone": "819 357-3450",
+    "phone": "819-357-3450",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7034",
     "hours": "CLOSED",
     "latitude": 46.059653,
-    "longitude": -71.926768
+    "longitude": -71.926768,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "Provigo",
@@ -34,12 +36,13 @@
     "province": "QC",
     "address": "1001, boul. de Montarville",
     "postal_code": "J4B5T5",
-    "phone": "450 641-0232",
+    "phone": "450-641-0232",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7115",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.591057,
-    "longitude": -73.434543
+    "longitude": -73.434543,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -48,12 +51,13 @@
     "province": "QC",
     "address": "1150, rue Antoinette Robidoux",
     "postal_code": "J4N1P3",
-    "phone": "450 448-6550",
+    "phone": "450-448-6550",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7198",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.5387,
-    "longitude": -73.4678
+    "longitude": -73.4678,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -62,12 +66,13 @@
     "province": "QC",
     "address": "6485, rue Sherbrooke O",
     "postal_code": "H4B1N3",
-    "phone": "514 488-5521",
+    "phone": "514-488-5521",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/4772",
     "hours": "08:00 AM - 11:00 PM",
     "latitude": 45.4641,
-    "longitude": -73.6287
+    "longitude": -73.6287,
+    "opening_hours": "08:00 AM - 11:00 PM"
   },
   {
     "business": "Provigo",
@@ -76,12 +81,13 @@
     "province": "QC",
     "address": "2386, ch. Lucerne",
     "postal_code": "H3R2J8",
-    "phone": "514 737-4041",
+    "phone": "514-737-4041",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7195",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.507503,
-    "longitude": -73.662027
+    "longitude": -73.662027,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -90,12 +96,13 @@
     "province": "QC",
     "address": "1115, boul. Décarie Ville",
     "postal_code": "H4L3M8",
-    "phone": "514 748-6805",
+    "phone": "514-748-6805",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/5290",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 45.515638,
-    "longitude": -73.683211
+    "longitude": -73.683211,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Provigo",
@@ -104,12 +111,13 @@
     "province": "QC",
     "address": "1350, rue Sherbrooke",
     "postal_code": "J1X2T3",
-    "phone": "819 868-8630",
+    "phone": "819-868-8630",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7599",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.273592,
-    "longitude": -72.133101
+    "longitude": -72.133101,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -118,12 +126,13 @@
     "province": "QC",
     "address": "3421, av. du Parc",
     "postal_code": "H2X2H6",
-    "phone": "514 281-0488",
+    "phone": "514-281-0488",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7907",
     "hours": "08:00 AM - 11:00 PM",
     "latitude": 45.50882,
-    "longitude": -73.57162
+    "longitude": -73.57162,
+    "opening_hours": "08:00 AM - 11:00 PM"
   },
   {
     "business": "Provigo",
@@ -137,7 +146,8 @@
     "source_url": "https://www.provigo.ca/store-locator/details/8403",
     "hours": "8:00 AM - 10:00 PM",
     "latitude": 45.624159,
-    "longitude": -73.623758
+    "longitude": -73.623758,
+    "opening_hours": "8:00 AM - 10:00 PM"
   },
   {
     "business": "Provigo",
@@ -146,12 +156,13 @@
     "province": "QC",
     "address": "1402, rue Roberval",
     "postal_code": "J3V5J2",
-    "phone": "450 653-8776",
+    "phone": "450-653-8776",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7293",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.52792,
-    "longitude": -73.34447
+    "longitude": -73.34447,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -160,12 +171,13 @@
     "province": "QC",
     "address": "2925, Rachel E",
     "postal_code": "H1W3Z8",
-    "phone": "514 528-2919",
+    "phone": "514-528-2919",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/8684",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 45.5438,
-    "longitude": -73.5634
+    "longitude": -73.5634,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Provigo",
@@ -174,12 +186,13 @@
     "province": "QC",
     "address": "16900, rte. Trans-Canada",
     "postal_code": "H9H4M7",
-    "phone": "514 697-0254",
+    "phone": "514-697-0254",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7606",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.4526,
-    "longitude": -73.8541
+    "longitude": -73.8541,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -188,12 +201,13 @@
     "province": "QC",
     "address": "55, boul. Jacques Cartier S",
     "postal_code": "J1J0A4",
-    "phone": "819 347-3360",
+    "phone": "819-347-3360",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7295",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.398857,
-    "longitude": -71.918803
+    "longitude": -71.918803,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -202,12 +216,13 @@
     "province": "QC",
     "address": "7000, rte. 125",
     "postal_code": "J0K3K0",
-    "phone": "450 882-2332",
+    "phone": "450-882-2332",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/8846",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 46.066698,
-    "longitude": -73.879917
+    "longitude": -73.879917,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "Provigo",
@@ -216,12 +231,13 @@
     "province": "QC",
     "address": "42, pl. du Commerce",
     "postal_code": "H3E1J5",
-    "phone": "514 766-9378",
+    "phone": "514-766-9378",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/8807",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.466677,
-    "longitude": -73.54396
+    "longitude": -73.54396,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -230,12 +246,13 @@
     "province": "QC",
     "address": "50, avenue St-Denis",
     "postal_code": "J0R1R4",
-    "phone": "450 227-8910",
+    "phone": "450-227-8910",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7910",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.890439,
-    "longitude": -74.155332
+    "longitude": -74.155332,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -244,12 +261,13 @@
     "province": "QC",
     "address": "375, ch. d'Alymer",
     "postal_code": "J9H1A5",
-    "phone": "819 682-5450",
+    "phone": "819-682-5450",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/7908",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.397879,
-    "longitude": -75.823213
+    "longitude": -75.823213,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Provigo",
@@ -258,11 +276,12 @@
     "province": "QC",
     "address": "5595, av. Monkland",
     "postal_code": "H4A1E1",
-    "phone": "514 482-7273",
+    "phone": "514-482-7273",
     "website": "https://www.provigo.ca",
     "source_url": "https://www.provigo.ca/store-locator/details/8978",
     "hours": "08:00 AM - 11:00 PM",
     "latitude": 45.476386,
-    "longitude": -73.623268
+    "longitude": -73.623268,
+    "opening_hours": "08:00 AM - 11:00 PM"
   }
 ]

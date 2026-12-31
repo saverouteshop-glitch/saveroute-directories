@@ -6,12 +6,13 @@
     "province": "QC",
     "address": "4625 Rue Saint-Antoine Ouest",
     "postal_code": "H4C1E2",
-    "phone": "514 846-4770",
+    "phone": "514-846-4770",
     "website": "https://stores.homedepot.ca/qc/montreal/home-improvement-montreal-qc-7128.html",
     "source_url": "https://stores.homedepot.ca/qc/montreal/home-improvement-montreal-qc-7128.html",
     "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 45.4760804,
-    "longitude": -73.5935115
+    "longitude": -73.5935115,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Home Depot",
@@ -20,12 +21,13 @@
     "province": "BC",
     "address": "2388 Cambie Street",
     "postal_code": "V5Z2T8",
-    "phone": "604 675-1260",
+    "phone": "604-675-1260",
     "website": "https://stores.homedepot.ca/bc/vancouver/home-improvement-vancouver-bc-7259.html",
     "source_url": "https://stores.homedepot.ca/bc/vancouver/home-improvement-vancouver-bc-7259.html",
     "hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-20:00",
     "latitude": 49.2642868,
-    "longitude": -123.114304
+    "longitude": -123.114304,
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -39,7 +41,8 @@
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-17:00",
     "latitude": 45.4055225,
-    "longitude": -74.0362346
+    "longitude": -74.0362346,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-17:00"
   },
   {
     "business": "Home Depot",
@@ -52,7 +55,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 45.4869518,
-    "longitude": -73.4633416
+    "longitude": -73.4633416,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -61,12 +65,13 @@
     "province": "QC",
     "address": "1045 Boulevard du Grand Heron",
     "postal_code": "J7Y3P2",
-    "phone": "450 565-6020",
+    "phone": "450-565-6020",
     "website": "http://www.homedepot.ca",
     "source_url": "http://www.homedepot.ca",
     "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 45.7586785,
-    "longitude": -74.0156851
+    "longitude": -74.0156851,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Home Depot",
@@ -75,12 +80,13 @@
     "province": "QC",
     "address": "1000 Rue Sauve Ouest",
     "postal_code": "H4N3L5",
-    "phone": "514 333-6868",
+    "phone": "514-333-6868",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-18:00",
     "latitude": 45.536932,
-    "longitude": -73.6637708
+    "longitude": -73.6637708,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -89,11 +95,12 @@
     "province": "QC",
     "address": "1355 Boulevard du Plateau-Saint-Joseph",
     "postal_code": "J1L3C5",
-    "phone": "819 348-4481",
+    "phone": "819-348-4481",
     "website": "http://www.homedepot.ca",
     "source_url": "http://www.homedepot.ca",
     "latitude": 45.4205642,
-    "longitude": -71.9686642
+    "longitude": -71.9686642,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -106,7 +113,8 @@
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 44.2428865,
-    "longitude": -76.5662
+    "longitude": -76.5662,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -119,7 +127,8 @@
     "website": "https://www.homedepot.ca/en/home.html",
     "source_url": "https://www.homedepot.ca/en/home.html",
     "latitude": 43.7383535,
-    "longitude": -79.2368385
+    "longitude": -79.2368385,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -132,7 +141,8 @@
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.5690238,
-    "longitude": -79.6328743
+    "longitude": -79.6328743,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -141,11 +151,12 @@
     "province": "ON",
     "address": "193 North Queen Street",
     "postal_code": "M9C4Y1",
-    "phone": "416 626-9800",
+    "phone": "416-626-9800",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.6157795,
-    "longitude": -79.5536403
+    "longitude": -79.5536403,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -154,11 +165,12 @@
     "province": "ON",
     "address": "49 First Gulf Boulevard",
     "postal_code": "",
-    "phone": "905 457-1800",
+    "phone": "905-457-1800",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.6792505,
-    "longitude": -79.7169405
+    "longitude": -79.7169405,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -172,7 +184,8 @@
     "source_url": "http://homedepot.ca",
     "hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
     "latitude": 51.1546462,
-    "longitude": -114.1612202
+    "longitude": -114.1612202,
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -186,7 +199,8 @@
     "source_url": "https://stores.homedepot.ca/on/burlington/home-improvement-burlington-on-7021.html?utm_source=openstreetmaps",
     "hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-20:00",
     "latitude": 43.3556961,
-    "longitude": -79.8065318
+    "longitude": -79.8065318,
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -195,11 +209,12 @@
     "province": "BC",
     "address": "2700 Sweden Way",
     "postal_code": "",
-    "phone": "604 303-9882",
+    "phone": "604-303-9882",
     "website": "https://stores.homedepot.ca/bc/richmond/home-improvement-richmond-bc-7043.html",
     "source_url": "https://stores.homedepot.ca/bc/richmond/home-improvement-richmond-bc-7043.html",
     "latitude": 49.1943036,
-    "longitude": -123.0812954
+    "longitude": -123.0812954,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -208,11 +223,12 @@
     "province": "ON",
     "address": "350 Centennial Parkway North",
     "postal_code": "L8E2X4",
-    "phone": "905 561-9755",
+    "phone": "905-561-9755",
     "website": "https://stores.homedepot.ca/on/hamilton/home-improvement-hamilton-on-7008.html?utm_source=openstreetmaps",
     "source_url": "https://stores.homedepot.ca/on/hamilton/home-improvement-hamilton-on-7008.html?utm_source=openstreetmaps",
     "latitude": 43.2396224,
-    "longitude": -79.757334
+    "longitude": -79.757334,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -221,12 +237,13 @@
     "province": "MB",
     "address": "1645 Kenaston Boulevard",
     "postal_code": "R3P2M4",
-    "phone": "204 928-7110",
+    "phone": "204-928-7110",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 07:00-09:00; Sa 07:00-20:00; Su 08:00-20:00",
     "latitude": 49.8248631,
-    "longitude": -97.2005238
+    "longitude": -97.2005238,
+    "opening_hours": "Mo-Fr 07:00-09:00; Sa 07:00-20:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -239,7 +256,8 @@
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.7627835,
-    "longitude": -79.298223
+    "longitude": -79.298223,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -252,7 +270,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 53.536894,
-    "longitude": -113.621177
+    "longitude": -113.621177,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -261,12 +280,13 @@
     "province": "AB",
     "address": "6500 Macleod Trail SW",
     "postal_code": "T2H0K6",
-    "phone": "403 258-3800",
+    "phone": "403-258-3800",
     "website": "https://stores.homedepot.ca/ab/calgary/home-improvement-calgary-ab-7063.html",
     "source_url": "https://stores.homedepot.ca/ab/calgary/home-improvement-calgary-ab-7063.html",
     "hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-20:00",
     "latitude": 50.9959956,
-    "longitude": -114.0686886
+    "longitude": -114.0686886,
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -275,11 +295,12 @@
     "province": "AB",
     "address": "13360 137 Avenue NW",
     "postal_code": "T5L5C7",
-    "phone": "587 392-4843",
+    "phone": "587-392-4843",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 53.601746,
-    "longitude": -113.5519293
+    "longitude": -113.5519293,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -292,7 +313,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 46.115519,
-    "longitude": -64.8252675
+    "longitude": -64.8252675,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -301,12 +323,13 @@
     "province": "AB",
     "address": "2925 Main Street SW",
     "postal_code": "T4B3G5",
-    "phone": "403 945-3865",
+    "phone": "403-945-3865",
     "website": "https://stores.homedepot.ca/ab/airdrie/home-improvement-airdrie-ab-7254.html",
     "source_url": "https://stores.homedepot.ca/ab/airdrie/home-improvement-airdrie-ab-7254.html",
     "hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
     "latitude": 51.2605211,
-    "longitude": -114.0066966
+    "longitude": -114.0066966,
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -320,7 +343,8 @@
     "source_url": "https://stores.homedepot.ca/ab/calgary/home-improvement-calgary-ab-7067.html",
     "hours": "Tu-Sa 07:00-21:00; Su 07:00-20:00; Mo 07:00-18:00",
     "latitude": 50.8967477,
-    "longitude": -114.0597681
+    "longitude": -114.0597681,
+    "opening_hours": "Tu-Sa 07:00-21:00; Su 07:00-20:00; Mo 07:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -329,12 +353,13 @@
     "province": "BC",
     "address": "1020 Hillside Drive",
     "postal_code": "V2C2S5",
-    "phone": "250 371-4300",
+    "phone": "250-371-4300",
     "website": "https://stores.homedepot.ca/bc/kamloops/home-improvement-kamloops-bc-7144.html",
     "source_url": "https://stores.homedepot.ca/bc/kamloops/home-improvement-kamloops-bc-7144.html",
     "hours": "Su 08:00-20:00; Mo 07:00-20:00; Tu-Sa 07:00-21:00",
     "latitude": 50.6671939,
-    "longitude": -120.3741682
+    "longitude": -120.3741682,
+    "opening_hours": "Su 08:00-20:00; Mo 07:00-20:00; Tu-Sa 07:00-21:00"
   },
   {
     "business": "Home Depot",
@@ -343,12 +368,13 @@
     "province": "ON",
     "address": "50 Red Maple Road",
     "postal_code": "L4B4K1",
-    "phone": "905 763-2311",
+    "phone": "905-763-2311",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "hours": "Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 08:00-20:00",
     "latitude": 43.840871,
-    "longitude": -79.4239154
+    "longitude": -79.4239154,
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -362,7 +388,8 @@
     "source_url": "https://stores.homedepot.ca/bc/vancouver/home-improvement-vancouver-bc-7042.html",
     "hours": "Mo-Fr 06:00-21:00; Sa 07:00-19:00; Su 08:00-18:00",
     "latitude": 49.2688152,
-    "longitude": -123.0835148
+    "longitude": -123.0835148,
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-19:00; Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -376,7 +403,8 @@
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su 08:00-18:00",
     "latitude": 53.4803212,
-    "longitude": -113.3700562
+    "longitude": -113.3700562,
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -390,7 +418,8 @@
     "source_url": "www.homedepot.ca",
     "hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00",
     "latitude": 49.0477939,
-    "longitude": -122.7805735
+    "longitude": -122.7805735,
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -399,12 +428,13 @@
     "province": "ON",
     "address": "100 Gateway Park Drive",
     "postal_code": "N2P2J4",
-    "phone": "519 650-3900",
+    "phone": "519-650-3900",
     "website": "https://www.homedepot.ca/en/home.html",
     "source_url": "https://www.homedepot.ca/en/home.html",
     "hours": "Mo-Fr 07:00-22:00; Sa 07:00-19:00; Su 08:00-18:00",
     "latitude": 43.4075587,
-    "longitude": -80.3881974
+    "longitude": -80.3881974,
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-19:00; Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -413,11 +443,12 @@
     "province": "MB",
     "address": "845 Leila Avenue",
     "postal_code": "R2V3J7",
-    "phone": "204 336-5530",
+    "phone": "204-336-5530",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 49.9542284,
-    "longitude": -97.144515
+    "longitude": -97.144515,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -426,12 +457,13 @@
     "province": "BC",
     "address": "7350 Scott Road",
     "postal_code": "V3W3M9",
-    "phone": "604 590-3546",
+    "phone": "604-590-3546",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 08:00-20:00",
     "latitude": 49.1363993,
-    "longitude": -122.8873497
+    "longitude": -122.8873497,
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -444,7 +476,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 44.5735916,
-    "longitude": -80.908935
+    "longitude": -80.908935,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -453,11 +486,12 @@
     "province": "ON",
     "address": "20 Ymca Drive",
     "postal_code": "L2N7R6",
-    "phone": "905 937-5900",
+    "phone": "905-937-5900",
     "website": "https://www.homedepot.com/l/St-Catharines/ON/St-Catharines/L2N-7R6/7023",
     "source_url": "https://www.homedepot.com/l/St-Catharines/ON/St-Catharines/L2N-7R6/7023",
     "latitude": 43.1799609,
-    "longitude": -79.2475152
+    "longitude": -79.2475152,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -470,7 +504,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 46.7304236,
-    "longitude": -71.2775606
+    "longitude": -71.2775606,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -479,12 +514,13 @@
     "province": "ON",
     "address": "10 Barrie View Drive",
     "postal_code": "L4N6A7",
-    "phone": "705 733-2800",
+    "phone": "705-733-2800",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00",
     "latitude": 44.3399678,
-    "longitude": -79.6875083
+    "longitude": -79.6875083,
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -493,12 +529,13 @@
     "province": "ON",
     "address": "3225 Monarch Drive",
     "postal_code": "L3V7Z4",
-    "phone": "705 327-6500",
+    "phone": "705-327-6500",
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 07:00-22:00; Sa 07:00-19:00; Su 08:00-20:00",
     "latitude": 44.6078264,
-    "longitude": -79.4519168
+    "longitude": -79.4519168,
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-19:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -512,7 +549,8 @@
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Fr 07:00-21:00, Sa 07:00-20:00, Su 08:00-18:00",
     "latitude": 52.2365384,
-    "longitude": -113.8157798
+    "longitude": -113.8157798,
+    "opening_hours": "Mo-Fr 07:00-21:00, Sa 07:00-20:00, Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -521,11 +559,12 @@
     "province": "ON",
     "address": "63 Woodlawn Road West",
     "postal_code": "N1H1G8",
-    "phone": "519 780-3400",
+    "phone": "519-780-3400",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.562349,
-    "longitude": -80.2837383
+    "longitude": -80.2837383,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -534,12 +573,13 @@
     "province": "AB",
     "address": "7705 Ray Nelson Drive",
     "postal_code": "T9V0X9",
-    "phone": "780 870-9420",
+    "phone": "780-870-9420",
     "website": "https://www.homedepot.ca/en/home.html",
     "source_url": "https://www.homedepot.ca/en/home.html",
     "hours": "Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su 08:00-18:00",
     "latitude": 53.2758774,
-    "longitude": -110.0584606
+    "longitude": -110.0584606,
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su 08:00-18:00"
   },
   {
     "business": "Home Depot",
@@ -552,7 +592,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 53.5423179,
-    "longitude": -113.9292121
+    "longitude": -113.9292121,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -561,11 +602,12 @@
     "province": "ON",
     "address": "12760 Highway 50",
     "postal_code": "L7E4G1",
-    "phone": "905 951-4100",
+    "phone": "905-951-4100",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "latitude": 43.8613763,
-    "longitude": -79.717879
+    "longitude": -79.717879,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -578,7 +620,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 45.0387422,
-    "longitude": -74.7584425
+    "longitude": -74.7584425,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -587,12 +630,13 @@
     "province": "ON",
     "address": "9515 Mississauga Road",
     "postal_code": "L6X0B3",
-    "phone": "905 453-3900",
+    "phone": "905-453-3900",
     "website": "http://www.homedepot.ca/",
     "source_url": "http://www.homedepot.ca/",
     "hours": "Mo-Fr 06:00-22:00; Sa 07:00-20:00; Su 08:00-20:00",
     "latitude": 43.65907,
-    "longitude": -79.8150675
+    "longitude": -79.8150675,
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-20:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -606,7 +650,8 @@
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00",
     "latitude": 44.6564398,
-    "longitude": -63.6717626
+    "longitude": -63.6717626,
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -619,7 +664,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 44.6955928,
-    "longitude": -63.5653796
+    "longitude": -63.5653796,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -628,12 +674,13 @@
     "province": "AB",
     "address": "2020 101 Street NW",
     "postal_code": "T6N1J2",
-    "phone": "780 433-6500",
+    "phone": "780-433-6500",
     "website": "https://stores.homedepot.ca/ab/edmonton/home-improvement-edmonton-ab-7065.html",
     "source_url": "https://stores.homedepot.ca/ab/edmonton/home-improvement-edmonton-ab-7065.html",
     "hours": "Mo-Fr 07:00-22:00; Sa 07:00-21:00; Su 08:00-20:00",
     "latitude": 53.4501122,
-    "longitude": -113.4902996
+    "longitude": -113.4902996,
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-21:00; Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -642,12 +689,13 @@
     "province": "ON",
     "address": "55 Cityview Boulevard",
     "postal_code": "L4H4E8",
-    "phone": "905 303-2323",
+    "phone": "905-303-2323",
     "website": "https://stores.homedepot.ca/on/vaughan/home-improvement-vaughan-on-7253.html",
     "source_url": "https://stores.homedepot.ca/on/vaughan/home-improvement-vaughan-on-7253.html",
     "hours": "Mo-Fr 06:00-21:00,Sa 07:00-20:00,Su 08:00-20:00",
     "latitude": 43.8481008,
-    "longitude": -79.5523821
+    "longitude": -79.5523821,
+    "opening_hours": "Mo-Fr 06:00-21:00,Sa 07:00-20:00,Su 08:00-20:00"
   },
   {
     "business": "Home Depot",
@@ -656,11 +704,12 @@
     "province": "ON",
     "address": "1925 Division Road",
     "postal_code": "N8W1Z7",
-    "phone": "519 967-3700",
+    "phone": "519-967-3700",
     "website": "https://www.homedepot.com/l/Windsor/ON/Windsor/N8W-1Z7/7228",
     "source_url": "https://www.homedepot.com/l/Windsor/ON/Windsor/N8W-1Z7/7228",
     "latitude": 42.2609494,
-    "longitude": -82.973499
+    "longitude": -82.973499,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -669,12 +718,13 @@
     "province": "ON",
     "address": "6630 Tecumseh Road East",
     "postal_code": "N8T1E6",
-    "phone": "519 974-5420",
+    "phone": "519-974-5420",
     "website": "https://www.homedepot.com/l/Windsor-East/ON/Windsor/N8T-1E6/7184",
     "source_url": "https://www.homedepot.com/l/Windsor-East/ON/Windsor/N8T-1E6/7184",
     "hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 08:00-20:00; PH off",
     "latitude": 42.3137252,
-    "longitude": -82.9470994
+    "longitude": -82.9470994,
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 08:00-20:00; PH off"
   },
   {
     "business": "Home Depot",
@@ -687,7 +737,8 @@
     "website": "https://www.homedepot.ca",
     "source_url": "https://www.homedepot.ca",
     "latitude": 50.70379,
-    "longitude": -113.949989
+    "longitude": -113.949989,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -700,7 +751,8 @@
     "website": "http://www.homedepot.ca",
     "source_url": "http://www.homedepot.ca",
     "latitude": 51.0674368,
-    "longitude": -114.1049459
+    "longitude": -114.1049459,
+    "opening_hours": ""
   },
   {
     "business": "Home Depot",
@@ -714,6 +766,7 @@
     "source_url": "https://www.homedepot.ca",
     "hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00; PH 07:00-18:00",
     "latitude": 53.5619018,
-    "longitude": -113.5541724
+    "longitude": -113.5541724,
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00; PH 07:00-18:00"
   }
 ]

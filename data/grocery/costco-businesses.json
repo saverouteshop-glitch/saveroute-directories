@@ -9,7 +9,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/338817886",
     "latitude": 45.4347419,
-    "longitude": -73.4793632
+    "longitude": -73.4793632,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/1504559495",
     "latitude": 49.2787678,
-    "longitude": -123.109262
+    "longitude": -123.109262,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -30,10 +32,11 @@
     "province": "QC",
     "address": "22400 Chemin Dumberry",
     "postal_code": "J7V0M8",
-    "phone": "450 510-8967",
+    "phone": "450-510-8967",
     "source_url": "https://www.openstreetmap.org/node/3865962635",
     "latitude": 45.4149656,
-    "longitude": -74.0383515
+    "longitude": -74.0383515,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "605 Expo Boulevard",
     "postal_code": "V6B1V4",
-    "phone": "604 622-5050",
+    "phone": "604-622-5050",
     "source_url": "https://www.costco.ca/warehouse-locations/vancouver-bc-vancouver-bc-552.html",
     "latitude": 49.278777,
-    "longitude": -123.109564
+    "longitude": -123.109564,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -57,7 +61,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/terrebonne-qc-525.html",
     "latitude": 45.7212061,
-    "longitude": -73.5064652
+    "longitude": -73.5064652,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7343578798",
     "latitude": 44.2602234,
-    "longitude": -76.5609905
+    "longitude": -76.5609905,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/7369433854",
     "latitude": 44.2722153,
-    "longitude": -78.339487
+    "longitude": -78.339487,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/boisbriand-qc-546.html",
     "latitude": 45.6316646,
-    "longitude": -73.8499215
+    "longitude": -73.8499215,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -105,7 +113,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/marche-central-montreal-qc-527.html",
     "latitude": 45.5357575,
-    "longitude": -73.660301
+    "longitude": -73.660301,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -117,7 +126,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/drummondville-qc-1127.html",
     "latitude": 45.9076456,
-    "longitude": -72.5163912
+    "longitude": -72.5163912,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/candiac-qc-556.html",
     "latitude": 45.3709395,
-    "longitude": -73.5169122
+    "longitude": -73.5169122,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -141,7 +152,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/niagara-falls-on-1414.html",
     "latitude": 43.0663212,
-    "longitude": -79.1276705
+    "longitude": -79.1276705,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -150,10 +162,11 @@
     "province": "QC",
     "address": "3800 Boulevard de Monseigneur-Fortier",
     "postal_code": "J1L0J6",
-    "phone": "873 500-5544",
+    "phone": "873-500-5544",
     "source_url": "https://www.costco.ca/warehouse-locations/sherbrooke-qc-1367.html",
     "latitude": 45.4230946,
-    "longitude": -71.9617706
+    "longitude": -71.9617706,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://www.costcobusinesscentre.ca/warehouse-locations/anjou-qc-1446.html",
     "latitude": 45.6091832,
-    "longitude": -73.5852213
+    "longitude": -73.5852213,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -174,10 +188,11 @@
     "province": "QC",
     "address": "5025 Boulevard Cousineau",
     "postal_code": "J3Y3K7",
-    "phone": "438 469-5703",
+    "phone": "438-469-5703",
     "source_url": "https://www.costco.ca/warehouse-locations/st-hubert-centre-d-affaires-saint-hubert-qc-801.html",
     "latitude": 45.5053224,
-    "longitude": -73.4313795
+    "longitude": -73.4313795,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -189,7 +204,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12718091558",
     "latitude": 50.6544722,
-    "longitude": -120.388908
+    "longitude": -120.388908,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -201,7 +217,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/12718551158",
     "latitude": 46.7808126,
-    "longitude": -71.3280539
+    "longitude": -71.3280539,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -210,10 +227,11 @@
     "province": "QC",
     "address": "1000 Boulevard Saint-Bruno",
     "postal_code": "",
-    "phone": "579 314-0046",
+    "phone": "579-314-0046",
     "source_url": "https://www.costco.ca/warehouse-locations/saint-hubert-saint-bruno-qc-1359.html",
     "latitude": 45.5016851,
-    "longitude": -73.3819517
+    "longitude": -73.3819517,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -222,10 +240,11 @@
     "province": "QC",
     "address": "9401 Boulevard des Sciences",
     "postal_code": "H1J0A6",
-    "phone": "514 493-4814",
+    "phone": "514-493-4814",
     "source_url": "https://www.costco.ca/warehouse-locations/anjou-qc-1446.html",
     "latitude": 45.622981,
-    "longitude": -73.5578526
+    "longitude": -73.5578526,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -234,10 +253,11 @@
     "province": "QC",
     "address": "3000 Boulevard des Récollets",
     "postal_code": "G9A6J2",
-    "phone": "819 693-5758",
+    "phone": "819-693-5758",
     "source_url": "https://www.costco.ca/warehouse-locations/trois-rivieres-trois-rivieres-qc-518.html",
     "latitude": 46.3300637,
-    "longitude": -72.5703845
+    "longitude": -72.5703845,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -246,10 +266,11 @@
     "province": "QC",
     "address": "300 Rue Bridge",
     "postal_code": "H3K2C3",
-    "phone": "514 938-5170",
+    "phone": "514-938-5170",
     "source_url": "https://www.costco.ca/warehouse-locations/montreal-qc-515.html",
     "latitude": 45.4859602,
-    "longitude": -73.5527042
+    "longitude": -73.5527042,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -261,7 +282,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/st-jerome-saint-jerome-qc-529.html",
     "latitude": 45.7651458,
-    "longitude": -74.0188935
+    "longitude": -74.0188935,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -273,7 +295,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/chicoutimi-qc-536.html",
     "latitude": 48.3832817,
-    "longitude": -71.0843258
+    "longitude": -71.0843258,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -285,7 +308,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/14044987827",
     "latitude": 43.8646607,
-    "longitude": -79.0192355
+    "longitude": -79.0192355,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -294,10 +318,11 @@
     "province": "QC",
     "address": "999 Rue du Marais",
     "postal_code": "",
-    "phone": "418 317-7082",
+    "phone": "418-317-7082",
     "source_url": "https://www.openstreetmap.org/node/14158744936",
     "latitude": 46.8244402,
-    "longitude": -71.2895513
+    "longitude": -71.2895513,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -306,10 +331,11 @@
     "province": "ON",
     "address": "1849 Merivale Road",
     "postal_code": "K2G1E3",
-    "phone": "613 727-4786",
+    "phone": "613-727-4786",
     "source_url": "https://www.costco.ca/warehouse-locations/nepean-on-540.html",
     "latitude": 45.3378307,
-    "longitude": -75.7222842
+    "longitude": -75.7222842,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -318,10 +344,11 @@
     "province": "ON",
     "address": "639 Wonderland Road North",
     "postal_code": "N6H4L1",
-    "phone": "519 474-5301",
+    "phone": "519-474-5301",
     "source_url": "https://www.costco.ca/warehouse-locations/n-london-london-on-530.html",
     "latitude": 42.9870775,
-    "longitude": -81.2922003
+    "longitude": -81.2922003,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/burlington-on-burlington-on-253.html",
     "latitude": 43.3442783,
-    "longitude": -79.8214057
+    "longitude": -79.8214057,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -342,10 +370,11 @@
     "province": "MB",
     "address": "1315 St. James Street",
     "postal_code": "",
-    "phone": "431 317-9645",
+    "phone": "431-317-9645",
     "source_url": "https://www.costco.ca/w/-/mb/winnipeg/bd/1768",
     "latitude": 49.9034386,
-    "longitude": -97.1985693
+    "longitude": -97.1985693,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -354,10 +383,11 @@
     "province": "ON",
     "address": "100 Billy Bishop Way",
     "postal_code": "M3K2C8",
-    "phone": "416 635-8175",
+    "phone": "416-635-8175",
     "source_url": "https://www.costco.ca/warehouse-locations/downsview-north-york-on-535.html",
     "latitude": 43.7310205,
-    "longitude": -79.45582
+    "longitude": -79.45582,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -369,7 +399,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/n-mississauga-mississauga-on-526.html",
     "latitude": 43.6122437,
-    "longitude": -79.6904791
+    "longitude": -79.6904791,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -381,7 +412,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/brampton-on-162.html",
     "latitude": 43.6832638,
-    "longitude": -79.7122464
+    "longitude": -79.7122464,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -393,7 +425,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/33713112",
     "latitude": 43.5985659,
-    "longitude": -79.7903693
+    "longitude": -79.7903693,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -402,10 +435,11 @@
     "province": "ON",
     "address": "1411 Warden Avenue",
     "postal_code": "M1R2S3",
-    "phone": "416 288-0033",
+    "phone": "416-288-0033",
     "source_url": "https://www.costco.ca/warehouse-locations/scarborough-on-scarborough-on-537.html",
     "latitude": 43.7593405,
-    "longitude": -79.297834
+    "longitude": -79.297834,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -414,10 +448,11 @@
     "province": "BC",
     "address": "9151 Bridgeport Road",
     "postal_code": "V6X3L9",
-    "phone": "604 270-3647",
+    "phone": "604-270-3647",
     "source_url": "https://www.costco.ca/warehouse-locations/richmond-bc-richmond-bc-54.html",
     "latitude": 49.1930233,
-    "longitude": -123.1216041
+    "longitude": -123.1216041,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -429,7 +464,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/markham-on-151.html",
     "latitude": 43.8456818,
-    "longitude": -79.3535446
+    "longitude": -79.3535446,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -441,7 +477,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/vaughan-woodbridge-on-547.html",
     "latitude": 43.785624,
-    "longitude": -79.5415761
+    "longitude": -79.5415761,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -450,10 +487,11 @@
     "province": "MB",
     "address": "2365 McGillivray Boulevard",
     "postal_code": "R3Y0A1",
-    "phone": "204 487-5100",
+    "phone": "204-487-5100",
     "source_url": "https://www.costco.ca/warehouse-locations/s-winnipeg-winnipeg-mb-549.html",
     "latitude": 49.8197258,
-    "longitude": -97.2086511
+    "longitude": -97.2086511,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -465,7 +503,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/s-edmonton-edmonton-ab-258.html",
     "latitude": 53.4557452,
-    "longitude": -113.469726
+    "longitude": -113.469726,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -474,10 +513,11 @@
     "province": "ON",
     "address": "4438 King Street East",
     "postal_code": "N2G3W6",
-    "phone": "519 650-3330",
+    "phone": "519-650-3330",
     "source_url": "https://www.costco.ca/warehouse-locations/kitchener-on-512.html",
     "latitude": 43.4073017,
-    "longitude": -80.3914482
+    "longitude": -80.3914482,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -486,10 +526,11 @@
     "province": "BC",
     "address": "4500 Still Creek Drive",
     "postal_code": "V5C0E5",
-    "phone": "604 435-6695",
+    "phone": "604-435-6695",
     "source_url": "https://www.costco.ca/warehouse-locations/willingdon-burnaby-bc-548.html",
     "latitude": 49.2602596,
-    "longitude": -122.9991987
+    "longitude": -122.9991987,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -498,10 +539,11 @@
     "province": "BC",
     "address": "2370 Ottawa Street",
     "postal_code": "V3B7Z1",
-    "phone": "604 552-2228",
+    "phone": "604-552-2228",
     "source_url": "https://www.costco.ca/warehouse-locations/port-coquitlam-bc-255.html",
     "latitude": 49.2555252,
-    "longitude": -122.7447458
+    "longitude": -122.7447458,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -510,10 +552,11 @@
     "province": "BC",
     "address": "3550 Brighton Avenue",
     "postal_code": "V5A4W3",
-    "phone": "604 420-2668",
+    "phone": "604-420-2668",
     "source_url": "https://www.costco.ca/warehouse-locations/burnaby-bc-51.html",
     "latitude": 49.2513549,
-    "longitude": -122.9171863
+    "longitude": -122.9171863,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -522,10 +565,11 @@
     "province": "ON",
     "address": "41 Mapleview Drive East",
     "postal_code": "L4N9A9",
-    "phone": "705 728-2350",
+    "phone": "705-728-2350",
     "source_url": "https://www.costco.ca/warehouse-locations/barrie-on-252.html",
     "latitude": 44.3341064,
-    "longitude": -79.6822046
+    "longitude": -79.6822046,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -537,7 +581,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/n-calgary-calgary-ab-56.html",
     "latitude": 51.0793152,
-    "longitude": -113.9906196
+    "longitude": -113.9906196,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -546,10 +591,11 @@
     "province": "QC",
     "address": "1100 Boulevard Maloney Ouest",
     "postal_code": "J8T6G3",
-    "phone": "819 246-4005",
+    "phone": "819-246-4005",
     "source_url": "https://www.costco.ca/w/-/qc/gatineau/542?langId=-25",
     "latitude": 45.474647,
-    "longitude": -75.7000694
+    "longitude": -75.7000694,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -561,7 +607,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/sudbury-on-257.html",
     "latitude": 46.5033412,
-    "longitude": -80.9462463
+    "longitude": -80.9462463,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -570,10 +617,11 @@
     "province": "AB",
     "address": "3200 Mayor Magrath Drive S",
     "postal_code": "T1K6Y6",
-    "phone": "403 320-8917",
+    "phone": "403-320-8917",
     "source_url": "https://www.costco.ca/warehouse-locations/lethbridge-ab-160.html",
     "latitude": 49.6599331,
-    "longitude": -112.7959462
+    "longitude": -112.7959462,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -585,7 +633,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/s-calgary-calgary-ab-251.html",
     "latitude": 50.9896444,
-    "longitude": -114.0463028
+    "longitude": -114.0463028,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -597,7 +646,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/quebec-qc-503.html",
     "latitude": 46.8398605,
-    "longitude": -71.2697792
+    "longitude": -71.2697792,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -606,10 +656,11 @@
     "province": "BC",
     "address": "1085 Tanaka Court",
     "postal_code": "V3M0G2",
-    "phone": "778 727-4008",
+    "phone": "778-727-4008",
     "source_url": "https://www.openstreetmap.org/way/136961700",
     "latitude": 49.1885299,
-    "longitude": -122.9524244
+    "longitude": -122.9524244,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -621,7 +672,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/rocky-view-rocky-view-county-ab-1076.html",
     "latitude": 51.2112103,
-    "longitude": -113.9832671
+    "longitude": -113.9832671,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -630,10 +682,11 @@
     "province": "ON",
     "address": "18182 Yonge Street East",
     "postal_code": "L9N0J3",
-    "phone": "289 319-4556",
+    "phone": "289-319-4556",
     "source_url": "https://www.costco.ca/w/-/on/east-gwillimbury/bd/1668",
     "latitude": 44.0710589,
-    "longitude": -79.489921
+    "longitude": -79.489921,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -645,7 +698,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/nanaimo-bc-155.html",
     "latitude": 49.2373324,
-    "longitude": -124.0439266
+    "longitude": -124.0439266,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -654,10 +708,11 @@
     "province": "NS",
     "address": "137 Countryview Drive",
     "postal_code": "B3B0E7",
-    "phone": "902 481-7635",
+    "phone": "902-481-7635",
     "source_url": "https://www.costco.ca/warehouse-locations/dartmouth-ns-551.html",
     "latitude": 44.7053173,
-    "longitude": -63.5667081
+    "longitude": -63.5667081,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -669,7 +724,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/oshawa-on-1128.html",
     "latitude": 43.9026714,
-    "longitude": -78.8578759
+    "longitude": -78.8578759,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -678,10 +734,11 @@
     "province": "BC",
     "address": "7423 King George Boulevard",
     "postal_code": "V3W5A8",
-    "phone": "604 596-7435",
+    "phone": "604-596-7435",
     "source_url": "https://www.costco.ca/warehouse-locations/surrey-bc-55.html",
     "latitude": 49.1381833,
-    "longitude": -122.8472279
+    "longitude": -122.8472279,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -690,10 +747,11 @@
     "province": "AB",
     "address": "9901 116 Street",
     "postal_code": "T8V5W3",
-    "phone": "780 538-2788",
+    "phone": "780-538-2788",
     "source_url": "https://www.costco.ca/warehouse-locations/grande-prairie-AB-254.html",
     "latitude": 55.1688444,
-    "longitude": -118.8440483
+    "longitude": -118.8440483,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -705,7 +763,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/c-mississauga-mississauga-on-1169.html",
     "latitude": 43.6103361,
-    "longitude": -79.5758389
+    "longitude": -79.5758389,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -714,10 +773,11 @@
     "province": "BC",
     "address": "2555 Range Road",
     "postal_code": "V2N4G8",
-    "phone": "250 561-0784",
+    "phone": "250-561-0784",
     "source_url": "https://www.costco.ca/warehouse-locations/prince-george-bc-158.html",
     "latitude": 53.8839035,
-    "longitude": -122.771896
+    "longitude": -122.771896,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -726,10 +786,11 @@
     "province": "AB",
     "address": "7259 Winterburn Rd",
     "postal_code": "T5T4K2",
-    "phone": "780 341-2800",
+    "phone": "780-341-2800",
     "source_url": "https://www.costco.ca/warehouse-locations/w-edmonton-edmonton-ab-1112.html",
     "latitude": 53.5095249,
-    "longitude": -113.6848502
+    "longitude": -113.6848502,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -741,7 +802,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/red-deer-ab-164.html",
     "latitude": 52.2130627,
-    "longitude": -113.8194304
+    "longitude": -113.8194304,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -753,7 +815,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/levis-qc-1186.html",
     "latitude": 46.7300399,
-    "longitude": -71.2631371
+    "longitude": -71.2631371,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -765,7 +828,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/guelph-on-1168.html",
     "latitude": 43.5225293,
-    "longitude": -80.294904
+    "longitude": -80.294904,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -774,10 +838,11 @@
     "province": "ON",
     "address": "930 Erb Street West",
     "postal_code": "N2J3Z4",
-    "phone": "226 215-1150",
+    "phone": "226-215-1150",
     "source_url": "https://www.costco.ca/warehouse-locations/waterloo-on-1248.html",
     "latitude": 43.4455319,
-    "longitude": -80.5803605
+    "longitude": -80.5803605,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -786,10 +851,11 @@
     "province": "AB",
     "address": "11588 Sarcee Trail NW",
     "postal_code": "T3R0A1",
-    "phone": "403 516-3701",
+    "phone": "403-516-3701",
     "source_url": "https://www.costco.ca/warehouse-locations/nw-calgary-calgary-ab-543.html",
     "latitude": 51.1547828,
-    "longitude": -114.1553186
+    "longitude": -114.1553186,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -798,10 +864,11 @@
     "province": "AB",
     "address": "75 East Hills Boulevard SE",
     "postal_code": "T2A6J8",
-    "phone": "587 470-4490",
+    "phone": "587-470-4490",
     "source_url": "https://www.costco.ca/warehouse-locations/e-calgary-calgary-ab-1217.html",
     "latitude": 51.043312,
-    "longitude": -113.917452
+    "longitude": -113.917452,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -810,10 +877,11 @@
     "province": "ON",
     "address": "625 University Avenue",
     "postal_code": "L3V8K8",
-    "phone": "705 418-1706",
+    "phone": "705-418-1706",
     "source_url": "https://www.costco.ca/warehouse-locations/orillia-on-1265.html",
     "latitude": 44.5947984,
-    "longitude": -79.4525911
+    "longitude": -79.4525911,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -822,10 +890,11 @@
     "province": "ON",
     "address": "55 New Huntington Road",
     "postal_code": "L4H0S8",
-    "phone": "289 459-0921",
+    "phone": "289-459-0921",
     "source_url": "https://www.costco.ca/warehouse-locations/nw-vaughan-woodbridge-on-1261.html",
     "latitude": 43.7700454,
-    "longitude": -79.6384604
+    "longitude": -79.6384604,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -837,7 +906,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/medicine-hat-ab-593.html",
     "latitude": 50.0642338,
-    "longitude": -110.7422536
+    "longitude": -110.7422536,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -849,7 +919,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/s-saskatoon-saskatoon-sk-1234.html",
     "latitude": 52.0912018,
-    "longitude": -106.5287904
+    "longitude": -106.5287904,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -858,10 +929,11 @@
     "province": "SK",
     "address": "115 Marquis Drive",
     "postal_code": "S7R1C7",
-    "phone": "306 933-4262",
+    "phone": "306-933-4262",
     "source_url": "https://www.costco.ca/warehouse-locations/saskatoon-sk-152.html",
     "latitude": 52.1939266,
-    "longitude": -106.676015
+    "longitude": -106.676015,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -870,10 +942,11 @@
     "province": "SK",
     "address": "2110 Anaquod Road",
     "postal_code": "S4V3T7",
-    "phone": "306 271-0912",
+    "phone": "306-271-0912",
     "source_url": "https://www.costco.ca/warehouse-locations/regina-sk-1296.html",
     "latitude": 50.4434918,
-    "longitude": -104.5076214
+    "longitude": -104.5076214,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -882,10 +955,11 @@
     "province": "AB",
     "address": "2584 46 Avenue East",
     "postal_code": "T9E1K2",
-    "phone": "825 319-2061",
+    "phone": "825-319-2061",
     "source_url": "https://www.costco.ca/warehouse-locations/nisku-edmonton-international-airport-ab-1270.html",
     "latitude": 53.3074913,
-    "longitude": -113.5578671
+    "longitude": -113.5578671,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -894,10 +968,11 @@
     "province": "AB",
     "address": "10310 186 Street NW",
     "postal_code": "T5S2X6",
-    "phone": "825 525-5771",
+    "phone": "825-525-5771",
     "source_url": "https://www.costcobusinesscentre.ca/",
     "latitude": 53.5457125,
-    "longitude": -113.6489305
+    "longitude": -113.6489305,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/n-oshawa-oshawa-on-1591.html",
     "latitude": 43.9649615,
-    "longitude": -78.8987968
+    "longitude": -78.8987968,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -921,7 +997,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1312130953",
     "latitude": 48.45274,
-    "longitude": -68.4898062
+    "longitude": -68.4898062,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -933,7 +1010,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/nw-toronto-etobicoke-on-1655.html",
     "latitude": 43.7122642,
-    "longitude": -79.5551697
+    "longitude": -79.5551697,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -945,7 +1023,8 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/brantford-on-1669.html",
     "latitude": 43.1674594,
-    "longitude": -80.2395204
+    "longitude": -80.2395204,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -957,7 +1036,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1586200893",
     "latitude": 53.612027,
-    "longitude": -113.3974205
+    "longitude": -113.3974205,
+    "opening_hours": ""
   },
   {
     "business": "Costco",
@@ -969,6 +1049,7 @@
     "phone": "",
     "source_url": "https://www.costco.ca/warehouse-locations/s-london-london-on-1619.html",
     "latitude": 42.9158015,
-    "longitude": -81.2131924
+    "longitude": -81.2131924,
+    "opening_hours": ""
   }
 ]

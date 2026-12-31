@@ -5,12 +5,13 @@
     "city": "Kingston",
     "province": "ON",
     "address": "770 Gardiners Road",
-    "postal_code": "",
+    "postal_code": "K7M3X9",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 44.2503441,
-    "longitude": -76.5659944
+    "longitude": -76.5659944,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -19,12 +20,13 @@
     "province": "ON",
     "address": "1555 The Queensway",
     "postal_code": "M8Z1T8",
-    "phone": "416 201-9630",
+    "phone": "416-201-9630",
     "website": "https://www.thebrick.com/pages/store-etobicoke-mattress-store",
     "source_url": "https://www.thebrick.com/pages/store-etobicoke-mattress-store",
     "hours": "Mo-Sa 10:00-21:00; Su 11:00-17:00",
     "latitude": 43.6178425,
-    "longitude": -79.5389343
+    "longitude": -79.5389343,
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-17:00"
   },
   {
     "business": "The Brick",
@@ -33,11 +35,12 @@
     "province": "ON",
     "address": "1267 Barton Street East",
     "postal_code": "L8H2V4",
-    "phone": "289 391-0075",
+    "phone": "289-391-0075",
     "website": "https://www.thebrick.com/pages/store-hamilton-east/?utm_source=openstreetmaps&utm_medium=organic&utm_campaign=GMB-store-hamilton-east",
     "source_url": "https://www.thebrick.com/pages/store-hamilton-east/?utm_source=openstreetmaps&utm_medium=organic&utm_campaign=GMB-store-hamilton-east",
     "latitude": 43.2526733,
-    "longitude": -79.8094836
+    "longitude": -79.8094836,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -46,11 +49,12 @@
     "province": "QC",
     "address": "3400 Avenue des Grandes-Tourelles",
     "postal_code": "J7H0A2",
-    "phone": "450 420-4224",
+    "phone": "450-420-4224",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 45.6292848,
-    "longitude": -73.8460529
+    "longitude": -73.8460529,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -60,10 +64,11 @@
     "address": "1540 Boulevard Lebourgneuf",
     "postal_code": "G2K2M4",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 46.8352737,
-    "longitude": -71.3014167
+    "longitude": -71.3014167,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -72,11 +77,12 @@
     "province": "ON",
     "address": "4283 King Street East",
     "postal_code": "N2P2E9",
-    "phone": "519 653-1099",
+    "phone": "519-653-1099",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 43.4085491,
-    "longitude": -80.3987592
+    "longitude": -80.3987592,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -85,11 +91,12 @@
     "province": "ON",
     "address": "895 Main Street East",
     "postal_code": "K6A1B6",
-    "phone": "613 632-0632",
+    "phone": "613-632-0632",
     "website": "https://thebrick.com/",
     "source_url": "https://thebrick.com/",
     "latitude": 45.6112006,
-    "longitude": -74.5949799
+    "longitude": -74.5949799,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -99,10 +106,11 @@
     "address": "7555 Montrose Road",
     "postal_code": "L2H2E9",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 43.0672535,
-    "longitude": -79.1252639
+    "longitude": -79.1252639,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -112,10 +120,11 @@
     "address": "11616 8 Street",
     "postal_code": "V1G4R7",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 55.7429556,
-    "longitude": -120.2233467
+    "longitude": -120.2233467,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -124,11 +133,12 @@
     "province": "QC",
     "address": "3335 Boulevard des Récollets",
     "postal_code": "G9A6M1",
-    "phone": "819 374-9600",
+    "phone": "819-374-9600",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 46.3306266,
-    "longitude": -72.5668024
+    "longitude": -72.5668024,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -137,12 +147,13 @@
     "province": "SK",
     "address": "400 King Street",
     "postal_code": "S4A2B4",
-    "phone": "306 634-7211",
+    "phone": "306-634-7211",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "hours": "Mo-Sa 10:00-18:00",
     "latitude": 49.1456194,
-    "longitude": -102.9770749
+    "longitude": -102.9770749,
+    "opening_hours": "Mo-Sa 10:00-18:00"
   },
   {
     "business": "The Brick",
@@ -151,12 +162,13 @@
     "province": "ON",
     "address": "1500 Elgin Mills Road East",
     "postal_code": "L4S0B2",
-    "phone": "905 780-1082",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "phone": "905-780-1082",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su 11:00-17:00",
     "latitude": 43.8991108,
-    "longitude": -79.3951873
+    "longitude": -79.3951873,
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su 11:00-17:00"
   },
   {
     "business": "The Brick",
@@ -165,12 +177,13 @@
     "province": "ON",
     "address": "721 Grand Avenue West",
     "postal_code": "N7M5K8",
-    "phone": "519 351-7881",
+    "phone": "519-351-7881",
     "website": "https://www.thebrick.com/pages/store-chatham",
     "source_url": "https://www.thebrick.com/pages/store-chatham",
     "hours": "Mo-Su 10:00-21:00",
     "latitude": 42.3971639,
-    "longitude": -82.2128338
+    "longitude": -82.2128338,
+    "opening_hours": "Mo-Su 10:00-21:00"
   },
   {
     "business": "The Brick",
@@ -180,11 +193,12 @@
     "address": "805 Downie Street",
     "postal_code": "N5A1Y8",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "hours": "Mo-Fr 09:00-21:00",
     "latitude": 43.354226,
-    "longitude": -80.9724893
+    "longitude": -80.9724893,
+    "opening_hours": "Mo-Fr 09:00-21:00"
   },
   {
     "business": "The Brick",
@@ -194,10 +208,11 @@
     "address": "5128 Main Street",
     "postal_code": "T4T1A1",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 52.3768798,
-    "longitude": -114.9199124
+    "longitude": -114.9199124,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -207,10 +222,11 @@
     "address": "4751 McClelland Road",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 49.1783764,
-    "longitude": -123.1240042
+    "longitude": -123.1240042,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -223,7 +239,8 @@
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 45.4181597,
-    "longitude": -71.9666164
+    "longitude": -71.9666164,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -232,12 +249,13 @@
     "province": "NB",
     "address": "75 Trinity Drive",
     "postal_code": "E1G2J7",
-    "phone": "506 777-0600",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "phone": "506-777-0600",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "hours": "Mo-Fr 09:00-21:00, Sa 09:00-18:00, Su 12:00-17:00",
     "latitude": 46.116754,
-    "longitude": -64.830319
+    "longitude": -64.830319,
+    "opening_hours": "Mo-Fr 09:00-21:00, Sa 09:00-18:00, Su 12:00-17:00"
   },
   {
     "business": "The Brick",
@@ -250,7 +268,8 @@
     "website": "https://thebrick.com/",
     "source_url": "https://thebrick.com/",
     "latitude": 51.295545,
-    "longitude": -113.9989825
+    "longitude": -113.9989825,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -260,10 +279,11 @@
     "address": "9 Heritage Meadows Way SE",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 50.9865462,
-    "longitude": -114.0449714
+    "longitude": -114.0449714,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -272,12 +292,13 @@
     "province": "BC",
     "address": "9403 Alaska Road South",
     "postal_code": "V1J1A3",
-    "phone": "250 785-1101",
+    "phone": "250-785-1101",
     "website": "https://www.thebrick.com/pages/store-fort-st-john",
     "source_url": "https://www.thebrick.com/pages/store-fort-st-john",
     "hours": "Mo-Fr 10:00-19:00",
     "latitude": 56.2325119,
-    "longitude": -120.8373926
+    "longitude": -120.8373926,
+    "opening_hours": "Mo-Fr 10:00-19:00"
   },
   {
     "business": "The Brick",
@@ -286,12 +307,13 @@
     "province": "QC",
     "address": "920 Boulevard Maloney Ouest",
     "postal_code": "J8T3R6",
-    "phone": "819 568-5115",
+    "phone": "819-568-5115",
     "website": "https://www.thebrick.com/pages/store-gatineau",
     "source_url": "https://www.thebrick.com/pages/store-gatineau",
     "hours": "Mo-Fr 10:00-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4778205,
-    "longitude": -75.690788
+    "longitude": -75.690788,
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "The Brick",
@@ -300,12 +322,13 @@
     "province": "ON",
     "address": "147 Ferguson Road",
     "postal_code": "P0L10Y",
-    "phone": "705 336-6888",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "phone": "705-336-6888",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "hours": "Mo-Sa 10:00-17:00",
     "latitude": 51.2772874,
-    "longitude": -80.6328223
+    "longitude": -80.6328223,
+    "opening_hours": "Mo-Sa 10:00-17:00"
   },
   {
     "business": "The Brick",
@@ -319,7 +342,8 @@
     "source_url": "https://www.thebrick.com/pages/store-waterloo-brick",
     "hours": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 11:00-18:00",
     "latitude": 43.4333935,
-    "longitude": -80.5610772
+    "longitude": -80.5610772,
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 11:00-18:00"
   },
   {
     "business": "The Brick",
@@ -328,11 +352,12 @@
     "province": "BC",
     "address": "20020 Willowbrook Drive",
     "postal_code": "V2Y2T4",
-    "phone": "866 779-3900",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "phone": "866-779-3900",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 49.1155603,
-    "longitude": -122.6665937
+    "longitude": -122.6665937,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -342,10 +367,11 @@
     "address": "1352 Dufferin Street",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 43.6691186,
-    "longitude": -79.4404464
+    "longitude": -79.4404464,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -355,10 +381,11 @@
     "address": "4001 Legacy Park Drive",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 42.2520736,
-    "longitude": -82.9653208
+    "longitude": -82.9653208,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -367,11 +394,12 @@
     "province": "AB",
     "address": "3451 Sunridge Way NE",
     "postal_code": "T1Y7H5",
-    "phone": "403 280-8222",
+    "phone": "403-280-8222",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 51.0680782,
-    "longitude": -113.9873348
+    "longitude": -113.9873348,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -380,11 +408,12 @@
     "province": "AB",
     "address": "Sunridge Way NE",
     "postal_code": "T1Y7H5",
-    "phone": "403 250-3400",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "phone": "403-250-3400",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 51.0679203,
-    "longitude": -113.9857373
+    "longitude": -113.9857373,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -393,11 +422,12 @@
     "province": "ON",
     "address": "41 Broadway Avenue",
     "postal_code": "P0S1K0",
-    "phone": "705 856-4252",
+    "phone": "705-856-4252",
     "website": "https://www.thebrick.com/",
     "source_url": "https://www.thebrick.com/",
     "latitude": 47.9962993,
-    "longitude": -84.7704681
+    "longitude": -84.7704681,
+    "opening_hours": ""
   },
   {
     "business": "The Brick",
@@ -407,9 +437,10 @@
     "address": "9702 Rainbow Boulevard",
     "postal_code": "T0H1Z0",
     "phone": "",
-    "website": "https://https://thebrick.com",
-    "source_url": "https://https://thebrick.com",
+    "website": "https://thebrick.com",
+    "source_url": "https://thebrick.com",
     "latitude": 58.50891,
-    "longitude": -117.1408693
+    "longitude": -117.1408693,
+    "opening_hours": ""
   }
 ]

@@ -6,12 +6,13 @@
     "province": "ON",
     "address": "40 Meredith St",
     "postal_code": "P0P1K0",
-    "phone": "705 368-0617",
+    "phone": "705-368-0617",
     "website": "https://www.valumart.ca",
     "source_url": "https://www.valumart.ca/store-locator/details/2602",
     "hours": "08:00 AM - 07:00 PM",
     "latitude": 45.979042,
-    "longitude": -81.923046
+    "longitude": -81.923046,
+    "opening_hours": "08:00 AM - 07:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -20,12 +21,13 @@
     "province": "ON",
     "address": "1500 Bayview Ave",
     "postal_code": "M4G3B4",
-    "phone": "416 486-8294",
+    "phone": "416-486-8294",
     "website": "https://www.valumart.ca",
     "source_url": "https://www.valumart.ca/store-locator/details/2729",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.703549,
-    "longitude": -79.37472
+    "longitude": -79.37472,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -39,7 +41,8 @@
     "source_url": "https://www.valumart.ca/store-locator/details/2649",
     "hours": "09:00 AM - 06:00 PM",
     "latitude": 47.990158,
-    "longitude": -84.774957
+    "longitude": -84.774957,
+    "opening_hours": "09:00 AM - 06:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -48,12 +51,13 @@
     "province": "ON",
     "address": "12646 Hwy 35",
     "postal_code": "K0M2K0",
-    "phone": "",
+    "phone": "705-286-6032",
     "website": "https://www.valumart.ca",
     "source_url": "https://www.valumart.ca/store-locator/details/5652",
     "hours": "08:00 AM - 06:00 PM",
     "latitude": 44.329332,
-    "longitude": -78.723125
+    "longitude": -78.723125,
+    "opening_hours": "08:00 AM - 06:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -62,12 +66,13 @@
     "province": "ON",
     "address": "66 Fourth Ave",
     "postal_code": "P0J1H0",
-    "phone": "705 544-2201",
+    "phone": "705-544-2201",
     "website": "https://www.valumart.ca",
     "source_url": "https://www.valumart.ca/store-locator/details/2697",
     "hours": "08:00 AM - 06:00 PM",
     "latitude": 47.825503,
-    "longitude": -79.874014
+    "longitude": -79.874014,
+    "opening_hours": "08:00 AM - 06:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -81,7 +86,8 @@
     "source_url": "https://www.valumart.ca/store-locator/details/0416",
     "hours": "08:00 AM - 06:00 PM",
     "latitude": 45.387016,
-    "longitude": -74.907433
+    "longitude": -74.907433,
+    "opening_hours": "08:00 AM - 06:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -90,12 +96,13 @@
     "province": "ON",
     "address": "30 Main Street West",
     "postal_code": "P0M1R0",
-    "phone": "705 855-5121",
+    "phone": "705-855-5121",
     "website": "https://www.valumart.ca",
     "source_url": "https://www.valumart.ca/store-locator/details/2721",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.586935,
-    "longitude": -81.334865
+    "longitude": -81.334865,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -109,7 +116,8 @@
     "source_url": "https://www.valumart.ca/store-locator/details/2718",
     "hours": "8:00 AM - 9:00 PM",
     "latitude": 46.58653,
-    "longitude": -81.33996
+    "longitude": -81.33996,
+    "opening_hours": "8:00 AM - 9:00 PM"
   },
   {
     "business": "Valu-mart",
@@ -123,6 +131,7 @@
     "source_url": "https://www.valumart.ca/store-locator/details/2666",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 42.774743,
-    "longitude": -80.982358
+    "longitude": -80.982358,
+    "opening_hours": "08:00 AM - 08:00 PM"
   }
 ]

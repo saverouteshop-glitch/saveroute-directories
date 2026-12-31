@@ -9,7 +9,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/2955192110",
     "latitude": 45.4836158,
-    "longitude": -73.8589912
+    "longitude": -73.8589912,
+    "opening_hours": ""
   },
   {
     "business": "Sleep Country",
@@ -18,10 +19,11 @@
     "province": "QC",
     "address": "54 Boulevard de la Cité-des-Jeunes",
     "postal_code": "J7V9L5",
-    "phone": "450 510-9927",
+    "phone": "450-510-9927",
     "source_url": "https://fr.dormezvous.com/",
     "latitude": 45.4056579,
-    "longitude": -74.0388254
+    "longitude": -74.0388254,
+    "opening_hours": ""
   },
   {
     "business": "Sleep Country",
@@ -30,9 +32,10 @@
     "province": "QC",
     "address": "4301 Boulevard Gene-H.-Kruger",
     "postal_code": "G9A4M9",
-    "phone": "819 376-1816",
+    "phone": "819-376-1816",
     "source_url": "https://www.dormezvous.com/",
     "latitude": 46.3249465,
-    "longitude": -72.5631584
+    "longitude": -72.5631584,
+    "opening_hours": ""
   }
 ]

@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "3003 Danforth Avenue",
     "postal_code": "M4C1M9",
-    "phone": "416 686-4711",
+    "phone": "416-686-4711",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-159.html",
     "latitude": 43.6898157,
-    "longitude": -79.2894828
+    "longitude": -79.2894828,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -21,7 +22,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/kingston/office-supplies-ca-133.html",
     "latitude": 44.2431784,
-    "longitude": -76.5643181
+    "longitude": -76.5643181,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-110.html",
     "latitude": 51.0201948,
-    "longitude": -114.1705106
+    "longitude": -114.1705106,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -45,7 +48,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/vancouver/office-supplies-ca-239.html",
     "latitude": 49.2663812,
-    "longitude": -123.242381
+    "longitude": -123.242381,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -54,10 +58,11 @@
     "province": "BC",
     "address": "2780 Sweden Way",
     "postal_code": "V6V2X1",
-    "phone": "604 303-7850",
+    "phone": "604-303-7850",
     "source_url": "https://stores.staples.ca/bc/richmond/office-supplies-ca-71.html",
     "latitude": 49.1926942,
-    "longitude": -123.0811192
+    "longitude": -123.0811192,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/mb/winnipeg/office-supplies-ca-94.html",
     "latitude": 49.953658,
-    "longitude": -97.1432502
+    "longitude": -97.1432502,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -78,10 +84,11 @@
     "province": "BC",
     "address": "1322 West Broadway",
     "postal_code": "V6H1H2",
-    "phone": "604 678-9449",
+    "phone": "604-678-9449",
     "source_url": "https://stores.staples.ca/bc/vancouver/office-supplies-ca-223.html",
     "latitude": 49.2633767,
-    "longitude": -123.1347332
+    "longitude": -123.1347332,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/penticton/office-supplies-ca-117.html",
     "latitude": 49.4747924,
-    "longitude": -119.5796159
+    "longitude": -119.5796159,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -102,10 +110,11 @@
     "province": "ON",
     "address": "3060 Davidson Court",
     "postal_code": "L7M4X7",
-    "phone": "905 332-1071",
+    "phone": "905-332-1071",
     "source_url": "https://stores.staples.ca/on/burlington/office-supplies-ca-229.html",
     "latitude": 43.3577398,
-    "longitude": -79.8064666
+    "longitude": -79.8064666,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -114,10 +123,11 @@
     "province": "BC",
     "address": "9600 93 Avenue",
     "postal_code": "V1J5Z2",
-    "phone": "250 794-3000",
+    "phone": "250-794-3000",
     "source_url": "https://stores.staples.ca/bc/fortst-john/office-supplies-ca-303.html",
     "latitude": 56.2364739,
-    "longitude": -120.8423049
+    "longitude": -120.8423049,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -126,10 +136,11 @@
     "province": "ON",
     "address": "7190 Morrison Street",
     "postal_code": "L2E7K5",
-    "phone": "905 358-0650",
+    "phone": "905-358-0650",
     "source_url": "https://stores.staples.ca/on/niagarafalls/office-supplies-ca-129.html",
     "latitude": 43.1034959,
-    "longitude": -79.1177745
+    "longitude": -79.1177745,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -138,10 +149,11 @@
     "province": "ON",
     "address": "363 Kent Street West",
     "postal_code": "K9V2Z7",
-    "phone": "705 328-3427",
+    "phone": "705-328-3427",
     "source_url": "https://stores.staples.ca/on/lindsay/office-supplies-ca-261.html",
     "latitude": 44.3491221,
-    "longitude": -78.7560142
+    "longitude": -78.7560142,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -150,10 +162,11 @@
     "province": "QC",
     "address": "1400 Rue Cyrille-Duquet",
     "postal_code": "G1N2E5",
-    "phone": "418 527-4114",
+    "phone": "418-527-4114",
     "source_url": "https://locations.bureauengros.com/qc/quebec/fournitures-de-bureau-ca-246.html",
     "latitude": 46.7989327,
-    "longitude": -71.261494
+    "longitude": -71.261494,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -165,7 +178,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/laval/fournitures-de-bureau-ca-76.html",
     "latitude": 45.5616479,
-    "longitude": -73.7305824
+    "longitude": -73.7305824,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -177,7 +191,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/hamilton/office-supplies-ca-439.html",
     "latitude": 43.252461,
-    "longitude": -79.8084712
+    "longitude": -79.8084712,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -186,10 +201,11 @@
     "province": "ON",
     "address": "460 County Rd 17 Unit 8",
     "postal_code": "K6A2R2",
-    "phone": "613 632-6800",
+    "phone": "613-632-6800",
     "source_url": "https://stores.staples.ca/on/hawkesbury/office-supplies-ca-423.html",
     "latitude": 45.5921889,
-    "longitude": -74.5977111
+    "longitude": -74.5977111,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -201,7 +217,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/boisbriand/fournitures-de-bureau-ca-308.html",
     "latitude": 45.6301145,
-    "longitude": -73.8465575
+    "longitude": -73.8465575,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -210,10 +227,11 @@
     "province": "AB",
     "address": "4219 75 Avenue",
     "postal_code": "T9V2X4",
-    "phone": "780 808-2010",
+    "phone": "780-808-2010",
     "source_url": "https://stores.staples.ca/ab/lloydminster/office-supplies-ca-143.html",
     "latitude": 53.2760806,
-    "longitude": -110.0515741
+    "longitude": -110.0515741,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -222,10 +240,11 @@
     "province": "BC",
     "address": "1055 West Georgia Street",
     "postal_code": "V6E3P3",
-    "phone": "604 678-4873",
+    "phone": "604-678-4873",
     "source_url": "https://stores.staples.ca/bc/vancouver/office-supplies-ca-254.html",
     "latitude": 49.2851711,
-    "longitude": -123.120389
+    "longitude": -123.120389,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -237,7 +256,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/coldlake/office-supplies-ca-332.html",
     "latitude": 54.4349261,
-    "longitude": -110.20427
+    "longitude": -110.20427,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -246,10 +266,11 @@
     "province": "QC",
     "address": "1700 Rue Sherbrooke",
     "postal_code": "J1X5B4",
-    "phone": "819 868-4467",
+    "phone": "819-868-4467",
     "source_url": "https://locations.bureauengros.com/qc/magog/fournitures-de-bureau-ca-292.html",
     "latitude": 45.2755285,
-    "longitude": -72.1310886
+    "longitude": -72.1310886,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -258,10 +279,11 @@
     "province": "ON",
     "address": "425 Caradoc Street South",
     "postal_code": "N7G2P5",
-    "phone": "519 245-5665",
+    "phone": "519-245-5665",
     "source_url": "https://stores.staples.ca/on/strathroy/office-supplies-ca-320.html",
     "latitude": 42.9475422,
-    "longitude": -81.611719
+    "longitude": -81.611719,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -270,10 +292,11 @@
     "province": "NS",
     "address": "181 Damascus Road",
     "postal_code": "B4A0C2",
-    "phone": "902 835-4089",
+    "phone": "902-835-4089",
     "source_url": "https://stores.staples.ca/ns/bedford/office-supplies-ca-444.html",
     "latitude": 44.7507699,
-    "longitude": -63.6479672
+    "longitude": -63.6479672,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -282,10 +305,11 @@
     "province": "ON",
     "address": "20 Woodlawn Road East",
     "postal_code": "N1H1G7",
-    "phone": "519 822-2344",
+    "phone": "519-822-2344",
     "source_url": "https://stores.staples.ca/on/guelph/office-supplies-ca-201.html",
     "latitude": 43.5675097,
-    "longitude": -80.2764118
+    "longitude": -80.2764118,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -294,10 +318,11 @@
     "province": "NS",
     "address": "70 Gale Terrace",
     "postal_code": "B3B0B7",
-    "phone": "902 481-2680",
+    "phone": "902-481-2680",
     "source_url": "https://stores.staples.ca/ns/dartmouth/office-supplies-ca-312.html",
     "latitude": 44.6984886,
-    "longitude": -63.5666768
+    "longitude": -63.5666768,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -309,7 +334,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/delta/office-supplies-ca-106.html",
     "latitude": 49.1362288,
-    "longitude": -122.891495
+    "longitude": -122.891495,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -321,7 +347,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/sprucegrove/office-supplies-ca-243.html",
     "latitude": 53.5425888,
-    "longitude": -113.9175681
+    "longitude": -113.9175681,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -333,7 +360,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/montreal/fournitures-de-bureau-ca-289.html",
     "latitude": 45.4757482,
-    "longitude": -73.6074463
+    "longitude": -73.6074463,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -342,10 +370,11 @@
     "province": "ON",
     "address": "498 Edinburgh Road South",
     "postal_code": "N1G4Z1",
-    "phone": "519 763-4205",
+    "phone": "519-763-4205",
     "source_url": "https://stores.staples.ca/on/guelph/office-supplies-ca-81.html",
     "latitude": 43.5219067,
-    "longitude": -80.23426
+    "longitude": -80.23426,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -357,7 +386,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/nb/bathurst/office-supplies-ca-109.html",
     "latitude": 47.6398189,
-    "longitude": -65.6794465
+    "longitude": -65.6794465,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -369,7 +399,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/eastyork/office-supplies-ca-3.html",
     "latitude": 43.714358,
-    "longitude": -79.3582016
+    "longitude": -79.3582016,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -381,7 +412,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/london/office-supplies-ca-9.html",
     "latitude": 43.0039954,
-    "longitude": -81.1729128
+    "longitude": -81.1729128,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -393,7 +425,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/burlington/office-supplies-ca-14.html",
     "latitude": 43.3355855,
-    "longitude": -79.8146773
+    "longitude": -79.8146773,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -402,10 +435,11 @@
     "province": "NB",
     "address": "111 Trinity Drive",
     "postal_code": "E1G2J7",
-    "phone": "506 863-1400",
+    "phone": "506-863-1400",
     "source_url": "https://stores.staples.ca/nb/moncton/office-supplies-ca-69.html",
     "latitude": 46.1173687,
-    "longitude": -64.8335864
+    "longitude": -64.8335864,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -414,10 +448,11 @@
     "province": "QC",
     "address": "3344 Boulevard Taschereau",
     "postal_code": "J4V2H7",
-    "phone": "450 466-7772",
+    "phone": "450-466-7772",
     "source_url": "https://locations.bureauengros.com/qc/longueuil/fournitures-de-bureau-ca-75.html",
     "latitude": 45.4924292,
-    "longitude": -73.4799817
+    "longitude": -73.4799817,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -429,7 +464,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/dollard-des-ormeaux/fournitures-de-bureau-ca-77.html",
     "latitude": 45.4835813,
-    "longitude": -73.7902696
+    "longitude": -73.7902696,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -441,7 +477,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/saint-jean-sur-richelieu/fournitures-de-bureau-ca-88.html",
     "latitude": 45.3368066,
-    "longitude": -73.2697529
+    "longitude": -73.2697529,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -453,7 +490,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/kirkland/fournitures-de-bureau-ca-27.html",
     "latitude": 45.4528151,
-    "longitude": -73.8546064
+    "longitude": -73.8546064,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -465,7 +503,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/montreal/fournitures-de-bureau-ca-49.html",
     "latitude": 45.5344907,
-    "longitude": -73.6578623
+    "longitude": -73.6578623,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -477,7 +516,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/lasalle/fournitures-de-bureau-ca-31.html",
     "latitude": 45.445814,
-    "longitude": -73.6141533
+    "longitude": -73.6141533,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -489,7 +529,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/delta/office-supplies-ca-459.html",
     "latitude": 49.0425758,
-    "longitude": -123.083679
+    "longitude": -123.083679,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -501,7 +542,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/richmond/office-supplies-ca-45.html",
     "latitude": 49.1725946,
-    "longitude": -123.134547
+    "longitude": -123.134547,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -513,7 +555,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/scarborough/office-supplies-ca-32.html",
     "latitude": 43.7297708,
-    "longitude": -79.2841556
+    "longitude": -79.2841556,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -522,10 +565,11 @@
     "province": "QC",
     "address": "3325 Boulevard de Portland",
     "postal_code": "J1L2P1",
-    "phone": "819 562-1966",
+    "phone": "819-562-1966",
     "source_url": "https://locations.bureauengros.com/qc/sherbrooke/fournitures-de-bureau-ca-40.html",
     "latitude": 45.4040132,
-    "longitude": -71.9573526
+    "longitude": -71.9573526,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -534,10 +578,11 @@
     "province": "ON",
     "address": "2131 Yonge Street",
     "postal_code": "M4S2A7",
-    "phone": "416 961-4949",
+    "phone": "416-961-4949",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-70.html",
     "latitude": 43.7039711,
-    "longitude": -79.3974543
+    "longitude": -79.3974543,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -546,10 +591,11 @@
     "province": "BC",
     "address": "4265 Lougheed Highway",
     "postal_code": "V5C3Y6",
-    "phone": "604 320-6800",
+    "phone": "604-320-6800",
     "source_url": "https://stores.staples.ca/bc/burnaby/office-supplies-ca-84.html",
     "latitude": 49.2669251,
-    "longitude": -123.009444
+    "longitude": -123.009444,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -558,10 +604,11 @@
     "province": "SK",
     "address": "2014 Aurora Boulevard",
     "postal_code": "S4V3T7",
-    "phone": "306 791-7790",
+    "phone": "306-791-7790",
     "source_url": "https://stores.staples.ca/sk/regina/office-supplies-ca-82.html",
     "latitude": 50.4466009,
-    "longitude": -104.514272
+    "longitude": -104.514272,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -570,10 +617,11 @@
     "province": "QC",
     "address": "8585 Boulevard Lacroix",
     "postal_code": "G5Y5L6",
-    "phone": "418 222-5025",
+    "phone": "418-222-5025",
     "source_url": "https://locations.bureauengros.com/qc/saint-georges/fournitures-de-bureau-ca-226.html",
     "latitude": 46.1340775,
-    "longitude": -70.699351
+    "longitude": -70.699351,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -582,10 +630,11 @@
     "province": "QC",
     "address": "46 Boulevard de la Cité-des-Jeunes",
     "postal_code": "J7V9L5",
-    "phone": "450 455-3443",
+    "phone": "450-455-3443",
     "source_url": "https://locations.bureauengros.com/qc/vaudreuil-dorion/fournitures-de-bureau-ca-271.html",
     "latitude": 45.4084901,
-    "longitude": -74.0373781
+    "longitude": -74.0373781,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -594,10 +643,11 @@
     "province": "QC",
     "address": "1 Rue La Plaza-de-la-Mauricie",
     "postal_code": "G9N3M9",
-    "phone": "819 539-4300",
+    "phone": "819-539-4300",
     "source_url": "https://locations.bureauengros.com/qc/shawinigan/fournitures-de-bureau-ca-163.html",
     "latitude": 46.5622057,
-    "longitude": -72.7407846
+    "longitude": -72.7407846,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -609,7 +659,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/saint-laurent/fournitures-de-bureau-ca-21.html",
     "latitude": 45.4915114,
-    "longitude": -73.7058289
+    "longitude": -73.7058289,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -618,10 +669,11 @@
     "province": "AB",
     "address": "321 61 Avenue SW",
     "postal_code": "T2H2W7",
-    "phone": "403 259-6928",
+    "phone": "403-259-6928",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-62.html",
     "latitude": 50.9973003,
-    "longitude": -114.0684241
+    "longitude": -114.0684241,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -633,7 +685,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/mb/winnipeg/office-supplies-ca-58.html",
     "latitude": 49.8932223,
-    "longitude": -97.2001191
+    "longitude": -97.2001191,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -645,7 +698,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/thunderbay/office-supplies-ca-37.html",
     "latitude": 48.4128914,
-    "longitude": -89.2424806
+    "longitude": -89.2424806,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -657,7 +711,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/princegeorge/office-supplies-ca-100.html",
     "latitude": 53.9103618,
-    "longitude": -122.760926
+    "longitude": -122.760926,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -669,7 +724,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/greatersudbury/office-supplies-ca-10.html",
     "latitude": 46.5101607,
-    "longitude": -80.9883204
+    "longitude": -80.9883204,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -681,7 +737,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/montreal/fournitures-de-bureau-ca-22.html",
     "latitude": 45.4990042,
-    "longitude": -73.5607981
+    "longitude": -73.5607981,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -690,10 +747,11 @@
     "province": "QC",
     "address": "845 Rue Sainte-Catherine Est",
     "postal_code": "H2L2E4",
-    "phone": "514 875-0977",
+    "phone": "514-875-0977",
     "source_url": "https://www.staples.ca/",
     "latitude": 45.5159878,
-    "longitude": -73.5594573
+    "longitude": -73.5594573,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -702,10 +760,11 @@
     "province": "NS",
     "address": "215 Chain Lake Drive",
     "postal_code": "B3S1C5",
-    "phone": "902 450-5241",
+    "phone": "902-450-5241",
     "source_url": "https://stores.staples.ca/ns/halifax/office-supplies-ca-36.html",
     "latitude": 44.6537309,
-    "longitude": -63.6793574
+    "longitude": -63.6793574,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -717,7 +776,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/quebec/fournitures-de-bureau-ca-34.html",
     "latitude": 46.7648803,
-    "longitude": -71.2918551
+    "longitude": -71.2918551,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -729,7 +789,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/kingston/office-supplies-ca-23.html",
     "latitude": 44.2329925,
-    "longitude": -76.4833215
+    "longitude": -76.4833215,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -741,7 +802,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-114.html",
     "latitude": 50.9980409,
-    "longitude": -113.981409
+    "longitude": -113.981409,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -753,7 +815,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/windsor/office-supplies-ca-112.html",
     "latitude": 42.3134582,
-    "longitude": -82.9412178
+    "longitude": -82.9412178,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -762,10 +825,11 @@
     "province": "ON",
     "address": "542 Keele Street",
     "postal_code": "M6N3E2",
-    "phone": "416 762-2816",
+    "phone": "416-762-2816",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-86.html",
     "latitude": 43.6703075,
-    "longitude": -79.4671347
+    "longitude": -79.4671347,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -777,7 +841,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/pe/charlottetown/office-supplies-ca-115.html",
     "latitude": 46.2629245,
-    "longitude": -63.1477759
+    "longitude": -63.1477759,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -786,10 +851,11 @@
     "province": "ON",
     "address": "26 Pinebush Road",
     "postal_code": "N1R8K5",
-    "phone": "519 622-5280",
+    "phone": "519-622-5280",
     "source_url": "https://stores.staples.ca/on/cambridge/office-supplies-ca-53.html",
     "latitude": 43.4120533,
-    "longitude": -80.3260994
+    "longitude": -80.3260994,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -798,10 +864,11 @@
     "province": "AB",
     "address": "1215 9 Avenue SW",
     "postal_code": "T3C0H9",
-    "phone": "403 263-0200",
+    "phone": "403-263-0200",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-48.html",
     "latitude": 51.0450426,
-    "longitude": -114.0905823
+    "longitude": -114.0905823,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -813,7 +880,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/mb/winnipeg/office-supplies-ca-63.html",
     "latitude": 49.8955241,
-    "longitude": -97.0603603
+    "longitude": -97.0603603,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -825,7 +893,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/58936459",
     "latitude": 43.8743586,
-    "longitude": -79.3890466
+    "longitude": -79.3890466,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -837,7 +906,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/nb/saintjohn/office-supplies-ca-96.html",
     "latitude": 45.2897202,
-    "longitude": -66.0437884
+    "longitude": -66.0437884,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -849,7 +919,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/coquitlam/office-supplies-ca-68.html",
     "latitude": 49.2345529,
-    "longitude": -122.8587175
+    "longitude": -122.8587175,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -861,7 +932,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/barrie/office-supplies-ca-258.html",
     "latitude": 44.4174314,
-    "longitude": -79.7128933
+    "longitude": -79.7128933,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -873,7 +945,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/barrie/office-supplies-ca-66.html",
     "latitude": 44.338134,
-    "longitude": -79.6888349
+    "longitude": -79.6888349,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -882,10 +955,11 @@
     "province": "QC",
     "address": "235 Montée Paiement",
     "postal_code": "J8P6M7",
-    "phone": "819 246-9470",
+    "phone": "819-246-9470",
     "source_url": "https://stores.staples.ca/qc/gatineau/office-supplies-ca-18.html",
     "latitude": 45.4831501,
-    "longitude": -75.6770992
+    "longitude": -75.6770992,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -897,7 +971,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/nl/st-johns/office-supplies-ca-65.html",
     "latitude": 47.6168177,
-    "longitude": -52.7155631
+    "longitude": -52.7155631,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -909,7 +984,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/edmonton/office-supplies-ca-60.html",
     "latitude": 53.5929964,
-    "longitude": -113.4176921
+    "longitude": -113.4176921,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -918,10 +994,11 @@
     "province": "ON",
     "address": "620 King Street North",
     "postal_code": "N2J4G8",
-    "phone": "519 888-1716",
+    "phone": "519-888-1716",
     "source_url": "https://stores.staples.ca/on/waterloo/office-supplies-ca-120.html",
     "latitude": 43.5047353,
-    "longitude": -80.5352186
+    "longitude": -80.5352186,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -930,10 +1007,11 @@
     "province": "QC",
     "address": "390 Montée Industrielle-et-Commerciale",
     "postal_code": "G5M1X1",
-    "phone": "418 724-7033",
+    "phone": "418-724-7033",
     "source_url": "https://locations.bureauengros.com/qc/rimouski/fournitures-de-bureau-ca-206.html",
     "latitude": 48.4564308,
-    "longitude": -68.4943928
+    "longitude": -68.4943928,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -945,7 +1023,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/newmarket/office-supplies-ca-57.html",
     "latitude": 44.0608526,
-    "longitude": -79.485014
+    "longitude": -79.485014,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -957,7 +1036,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/st-albert/office-supplies-ca-111.html",
     "latitude": 53.6472706,
-    "longitude": -113.6255059
+    "longitude": -113.6255059,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -969,7 +1049,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/medicinehat/office-supplies-ca-113.html",
     "latitude": 49.9977175,
-    "longitude": -110.6462891
+    "longitude": -110.6462891,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -981,7 +1062,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/ottawa/office-supplies-ca-87.html",
     "latitude": 45.308261,
-    "longitude": -75.9174537
+    "longitude": -75.9174537,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -993,7 +1075,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/sherwoodpark/office-supplies-ca-119.html",
     "latitude": 53.5426845,
-    "longitude": -113.2965633
+    "longitude": -113.2965633,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1002,10 +1085,11 @@
     "province": "NS",
     "address": "110 Starrs Road",
     "postal_code": "B5A2T5",
-    "phone": "902 749-0417",
+    "phone": "902-749-0417",
     "source_url": "https://stores.staples.ca/ns/yarmouth/office-supplies-ca-276.html",
     "latitude": 43.8432348,
-    "longitude": -66.0999764
+    "longitude": -66.0999764,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1017,7 +1101,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/ancaster/office-supplies-ca-59.html",
     "latitude": 43.2287589,
-    "longitude": -79.9418567
+    "longitude": -79.9418567,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1026,10 +1111,11 @@
     "province": "ON",
     "address": "245 Strasburg Road",
     "postal_code": "N2E3W7",
-    "phone": "519 571-7420",
+    "phone": "519-571-7420",
     "source_url": "https://stores.staples.ca/on/kitchener/office-supplies-ca-5.html",
     "latitude": 43.4264021,
-    "longitude": -80.4869429
+    "longitude": -80.4869429,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1041,7 +1127,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/saint-hyacinthe/fournitures-de-bureau-ca-105.html",
     "latitude": 45.6398874,
-    "longitude": -72.9787978
+    "longitude": -72.9787978,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1053,7 +1140,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/oakville/office-supplies-ca-4.html",
     "latitude": 43.4451579,
-    "longitude": -79.7039123
+    "longitude": -79.7039123,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1065,7 +1153,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/orillia/office-supplies-ca-125.html",
     "latitude": 44.611781,
-    "longitude": -79.4474672
+    "longitude": -79.4474672,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1074,10 +1163,11 @@
     "province": "NS",
     "address": "9081 Commercial Street",
     "postal_code": "B4N3E6",
-    "phone": "902 681-3840",
+    "phone": "902-681-3840",
     "source_url": "https://stores.staples.ca/ns/newminas/office-supplies-ca-149.html",
     "latitude": 45.0687995,
-    "longitude": -64.4541761
+    "longitude": -64.4541761,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1089,7 +1179,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/langleycity/office-supplies-ca-93.html",
     "latitude": 49.1167889,
-    "longitude": -122.6661519
+    "longitude": -122.6661519,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1101,7 +1192,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-50.html",
     "latitude": 51.0823278,
-    "longitude": -113.9907056
+    "longitude": -113.9907056,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1113,7 +1205,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/brantford/office-supplies-ca-103.html",
     "latitude": 43.1702145,
-    "longitude": -80.2467592
+    "longitude": -80.2467592,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1125,7 +1218,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/peterborough/office-supplies-ca-160.html",
     "latitude": 44.2889514,
-    "longitude": -78.3239069
+    "longitude": -78.3239069,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1134,10 +1228,11 @@
     "province": "AB",
     "address": "1960 101 Street NW",
     "postal_code": "T6N1K1",
-    "phone": "780 414-1601",
+    "phone": "780-414-1601",
     "source_url": "https://stores.staples.ca/ab/edmonton/office-supplies-ca-150.html",
     "latitude": 53.4489563,
-    "longitude": -113.4896542
+    "longitude": -113.4896542,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1149,7 +1244,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/grandeprairie/office-supplies-ca-80.html",
     "latitude": 55.1718975,
-    "longitude": -118.821539
+    "longitude": -118.821539,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1158,10 +1254,11 @@
     "province": "NS",
     "address": "114 Woodlawn Road",
     "postal_code": "B2W2S7",
-    "phone": "902 466-1487",
+    "phone": "902-466-1487",
     "source_url": "https://stores.staples.ca/ns/dartmouth/office-supplies-ca-208.html",
     "latitude": 44.6722018,
-    "longitude": -63.5340049
+    "longitude": -63.5340049,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1170,10 +1267,11 @@
     "province": "NS",
     "address": "2003 Gottingen Street",
     "postal_code": "B3K3B1",
-    "phone": "902 474-5100",
+    "phone": "902-474-5100",
     "source_url": "https://stores.staples.ca/ns/halifax/office-supplies-ca-148.html",
     "latitude": 44.651011,
-    "longitude": -63.5808022
+    "longitude": -63.5808022,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1182,10 +1280,11 @@
     "province": "BC",
     "address": "3003 Grandview Highway",
     "postal_code": "V5M2E4",
-    "phone": "778 331-0660",
+    "phone": "778-331-0660",
     "source_url": "https://stores.staples.ca/bc/vancouver/office-supplies-ca-428.html",
     "latitude": 49.2588222,
-    "longitude": -123.041206
+    "longitude": -123.041206,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1197,7 +1296,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/anjou/fournitures-de-bureau-ca-236.html",
     "latitude": 45.6122612,
-    "longitude": -73.5974226
+    "longitude": -73.5974226,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1206,10 +1306,11 @@
     "province": "NS",
     "address": "461 Highway 10",
     "postal_code": "B4V7P4",
-    "phone": "902 527-2156",
+    "phone": "902-527-2156",
     "source_url": "https://stores.staples.ca/ns/cookville/office-supplies-ca-430.html",
     "latitude": 44.3984552,
-    "longitude": -64.5358066
+    "longitude": -64.5358066,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1218,10 +1319,11 @@
     "province": "ON",
     "address": "92 Young Street",
     "postal_code": "L9R1P8",
-    "phone": "705 434-4992",
+    "phone": "705-434-4992",
     "source_url": "https://stores.staples.ca/on/newtecumseth/office-supplies-ca-283.html",
     "latitude": 44.1496926,
-    "longitude": -79.8830694
+    "longitude": -79.8830694,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1233,7 +1335,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/edmonton/office-supplies-ca-307.html",
     "latitude": 53.4776509,
-    "longitude": -113.3734376
+    "longitude": -113.3734376,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1245,7 +1348,8 @@
     "phone": "",
     "source_url": "https://www.staples.ca/",
     "latitude": 48.4718125,
-    "longitude": -81.3816872
+    "longitude": -81.3816872,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1254,10 +1358,11 @@
     "province": "ON",
     "address": "1233 Donald Street",
     "postal_code": "K1K3B1",
-    "phone": "613 745-4773",
+    "phone": "613-745-4773",
     "source_url": "https://stores.staples.ca/on/ottawa/office-supplies-ca-17.html",
     "latitude": 45.430403,
-    "longitude": -75.6393845
+    "longitude": -75.6393845,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1266,10 +1371,11 @@
     "province": "ON",
     "address": "2210 Bank Street",
     "postal_code": "K1V1J5",
-    "phone": "613 521-3030",
+    "phone": "613-521-3030",
     "source_url": "https://stores.staples.ca/on/ottawa/office-supplies-ca-16.html",
     "latitude": 45.3583318,
-    "longitude": -75.6572132
+    "longitude": -75.6572132,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1278,10 +1384,11 @@
     "province": "ON",
     "address": "1595 Merivale Road",
     "postal_code": "K2G3J4",
-    "phone": "613 226-7989",
+    "phone": "613-226-7989",
     "source_url": "https://stores.staples.ca/on/nepean/office-supplies-ca-7.html",
     "latitude": 45.3534228,
-    "longitude": -75.7330575
+    "longitude": -75.7330575,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1293,7 +1400,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/windsor/office-supplies-ca-30.html",
     "latitude": 42.2851127,
-    "longitude": -83.0171528
+    "longitude": -83.0171528,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1305,7 +1413,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/cornwall/office-supplies-ca-92.html",
     "latitude": 45.0301421,
-    "longitude": -74.7352671
+    "longitude": -74.7352671,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1317,7 +1426,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/quesnel/office-supplies-ca-309.html",
     "latitude": 52.968963,
-    "longitude": -122.4395447
+    "longitude": -122.4395447,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1326,10 +1436,11 @@
     "province": "ON",
     "address": "2085 Tenth Line Road",
     "postal_code": "K4A4C5",
-    "phone": "613 830-8100",
+    "phone": "613-830-8100",
     "source_url": "https://stores.staples.ca/on/ottawa/office-supplies-ca-158.html",
     "latitude": 45.4588363,
-    "longitude": -75.484222
+    "longitude": -75.484222,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1338,10 +1449,11 @@
     "province": "QC",
     "address": "55A Boulevard du Plateau",
     "postal_code": "J9A3G1",
-    "phone": "819 770-2332",
+    "phone": "819-770-2332",
     "source_url": "https://locations.bureauengros.com/qc/gatineau/fournitures-de-bureau-ca-107.html",
     "latitude": 45.4340279,
-    "longitude": -75.7722636
+    "longitude": -75.7722636,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1353,7 +1465,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/windsor/office-supplies-ca-121.html",
     "latitude": 42.253825,
-    "longitude": -82.96409
+    "longitude": -82.96409,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1365,7 +1478,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/okotoks/office-supplies-ca-281.html",
     "latitude": 50.718056,
-    "longitude": -113.9825924
+    "longitude": -113.9825924,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1377,7 +1491,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/northvancouver/office-supplies-ca-56.html",
     "latitude": 49.3235135,
-    "longitude": -123.1219203
+    "longitude": -123.1219203,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1389,7 +1504,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-11.html",
     "latitude": 43.615486,
-    "longitude": -79.5572361
+    "longitude": -79.5572361,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1401,7 +1517,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/mississauga/office-supplies-ca-38.html",
     "latitude": 43.6094121,
-    "longitude": -79.6950585
+    "longitude": -79.6950585,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1413,7 +1530,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/vaughan/office-supplies-ca-39.html",
     "latitude": 43.7840316,
-    "longitude": -79.5427995
+    "longitude": -79.5427995,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1425,7 +1543,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/edmonton/office-supplies-ca-41.html",
     "latitude": 53.533446,
-    "longitude": -113.6181108
+    "longitude": -113.6181108,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1437,7 +1556,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/trois-rivieres/fournitures-de-bureau-ca-42.html",
     "latitude": 46.3282672,
-    "longitude": -72.5680641
+    "longitude": -72.5680641,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1449,7 +1569,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/ajax/office-supplies-ca-46.html",
     "latitude": 43.8595863,
-    "longitude": -79.0260571
+    "longitude": -79.0260571,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1461,7 +1582,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/mb/winnipeg/office-supplies-ca-51.html",
     "latitude": 49.8227396,
-    "longitude": -97.1495649
+    "longitude": -97.1495649,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1470,10 +1592,11 @@
     "province": "SK",
     "address": "105-810 Circle Drive",
     "postal_code": "S7K3T8",
-    "phone": "306 955-6044",
+    "phone": "306-955-6044",
     "source_url": "https://stores.staples.ca/sk/saskatoon/office-supplies-ca-52.html",
     "latitude": 52.1598467,
-    "longitude": -106.6516259
+    "longitude": -106.6516259,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1485,7 +1608,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/london/office-supplies-ca-8.html",
     "latitude": 42.9624398,
-    "longitude": -81.2284417
+    "longitude": -81.2284417,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1497,7 +1621,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-12.html",
     "latitude": 43.7185756,
-    "longitude": -79.5946019
+    "longitude": -79.5946019,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1509,7 +1634,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/northyork/office-supplies-ca-15.html",
     "latitude": 43.7169477,
-    "longitude": -79.4564405
+    "longitude": -79.4564405,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1521,7 +1647,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/markham/office-supplies-ca-19.html",
     "latitude": 43.8499878,
-    "longitude": -79.3520757
+    "longitude": -79.3520757,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1530,10 +1657,11 @@
     "province": "ON",
     "address": "375 University Avenue",
     "postal_code": "M5G2J5",
-    "phone": "416 598-4818",
+    "phone": "416-598-4818",
     "source_url": "https://stores.staples.ca/on/toronto/office-supplies-ca-25.html",
     "latitude": 43.6534649,
-    "longitude": -79.3869955
+    "longitude": -79.3869955,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1545,7 +1673,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/london/office-supplies-ca-67.html",
     "latitude": 43.0278416,
-    "longitude": -81.2853535
+    "longitude": -81.2853535,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1557,7 +1686,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/reddeer/office-supplies-ca-72.html",
     "latitude": 52.2109444,
-    "longitude": -113.8180757
+    "longitude": -113.8180757,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1569,7 +1699,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/montreal/fournitures-de-bureau-ca-74.html",
     "latitude": 45.5724187,
-    "longitude": -73.588248
+    "longitude": -73.588248,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1581,7 +1712,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/bc/nanaimo/office-supplies-ca-79.html",
     "latitude": 49.2335299,
-    "longitude": -124.0506029
+    "longitude": -124.0506029,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1593,7 +1725,8 @@
     "phone": "",
     "source_url": "https://locations.bureauengros.com/qc/levis/fournitures-de-bureau-ca-85.html",
     "latitude": 46.7912934,
-    "longitude": -71.1731381
+    "longitude": -71.1731381,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1605,7 +1738,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/sarnia/office-supplies-ca-89.html",
     "latitude": 42.978897,
-    "longitude": -82.3524575
+    "longitude": -82.3524575,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1614,10 +1748,11 @@
     "province": "NS",
     "address": "800 Grand Lake Road",
     "postal_code": "B1P6S9",
-    "phone": "902 539-4027",
+    "phone": "902-539-4027",
     "source_url": "https://stores.staples.ca/ns/sydney/office-supplies-ca-91.html",
     "latitude": 46.1469598,
-    "longitude": -60.1372705
+    "longitude": -60.1372705,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1629,7 +1764,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/nb/fredericton/office-supplies-ca-95.html",
     "latitude": 45.939732,
-    "longitude": -66.6651619
+    "longitude": -66.6651619,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1638,10 +1774,11 @@
     "province": "QC",
     "address": "1111 Boulevard Jutras Est",
     "postal_code": "G6S1C1",
-    "phone": "819 357-4484",
+    "phone": "819-357-4484",
     "source_url": "https://locations.bureauengros.com/qc/victoriaville/fournitures-de-bureau-ca-98.html",
     "latitude": 46.060575,
-    "longitude": -71.9276161
+    "longitude": -71.9276161,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1653,7 +1790,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/on/welland/office-supplies-ca-102.html",
     "latitude": 43.0161463,
-    "longitude": -79.2477656
+    "longitude": -79.2477656,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1662,10 +1800,11 @@
     "province": "BC",
     "address": "32500 South Fraser Way",
     "postal_code": "V2T4W1",
-    "phone": "604 870-3440",
+    "phone": "604-870-3440",
     "source_url": "https://stores.staples.ca/bc/abbotsford/office-supplies-ca-104.html",
     "latitude": 49.049853,
-    "longitude": -122.3246469
+    "longitude": -122.3246469,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1677,7 +1816,8 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/ab/lethbridge/office-supplies-ca-118.html",
     "latitude": 49.699452,
-    "longitude": -112.8412217
+    "longitude": -112.8412217,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1686,10 +1826,11 @@
     "province": "AB",
     "address": "250 East Hills Square SE",
     "postal_code": "T2A7A7",
-    "phone": "403 204-3644",
+    "phone": "403-204-3644",
     "source_url": "https://stores.staples.ca/ab/calgary/office-supplies-ca-273.html",
     "latitude": 51.0418327,
-    "longitude": -113.9111932
+    "longitude": -113.9111932,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1701,7 +1842,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1342232475",
     "latitude": 45.3672144,
-    "longitude": -63.3139721
+    "longitude": -63.3139721,
+    "opening_hours": ""
   },
   {
     "business": "Staples",
@@ -1713,6 +1855,7 @@
     "phone": "",
     "source_url": "https://stores.staples.ca/nl/mountpearl/office-supplies-ca-101.html",
     "latitude": 47.5026268,
-    "longitude": -52.810906
+    "longitude": -52.810906,
+    "opening_hours": ""
   }
 ]

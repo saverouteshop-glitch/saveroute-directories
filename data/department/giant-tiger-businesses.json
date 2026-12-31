@@ -7,10 +7,11 @@
     "address": "313 Boulevard de l'Ange-Gardien",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 45.8276038,
-    "longitude": -73.4240299
+    "longitude": -73.4240299,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -23,7 +24,8 @@
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "latitude": 43.557932,
-    "longitude": -79.6450384
+    "longitude": -79.6450384,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -32,11 +34,12 @@
     "province": "ON",
     "address": "150 Government Road West",
     "postal_code": "",
-    "phone": "705 567-6711",
+    "phone": "705-567-6711",
     "website": "https://stores.gianttiger.com/on/kirklandlake/kirkland-lake-government-00059.html",
     "source_url": "https://stores.gianttiger.com/on/kirklandlake/kirkland-lake-government-00059.html",
     "latitude": 48.1479256,
-    "longitude": -80.044507
+    "longitude": -80.044507,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -50,7 +53,8 @@
     "source_url": "https://www.gianttiger.com/gt/",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-18:00",
     "latitude": 43.7192634,
-    "longitude": -79.5691914
+    "longitude": -79.5691914,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -59,12 +63,13 @@
     "province": "ON",
     "address": "55 Angeline Street North",
     "postal_code": "K9V5B7",
-    "phone": "705 328-9572",
+    "phone": "705-328-9572",
     "website": "https://stores.gianttiger.com/on/lindsay/lindsay-angeline-st-n-00139.html",
     "source_url": "https://stores.gianttiger.com/on/lindsay/lindsay-angeline-st-n-00139.html",
     "hours": "Tu-Sa 08:00-21:00; Su 09:00-18:00; Mo 10:00-17:00",
     "latitude": 44.3555004,
-    "longitude": -78.7547882
+    "longitude": -78.7547882,
+    "opening_hours": "Tu-Sa 08:00-21:00; Su 09:00-18:00; Mo 10:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -73,12 +78,13 @@
     "province": "SK",
     "address": "810 Circle Drive",
     "postal_code": "S7K3T8",
-    "phone": "306 956-3908",
+    "phone": "306-956-3908",
     "website": "http://local.gianttiger.com",
     "source_url": "http://local.gianttiger.com",
     "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 52.159855,
-    "longitude": -106.652286
+    "longitude": -106.652286,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -87,12 +93,13 @@
     "province": "ON",
     "address": "3 Massey Street",
     "postal_code": "L0M1B0",
-    "phone": "705 424-1890",
+    "phone": "705-424-1890",
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-18:00",
     "latitude": 44.315168,
-    "longitude": -79.884367
+    "longitude": -79.884367,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -102,10 +109,11 @@
     "address": "378 Queen Street South",
     "postal_code": "L7E4Z7",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 43.8716134,
-    "longitude": -79.7283544
+    "longitude": -79.7283544,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -115,10 +123,11 @@
     "address": "379 Welton Street",
     "postal_code": "B1P5S4",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 46.1428843,
-    "longitude": -60.1605119
+    "longitude": -60.1605119,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -128,10 +137,11 @@
     "address": "385 Avenue de Buckingham",
     "postal_code": "J8L2G8",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 45.5898213,
-    "longitude": -75.4180404
+    "longitude": -75.4180404,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -140,12 +150,13 @@
     "province": "QC",
     "address": "1730 Rue Sherbrooke",
     "postal_code": "J1X2T3",
-    "phone": "819 843-3043",
+    "phone": "819-843-3043",
     "website": "https://stores.gianttiger.com/fr/qc/magog/magog-rue-sherbrooke-00102.html",
     "source_url": "https://stores.gianttiger.com/fr/qc/magog/magog-rue-sherbrooke-00102.html",
     "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 45.27713,
-    "longitude": -72.1288751
+    "longitude": -72.1288751,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -154,12 +165,13 @@
     "province": "ON",
     "address": "9065 Airport Road",
     "postal_code": "L6S0B8",
-    "phone": "905 793-7365",
+    "phone": "905-793-7365",
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 43.745731,
-    "longitude": -79.696402
+    "longitude": -79.696402,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -168,12 +180,13 @@
     "province": "ON",
     "address": "900 Tower Street South",
     "postal_code": "N1N3N7",
-    "phone": "519 787-2025",
+    "phone": "519-787-2025",
     "website": "https://stores.gianttiger.com/on/fergus/fergus-tower-st-s-00216.html",
     "source_url": "https://stores.gianttiger.com/on/fergus/fergus-tower-st-s-00216.html",
     "hours": "Mo-Fr 08:00-20:00; Su 09:00-18:00",
     "latitude": 43.6961566,
-    "longitude": -80.3646126
+    "longitude": -80.3646126,
+    "opening_hours": "Mo-Fr 08:00-20:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -182,12 +195,13 @@
     "province": "ON",
     "address": "183 Silvercreek Parkway North",
     "postal_code": "N1H3T2",
-    "phone": "519 766-4569",
+    "phone": "519-766-4569",
     "website": "https://stores.gianttiger.com/on/guelph/guelph-silvercreek-pkwy-00202.html",
     "source_url": "https://stores.gianttiger.com/on/guelph/guelph-silvercreek-pkwy-00202.html",
     "hours": "Mo-Sa 08:00-20:00; Su 09:00-18:00",
     "latitude": 43.5413169,
-    "longitude": -80.2803977
+    "longitude": -80.2803977,
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -197,10 +211,11 @@
     "address": "656 Gardiners Road",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 44.2457442,
-    "longitude": -76.5661081
+    "longitude": -76.5661081,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -209,12 +224,13 @@
     "province": "QC",
     "address": "9 Boulevard Montclair",
     "postal_code": "J8Y2E2",
-    "phone": "819 778-0440",
+    "phone": "819-778-0440",
     "website": "https://stores.gianttiger.com/fr/qc/gatineau/centre-montclair-gatineau-00259.html",
     "source_url": "https://stores.gianttiger.com/fr/qc/gatineau/centre-montclair-gatineau-00259.html",
     "hours": "Mo-We 09:00-20:00; Th-Fr 09:00-21:00; Sa-Su 09:00-17:00",
     "latitude": 45.4393834,
-    "longitude": -75.7288362
+    "longitude": -75.7288362,
+    "opening_hours": "Mo-We 09:00-20:00; Th-Fr 09:00-21:00; Sa-Su 09:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -223,11 +239,12 @@
     "province": "NB",
     "address": "312 Val d'Amour Road",
     "postal_code": "E3N4E2",
-    "phone": "506 753-4215",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "506-753-4215",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 47.9933229,
-    "longitude": -66.7005856
+    "longitude": -66.7005856,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -236,12 +253,13 @@
     "province": "ON",
     "address": "601 Dundas Street West",
     "postal_code": "L1N2N3",
-    "phone": "905 666-4744",
+    "phone": "905-666-4744",
     "website": "https://stores.gianttiger.com/on/whitby/whitby-dundas-st-w-00191.html",
     "source_url": "https://stores.gianttiger.com/on/whitby/whitby-dundas-st-w-00191.html",
     "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 43.8769962,
-    "longitude": -78.9485416
+    "longitude": -78.9485416,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -250,12 +268,13 @@
     "province": "ON",
     "address": "2210 Lasalle Boulevard",
     "postal_code": "P3A2A8",
-    "phone": "705 566-4802",
+    "phone": "705-566-4802",
     "website": "https://stores.gianttiger.com/on/sudbury/sudbury-lasalle-blvd-00100.html",
     "source_url": "https://stores.gianttiger.com/on/sudbury/sudbury-lasalle-blvd-00100.html",
     "hours": "Mo-Fr 08:00-21:00; Su 09:00-18:00",
     "latitude": 46.5230852,
-    "longitude": -80.9177621
+    "longitude": -80.9177621,
+    "opening_hours": "Mo-Fr 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -264,11 +283,12 @@
     "province": "ON",
     "address": "1869 Riverside Drive",
     "postal_code": "P4R1N7",
-    "phone": "705 360-1119",
+    "phone": "705-360-1119",
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "latitude": 48.4715463,
-    "longitude": -81.3927527
+    "longitude": -81.3927527,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -277,12 +297,13 @@
     "province": "ON",
     "address": "320 Yonge Street",
     "postal_code": "L4N4C8",
-    "phone": "705 728-0261",
+    "phone": "705-728-0261",
     "website": "https://www.gianttiger.com/store-details?code=179",
     "source_url": "https://www.gianttiger.com/store-details?code=179",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:09; Su 09:00-18:00",
     "latitude": 44.3694178,
-    "longitude": -79.6687656
+    "longitude": -79.6687656,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-19:09; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -291,11 +312,12 @@
     "province": "ON",
     "address": "277 Régent Street",
     "postal_code": "K6A1G1",
-    "phone": "613 632-7699",
+    "phone": "613-632-7699",
     "website": "https://www.gianttiger.com",
     "source_url": "https://www.gianttiger.com",
     "latitude": 45.6088846,
-    "longitude": -74.6086523
+    "longitude": -74.6086523,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -304,11 +326,12 @@
     "province": "QC",
     "address": "550 122e Rue",
     "postal_code": "G9P5G9",
-    "phone": "819 536-0650",
+    "phone": "819-536-0650",
     "website": "https://www.tigregeant.com",
     "source_url": "https://www.tigregeant.com",
     "latitude": 46.5196679,
-    "longitude": -72.7460734
+    "longitude": -72.7460734,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -317,12 +340,13 @@
     "province": "ON",
     "address": "1111 Elgin Street West",
     "postal_code": "K9A5H7",
-    "phone": "905 377-1092",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "905-377-1092",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 43.9701861,
-    "longitude": -78.1983309
+    "longitude": -78.1983309,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -331,12 +355,13 @@
     "province": "QC",
     "address": "1005 Boulevard des Récollets",
     "postal_code": "G8Y0A6",
-    "phone": "819 694-1165",
+    "phone": "819-694-1165",
     "website": "https://www.gianttiger.com",
     "source_url": "https://www.gianttiger.com",
     "hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-17:00",
     "latitude": 46.3587883,
-    "longitude": -72.5735482
+    "longitude": -72.5735482,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 08:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -345,11 +370,12 @@
     "province": "QC",
     "address": "741 Avenue de Grand-Mère",
     "postal_code": "G9T2H8",
-    "phone": "819 538-7987",
+    "phone": "819-538-7987",
     "website": "https://www.tigregeant.com/",
     "source_url": "https://www.tigregeant.com/",
     "latitude": 46.6135362,
-    "longitude": -72.6936431
+    "longitude": -72.6936431,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -359,10 +385,11 @@
     "address": "1211 Barton St East",
     "postal_code": "L8H2V4",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 43.2527969,
-    "longitude": -79.8108584
+    "longitude": -79.8108584,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -371,12 +398,13 @@
     "province": "NB",
     "address": "720 Coverdale Road",
     "postal_code": "E1B3L8",
-    "phone": "506 383-4222",
+    "phone": "506-383-4222",
     "website": "https://stores.gianttiger.com/nb/riverview/riverview-coverdale-rd-00236.html",
     "source_url": "https://stores.gianttiger.com/nb/riverview/riverview-coverdale-rd-00236.html",
     "hours": "Mo-Sa 08:00-21:00; Su 10:00-18:00",
     "latitude": 46.0594989,
-    "longitude": -64.818205
+    "longitude": -64.818205,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 10:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -385,12 +413,13 @@
     "province": "NS",
     "address": "1658 Bedford Highway",
     "postal_code": "B4A2X9",
-    "phone": "902 835-6806",
+    "phone": "902-835-6806",
     "website": "https://www.gianttiger.com/store-details?code=233",
     "source_url": "https://www.gianttiger.com/store-details?code=233",
     "hours": "Mo-Sa 08:00-21:00, Su 10:00-18:00",
     "latitude": 44.7359381,
-    "longitude": -63.657321
+    "longitude": -63.657321,
+    "opening_hours": "Mo-Sa 08:00-21:00, Su 10:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -399,12 +428,13 @@
     "province": "QC",
     "address": "812 Avenue Gilles-Villeneuve",
     "postal_code": "J0K1A0",
-    "phone": "450 836-0010",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "450-836-0010",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-17:00",
     "latitude": 46.0860988,
-    "longitude": -73.1879596
+    "longitude": -73.1879596,
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -414,10 +444,11 @@
     "address": "416 Montée Masson",
     "postal_code": "J7K2L5",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 45.7312483,
-    "longitude": -73.6164783
+    "longitude": -73.6164783,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -426,12 +457,13 @@
     "province": "ON",
     "address": "1899 Algonquin Avenue",
     "postal_code": "P1B4Y8",
-    "phone": "705 474-4869",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "705-474-4869",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "hours": "Mo-Su 09:00-19:00",
     "latitude": 46.3317237,
-    "longitude": -79.468484
+    "longitude": -79.468484,
+    "opening_hours": "Mo-Su 09:00-19:00"
   },
   {
     "business": "Giant Tiger",
@@ -440,12 +472,13 @@
     "province": "MB",
     "address": "3332 Portage Avenue",
     "postal_code": "R3K0Z1",
-    "phone": "204 885-7155",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "204-885-7155",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00",
     "latitude": 49.8809649,
-    "longitude": -97.2962396
+    "longitude": -97.2962396,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -454,11 +487,12 @@
     "province": "QC",
     "address": "359 Rue Principale",
     "postal_code": "J8H2Z7",
-    "phone": "450 562-8218",
+    "phone": "450-562-8218",
     "website": "https://www.gianttiger.com",
     "source_url": "https://www.gianttiger.com",
     "latitude": 45.6565914,
-    "longitude": -74.3442735
+    "longitude": -74.3442735,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -468,10 +502,11 @@
     "address": "170 Route 105",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 45.6244292,
-    "longitude": -75.9335591
+    "longitude": -75.9335591,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -485,7 +520,8 @@
     "source_url": "https://www.gianttiger.com/",
     "hours": "Mo-Sa 08:00-21:00; Su 10:00-18:00",
     "latitude": 45.5773982,
-    "longitude": -62.6402102
+    "longitude": -62.6402102,
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 10:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -494,12 +530,13 @@
     "province": "ON",
     "address": "900 Watters Road",
     "postal_code": "K4A0B4",
-    "phone": "613 841-1946",
+    "phone": "613-841-1946",
     "website": "https://stores.gianttiger.com/on/ottawa/orleans-900-watters-rd-00155.html",
     "source_url": "https://stores.gianttiger.com/on/ottawa/orleans-900-watters-rd-00155.html",
     "hours": "Su 09:00-18:00; Mo-Sa 08:00-21:00",
     "latitude": 45.4820199,
-    "longitude": -75.4747181
+    "longitude": -75.4747181,
+    "opening_hours": "Su 09:00-18:00; Mo-Sa 08:00-21:00"
   },
   {
     "business": "Giant Tiger",
@@ -508,12 +545,13 @@
     "province": "ON",
     "address": "1190 Muskoka Road",
     "postal_code": "P1P1K9",
-    "phone": "705 684-9751",
+    "phone": "705-684-9751",
     "website": "https://www.gianttiger.com/store-details?code=86",
     "source_url": "https://www.gianttiger.com/store-details?code=86",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-18:00",
     "latitude": 44.909941,
-    "longitude": -79.3686285
+    "longitude": -79.3686285,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -523,10 +561,11 @@
     "address": "20 Elizabeth Street",
     "postal_code": "K0K2T0",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 44.007408,
-    "longitude": -77.1428782
+    "longitude": -77.1428782,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -536,10 +575,11 @@
     "address": "14097 Victoria Trail NW",
     "postal_code": "T5Y2B6",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 53.604573,
-    "longitude": -113.383844
+    "longitude": -113.383844,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -549,10 +589,11 @@
     "address": "810 Rue du Conseil",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 45.4030662,
-    "longitude": -71.8711064
+    "longitude": -71.8711064,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -561,12 +602,13 @@
     "province": "QC",
     "address": "55 Boulevard Gréber",
     "postal_code": "J8T3P7",
-    "phone": "819 561-3563",
+    "phone": "819-561-3563",
     "website": "https://stores.gianttiger.com/qc/gatineau/gatineau-boul.-greber-00016.html",
     "source_url": "https://stores.gianttiger.com/qc/gatineau/gatineau-boul.-greber-00016.html",
     "hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "latitude": 45.4625401,
-    "longitude": -75.6994164
+    "longitude": -75.6994164,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -575,12 +617,13 @@
     "province": "SK",
     "address": "612 La Ronge Avenue",
     "postal_code": "S0J1L0",
-    "phone": "306 425-2173",
+    "phone": "306-425-2173",
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-18:00",
     "latitude": 55.1006132,
-    "longitude": -105.2942192
+    "longitude": -105.2942192,
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-18:00"
   },
   {
     "business": "Giant Tiger",
@@ -589,12 +632,13 @@
     "province": "QC",
     "address": "715 Boulevard Maloney Est",
     "postal_code": "J8P1G3",
-    "phone": "819 669-8191",
+    "phone": "819-669-8191",
     "website": "https://stores.gianttiger.com/qc/gatineau/gatineau-maloney-est-00177.html",
     "source_url": "https://stores.gianttiger.com/qc/gatineau/gatineau-maloney-est-00177.html",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 09:00-17:00",
     "latitude": 45.4841966,
-    "longitude": -75.6236849
+    "longitude": -75.6236849,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 09:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -604,11 +648,12 @@
     "address": "609 Pitt Street",
     "postal_code": "K6J3R8",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "hours": "Mo-Fr 08:00-21:00, Sa 08:00-18:00, Su 09:00-17:00",
     "latitude": 45.0250683,
-    "longitude": -74.7306339
+    "longitude": -74.7306339,
+    "opening_hours": "Mo-Fr 08:00-21:00, Sa 08:00-18:00, Su 09:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -617,12 +662,13 @@
     "province": "SK",
     "address": "4719 50 Avenue",
     "postal_code": "S9V0P5",
-    "phone": "306 825-6672",
+    "phone": "306-825-6672",
     "website": "https://www.gianttiger.com/",
     "source_url": "https://www.gianttiger.com/",
     "hours": "Mo-Sa 08:00-22:00; Su 09:00-20:00",
     "latitude": 53.2811334,
-    "longitude": -110.0047425
+    "longitude": -110.0047425,
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-20:00"
   },
   {
     "business": "Giant Tiger",
@@ -632,10 +678,11 @@
     "address": "3051 Legacy Park Drive",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 42.2531524,
-    "longitude": -82.9670883
+    "longitude": -82.9670883,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -645,10 +692,11 @@
     "address": "270 Centre Street",
     "postal_code": "P5E1G2",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 46.259293,
-    "longitude": -81.7643911
+    "longitude": -81.7643911,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -657,12 +705,13 @@
     "province": "QC",
     "address": "210 Chemin d'Aylmer",
     "postal_code": "J9H1A2",
-    "phone": "819 682-5200",
+    "phone": "819-682-5200",
     "website": "https://stores.gianttiger.com/qc/gatineau/aylmer-ch.-aylmer-00112.html",
     "source_url": "https://stores.gianttiger.com/qc/gatineau/aylmer-ch.-aylmer-00112.html",
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00",
     "latitude": 45.3947742,
-    "longitude": -75.83369
+    "longitude": -75.83369,
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00"
   },
   {
     "business": "Giant Tiger",
@@ -671,11 +720,12 @@
     "province": "QC",
     "address": "473 Route 148",
     "postal_code": "J0X2Y0",
-    "phone": "819 647-6320",
+    "phone": "819-647-6320",
     "website": "https://www.gianttiger.com/en/storelocator.php?store=90",
     "source_url": "https://www.gianttiger.com/en/storelocator.php?store=90",
     "latitude": 45.6019908,
-    "longitude": -76.5020957
+    "longitude": -76.5020957,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -685,10 +735,11 @@
     "address": "Broadway Street East",
     "postal_code": "S3N3K6",
     "phone": "",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 51.2095,
-    "longitude": -102.4530561
+    "longitude": -102.4530561,
+    "opening_hours": ""
   },
   {
     "business": "Giant Tiger",
@@ -697,10 +748,11 @@
     "province": "NB",
     "address": "20 Rue Tomaway",
     "postal_code": "E7C0C9",
-    "phone": "506 735-7193",
-    "website": "https://https://gianttiger.com",
-    "source_url": "https://https://gianttiger.com",
+    "phone": "506-735-7193",
+    "website": "https://gianttiger.com",
+    "source_url": "https://gianttiger.com",
     "latitude": 47.3756529,
-    "longitude": -68.3039308
+    "longitude": -68.3039308,
+    "opening_hours": ""
   }
 ]

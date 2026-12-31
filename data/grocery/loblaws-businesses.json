@@ -6,12 +6,13 @@
     "province": "ON",
     "address": "200 Bullock Dr",
     "postal_code": "L3P1W2",
-    "phone": "905 294-1680",
+    "phone": "905-294-1680",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1032",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.874193,
-    "longitude": -79.284753
+    "longitude": -79.284753,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -20,12 +21,13 @@
     "province": "ON",
     "address": "1-101 Eglinton Ave E",
     "postal_code": "M4P1H4",
-    "phone": "416 489-7653",
+    "phone": "416-489-7653",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1020",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.706579,
-    "longitude": -79.39785
+    "longitude": -79.39785,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -34,12 +36,13 @@
     "province": "ON",
     "address": "585 Queen St W",
     "postal_code": "M5V2B7",
-    "phone": "416 703-3419",
+    "phone": "416-703-3419",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1000",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.647355,
-    "longitude": -79.401696
+    "longitude": -79.401696,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -48,12 +51,13 @@
     "province": "ON",
     "address": "400 Kent St W",
     "postal_code": "K9V6K2",
-    "phone": "705 878-3740",
+    "phone": "705-878-3740",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1022",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.350721,
-    "longitude": -78.761336
+    "longitude": -78.761336,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -62,12 +66,13 @@
     "province": "ON",
     "address": "15A Bathurst Street Unit 3",
     "postal_code": "M5V0R9",
-    "phone": "416 366-4402",
+    "phone": "416-366-4402",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1424",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.636907,
-    "longitude": -79.399312
+    "longitude": -79.399312,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -76,12 +81,13 @@
     "province": "ON",
     "address": "200 Earl Grey Dr",
     "postal_code": "K2T1B6",
-    "phone": "613 599-3840",
+    "phone": "613-599-3840",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1114",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.309942,
-    "longitude": -75.916618
+    "longitude": -75.916618,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -90,12 +96,13 @@
     "province": "ON",
     "address": "17 Leslie St",
     "postal_code": "M4M3H9",
-    "phone": "416 469-9859",
+    "phone": "416-469-9859",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1004",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.66087,
-    "longitude": -79.328424
+    "longitude": -79.328424,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -104,12 +111,13 @@
     "province": "ON",
     "address": "60 Carlton St",
     "postal_code": "M5B1L1",
-    "phone": "416 260-1942",
+    "phone": "416-260-1942",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1007",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.661963,
-    "longitude": -79.3796
+    "longitude": -79.3796,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -118,12 +126,13 @@
     "province": "ON",
     "address": "5970 Mclaughlin Rd",
     "postal_code": "L5R3X9",
-    "phone": "905 568-8551",
+    "phone": "905-568-8551",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1003",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.614656,
-    "longitude": -79.688622
+    "longitude": -79.688622,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -132,12 +141,13 @@
     "province": "ON",
     "address": "1792 Liverpool Rd",
     "postal_code": "L1V1V9",
-    "phone": "905 831-6414",
+    "phone": "905-831-6414",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1001",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.832397,
-    "longitude": -79.09116
+    "longitude": -79.09116,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -146,12 +156,13 @@
     "province": "ON",
     "address": "5010 Glen Erin Dr",
     "postal_code": "L5M6J3",
-    "phone": "905 608-0725",
+    "phone": "905-608-0725",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1011",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.554897,
-    "longitude": -79.714856
+    "longitude": -79.714856,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -160,12 +171,13 @@
     "province": "ON",
     "address": "100 McArthur Rd",
     "postal_code": "K1L8H5",
-    "phone": "613 744-2003",
+    "phone": "613-744-2003",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1014",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.429341,
-    "longitude": -75.66486
+    "longitude": -75.66486,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -174,12 +186,13 @@
     "province": "ON",
     "address": "650 Dupont St",
     "postal_code": "M6G4B1",
-    "phone": "416 588-5184",
+    "phone": "416-588-5184",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1029",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.672178,
-    "longitude": -79.420629
+    "longitude": -79.420629,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -188,12 +201,13 @@
     "province": "ON",
     "address": "50 Musgrave St",
     "postal_code": "M4E3W2",
-    "phone": "416 694-0053",
+    "phone": "416-694-0053",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1021",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.688502,
-    "longitude": -79.288239
+    "longitude": -79.288239,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -202,12 +216,13 @@
     "province": "ON",
     "address": "2877 Bayview Village",
     "postal_code": "M2K2S3",
-    "phone": "416 733-1441",
+    "phone": "416-733-1441",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1019",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.76875,
-    "longitude": -79.387239
+    "longitude": -79.387239,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -216,12 +231,13 @@
     "province": "ON",
     "address": "3040 Wonderland Rd S",
     "postal_code": "N6L1A6",
-    "phone": "519 668-6441",
+    "phone": "519-668-6441",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1016",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.937866,
-    "longitude": -81.280854
+    "longitude": -81.280854,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -230,12 +246,13 @@
     "province": "ON",
     "address": "2065A Robertson Rd",
     "postal_code": "K2H5H9",
-    "phone": "613 829-9770",
+    "phone": "613-829-9770",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1023",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.324403,
-    "longitude": -75.832437
+    "longitude": -75.832437,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -244,12 +261,13 @@
     "province": "ON",
     "address": "3201 Greenbank Rd",
     "postal_code": "K2J4H9",
-    "phone": "613 825-6262",
+    "phone": "613-825-6262",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1035",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.268051,
-    "longitude": -75.74346
+    "longitude": -75.74346,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -258,12 +276,13 @@
     "province": "ON",
     "address": "2375 Hwy 2",
     "postal_code": "L1C5A3",
-    "phone": "905 623-2600",
+    "phone": "905-623-2600",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1064",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.908399,
-    "longitude": -78.71095
+    "longitude": -78.71095,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -272,12 +291,13 @@
     "province": "ON",
     "address": "301 High Tech Rd",
     "postal_code": "L4B4R2",
-    "phone": "905 771-6284",
+    "phone": "905-771-6284",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1028",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.842887,
-    "longitude": -79.410427
+    "longitude": -79.410427,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -286,12 +306,13 @@
     "province": "ON",
     "address": "1740 Richmond St N",
     "postal_code": "N5X2S7",
-    "phone": "519 673-6414",
+    "phone": "519-673-6414",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1027",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.028162,
-    "longitude": -81.282336
+    "longitude": -81.282336,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -300,12 +321,13 @@
     "province": "ON",
     "address": "1100 Princess St",
     "postal_code": "K7L5G8",
-    "phone": "613 530-3837",
+    "phone": "613-530-3837",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1040",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.242842,
-    "longitude": -76.518519
+    "longitude": -76.518519,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -314,12 +336,13 @@
     "province": "ON",
     "address": "10 Lower Jarvis St",
     "postal_code": "M5E1Z2",
-    "phone": "416 304-1530",
+    "phone": "416-304-1530",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1079",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.644586,
-    "longitude": -79.370042
+    "longitude": -79.370042,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -328,12 +351,13 @@
     "province": "ON",
     "address": "11 Redway Rd",
     "postal_code": "M4H1P6",
-    "phone": "416 425-0120",
+    "phone": "416-425-0120",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1092",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.699097,
-    "longitude": -79.359723
+    "longitude": -79.359723,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -342,12 +366,13 @@
     "province": "ON",
     "address": "380 The East Mall",
     "postal_code": "M9B6L5",
-    "phone": "416 695-0258",
+    "phone": "416-695-0258",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1066",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.643878,
-    "longitude": -79.560168
+    "longitude": -79.560168,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -356,12 +381,13 @@
     "province": "ON",
     "address": "1980 Ogilvie Rd",
     "postal_code": "K1J9L3",
-    "phone": "613 746-3487",
+    "phone": "613-746-3487",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1051",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.432527,
-    "longitude": -75.609825
+    "longitude": -75.609825,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -370,12 +396,13 @@
     "province": "ON",
     "address": "1980 Baseline Rd",
     "postal_code": "K2C0C6",
-    "phone": "613 723-2455",
+    "phone": "613-723-2455",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1050",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.352074,
-    "longitude": -75.759558
+    "longitude": -75.759558,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -384,12 +411,13 @@
     "province": "ON",
     "address": "1460 Merivale Rd",
     "postal_code": "K2E5P2",
-    "phone": "613 226-6001",
+    "phone": "613-226-6001",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1082",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.361929,
-    "longitude": -75.735351
+    "longitude": -75.735351,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -398,12 +426,13 @@
     "province": "ON",
     "address": "12 St Clair Ave E",
     "postal_code": "M4T1L7",
-    "phone": "416 960-8108",
+    "phone": "416-960-8108",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1142",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.68842,
-    "longitude": -79.39351
+    "longitude": -79.39351,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -412,12 +441,13 @@
     "province": "ON",
     "address": "64 Isabella Street",
     "postal_code": "K1S1V4",
-    "phone": "613 232-4128",
+    "phone": "613-232-4128",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1095",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.410461,
-    "longitude": -75.685897
+    "longitude": -75.685897,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -426,12 +456,13 @@
     "province": "ON",
     "address": "3671 Dundas St W",
     "postal_code": "M6S2T3",
-    "phone": "416 769-7171",
+    "phone": "416-769-7171",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1099",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.665449,
-    "longitude": -79.495785
+    "longitude": -79.495785,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -440,12 +471,13 @@
     "province": "ON",
     "address": "250 Lakeshore Rd W",
     "postal_code": "L5H1G6",
-    "phone": "905 271-9925",
+    "phone": "905-271-9925",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1090",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.546851,
-    "longitude": -79.594494
+    "longitude": -79.594494,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -454,12 +486,13 @@
     "province": "ON",
     "address": "1048 Midland Ave",
     "postal_code": "K7P2X9",
-    "phone": "613 389-7264",
+    "phone": "613-389-7264",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1083",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 44.26101,
-    "longitude": -76.572232
+    "longitude": -76.572232,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -468,12 +501,13 @@
     "province": "ON",
     "address": "301 Moore Ave",
     "postal_code": "M4G1E1",
-    "phone": "416 425-6166",
+    "phone": "416-425-6166",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1155",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.69647,
-    "longitude": -79.370578
+    "longitude": -79.370578,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -482,12 +516,13 @@
     "province": "ON",
     "address": "270 The Kingsway",
     "postal_code": "M9A3T7",
-    "phone": "416 231-0931",
+    "phone": "416-231-0931",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1174",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.661513,
-    "longitude": -79.519769
+    "longitude": -79.519769,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -496,12 +531,13 @@
     "province": "ON",
     "address": "396 St Clair Ave W",
     "postal_code": "M5P3N3",
-    "phone": "416 654-2407",
+    "phone": "416-654-2407",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1212",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.684147,
-    "longitude": -79.415339
+    "longitude": -79.415339,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -510,12 +546,13 @@
     "province": "ON",
     "address": "363 Rideau Street",
     "postal_code": "K1N5Y6",
-    "phone": "613 789-3330",
+    "phone": "613-789-3330",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1170",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.430155,
-    "longitude": -75.683814
+    "longitude": -75.683814,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -524,12 +561,13 @@
     "province": "ON",
     "address": "2085 Carling Ave",
     "postal_code": "K2A1H2",
-    "phone": "613 722-3227",
+    "phone": "613-722-3227",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1132",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.372308,
-    "longitude": -75.767572
+    "longitude": -75.767572,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -538,12 +576,13 @@
     "province": "BC",
     "address": "658 Homer St",
     "postal_code": "V6B0S5",
-    "phone": "604 632-3906",
+    "phone": "604-632-3906",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/7155",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.280815,
-    "longitude": -123.114508
+    "longitude": -123.114508,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -552,12 +591,13 @@
     "province": "ON",
     "address": "12 Hurontario St",
     "postal_code": "L9Y2L6",
-    "phone": "705 443-8065",
+    "phone": "705-443-8065",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1127",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.502444,
-    "longitude": -80.218014
+    "longitude": -80.218014,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -566,12 +606,13 @@
     "province": "BC",
     "address": "861-845 Park Royal N",
     "postal_code": "V7T1H9",
-    "phone": "604 922-1902",
+    "phone": "604-922-1902",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/7494",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 49.3275,
-    "longitude": -123.137518
+    "longitude": -123.137518,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -580,12 +621,13 @@
     "province": "AB",
     "address": "10308 103 ST NW Edmonton",
     "postal_code": "T5J0Y9",
-    "phone": "780 990-0273",
+    "phone": "780-990-0273",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/4429",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 53.544897,
-    "longitude": -113.499237
+    "longitude": -113.499237,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "Loblaws",
@@ -594,12 +636,13 @@
     "province": "BC",
     "address": "1650 Lonsdale Ave",
     "postal_code": "V7M2J3",
-    "phone": "604 984-2226",
+    "phone": "604-984-2226",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/7534",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.324241,
-    "longitude": -123.072134
+    "longitude": -123.072134,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -608,12 +651,13 @@
     "province": "ON",
     "address": "3501 Yonge St",
     "postal_code": "M4N2N5",
-    "phone": "416 481-7753",
+    "phone": "416-481-7753",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1194",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.735435,
-    "longitude": -79.404139
+    "longitude": -79.404139,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -622,12 +666,13 @@
     "province": "ON",
     "address": "2210C Bank St",
     "postal_code": "K1V1J5",
-    "phone": "613 789-5252",
+    "phone": "613-789-5252",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/1188",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 45.354899,
-    "longitude": -75.654754
+    "longitude": -75.654754,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -636,12 +681,13 @@
     "province": "BC",
     "address": "1461 Broadway W",
     "postal_code": "V6H1H6",
-    "phone": "778 819-0146",
+    "phone": "778-819-0146",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/9687",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.263836,
-    "longitude": -123.137497
+    "longitude": -123.137497,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "Loblaws",
@@ -650,12 +696,13 @@
     "province": "BC",
     "address": "3185 Arbutus St",
     "postal_code": "V6J3Z3",
-    "phone": "604 736-2835",
+    "phone": "604-736-2835",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/7491",
     "hours": "07:00 AM - 11:00 PM",
     "latitude": 49.257457,
-    "longitude": -123.153501
+    "longitude": -123.153501,
+    "opening_hours": "07:00 AM - 11:00 PM"
   },
   {
     "business": "Loblaws",
@@ -664,11 +711,12 @@
     "province": "AB",
     "address": "101-12060 104th Ave NW",
     "postal_code": "T5K0T3",
-    "phone": "780 428-1945",
+    "phone": "780-428-1945",
     "website": "https://www.loblaws.ca",
     "source_url": "https://www.loblaws.ca/store-locator/details/7309",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.54749,
-    "longitude": -113.529447
+    "longitude": -113.529447,
+    "opening_hours": "07:00 AM - 10:00 PM"
   }
 ]

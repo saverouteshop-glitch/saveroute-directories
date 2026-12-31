@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "81 Bryne Drive",
     "postal_code": "L4N8V8",
-    "phone": "705 730-1777",
+    "phone": "705-730-1777",
     "source_url": "https://www.leons.ca/",
     "latitude": 44.3543255,
-    "longitude": -79.6914766
+    "longitude": -79.6914766,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -18,10 +19,11 @@
     "province": "BC",
     "address": "110-2633 Sweden Way",
     "postal_code": "V6V2Z6",
-    "phone": "604 214-2440",
+    "phone": "604-214-2440",
     "source_url": "https://www.openstreetmap.org/node/4019024302",
     "latitude": 49.1937026,
-    "longitude": -123.083109
+    "longitude": -123.083109,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -33,7 +35,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/5532107921",
     "latitude": 49.1145976,
-    "longitude": -122.666672
+    "longitude": -122.666672,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -42,10 +45,11 @@
     "province": "BC",
     "address": "2271 Harvey Avenue",
     "postal_code": "V1Y6H2",
-    "phone": "250 979-1762",
+    "phone": "250-979-1762",
     "source_url": "https://www.leons.ca/pages/store-kelowna",
     "latitude": 49.8799702,
-    "longitude": -119.4389193
+    "longitude": -119.4389193,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -54,10 +58,11 @@
     "province": "AB",
     "address": "4939 52 Avenue NW",
     "postal_code": "T6B3L5",
-    "phone": "780 468-5511",
+    "phone": "780-468-5511",
     "source_url": "https://www.leons.ca/furniture-store/edmonton-south-alberta-canada",
     "latitude": 53.4888543,
-    "longitude": -113.4165578
+    "longitude": -113.4165578,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -69,7 +74,8 @@
     "phone": "",
     "source_url": "https://www.leons.ca/pages/store-whitby",
     "latitude": 43.8670654,
-    "longitude": -78.9084365
+    "longitude": -78.9084365,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.leons.ca/pages/store-newmarket",
     "latitude": 44.0685535,
-    "longitude": -79.4251621
+    "longitude": -79.4251621,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -90,10 +97,11 @@
     "province": "AB",
     "address": "6825 11 Street SE",
     "postal_code": "T2H2S1",
-    "phone": "403 253-0191",
+    "phone": "403-253-0191",
     "source_url": "https://www.leons.ca/",
     "latitude": 50.9926522,
-    "longitude": -114.0415992
+    "longitude": -114.0415992,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -102,10 +110,11 @@
     "province": "NL",
     "address": "168 Hamilton River Road",
     "postal_code": "A0P1E0",
-    "phone": "709 896-5593",
+    "phone": "709-896-5593",
     "source_url": "https://www.leons.ca/pages/store-happy-valley-goose-bay",
     "latitude": 53.2983467,
-    "longitude": -60.3186628
+    "longitude": -60.3186628,
+    "opening_hours": ""
   },
   {
     "business": "Leon's",
@@ -117,6 +126,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/551368790",
     "latitude": 50.0050911,
-    "longitude": -110.6581452
+    "longitude": -110.6581452,
+    "opening_hours": ""
   }
 ]

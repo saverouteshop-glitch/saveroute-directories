@@ -6,12 +6,13 @@
     "province": "ON",
     "address": "8-1029 Brodie Dr",
     "postal_code": "L3V0V2",
-    "phone": "705 329-1140",
+    "phone": "705-329-1140",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0704",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.631695,
-    "longitude": -79.43501
+    "longitude": -79.43501,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -20,12 +21,13 @@
     "province": "ON",
     "address": "300 Lakeshore Dr",
     "postal_code": "P1A3V2",
-    "phone": "705 494-9038",
+    "phone": "705-494-9038",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0703",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.28284,
-    "longitude": -79.44533
+    "longitude": -79.44533,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -34,12 +36,13 @@
     "province": "ON",
     "address": "500 Division St",
     "postal_code": "K9A3S4",
-    "phone": "905 372-5164",
+    "phone": "905-372-5164",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0291",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.96667,
-    "longitude": -78.168554
+    "longitude": -78.168554,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -48,12 +51,13 @@
     "province": "ON",
     "address": "70 Clementine Dr",
     "postal_code": "L6Y0L8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0718",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.644345,
-    "longitude": -79.75497
+    "longitude": -79.75497,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -62,12 +66,13 @@
     "province": "ON",
     "address": "1-925 Southdale Rd W",
     "postal_code": "N6P0B3",
-    "phone": "519 652-0548",
+    "phone": "519-652-0548",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0266",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.93652,
-    "longitude": -81.3174
+    "longitude": -81.3174,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -76,12 +81,13 @@
     "province": "ON",
     "address": "770 Upper James Ave",
     "postal_code": "L9C3A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0723",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.22956,
-    "longitude": -79.88223
+    "longitude": -79.88223,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -90,12 +96,13 @@
     "province": "ON",
     "address": "35 Harvard Rd",
     "postal_code": "N1G3A2",
-    "phone": "519 821-2825",
+    "phone": "519-821-2825",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0793",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.524124,
-    "longitude": -80.223783
+    "longitude": -80.223783,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -104,12 +111,13 @@
     "province": "ON",
     "address": "7 Base Line Rd E",
     "postal_code": "N6C5Z8",
-    "phone": "519 679-1649",
+    "phone": "519-679-1649",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1302",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.9578,
-    "longitude": -81.2599
+    "longitude": -81.2599,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -118,12 +126,13 @@
     "province": "ON",
     "address": "925 Rathburn Road E",
     "postal_code": "L4W4C3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0758",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.616779,
-    "longitude": -79.617435
+    "longitude": -79.617435,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -132,12 +141,13 @@
     "province": "ON",
     "address": "726 Principale St Rr 3",
     "postal_code": "K0A1M0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1312",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.313438,
-    "longitude": -75.086489
+    "longitude": -75.086489,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -146,12 +156,13 @@
     "province": "ON",
     "address": "42 Hanna Ave",
     "postal_code": "M6K1X1",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1323",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.638992,
-    "longitude": -79.420034
+    "longitude": -79.420034,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -160,12 +171,13 @@
     "province": "ON",
     "address": "1020 Islington Ave",
     "postal_code": "M8Z6A4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/0753",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.631371,
-    "longitude": -79.519355
+    "longitude": -79.519355,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -174,12 +186,13 @@
     "province": "ON",
     "address": "2471 Kingston Rd",
     "postal_code": "M1N1V4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1346",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.70937,
-    "longitude": -79.248198
+    "longitude": -79.248198,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -188,12 +201,13 @@
     "province": "ON",
     "address": "1540 Haysville Rd",
     "postal_code": "N3A0A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1341",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.370462,
-    "longitude": -80.703508
+    "longitude": -80.703508,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -202,12 +216,13 @@
     "province": "ON",
     "address": "620 Eglinton Ave West",
     "postal_code": "L5R3V2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1356",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.593552,
-    "longitude": -79.667032
+    "longitude": -79.667032,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -216,12 +231,13 @@
     "province": "ON",
     "address": "90 C Line",
     "postal_code": "L9W4X5",
-    "phone": "519 940-8179",
+    "phone": "519-940-8179",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1386",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.909259,
-    "longitude": -80.122217
+    "longitude": -80.122217,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -230,12 +246,13 @@
     "province": "ON",
     "address": "657 John St N",
     "postal_code": "N5H3J1",
-    "phone": "519 765-2811",
+    "phone": "519-765-2811",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1335",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.785423,
-    "longitude": -80.982105
+    "longitude": -80.982105,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -244,12 +261,13 @@
     "province": "ON",
     "address": "1135 Thompson Rd",
     "postal_code": "L2A6T7",
-    "phone": "905 994-8254",
+    "phone": "905-994-8254",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1326",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.907393,
-    "longitude": -78.943585
+    "longitude": -78.943585,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -258,12 +276,13 @@
     "province": "ON",
     "address": "1678 Bayview Avenue",
     "postal_code": "M4G3C3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1468",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.70811,
-    "longitude": -79.37638
+    "longitude": -79.37638,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -272,12 +291,13 @@
     "province": "ON",
     "address": "671 Broadway St",
     "postal_code": "N4G3T1",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1469",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.881367,
-    "longitude": -80.750071
+    "longitude": -80.750071,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -286,12 +306,13 @@
     "province": "ON",
     "address": "3850 Sheppard Ave E",
     "postal_code": "M1T3L4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1399",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.783342,
-    "longitude": -79.292796
+    "longitude": -79.292796,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -300,12 +321,13 @@
     "province": "ON",
     "address": "1275 Highbury Ave",
     "postal_code": "N5Y1A8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3117",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.017774,
-    "longitude": -81.215736
+    "longitude": -81.215736,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -314,12 +336,13 @@
     "province": "ON",
     "address": "709 King St E",
     "postal_code": "K7G1H4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1394",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.336978,
-    "longitude": -76.149201
+    "longitude": -76.149201,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -328,12 +351,13 @@
     "province": "NS",
     "address": "240 Dufferin St",
     "postal_code": "B4V2G7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/2706",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.370486,
-    "longitude": -64.524963
+    "longitude": -64.524963,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -342,12 +366,13 @@
     "province": "AB",
     "address": "120 2nd St E",
     "postal_code": "T0K0K0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/1448",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 49.201896,
-    "longitude": -113.296533
+    "longitude": -113.296533,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -356,12 +381,13 @@
     "province": "ON",
     "address": "1631 Rutherford Rd",
     "postal_code": "L4K0C1",
-    "phone": "289 304-9065",
+    "phone": "289-304-9065",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3131",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.841419,
-    "longitude": -79.485943
+    "longitude": -79.485943,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -370,12 +396,13 @@
     "province": "ON",
     "address": "50 Davis Dr",
     "postal_code": "L3Y2M7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3049",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.054176,
-    "longitude": -79.477714
+    "longitude": -79.477714,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -384,12 +411,13 @@
     "province": "ON",
     "address": "230 George St N",
     "postal_code": "K9J3G8",
-    "phone": "705 742-5167",
+    "phone": "705-742-5167",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3142",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.300362,
-    "longitude": -78.31932
+    "longitude": -78.31932,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -398,12 +426,13 @@
     "province": "ON",
     "address": "160 Main St S, PO Box 307",
     "postal_code": "N0A1H0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3133",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 42.9524,
-    "longitude": -80.062485
+    "longitude": -80.062485,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -412,12 +441,13 @@
     "province": "AB",
     "address": "100-8802 100th St",
     "postal_code": "T8L4R2",
-    "phone": "780 997-2602",
+    "phone": "780-997-2602",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3041",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.698111,
-    "longitude": -113.209796
+    "longitude": -113.209796,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -426,12 +456,13 @@
     "province": "NL",
     "address": "240 B Memorial Dr",
     "postal_code": "A5A1N9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/2713",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 48.161623,
-    "longitude": -53.970776
+    "longitude": -53.970776,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -440,12 +471,13 @@
     "province": "AB",
     "address": "10233 Elbow Dr SW",
     "postal_code": "T2W1E8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3155",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.961599,
-    "longitude": -114.085625
+    "longitude": -114.085625,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -454,12 +486,13 @@
     "province": "ON",
     "address": "2400 Guelph Line",
     "postal_code": "L7P4M7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3143",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.374436,
-    "longitude": -79.836327
+    "longitude": -79.836327,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -468,12 +501,13 @@
     "province": "ON",
     "address": "1 York Gate Blvd",
     "postal_code": "M3N3A1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3140",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.758178,
-    "longitude": -79.519679
+    "longitude": -79.519679,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -482,12 +516,13 @@
     "province": "ON",
     "address": "3555 Thickson Rd N",
     "postal_code": "L1R2H1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3145",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.913794,
-    "longitude": -78.923299
+    "longitude": -78.923299,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -496,12 +531,13 @@
     "province": "ON",
     "address": "390 Lincoln St E",
     "postal_code": "L3B4N4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3138",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.985008,
-    "longitude": -79.238913
+    "longitude": -79.238913,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -510,12 +546,13 @@
     "province": "ON",
     "address": "603 Colborne St E",
     "postal_code": "N3S7S8",
-    "phone": "519 758-9147",
+    "phone": "519-758-9147",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3135",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.139644,
-    "longitude": -80.241895
+    "longitude": -80.241895,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -524,12 +561,13 @@
     "province": "NL",
     "address": "1300 Topsail Rd",
     "postal_code": "A1L1N9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3355",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 47.534459,
-    "longitude": -52.839788
+    "longitude": -52.839788,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -538,12 +576,13 @@
     "province": "SK",
     "address": "101 Railway Ave W",
     "postal_code": "S0E1E0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3153",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.363142,
-    "longitude": -104.018621
+    "longitude": -104.018621,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -552,12 +591,13 @@
     "province": "BC",
     "address": "15355 Fraser Hwy",
     "postal_code": "V3R3P3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3240",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.165069,
-    "longitude": -122.796648
+    "longitude": -122.796648,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -566,12 +606,13 @@
     "province": "AB",
     "address": "3227 Calgary Trail NW",
     "postal_code": "T6J5X8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3349",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.464135,
-    "longitude": -113.493594
+    "longitude": -113.493594,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -580,12 +621,13 @@
     "province": "ON",
     "address": "1395 Abbeywood Dr",
     "postal_code": "L6M3B2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3150",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.431606,
-    "longitude": -79.726579
+    "longitude": -79.726579,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -594,12 +636,13 @@
     "province": "ON",
     "address": "305 Barrie St, PO Box 606",
     "postal_code": "L3Z2B2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3151",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.126591,
-    "longitude": -79.567895
+    "longitude": -79.567895,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -608,12 +651,13 @@
     "province": "AB",
     "address": "4215 70 Avenue",
     "postal_code": "T9V2X2",
-    "phone": "587 389-9726",
+    "phone": "587-389-9726",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3366",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.276927,
-    "longitude": -110.045631
+    "longitude": -110.045631,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -622,12 +666,13 @@
     "province": "SK",
     "address": "137 King St",
     "postal_code": "S4A2T5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3413",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.147382,
-    "longitude": -102.972588
+    "longitude": -102.972588,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -636,12 +681,13 @@
     "province": "AB",
     "address": "5561 Hwy 53",
     "postal_code": "T4J1J8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3352",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.672454,
-    "longitude": -113.594205
+    "longitude": -113.594205,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -650,12 +696,13 @@
     "province": "ON",
     "address": "889 Exmouth St",
     "postal_code": "N7T5R3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3351",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.984754,
-    "longitude": -82.377289
+    "longitude": -82.377289,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -664,12 +711,13 @@
     "province": "BC",
     "address": "1401 Alaska Ave",
     "postal_code": "V1G1Z6",
-    "phone": "250 782-8415",
+    "phone": "250-782-8415",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3402",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 55.762132,
-    "longitude": -120.242879
+    "longitude": -120.242879,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -678,12 +726,13 @@
     "province": "NS",
     "address": "16 Dentith Rd",
     "postal_code": "B3R2H9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3350",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.612046,
-    "longitude": -63.618468
+    "longitude": -63.618468,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -692,12 +741,13 @@
     "province": "BC",
     "address": "1502 Columbia Ave, 1",
     "postal_code": "V1N4G5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3414",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.305958,
-    "longitude": -117.660343
+    "longitude": -117.660343,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -706,12 +756,13 @@
     "province": "BC",
     "address": "2110-1971 Lougheed Hwy",
     "postal_code": "V3B0K2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3433",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.264586,
-    "longitude": -122.769339
+    "longitude": -122.769339,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -720,12 +771,13 @@
     "province": "BC",
     "address": "4508 Fraser St",
     "postal_code": "V5V4G7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3410",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.244489,
-    "longitude": -123.090041
+    "longitude": -123.090041,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -734,12 +786,13 @@
     "province": "AB",
     "address": "882 85th St SW",
     "postal_code": "T3H4C7",
-    "phone": "587 296-3508",
+    "phone": "587-296-3508",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3408",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.060006,
-    "longitude": -114.210248
+    "longitude": -114.210248,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -748,12 +801,13 @@
     "province": "SK",
     "address": "1018 Taylor St E",
     "postal_code": "S7H1W5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3437",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.106641,
-    "longitude": -106.645267
+    "longitude": -106.645267,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -762,12 +816,13 @@
     "province": "AB",
     "address": "731 Alberta St W",
     "postal_code": "T1R0N8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3445",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 50.573881,
-    "longitude": -111.899376
+    "longitude": -111.899376,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -776,12 +831,13 @@
     "province": "BC",
     "address": "3455 Johnston Rd",
     "postal_code": "V9Y8K1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3417",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.267938,
-    "longitude": -124.784276
+    "longitude": -124.784276,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -790,12 +846,13 @@
     "province": "BC",
     "address": "310 W Broadway",
     "postal_code": "V5Y1R2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3403",
     "hours": "08:00 AM - 11:00 PM",
     "latitude": 49.262842,
-    "longitude": -123.11157
+    "longitude": -123.11157,
+    "opening_hours": "08:00 AM - 11:00 PM"
   },
   {
     "business": "No Frills",
@@ -804,12 +861,13 @@
     "province": "BC",
     "address": "9831-98A Ave Unit 1",
     "postal_code": "V1J1S3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3430",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 56.244684,
-    "longitude": -120.844947
+    "longitude": -120.844947,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -818,12 +876,13 @@
     "province": "AB",
     "address": "11405 40th Ave NW",
     "postal_code": "T6J0R4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3422",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.475242,
-    "longitude": -113.527353
+    "longitude": -113.527353,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -832,12 +891,13 @@
     "province": "AB",
     "address": "4 Aquitania Blvd W",
     "postal_code": "T1J5L4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3448",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.686213,
-    "longitude": -112.914751
+    "longitude": -112.914751,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -846,12 +906,13 @@
     "province": "ON",
     "address": "285 Mill St RR 1",
     "postal_code": "L3W0E3",
-    "phone": "705 424-7090",
+    "phone": "705-424-7090",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3467",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.332426,
-    "longitude": -79.885625
+    "longitude": -79.885625,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -860,12 +921,13 @@
     "province": "BC",
     "address": "194 City Ctr",
     "postal_code": "V8C1T6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3438",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 54.053761,
-    "longitude": -128.655331
+    "longitude": -128.655331,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -874,12 +936,13 @@
     "province": "BC",
     "address": "12852 96 Ave, 108",
     "postal_code": "V3V6A8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3419",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.176592,
-    "longitude": -122.865239
+    "longitude": -122.865239,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -888,12 +951,13 @@
     "province": "MB",
     "address": "1445 Main St",
     "postal_code": "R2W3V8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3442",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.926523,
-    "longitude": -97.123075
+    "longitude": -97.123075,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -902,12 +966,13 @@
     "province": "ON",
     "address": "5731 Hwy 7",
     "postal_code": "L4L4Y9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3490",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.774218,
-    "longitude": -79.612166
+    "longitude": -79.612166,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -916,12 +981,13 @@
     "province": "BC",
     "address": "17710 56 Ave",
     "postal_code": "V3S1C7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3439",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.103219,
-    "longitude": -122.731578
+    "longitude": -122.731578,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -930,12 +996,13 @@
     "province": "ON",
     "address": "15 Canrobert St",
     "postal_code": "K0L1L0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3472",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.308323,
-    "longitude": -77.801667
+    "longitude": -77.801667,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -944,12 +1011,13 @@
     "province": "MB",
     "address": "15-1st Ave NE",
     "postal_code": "R7N3M3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3449",
     "hours": "09:00 AM - 09:00 PM",
     "latitude": 51.149136,
-    "longitude": -100.049547
+    "longitude": -100.049547,
+    "opening_hours": "09:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -958,12 +1026,13 @@
     "province": "AB",
     "address": "70 Hewlett Park Landing",
     "postal_code": "T4S2J3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3441",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.305546,
-    "longitude": -114.074777
+    "longitude": -114.074777,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -972,12 +1041,13 @@
     "province": "ON",
     "address": "391 Norwich Ave",
     "postal_code": "N4S3W4",
-    "phone": "519 421-9243",
+    "phone": "519-421-9243",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3463",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.119232,
-    "longitude": -80.736482
+    "longitude": -80.736482,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -986,12 +1056,13 @@
     "province": "ON",
     "address": "1725 Kingston Rd",
     "postal_code": "L1V1B8",
-    "phone": "905 427-6228",
+    "phone": "905-427-6228",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3616",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.848762,
-    "longitude": -79.071495
+    "longitude": -79.071495,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1000,12 +1071,13 @@
     "province": "ON",
     "address": "20895 Dalton Rd",
     "postal_code": "L0E1R0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3456",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.30976,
-    "longitude": -79.363384
+    "longitude": -79.363384,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1014,12 +1086,13 @@
     "province": "ON",
     "address": "6520 Derry Rd",
     "postal_code": "L9T7Z3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3457",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.490905,
-    "longitude": -79.877545
+    "longitude": -79.877545,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1028,12 +1101,13 @@
     "province": "ON",
     "address": "1641 Jane St",
     "postal_code": "M9N2R8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3494",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.701363,
-    "longitude": -79.502638
+    "longitude": -79.502638,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1042,12 +1116,13 @@
     "province": "ON",
     "address": "450 Centre St N",
     "postal_code": "K7R1P8",
-    "phone": "613 354-2519",
+    "phone": "613-354-2519",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3473",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.26097,
-    "longitude": -76.96485
+    "longitude": -76.96485,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1056,12 +1131,13 @@
     "province": "ON",
     "address": "245 Dixon Rd",
     "postal_code": "M9P2M4",
-    "phone": "416 235-0912",
+    "phone": "416-235-0912",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3480",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.695871,
-    "longitude": -79.545064
+    "longitude": -79.545064,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1070,12 +1146,13 @@
     "province": "ON",
     "address": "108 Colborne St W",
     "postal_code": "N3T1K7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3474",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.133386,
-    "longitude": -80.274381
+    "longitude": -80.274381,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1084,12 +1161,13 @@
     "province": "ON",
     "address": "80 King Ave W",
     "postal_code": "L1B1H7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3476",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.917452,
-    "longitude": -78.59048
+    "longitude": -78.59048,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1098,12 +1176,13 @@
     "province": "ON",
     "address": "243 Alberta Ave",
     "postal_code": "M6C3X4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3640",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.681033,
-    "longitude": -79.43373
+    "longitude": -79.43373,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1112,12 +1191,13 @@
     "province": "ON",
     "address": "17255 Leslie St",
     "postal_code": "L3Y8E4",
-    "phone": "905 853-3570",
+    "phone": "905-853-3570",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3621",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.060252,
-    "longitude": -79.428103
+    "longitude": -79.428103,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1126,12 +1206,13 @@
     "province": "AB",
     "address": "5217 50th Ave",
     "postal_code": "T9A0S7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3603",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.969613,
-    "longitude": -113.380361
+    "longitude": -113.380361,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1140,12 +1221,13 @@
     "province": "MB",
     "address": "366 Main St. - Bldg.#2",
     "postal_code": "R1A1J7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3610",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.142905,
-    "longitude": -96.87342
+    "longitude": -96.87342,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1154,12 +1236,13 @@
     "province": "BC",
     "address": "22427 Dewdney Trunk Rd",
     "postal_code": "V2X7X7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3604",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.220494,
-    "longitude": -122.601357
+    "longitude": -122.601357,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1168,12 +1251,13 @@
     "province": "SK",
     "address": "R1-2020 8th Ave",
     "postal_code": "S0K2A0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3608",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.203155,
-    "longitude": -105.141166
+    "longitude": -105.141166,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1182,12 +1266,13 @@
     "province": "AB",
     "address": "10 Vanderbilt Common",
     "postal_code": "T7X1R3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3628",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.562982,
-    "longitude": -113.883291
+    "longitude": -113.883291,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1196,12 +1281,13 @@
     "province": "BC",
     "address": "101 - 1030 Denman St",
     "postal_code": "V6G2M6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3641",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.28881,
-    "longitude": -123.138376
+    "longitude": -123.138376,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1210,12 +1296,13 @@
     "province": "ON",
     "address": "39 Winner's Circle Dr Rr 3",
     "postal_code": "K7S3G9",
-    "phone": "613 623-0507",
+    "phone": "613-623-0507",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3654",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.421563,
-    "longitude": -76.369423
+    "longitude": -76.369423,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1224,12 +1311,13 @@
     "province": "ON",
     "address": "53 West Side Rd",
     "postal_code": "L3K5Y7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3639",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.895732,
-    "longitude": -79.267226
+    "longitude": -79.267226,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1238,12 +1326,13 @@
     "province": "ON",
     "address": "3555 Don Mills Road",
     "postal_code": "M2H3N3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3631",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.794255,
-    "longitude": -79.35372
+    "longitude": -79.35372,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1252,12 +1341,13 @@
     "province": "ON",
     "address": "1880 Eglinton Ave E",
     "postal_code": "M1L2L1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3636",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.72566,
-    "longitude": -79.297823
+    "longitude": -79.297823,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1266,12 +1356,13 @@
     "province": "AB",
     "address": "4734 50th Ave",
     "postal_code": "T9C1L1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3655",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.49198,
-    "longitude": -112.04356
+    "longitude": -112.04356,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1280,12 +1371,13 @@
     "province": "AB",
     "address": "100-6509 46th St",
     "postal_code": "T4H1Y6",
-    "phone": "403 507-8000",
+    "phone": "403-507-8000",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3650",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 51.793776,
-    "longitude": -114.135
+    "longitude": -114.135,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1294,12 +1386,13 @@
     "province": "ON",
     "address": "599 Fanshawe Park Rd W",
     "postal_code": "N6G5B3",
-    "phone": "519 472-8756",
+    "phone": "519-472-8756",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3664",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.020232,
-    "longitude": -81.309765
+    "longitude": -81.309765,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1308,12 +1401,13 @@
     "province": "ON",
     "address": "200 Front St E",
     "postal_code": "M5A4T9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3643",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.651418,
-    "longitude": -79.365947
+    "longitude": -79.365947,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1322,12 +1416,13 @@
     "province": "BC",
     "address": "142-8100 Rock Island Hwy",
     "postal_code": "V1R4N7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3648",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 49.090992,
-    "longitude": -117.635286
+    "longitude": -117.635286,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -1336,12 +1431,13 @@
     "province": "AB",
     "address": "15411 - 97th St NW",
     "postal_code": "T5X5V3",
-    "phone": "780 475-4974",
+    "phone": "780-475-4974",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3649",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.61564,
-    "longitude": -113.490379
+    "longitude": -113.490379,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1350,12 +1446,13 @@
     "province": "ON",
     "address": "1-640 Queenston Rd",
     "postal_code": "L8K1K2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3666",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.22947,
-    "longitude": -79.776521
+    "longitude": -79.776521,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1364,12 +1461,13 @@
     "province": "ON",
     "address": "25 Photography Dr",
     "postal_code": "M6M0A1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3663",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.686662,
-    "longitude": -79.483922
+    "longitude": -79.483922,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1378,12 +1476,13 @@
     "province": "ON",
     "address": "2 Warwick Dr",
     "postal_code": "N8A3N4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3672",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.592295,
-    "longitude": -82.400691
+    "longitude": -82.400691,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1392,12 +1491,13 @@
     "province": "ON",
     "address": "748 Queensway",
     "postal_code": "M8Z1M9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3659",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.62654,
-    "longitude": -79.503341
+    "longitude": -79.503341,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1406,12 +1506,13 @@
     "province": "ON",
     "address": "1054 Centre St.",
     "postal_code": "L4J3M8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3660",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.809984,
-    "longitude": -79.459405
+    "longitude": -79.459405,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1420,12 +1521,13 @@
     "province": "ON",
     "address": "319 Blake St",
     "postal_code": "L4M1K7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3661",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.395995,
-    "longitude": -79.657463
+    "longitude": -79.657463,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1434,12 +1536,13 @@
     "province": "AB",
     "address": "403 McConachie Way NW",
     "postal_code": "T5Y0S6",
-    "phone": "587 497-9097",
+    "phone": "587-497-9097",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3685",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.629831,
-    "longitude": -113.4297
+    "longitude": -113.4297,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1448,12 +1551,13 @@
     "province": "ON",
     "address": "1200 Pembroke St W",
     "postal_code": "K8A7T1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3677",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.831159,
-    "longitude": -77.146807
+    "longitude": -77.146807,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1462,12 +1566,13 @@
     "province": "ON",
     "address": "5887 Main Street",
     "postal_code": "L4A1N2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3667",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.967851,
-    "longitude": -79.261016
+    "longitude": -79.261016,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1476,12 +1581,13 @@
     "province": "BC",
     "address": "130-2083 Alma St",
     "postal_code": "V6R4N6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3671",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.267936,
-    "longitude": -123.186484
+    "longitude": -123.186484,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1490,12 +1596,13 @@
     "province": "ON",
     "address": "127 Hastings St N",
     "postal_code": "K0L1C0",
-    "phone": "613 332-8209",
+    "phone": "613-332-8209",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3670",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.062061,
-    "longitude": -77.855258
+    "longitude": -77.855258,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1504,12 +1611,13 @@
     "province": "ON",
     "address": "435 Main St",
     "postal_code": "L8N1K1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3668",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.251904,
-    "longitude": -79.852344
+    "longitude": -79.852344,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1518,12 +1626,13 @@
     "province": "ON",
     "address": "105 Bayly St W",
     "postal_code": "L1S7K7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3688",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.841954,
-    "longitude": -79.022369
+    "longitude": -79.022369,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1532,12 +1641,13 @@
     "province": "AB",
     "address": "6204 - 90 Ave. NW",
     "postal_code": "T6B0P2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3683",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.524759,
-    "longitude": -113.427614
+    "longitude": -113.427614,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1546,12 +1656,13 @@
     "province": "ON",
     "address": "960 Hamilton Road",
     "postal_code": "N5W1A3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3679",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.978529,
-    "longitude": -81.192545
+    "longitude": -81.192545,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1560,12 +1671,13 @@
     "province": "ON",
     "address": "70 Island Rd",
     "postal_code": "M1C2P5",
-    "phone": "416 286-8655",
+    "phone": "416-286-8655",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3698",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.79736,
-    "longitude": -79.141187
+    "longitude": -79.141187,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1574,12 +1686,13 @@
     "province": "ON",
     "address": "1435 King St W",
     "postal_code": "M6K1H9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3680",
     "hours": "08:00 AM - 09:30 PM",
     "latitude": 43.636661,
-    "longitude": -79.436544
+    "longitude": -79.436544,
+    "opening_hours": "08:00 AM - 09:30 PM"
   },
   {
     "business": "No Frills",
@@ -1588,12 +1701,13 @@
     "province": "ON",
     "address": "6 Arthur St",
     "postal_code": "N3B1M3",
-    "phone": "519 669-5074",
+    "phone": "519-669-5074",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3705",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.599781,
-    "longitude": -80.558226
+    "longitude": -80.558226,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1602,12 +1716,13 @@
     "province": "ON",
     "address": "504 Main St N SS 2",
     "postal_code": "N0G2L2",
-    "phone": "519 323-4903",
+    "phone": "519-323-4903",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3684",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.98824,
-    "longitude": -80.741945
+    "longitude": -80.741945,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1616,12 +1731,13 @@
     "province": "ON",
     "address": "388 Queen St E",
     "postal_code": "L7J2N3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3690",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.639558,
-    "longitude": -80.02572
+    "longitude": -80.02572,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1630,12 +1746,13 @@
     "province": "ON",
     "address": "222 Lansdowne Ave",
     "postal_code": "M6K3C6",
-    "phone": "416 588-0963",
+    "phone": "416-588-0963",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3695",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.649696,
-    "longitude": -79.440325
+    "longitude": -79.440325,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1644,12 +1761,13 @@
     "province": "SK",
     "address": "1-7 Assiniboine Dr.",
     "postal_code": "S7K1H1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3732",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.160756,
-    "longitude": -106.645261
+    "longitude": -106.645261,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1658,12 +1776,13 @@
     "province": "ON",
     "address": "635 Southdale Road E,",
     "postal_code": "N6E2X8",
-    "phone": "519 649-2454",
+    "phone": "519-649-2454",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3728",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.942359,
-    "longitude": -81.229337
+    "longitude": -81.229337,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1672,12 +1791,13 @@
     "province": "AB",
     "address": "100 Main St SW",
     "postal_code": "T0G2A3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3691",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 55.280378,
-    "longitude": -114.773602
+    "longitude": -114.773602,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1686,12 +1806,13 @@
     "province": "ON",
     "address": "2 Windsor Drive",
     "postal_code": "K6V3J6",
-    "phone": "613 341-9856",
+    "phone": "613-341-9856",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3709",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.601736,
-    "longitude": -75.700459
+    "longitude": -75.700459,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1700,12 +1821,13 @@
     "province": "ON",
     "address": "181 Sandwich St S",
     "postal_code": "N9V1Z9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3715",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.104793,
-    "longitude": -83.108094
+    "longitude": -83.108094,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1714,12 +1836,13 @@
     "province": "ON",
     "address": "155 Elizabeth St RR 3 PO Box 220",
     "postal_code": "K0K1H0",
-    "phone": "613 475-4019",
+    "phone": "613-475-4019",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3697",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.042887,
-    "longitude": -77.721978
+    "longitude": -77.721978,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1728,12 +1851,13 @@
     "province": "PE",
     "address": "25 Hopeton Rd",
     "postal_code": "C1B1T6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3801",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.230887,
-    "longitude": -63.099078
+    "longitude": -63.099078,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1742,12 +1866,13 @@
     "province": "ON",
     "address": "175 Bunker Ave RR 1",
     "postal_code": "N0N1G0",
-    "phone": "519 862-4505",
+    "phone": "519-862-4505",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3789",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.875808,
-    "longitude": -82.454204
+    "longitude": -82.454204,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1756,12 +1881,13 @@
     "province": "AB",
     "address": "9 Sandstone Gates",
     "postal_code": "T1S1B1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3714",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 50.731423,
-    "longitude": -113.981355
+    "longitude": -113.981355,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1770,12 +1896,13 @@
     "province": "MB",
     "address": "#12 Highway 10 North, Box 810",
     "postal_code": "R9A1K2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3733",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.828459,
-    "longitude": -101.250459
+    "longitude": -101.250459,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1784,12 +1911,13 @@
     "province": "ON",
     "address": "200 Ritson Rd N",
     "postal_code": "L1G0B2",
-    "phone": "905 404-8422",
+    "phone": "905-404-8422",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3916",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.904498,
-    "longitude": -78.858966
+    "longitude": -78.858966,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1798,12 +1926,13 @@
     "province": "ON",
     "address": "14800 Yonge St, #162",
     "postal_code": "L4G1N3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3786",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.987353,
-    "longitude": -79.466045
+    "longitude": -79.466045,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1812,12 +1941,13 @@
     "province": "ON",
     "address": "3401 Lawrence Ave E",
     "postal_code": "M1H1B2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3924",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.757374,
-    "longitude": -79.231263
+    "longitude": -79.231263,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1826,12 +1956,13 @@
     "province": "ON",
     "address": "270 Wilson Ave",
     "postal_code": "M3H1S6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3717",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.737703,
-    "longitude": -79.433027
+    "longitude": -79.433027,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1840,12 +1971,13 @@
     "province": "ON",
     "address": "10909 Yonge St",
     "postal_code": "L4C3E3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3771",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.893989,
-    "longitude": -79.440579
+    "longitude": -79.440579,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1854,12 +1986,13 @@
     "province": "AB",
     "address": "10467 80th Ave NW",
     "postal_code": "T6E1V1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3811",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.515473,
-    "longitude": -113.499406
+    "longitude": -113.499406,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1873,7 +2006,8 @@
     "source_url": "https://www.nofrills.ca/store-locator/details/3945",
     "hours": "9:00 AM - 10:00 PM",
     "latitude": 53.699818,
-    "longitude": -113.208207
+    "longitude": -113.208207,
+    "opening_hours": "9:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1882,12 +2016,13 @@
     "province": "AB",
     "address": "1050 Yankee Valley Rd",
     "postal_code": "T4A2E4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3946",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.272419,
-    "longitude": -113.993694
+    "longitude": -113.993694,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1896,12 +2031,13 @@
     "province": "ON",
     "address": "6085 Creditview Rd.",
     "postal_code": "L5V2A8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3907",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.59944,
-    "longitude": -79.713256
+    "longitude": -79.713256,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -1910,12 +2046,13 @@
     "province": "ON",
     "address": "680 O'Brien Rd",
     "postal_code": "K7V3Z4",
-    "phone": "613 433-8212",
+    "phone": "613-433-8212",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3787",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 45.476501,
-    "longitude": -76.66007
+    "longitude": -76.66007,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1924,12 +2061,13 @@
     "province": "ON",
     "address": "1 - 425 Edward St N",
     "postal_code": "P7C4P7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3969",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 48.391893,
-    "longitude": -89.278593
+    "longitude": -89.278593,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1938,12 +2076,13 @@
     "province": "ON",
     "address": "6220 Yonge St",
     "postal_code": "M2M3X4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3925",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.794702,
-    "longitude": -79.421673
+    "longitude": -79.421673,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1952,12 +2091,13 @@
     "province": "BC",
     "address": "471 Arrow Rd",
     "postal_code": "V0A1K2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3976",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.517011,
-    "longitude": -116.008146
+    "longitude": -116.008146,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1966,12 +2106,13 @@
     "province": "NB",
     "address": "307 Main St E",
     "postal_code": "E4P2A8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3814",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.218122,
-    "longitude": -64.54604
+    "longitude": -64.54604,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1980,12 +2121,13 @@
     "province": "ON",
     "address": "1380 2nd St E",
     "postal_code": "K6H2B8",
-    "phone": "613 933-3562",
+    "phone": "613-933-3562",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3933",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.027496,
-    "longitude": -74.703999
+    "longitude": -74.703999,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -1994,12 +2136,13 @@
     "province": "ON",
     "address": "2211 20th SideRoad",
     "postal_code": "L9S4J1",
-    "phone": "705 436-2097",
+    "phone": "705-436-2097",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3915",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.309033,
-    "longitude": -79.576012
+    "longitude": -79.576012,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2008,12 +2151,13 @@
     "province": "NS",
     "address": "118 Wyse Rd",
     "postal_code": "B3A1N7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3988",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 44.671528,
-    "longitude": -63.578424
+    "longitude": -63.578424,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2022,12 +2166,13 @@
     "province": "AB",
     "address": "3915 50th St",
     "postal_code": "T9E6R3",
-    "phone": "780 980-8212",
+    "phone": "780-980-8212",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3947",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.252685,
-    "longitude": -113.542414
+    "longitude": -113.542414,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2036,12 +2181,13 @@
     "province": "ON",
     "address": "269 Coxwell Avenue",
     "postal_code": "M4L3B5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3931",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.673674,
-    "longitude": -79.319184
+    "longitude": -79.319184,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2050,12 +2196,13 @@
     "province": "AB",
     "address": "8901 100th St",
     "postal_code": "T8R1V5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3989",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.786483,
-    "longitude": -113.647216
+    "longitude": -113.647216,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2064,12 +2211,13 @@
     "province": "AB",
     "address": "5700 Hwy 2A",
     "postal_code": "T4L1A3",
-    "phone": "403 782-7332",
+    "phone": "403-782-7332",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3948",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.472677,
-    "longitude": -113.71957
+    "longitude": -113.71957,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2078,12 +2226,13 @@
     "province": "ON",
     "address": "1925 Dundas St E",
     "postal_code": "N5V1P7",
-    "phone": "519 453-8226",
+    "phone": "519-453-8226",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4012",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.003013,
-    "longitude": -81.173018
+    "longitude": -81.173018,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2092,12 +2241,13 @@
     "province": "SK",
     "address": "5000 - 4th Ave",
     "postal_code": "S4T0J6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3978",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.463534,
-    "longitude": -104.653179
+    "longitude": -104.653179,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2106,12 +2256,13 @@
     "province": "AB",
     "address": "101-900 Pine Rd",
     "postal_code": "T1P0A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3942",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.035853,
-    "longitude": -113.393246
+    "longitude": -113.393246,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2120,12 +2271,13 @@
     "province": "ON",
     "address": "990 Jones Rd",
     "postal_code": "L4R0G1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4036",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.729619,
-    "longitude": -79.87302
+    "longitude": -79.87302,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2134,12 +2286,13 @@
     "province": "AB",
     "address": "210-5th Ave SW",
     "postal_code": "T4C1X3",
-    "phone": "825 488-4309",
+    "phone": "825-488-4309",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3982",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 51.18767,
-    "longitude": -114.475518
+    "longitude": -114.475518,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2148,12 +2301,13 @@
     "province": "AB",
     "address": "4420 52nd Ave, PO Box 2130",
     "postal_code": "T7S1P8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4489",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 54.142954,
-    "longitude": -115.672178
+    "longitude": -115.672178,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2162,12 +2316,13 @@
     "province": "BC",
     "address": "5955 Main St, PO Box 370",
     "postal_code": "V0H1T0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3992",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.178233,
-    "longitude": -119.550849
+    "longitude": -119.550849,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2181,7 +2336,8 @@
     "source_url": "https://www.nofrills.ca/store-locator/details/4493",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.664686,
-    "longitude": -79.781426
+    "longitude": -79.781426,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2190,12 +2346,13 @@
     "province": "BC",
     "address": "100-1960 Como Lake Ave",
     "postal_code": "V3J3R3",
-    "phone": "604 936-0354",
+    "phone": "604-936-0354",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3968",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.263124,
-    "longitude": -122.840315
+    "longitude": -122.840315,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2204,12 +2361,13 @@
     "province": "BC",
     "address": "306 Trans Canada Hwy SW Suite 2",
     "postal_code": "V1E1B4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3979",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.698244,
-    "longitude": -119.289974
+    "longitude": -119.289974,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2218,12 +2376,13 @@
     "province": "AB",
     "address": "5201 30 Ave",
     "postal_code": "T4X1T9",
-    "phone": "780 929-8601",
+    "phone": "780-929-8601",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3995",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.338417,
-    "longitude": -113.416758
+    "longitude": -113.416758,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2232,12 +2391,13 @@
     "province": "AB",
     "address": "6359 50th Ave",
     "postal_code": "T4N4C7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4164",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 52.286774,
-    "longitude": -113.810551
+    "longitude": -113.810551,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2246,12 +2406,13 @@
     "province": "ON",
     "address": "173 Dundas St E",
     "postal_code": "K8N3N2",
-    "phone": "613 480-0102",
+    "phone": "613-480-0102",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5238",
     "hours": "CLOSED",
     "latitude": 44.161833574777035,
-    "longitude": -77.37208176931786
+    "longitude": -77.37208176931786,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "No Frills",
@@ -2260,12 +2421,13 @@
     "province": "NB",
     "address": "621 Fairville Blvd",
     "postal_code": "E2M4X5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5174",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.254019,
-    "longitude": -66.092418
+    "longitude": -66.092418,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2274,12 +2436,13 @@
     "province": "SK",
     "address": "6 South Plains Rd",
     "postal_code": "S4L1B7",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4415",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.445317,
-    "longitude": -104.410936
+    "longitude": -104.410936,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2288,12 +2451,13 @@
     "province": "BC",
     "address": "3752 4th Ave S",
     "postal_code": "V0J2N0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3993",
     "hours": "09:00 AM - 08:00 PM",
     "latitude": 54.780794,
-    "longitude": -127.167267
+    "longitude": -127.167267,
+    "opening_hours": "09:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -2302,12 +2466,13 @@
     "province": "ON",
     "address": "1933 Regent St",
     "postal_code": "P3E5R2",
-    "phone": "705 479-0107",
+    "phone": "705-479-0107",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5134",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 46.448936,
-    "longitude": -81.002724
+    "longitude": -81.002724,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2316,12 +2481,13 @@
     "province": "BC",
     "address": "5501 204th St",
     "postal_code": "V3A5N8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/3985",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.10219,
-    "longitude": -122.657573
+    "longitude": -122.657573,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2330,12 +2496,13 @@
     "province": "AB",
     "address": "5101-47th Ave SS1",
     "postal_code": "T0C2L1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5458",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.320386,
-    "longitude": -112.706208
+    "longitude": -112.706208,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2344,12 +2511,13 @@
     "province": "ON",
     "address": "1030 Coverdale Dr",
     "postal_code": "K7M8X7",
-    "phone": "613 389-0090",
+    "phone": "613-389-0090",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5459",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.237888,
-    "longitude": -76.59195
+    "longitude": -76.59195,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2358,12 +2526,13 @@
     "province": "ON",
     "address": "3175 Howard Ave",
     "postal_code": "N8X4Y8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4404",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.27313,
-    "longitude": -83.005837
+    "longitude": -83.005837,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2372,12 +2541,13 @@
     "province": "ON",
     "address": "75 The Esplanade St",
     "postal_code": "M5E1Z4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5139",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.646925,
-    "longitude": -79.373319
+    "longitude": -79.373319,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2386,12 +2556,13 @@
     "province": "AB",
     "address": "3425 118th Ave NW",
     "postal_code": "T5W0Z3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5333",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 53.569189,
-    "longitude": -113.3948
+    "longitude": -113.3948,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2400,12 +2571,13 @@
     "province": "ON",
     "address": "970 Upper Wentworth St.",
     "postal_code": "L9A4V8",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5660",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.218752,
-    "longitude": -79.865948
+    "longitude": -79.865948,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2419,7 +2591,8 @@
     "source_url": "https://www.nofrills.ca/store-locator/details/5699",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.023916,
-    "longitude": -79.799
+    "longitude": -79.799,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2428,12 +2601,13 @@
     "province": "ON",
     "address": "1-930 Upper Paradise Rd",
     "postal_code": "L9B2N1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5360",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.217599,
-    "longitude": -79.919862
+    "longitude": -79.919862,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2442,12 +2616,13 @@
     "province": "ON",
     "address": "4473 Kingston Rd",
     "postal_code": "M1E2N7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5135",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.769112,
-    "longitude": -79.186792
+    "longitude": -79.186792,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2456,12 +2631,13 @@
     "province": "ON",
     "address": "75 Shuter St",
     "postal_code": "M5B0E8",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6791",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.654806,
-    "longitude": -79.375365
+    "longitude": -79.375365,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2470,12 +2646,13 @@
     "province": "BC",
     "address": "2760 Forksdale Ave",
     "postal_code": "V1K1R9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5549",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.121431,
-    "longitude": -120.761829
+    "longitude": -120.761829,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2484,12 +2661,13 @@
     "province": "ON",
     "address": "360 McLevin Ave",
     "postal_code": "M1B0C2",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6797",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.808208,
-    "longitude": -79.223527
+    "longitude": -79.223527,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2498,12 +2676,13 @@
     "province": "AB",
     "address": "5401 Temple Dr NE",
     "postal_code": "T1Y3R7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5358",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.084946,
-    "longitude": -113.957446
+    "longitude": -113.957446,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2512,12 +2691,13 @@
     "province": "ON",
     "address": "755 Mount Pleasant Road",
     "postal_code": "M4S2N4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6945",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.707681,
-    "longitude": -79.389418
+    "longitude": -79.389418,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2526,12 +2706,13 @@
     "province": "ON",
     "address": "647 Government St",
     "postal_code": "P8N2Z5",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5658",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.786882,
-    "longitude": -92.811454
+    "longitude": -92.811454,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2540,12 +2721,13 @@
     "province": "AB",
     "address": "200-4501 17th Ave SE",
     "postal_code": "T2A0T7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/4436",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.036656,
-    "longitude": -113.969377
+    "longitude": -113.969377,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2554,12 +2736,13 @@
     "province": "ON",
     "address": "9305 Hwy 48 RR 1",
     "postal_code": "L6E0E6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5729",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.89557,
-    "longitude": -79.26365
+    "longitude": -79.26365,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2568,12 +2751,13 @@
     "province": "SK",
     "address": "828-9th St W",
     "postal_code": "S9X1S9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6961",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 54.122446,
-    "longitude": -108.450141
+    "longitude": -108.450141,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2582,12 +2766,13 @@
     "province": "MB",
     "address": "6650 Roblin Blvd",
     "postal_code": "R3R2P9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6039",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.862364,
-    "longitude": -97.315754
+    "longitude": -97.315754,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2596,12 +2781,13 @@
     "province": "ON",
     "address": "1175 Hyde Park Rd",
     "postal_code": "N6H5K6",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6970",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.988945,
-    "longitude": -81.325822
+    "longitude": -81.325822,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2610,12 +2796,13 @@
     "province": "ON",
     "address": "1515 King St E",
     "postal_code": "N3H3R6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6798",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.390023,
-    "longitude": -80.345505
+    "longitude": -80.345505,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2624,12 +2811,13 @@
     "province": "ON",
     "address": "177 Hwy 108 N",
     "postal_code": "P5A2S9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5567",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.383249,
-    "longitude": -82.642499
+    "longitude": -82.642499,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2638,12 +2826,13 @@
     "province": "BC",
     "address": "34261 Marshall Rd",
     "postal_code": "V2S1L8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6971",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.038567,
-    "longitude": -122.274304
+    "longitude": -122.274304,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2652,12 +2841,13 @@
     "province": "ON",
     "address": "13311 Loyalist Pkwy RR 1",
     "postal_code": "K0K2T0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5156",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.999244,
-    "longitude": -77.160655
+    "longitude": -77.160655,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2666,12 +2856,13 @@
     "province": "ON",
     "address": "2999 Kingston Rd",
     "postal_code": "M1M1P1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6933",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.725284,
-    "longitude": -79.230593
+    "longitude": -79.230593,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2680,12 +2871,13 @@
     "province": "AB",
     "address": "5335 55th St",
     "postal_code": "T9M1W2",
-    "phone": "780 594-2960",
+    "phone": "780-594-2960",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7031",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 54.417208,
-    "longitude": -110.213416
+    "longitude": -110.213416,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2694,12 +2886,13 @@
     "province": "ON",
     "address": "7070 McLaughlin Rd",
     "postal_code": "L5W1W7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5794",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.636756,
-    "longitude": -79.71948
+    "longitude": -79.71948,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2708,12 +2901,13 @@
     "province": "MB",
     "address": "677 Stafford St., Unit A",
     "postal_code": "R3M2X7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5456",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.856843,
-    "longitude": -97.153282
+    "longitude": -97.153282,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2722,12 +2916,13 @@
     "province": "ON",
     "address": "2-3100 Garden St",
     "postal_code": "L1R2G8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7032",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.902184,
-    "longitude": -78.942247
+    "longitude": -78.942247,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2736,12 +2931,13 @@
     "province": "ON",
     "address": "1226 Place D'Orleans Dr",
     "postal_code": "K1C7K3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6962",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.476991,
-    "longitude": -75.520017
+    "longitude": -75.520017,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2750,12 +2946,13 @@
     "province": "BC",
     "address": "1245 Shoppers Row",
     "postal_code": "V9W2C7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6966",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 50.027236,
-    "longitude": -125.245374
+    "longitude": -125.245374,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2764,12 +2961,13 @@
     "province": "AB",
     "address": "17515 Stony Plain Rd NW",
     "postal_code": "T5S2S1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6930",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.540045,
-    "longitude": -113.622965
+    "longitude": -113.622965,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2778,12 +2976,13 @@
     "province": "ON",
     "address": "1951 Eglinton Ave W",
     "postal_code": "M6E2J7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7087",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.694829,
-    "longitude": -79.45307
+    "longitude": -79.45307,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2792,12 +2991,13 @@
     "province": "NB",
     "address": "4-11C Trinity Ave",
     "postal_code": "E3C0B7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/5659",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.930074,
-    "longitude": -66.662257
+    "longitude": -66.662257,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2806,12 +3006,13 @@
     "province": "ON",
     "address": "571 Brant St",
     "postal_code": "L7R2G6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7012",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.329434,
-    "longitude": -79.801696
+    "longitude": -79.801696,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2820,12 +3021,13 @@
     "province": "AB",
     "address": "5520-46th St, Box 640",
     "postal_code": "T4T1A5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7134",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.384472,
-    "longitude": -114.914265
+    "longitude": -114.914265,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2834,12 +3036,13 @@
     "province": "ON",
     "address": "1020 Main Street, PO Box 1179",
     "postal_code": "P0T1M0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7019",
     "hours": "09:00 AM - 08:00 PM",
     "latitude": 49.713028,
-    "longitude": -86.951781
+    "longitude": -86.951781,
+    "opening_hours": "09:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -2848,12 +3051,13 @@
     "province": "BC",
     "address": "4320 Joyce Ave",
     "postal_code": "V8A3A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6964",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.832713,
-    "longitude": -124.519554
+    "longitude": -124.519554,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -2862,12 +3066,13 @@
     "province": "ON",
     "address": "211 Bell Blvd",
     "postal_code": "K8P5K6",
-    "phone": "613 968-9444",
+    "phone": "613-968-9444",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7159",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.184603,
-    "longitude": -77.405465
+    "longitude": -77.405465,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2881,7 +3086,8 @@
     "source_url": "https://www.nofrills.ca/store-locator/details/7036",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 47.162461,
-    "longitude": -55.153586
+    "longitude": -55.153586,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2890,12 +3096,13 @@
     "province": "ON",
     "address": "151 Bloor St E",
     "postal_code": "L1H3M3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6750",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.881123,
-    "longitude": -78.849854
+    "longitude": -78.849854,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2904,12 +3111,13 @@
     "province": "ON",
     "address": "920 Dundas St W",
     "postal_code": "L1P1P7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7166",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.876005,
-    "longitude": -78.964215
+    "longitude": -78.964215,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2918,12 +3126,13 @@
     "province": "ON",
     "address": "3975 Wyandotte St E",
     "postal_code": "N8Y1G4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7017",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.324275,
-    "longitude": -82.988206
+    "longitude": -82.988206,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2932,12 +3141,13 @@
     "province": "MB",
     "address": "740 St. Anne's Rd",
     "postal_code": "R2N0A2",
-    "phone": "204 257-6149",
+    "phone": "204-257-6149",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7074",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.821994,
-    "longitude": -97.084391
+    "longitude": -97.084391,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2946,12 +3156,13 @@
     "province": "ON",
     "address": "1020 10th St W",
     "postal_code": "N4K5S1",
-    "phone": "519 372-9785",
+    "phone": "519-372-9785",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7188",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.563298,
-    "longitude": -80.967679
+    "longitude": -80.967679,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2960,12 +3171,13 @@
     "province": "ON",
     "address": "2430 Eglinton Ave E",
     "postal_code": "M1K2P7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7138",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.733363,
-    "longitude": -79.26705
+    "longitude": -79.26705,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2974,12 +3186,13 @@
     "province": "ON",
     "address": "1425 Kingsway",
     "postal_code": "P3B0A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6936",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.50288,
-    "longitude": -80.948475
+    "longitude": -80.948475,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -2988,12 +3201,13 @@
     "province": "AB",
     "address": "135 Carrington Plaza",
     "postal_code": "T3P1Y3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7146",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.18279,
-    "longitude": -114.09189
+    "longitude": -114.09189,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3002,12 +3216,13 @@
     "province": "ON",
     "address": "449 Parliament St",
     "postal_code": "M5A3A3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7047",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.663509,
-    "longitude": -79.367075
+    "longitude": -79.367075,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3016,12 +3231,13 @@
     "province": "ON",
     "address": "975 Mckeown Ave",
     "postal_code": "P1B9P2",
-    "phone": "705 495-4884",
+    "phone": "705-495-4884",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7191",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.334685,
-    "longitude": -79.467849
+    "longitude": -79.467849,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3030,12 +3246,13 @@
     "province": "AB",
     "address": "14939 Deer Ridge Dr SE",
     "postal_code": "T2J7C4",
-    "phone": "403 724-1995",
+    "phone": "403-724-1995",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7235",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.930916,
-    "longitude": -114.025024
+    "longitude": -114.025024,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3044,12 +3261,13 @@
     "province": "ON",
     "address": "60 Joseph St",
     "postal_code": "P2A2G5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7167",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.359424,
-    "longitude": -80.040838
+    "longitude": -80.040838,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3058,12 +3276,13 @@
     "province": "AB",
     "address": "870 11st SW",
     "postal_code": "T2P2C4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/6969",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 51.045657,
-    "longitude": -114.086947
+    "longitude": -114.086947,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3072,12 +3291,13 @@
     "province": "ON",
     "address": "24 Forwell Creek",
     "postal_code": "N2J3Z3",
-    "phone": "519 746-9592",
+    "phone": "519-746-9592",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7181",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.486573,
-    "longitude": -80.524571
+    "longitude": -80.524571,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3086,12 +3306,13 @@
     "province": "MB",
     "address": "600 Notre Dame Ave",
     "postal_code": "R3B1S4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7141",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.899838,
-    "longitude": -97.156487
+    "longitude": -97.156487,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3100,12 +3321,13 @@
     "province": "ON",
     "address": "675 Rymal Rd E",
     "postal_code": "L8W1B5",
-    "phone": "905 387-7539",
+    "phone": "905-387-7539",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7236",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.195386,
-    "longitude": -79.862694
+    "longitude": -79.862694,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3114,12 +3336,13 @@
     "province": "ON",
     "address": "53 Arthur Ave",
     "postal_code": "N8M2N1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7397",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.174447,
-    "longitude": -82.819711
+    "longitude": -82.819711,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3128,12 +3351,13 @@
     "province": "ON",
     "address": "165 Wellington St W",
     "postal_code": "L4N1L7",
-    "phone": "705 737-0389",
+    "phone": "705-737-0389",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7192",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.386974,
-    "longitude": -79.705146
+    "longitude": -79.705146,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3142,12 +3366,13 @@
     "province": "ON",
     "address": "4961 King St E",
     "postal_code": "L0R1B0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7228",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.16552,
-    "longitude": -79.47406
+    "longitude": -79.47406,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3156,12 +3381,13 @@
     "province": "ON",
     "address": "900 Dufferin St",
     "postal_code": "M6H4A9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7411",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.656224,
-    "longitude": -79.435577
+    "longitude": -79.435577,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3170,12 +3396,13 @@
     "province": "NS",
     "address": "332 Welton St",
     "postal_code": "B1P5S4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7177",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 46.142961,
-    "longitude": -60.163097
+    "longitude": -60.163097,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3184,12 +3411,13 @@
     "province": "ON",
     "address": "1450 Lawrence Ave E",
     "postal_code": "M4A2S8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7026",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.742456,
-    "longitude": -79.310817
+    "longitude": -79.310817,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3198,12 +3426,13 @@
     "province": "ON",
     "address": "525 Welland Ave",
     "postal_code": "L2M6P3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7496",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.17617,
-    "longitude": -79.214399
+    "longitude": -79.214399,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3212,12 +3441,13 @@
     "province": "ON",
     "address": "275 Main St, PO Box 98",
     "postal_code": "N0L1M0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7267",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 42.750873,
-    "longitude": -81.714164
+    "longitude": -81.714164,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -3226,12 +3456,13 @@
     "province": "ON",
     "address": "59 Mill St",
     "postal_code": "N0P2L0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7392",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.265716,
-    "longitude": -82.422542
+    "longitude": -82.422542,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3240,12 +3471,13 @@
     "province": "ON",
     "address": "13255 Hwy 27",
     "postal_code": "L0G1N0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7498",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.908055,
-    "longitude": -79.652491
+    "longitude": -79.652491,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3254,12 +3486,13 @@
     "province": "ON",
     "address": "460 Renforth Dr",
     "postal_code": "M9C2N2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7227",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.650382,
-    "longitude": -79.579684
+    "longitude": -79.579684,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3268,12 +3501,13 @@
     "province": "ON",
     "address": "835 Queen St",
     "postal_code": "N7M2K5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7432",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.388536,
-    "longitude": -82.165913
+    "longitude": -82.165913,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3282,12 +3516,13 @@
     "province": "ON",
     "address": "5762 Hwy 7 E",
     "postal_code": "L3P1A8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7505",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.872411,
-    "longitude": -79.266697
+    "longitude": -79.266697,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3296,12 +3531,13 @@
     "province": "ON",
     "address": "8601 Warden Ave",
     "postal_code": "L3R0B5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7076",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.858405,
-    "longitude": -79.333353
+    "longitude": -79.333353,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3310,12 +3546,13 @@
     "province": "AB",
     "address": "5080 43rd Ave",
     "postal_code": "T4G1Y9",
-    "phone": "403 227-4138",
+    "phone": "403-227-4138",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7487",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.029466,
-    "longitude": -113.935049
+    "longitude": -113.935049,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3324,12 +3561,13 @@
     "province": "MB",
     "address": "1 - 1795 Henderson Highway",
     "postal_code": "R2G1P3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7507",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.952873,
-    "longitude": -97.075737
+    "longitude": -97.075737,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3338,12 +3576,13 @@
     "province": "BC",
     "address": "1688 4th Ave W",
     "postal_code": "V6J0B7",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7299",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.26807,
-    "longitude": -123.14311
+    "longitude": -123.14311,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3352,12 +3591,13 @@
     "province": "MB",
     "address": "10th Ave & Main St",
     "postal_code": "R0L1Z0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7499",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.106607,
-    "longitude": -101.261586
+    "longitude": -101.261586,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3366,12 +3606,13 @@
     "province": "AB",
     "address": "1 Londonderry Mall NW",
     "postal_code": "T5C3C8",
-    "phone": "780 456-1816",
+    "phone": "780-456-1816",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7147",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.602227,
-    "longitude": -113.445896
+    "longitude": -113.445896,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3380,12 +3621,13 @@
     "province": "ON",
     "address": "1250 South Service Road",
     "postal_code": "L5E1V4",
-    "phone": "905 891-1021",
+    "phone": "905-891-1021",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7516",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.593026,
-    "longitude": -79.568948
+    "longitude": -79.568948,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3394,12 +3636,13 @@
     "province": "ON",
     "address": "3800 Rutherford Rd Bldg C",
     "postal_code": "L4H3G8",
-    "phone": "905 417-4577",
+    "phone": "905-417-4577",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7444",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.827013,
-    "longitude": -79.553934
+    "longitude": -79.553934,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3408,12 +3651,13 @@
     "province": "ON",
     "address": "191 Silvercreek Pkwy N",
     "postal_code": "N1H3T2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7503",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.542006,
-    "longitude": -80.281087
+    "longitude": -80.281087,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3422,12 +3666,13 @@
     "province": "ON",
     "address": "85 Steeles Ave W",
     "postal_code": "L6Y0B5",
-    "phone": "905 874-7863",
+    "phone": "905-874-7863",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7518",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.664265,
-    "longitude": -79.733718
+    "longitude": -79.733718,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3436,12 +3681,13 @@
     "province": "ON",
     "address": "220 Royal York Rd",
     "postal_code": "M8V2V7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7508",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.612232,
-    "longitude": -79.497894
+    "longitude": -79.497894,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3450,12 +3696,13 @@
     "province": "ON",
     "address": "1050 Simcoe St N",
     "postal_code": "L1G4W5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7182",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.926018,
-    "longitude": -78.875263
+    "longitude": -78.875263,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3464,12 +3711,13 @@
     "province": "ON",
     "address": "295 Queen St E",
     "postal_code": "L6W3R1",
-    "phone": "905 452-9200",
+    "phone": "905-452-9200",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7502",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.702864,
-    "longitude": -79.737944
+    "longitude": -79.737944,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3478,12 +3726,13 @@
     "province": "ON",
     "address": "1162 Division St",
     "postal_code": "K7K0C3",
-    "phone": "613 542-1739",
+    "phone": "613-542-1739",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7514",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.264433,
-    "longitude": -76.500282
+    "longitude": -76.500282,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3492,12 +3741,13 @@
     "province": "ON",
     "address": "101 2nd Line RR 1",
     "postal_code": "L9V3J4",
-    "phone": "519 925-2774",
+    "phone": "519-925-2774",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7540",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.080769,
-    "longitude": -80.18707
+    "longitude": -80.18707,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3506,12 +3756,13 @@
     "province": "ON",
     "address": "700 Strasburg Rd",
     "postal_code": "N2E2M2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7542",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.413028,
-    "longitude": -80.478841
+    "longitude": -80.478841,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3520,12 +3771,13 @@
     "province": "ON",
     "address": "2150 Burnhamthorpe Rd W",
     "postal_code": "L5L3A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7527",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.544203,
-    "longitude": -79.683536
+    "longitude": -79.683536,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3534,12 +3786,13 @@
     "province": "ON",
     "address": "1150 Victoria Park Ave",
     "postal_code": "M4B2K4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7512",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.708307,
-    "longitude": -79.296547
+    "longitude": -79.296547,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3548,12 +3801,13 @@
     "province": "ON",
     "address": "2300 Dorchester Road",
     "postal_code": "N0L1G5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7649",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.979711,
-    "longitude": -81.055236
+    "longitude": -81.055236,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3562,12 +3816,13 @@
     "province": "ON",
     "address": "700 Balmoral Dr",
     "postal_code": "L6T1X2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7531",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.722152,
-    "longitude": -79.698705
+    "longitude": -79.698705,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3576,12 +3831,13 @@
     "province": "ON",
     "address": "71 Dundas St E",
     "postal_code": "N3L3H1",
-    "phone": "519 442-0670",
+    "phone": "519-442-0670",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7229",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.191133,
-    "longitude": -80.368083
+    "longitude": -80.368083,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3590,12 +3846,13 @@
     "province": "AB",
     "address": "2331 66 St NW",
     "postal_code": "T6K4B4",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7651",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.455608,
-    "longitude": -113.431756
+    "longitude": -113.431756,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3604,12 +3861,13 @@
     "province": "ON",
     "address": "680 Silver Creek Blvd, Units 16 & 17",
     "postal_code": "L5A3Z1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7578",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.595358,
-    "longitude": -79.603269
+    "longitude": -79.603269,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3618,12 +3876,13 @@
     "province": "AB",
     "address": "21546 92 Ave NW",
     "postal_code": "T5T1M9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7530",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.528867,
-    "longitude": -113.690429
+    "longitude": -113.690429,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3632,12 +3891,13 @@
     "province": "ON",
     "address": "1500-D Riverside Dr",
     "postal_code": "P4R1A1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7580",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 48.47302,
-    "longitude": -81.38214
+    "longitude": -81.38214,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3646,12 +3906,13 @@
     "province": "ON",
     "address": "3730 Lakeshore Blvd W",
     "postal_code": "M8W1N6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7827",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.593693,
-    "longitude": -79.540713
+    "longitude": -79.540713,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3660,12 +3921,13 @@
     "province": "ON",
     "address": "1455 Huron Church Rd",
     "postal_code": "N9C2K9",
-    "phone": "519 977-4086",
+    "phone": "519-977-4086",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7758",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.288869,
-    "longitude": -83.059732
+    "longitude": -83.059732,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3674,12 +3936,13 @@
     "province": "ON",
     "address": "1530 Albion Rd",
     "postal_code": "M9V1B4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7395",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.74161,
-    "longitude": -79.58358
+    "longitude": -79.58358,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3688,12 +3951,13 @@
     "province": "SK",
     "address": "2410-22nd St W",
     "postal_code": "S7M5S6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7579",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.12992,
-    "longitude": -106.707308
+    "longitude": -106.707308,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3702,12 +3966,13 @@
     "province": "ON",
     "address": "12035 Hwy 17 E",
     "postal_code": "P2B2S6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7909",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.366727,
-    "longitude": -79.908196
+    "longitude": -79.908196,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3716,12 +3981,13 @@
     "province": "ON",
     "address": "9325 Yonge St",
     "postal_code": "L4C0A8",
-    "phone": "905 883-5465",
+    "phone": "905-883-5465",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7771",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.854844,
-    "longitude": -79.431723
+    "longitude": -79.431723,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3730,12 +3996,13 @@
     "province": "AB",
     "address": "5701 50th Ave",
     "postal_code": "T0A3A1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7928",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.989823,
-    "longitude": -111.3179
+    "longitude": -111.3179,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3744,12 +4011,13 @@
     "province": "ON",
     "address": "345 Bloor St E Unit 1A",
     "postal_code": "M4W3J6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7911",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.671802,
-    "longitude": -79.378706
+    "longitude": -79.378706,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3758,12 +4026,13 @@
     "province": "PE",
     "address": "339 University Ave",
     "postal_code": "C1A4M8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7763",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.242104,
-    "longitude": -63.134317
+    "longitude": -63.134317,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3772,12 +4041,13 @@
     "province": "NB",
     "address": "165 Main St",
     "postal_code": "E4A3N6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7938",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.177875,
-    "longitude": -65.876064
+    "longitude": -65.876064,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3791,7 +4061,8 @@
     "source_url": "https://www.nofrills.ca/store-locator/details/7488",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.02058,
-    "longitude": -118.46987
+    "longitude": -118.46987,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3800,12 +4071,13 @@
     "province": "ON",
     "address": "372 Pacific Ave",
     "postal_code": "M6P2R1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7921",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.664257,
-    "longitude": -79.468542
+    "longitude": -79.468542,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3814,12 +4086,13 @@
     "province": "AB",
     "address": "1252 Hwy 9 S, Box 1240",
     "postal_code": "T0J0Y0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7930",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 51.449303,
-    "longitude": -112.699488
+    "longitude": -112.699488,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3828,12 +4101,13 @@
     "province": "ON",
     "address": "6435 Erin Mills Pkwy",
     "postal_code": "L5N4H4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7934",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.587894,
-    "longitude": -79.740651
+    "longitude": -79.740651,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3842,12 +4116,13 @@
     "province": "AB",
     "address": "150 Barton Dr",
     "postal_code": "T1G2B1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7919",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.782185,
-    "longitude": -112.134261
+    "longitude": -112.134261,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3856,12 +4131,13 @@
     "province": "ON",
     "address": "519 Korah Rd",
     "postal_code": "P6C4J4",
-    "phone": "705 946-2098",
+    "phone": "705-946-2098",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7949",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.538219,
-    "longitude": -84.367604
+    "longitude": -84.367604,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3870,12 +4146,13 @@
     "province": "ON",
     "address": "8990 Chinguacousy Rd",
     "postal_code": "L6Y5X6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7504",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.664686,
-    "longitude": -79.781426
+    "longitude": -79.781426,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3884,12 +4161,13 @@
     "province": "ON",
     "address": "277 King St",
     "postal_code": "L4R3M4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7940",
     "hours": "08:00 AM - 08:00 PM",
     "latitude": 44.750016,
-    "longitude": -79.884946
+    "longitude": -79.884946,
+    "opening_hours": "08:00 AM - 08:00 PM"
   },
   {
     "business": "No Frills",
@@ -3898,12 +4176,13 @@
     "province": "ON",
     "address": "1811 Avenue Rd",
     "postal_code": "M5M3Z3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7936",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.730728,
-    "longitude": -79.418561
+    "longitude": -79.418561,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3912,12 +4191,13 @@
     "province": "ON",
     "address": "538 Park St",
     "postal_code": "P9N1A1",
-    "phone": "807 468-4587",
+    "phone": "807-468-4587",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7935",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.767235,
-    "longitude": -94.485409
+    "longitude": -94.485409,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3926,12 +4206,13 @@
     "province": "ON",
     "address": "1022 King St W",
     "postal_code": "M6K0C1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7941",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.641721,
-    "longitude": -79.415565
+    "longitude": -79.415565,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -3940,12 +4221,13 @@
     "province": "ON",
     "address": "980 Franklin Blvd",
     "postal_code": "N1R8R3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7956",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.393068,
-    "longitude": -80.304074
+    "longitude": -80.304074,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3954,12 +4236,13 @@
     "province": "ON",
     "address": "3091 Appleby Line",
     "postal_code": "L7M0V7",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7951",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.410141,
-    "longitude": -79.809867
+    "longitude": -79.809867,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3968,12 +4251,13 @@
     "province": "AB",
     "address": "425 13th St N",
     "postal_code": "T1H2S3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7515",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.705383,
-    "longitude": -112.823665
+    "longitude": -112.823665,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3982,12 +4266,13 @@
     "province": "ON",
     "address": "200 Grant Carman",
     "postal_code": "K2E7Z8",
-    "phone": "613 727-1672",
+    "phone": "613-727-1672",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7942",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.351331,
-    "longitude": -75.730712
+    "longitude": -75.730712,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -3996,12 +4281,13 @@
     "province": "ON",
     "address": "261 Richmond St W",
     "postal_code": "M5V3M6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7952",
     "hours": "07:00 AM - 12:00 AM",
     "latitude": 43.648854,
-    "longitude": -79.391514
+    "longitude": -79.391514,
+    "opening_hours": "07:00 AM - 12:00 AM"
   },
   {
     "business": "No Frills",
@@ -4010,12 +4296,13 @@
     "province": "AB",
     "address": "100 Rainbow Rd",
     "postal_code": "T1X0V3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7944",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 51.025592,
-    "longitude": -113.840475
+    "longitude": -113.840475,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4024,12 +4311,13 @@
     "province": "BC",
     "address": "Unit 70-20150 Langley Bypass",
     "postal_code": "V3A9J8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7994",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.113227,
-    "longitude": -122.662478
+    "longitude": -122.662478,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4038,12 +4326,13 @@
     "province": "ON",
     "address": "325 Central Pkwy W",
     "postal_code": "L5B3X9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7961",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.583303,
-    "longitude": -79.636861
+    "longitude": -79.636861,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4052,12 +4341,13 @@
     "province": "BC",
     "address": "1111 Lawson Ave",
     "postal_code": "V1Y9R2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7953",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.886941,
-    "longitude": -119.476704
+    "longitude": -119.476704,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4066,12 +4356,13 @@
     "province": "ON",
     "address": "1300 King St E",
     "postal_code": "L1H8J4",
-    "phone": "905 579-3069",
+    "phone": "905-579-3069",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7532",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.90728,
-    "longitude": -78.81534
+    "longitude": -78.81534,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4080,12 +4371,13 @@
     "province": "AB",
     "address": "7520 Resources Rd",
     "postal_code": "T8V6S4",
-    "phone": "780 833-2929",
+    "phone": "780-833-2929",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8063",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 55.148444,
-    "longitude": -118.770984
+    "longitude": -118.770984,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4094,12 +4386,13 @@
     "province": "ON",
     "address": "3685 Keele St",
     "postal_code": "M3J3H6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7954",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.754183,
-    "longitude": -79.487701
+    "longitude": -79.487701,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4108,12 +4401,13 @@
     "province": "NS",
     "address": "102-375 Pleasant St",
     "postal_code": "B2Y4N4",
-    "phone": "902 469-9000",
+    "phone": "902-469-9000",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7963",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 44.649316,
-    "longitude": -63.543991
+    "longitude": -63.543991,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4122,12 +4416,13 @@
     "province": "AB",
     "address": "10702 83rd Ave",
     "postal_code": "T8W0G9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7995",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 55.155225,
-    "longitude": -118.818529
+    "longitude": -118.818529,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4136,12 +4431,13 @@
     "province": "NB",
     "address": "Two Nations Crossing, 190",
     "postal_code": "E3A0W8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7648",
     "hours": "CLOSED",
     "latitude": 45.98596238184259,
-    "longitude": -66.62729588650743
+    "longitude": -66.62729588650743,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "No Frills",
@@ -4150,12 +4446,13 @@
     "province": "ON",
     "address": "2742 Eglinton Ave E",
     "postal_code": "M1J2C6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7965",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.737697,
-    "longitude": -79.246642
+    "longitude": -79.246642,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4164,12 +4461,13 @@
     "province": "ON",
     "address": "87 Thompson Dr SS1",
     "postal_code": "N0A1N4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8564",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.794776,
-    "longitude": -80.221992
+    "longitude": -80.221992,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4178,12 +4476,13 @@
     "province": "SK",
     "address": "700 Centennial Blvd",
     "postal_code": "S0K4S1",
-    "phone": "639 478-0211",
+    "phone": "639-478-0211",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8121",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 52.327857,
-    "longitude": -106.579611
+    "longitude": -106.579611,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4192,12 +4491,13 @@
     "province": "MB",
     "address": "Unit A - 1500 Plessis Rd.",
     "postal_code": "R2C5R5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7996",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.899124,
-    "longitude": -97.025574
+    "longitude": -97.025574,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4206,12 +4506,13 @@
     "province": "AB",
     "address": "2601 14 Ave",
     "postal_code": "T9W1V5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7966",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.841648,
-    "longitude": -110.833727
+    "longitude": -110.833727,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4220,12 +4521,13 @@
     "province": "ON",
     "address": "36 Clappison Ave",
     "postal_code": "L8B0Y2",
-    "phone": "905 690-7260",
+    "phone": "905-690-7260",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8000",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.320117,
-    "longitude": -79.91306
+    "longitude": -79.91306,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4234,12 +4536,13 @@
     "province": "NL",
     "address": "44 Maple Valley Rd",
     "postal_code": "A2H6T3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8144",
     "hours": "CLOSED",
     "latitude": 48.947421,
-    "longitude": -57.916777
+    "longitude": -57.916777,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "No Frills",
@@ -4248,12 +4551,13 @@
     "province": "AB",
     "address": "7613 100th Ave",
     "postal_code": "T8S1M5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7785",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 56.231432,
-    "longitude": -117.341229
+    "longitude": -117.341229,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4262,12 +4566,13 @@
     "province": "ON",
     "address": "345 Main St N",
     "postal_code": "L6X1N6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8600",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.693241,
-    "longitude": -79.770739
+    "longitude": -79.770739,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4276,12 +4581,13 @@
     "province": "SK",
     "address": "11430 Railway Ave E",
     "postal_code": "S9A3G8",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8008",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.760304,
-    "longitude": -108.273639
+    "longitude": -108.273639,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4290,12 +4596,13 @@
     "province": "ON",
     "address": "1866 Lansdowne St W",
     "postal_code": "K9K1R5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8178",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.275133,
-    "longitude": -78.376272
+    "longitude": -78.376272,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4304,12 +4611,13 @@
     "province": "ON",
     "address": "7075 Markham Rd",
     "postal_code": "L3S3J9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8697",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.838738,
-    "longitude": -79.250224
+    "longitude": -79.250224,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4318,12 +4626,13 @@
     "province": "NO",
     "address": "15 Gale Terrace",
     "postal_code": "B3B0C5",
-    "phone": "902 450-4975",
+    "phone": "902-450-4975",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8757",
     "hours": "CLOSED",
     "latitude": 44.6998,
-    "longitude": -63.56315
+    "longitude": -63.56315,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "No Frills",
@@ -4332,12 +4641,13 @@
     "province": "SK",
     "address": "3510 8th St E",
     "postal_code": "S7H0W6",
-    "phone": "639 478-0111",
+    "phone": "639-478-0111",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8610",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 52.113079,
-    "longitude": -106.595533
+    "longitude": -106.595533,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4346,12 +4656,13 @@
     "province": "BC",
     "address": "400-1601 15 St",
     "postal_code": "V1T0E8",
-    "phone": "778 506-2838",
+    "phone": "778-506-2838",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8182",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 50.252494,
-    "longitude": -119.251066
+    "longitude": -119.251066,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4360,12 +4671,13 @@
     "province": "BC",
     "address": "2335 Maple Dr",
     "postal_code": "V2J6J6",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7922",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 52.962502,
-    "longitude": -122.440958
+    "longitude": -122.440958,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4374,12 +4686,13 @@
     "province": "ON",
     "address": "665-3 Philip Pl",
     "postal_code": "N2Z2E3",
-    "phone": "519 396-0010",
+    "phone": "519-396-0010",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8617",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 44.181027,
-    "longitude": -81.616284
+    "longitude": -81.616284,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4388,12 +4701,13 @@
     "province": "ON",
     "address": "9920 Airport Rd",
     "postal_code": "L6S0C5",
-    "phone": "905 793-7567",
+    "phone": "905-793-7567",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9479",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 43.759113,
-    "longitude": -79.719628
+    "longitude": -79.719628,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4402,12 +4716,13 @@
     "province": "NL",
     "address": "430 Topsail Rd",
     "postal_code": "A1E4N1",
-    "phone": "709 552-6716",
+    "phone": "709-552-6716",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8997",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 47.535357,
-    "longitude": -52.751209
+    "longitude": -52.751209,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4416,12 +4731,13 @@
     "province": "NS",
     "address": "3695 Hwy 3",
     "postal_code": "B0W1G0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9478",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.520672,
-    "longitude": -65.615354
+    "longitude": -65.615354,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4430,12 +4746,13 @@
     "province": "ON",
     "address": "1020 Dawson Rd",
     "postal_code": "P7B1K6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8637",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 48.452731,
-    "longitude": -89.253225
+    "longitude": -89.253225,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4444,12 +4761,13 @@
     "province": "ON",
     "address": "6460 Lundy's Lane",
     "postal_code": "L2G1T6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8998",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.088625,
-    "longitude": -79.102393
+    "longitude": -79.102393,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4458,12 +4776,13 @@
     "province": "ON",
     "address": "720 Broadview Ave",
     "postal_code": "M4K2P1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7937",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 43.675178,
-    "longitude": -79.358436
+    "longitude": -79.358436,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4472,12 +4791,13 @@
     "province": "BC",
     "address": "4780 Hastings St",
     "postal_code": "V5C0P4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9482",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.280721,
-    "longitude": -122.995323
+    "longitude": -122.995323,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4486,12 +4806,13 @@
     "province": "ON",
     "address": "1035 Plains Road",
     "postal_code": "L7T4K1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9547",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.325888,
-    "longitude": -79.829416
+    "longitude": -79.829416,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4500,12 +4821,13 @@
     "province": "AB",
     "address": "11850 103 St NW",
     "postal_code": "T5G2J2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9541",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 53.571724,
-    "longitude": -113.498111
+    "longitude": -113.498111,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4514,12 +4836,13 @@
     "province": "BC",
     "address": "1460 Hastings St E",
     "postal_code": "V5L1S3",
-    "phone": "604 253-3349",
+    "phone": "604-253-3349",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9532",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.280968,
-    "longitude": -123.074621
+    "longitude": -123.074621,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4528,12 +4851,13 @@
     "province": "ON",
     "address": "2681 Alta Vista Dr",
     "postal_code": "K1V7T5",
-    "phone": "613 733-2311",
+    "phone": "613-733-2311",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8999",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.372213,
-    "longitude": -75.663048
+    "longitude": -75.663048,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4542,12 +4866,13 @@
     "province": "ON",
     "address": "98 Ontario St S",
     "postal_code": "N0M1T0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7947",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.305864,
-    "longitude": -81.76113
+    "longitude": -81.76113,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4556,12 +4881,13 @@
     "province": "ON",
     "address": "370 Crestview Dr",
     "postal_code": "N0L1R0",
-    "phone": "519 914-0224",
+    "phone": "519-914-0224",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9555",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.955145,
-    "longitude": -81.415932
+    "longitude": -81.415932,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4570,12 +4896,13 @@
     "province": "BC",
     "address": "2484 Main St\tWest",
     "postal_code": "V4T2G2",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9572",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.830474,
-    "longitude": -119.630178
+    "longitude": -119.630178,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4584,12 +4911,13 @@
     "province": "ON",
     "address": "5050 Tecumseh Rd E",
     "postal_code": "N8T1C1",
-    "phone": "519 251-1905",
+    "phone": "519-251-1905",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9566",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 42.309477,
-    "longitude": -82.965445
+    "longitude": -82.965445,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4598,12 +4926,13 @@
     "province": "AB",
     "address": "819 Main St",
     "postal_code": "T0K1W0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9557",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 49.485894,
-    "longitude": -113.943833
+    "longitude": -113.943833,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4612,12 +4941,13 @@
     "province": "ON",
     "address": "332 Wellington Road",
     "postal_code": "N6C4P6",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7955",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.963102,
-    "longitude": -81.229029
+    "longitude": -81.229029,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4626,12 +4956,13 @@
     "province": "NB",
     "address": "212 McAllister Dr",
     "postal_code": "E2J2S7",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9536",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.310702,
-    "longitude": -66.017729
+    "longitude": -66.017729,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4640,12 +4971,13 @@
     "province": "AB",
     "address": "734 Parsons Rd SW",
     "postal_code": "T6X1N4",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9573",
     "hours": "08:00 AM - 11:00 PM",
     "latitude": 53.426781,
-    "longitude": -113.483459
+    "longitude": -113.483459,
+    "opening_hours": "08:00 AM - 11:00 PM"
   },
   {
     "business": "No Frills",
@@ -4654,12 +4986,13 @@
     "province": "ON",
     "address": "410 St Clair St",
     "postal_code": "N7L3K4",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9585",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 42.414977,
-    "longitude": -82.201525
+    "longitude": -82.201525,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4668,12 +5001,13 @@
     "province": "ON",
     "address": "899 College St W",
     "postal_code": "M6H1A1",
-    "phone": "416 588-8165",
+    "phone": "416-588-8165",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9584",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.653801,
-    "longitude": -79.424823
+    "longitude": -79.424823,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4682,12 +5016,13 @@
     "province": "BC",
     "address": "9780 Willow St",
     "postal_code": "V0R1K0",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9577",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 48.922599,
-    "longitude": -123.717965
+    "longitude": -123.717965,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4696,12 +5031,13 @@
     "province": "ON",
     "address": "4771 Yonge St",
     "postal_code": "M2N5M5",
-    "phone": "416 324-6938",
+    "phone": "416-324-6938",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9558",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.760713,
-    "longitude": -79.410629
+    "longitude": -79.410629,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4710,12 +5046,13 @@
     "province": "MB",
     "address": "161 Goulet St",
     "postal_code": "R2H0R6",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/7967",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.882654,
-    "longitude": -97.121507
+    "longitude": -97.121507,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4724,12 +5061,13 @@
     "province": "AB",
     "address": "2004 50 Ave",
     "postal_code": "T4R3A2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9586",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 52.234216,
-    "longitude": -113.816764
+    "longitude": -113.816764,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4738,12 +5076,13 @@
     "province": "ON",
     "address": "87 Williamson Dr W",
     "postal_code": "L1T0K9",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9776",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.884025,
-    "longitude": -79.045781
+    "longitude": -79.045781,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4752,12 +5091,13 @@
     "province": "NL",
     "address": "1641 Topsail Rd",
     "postal_code": "A1L1V1",
-    "phone": "709 739-7388",
+    "phone": "709-739-7388",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9772",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 47.526451,
-    "longitude": -52.874597
+    "longitude": -52.874597,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4766,12 +5106,13 @@
     "province": "SK",
     "address": "4034 Albert St",
     "postal_code": "S4S3R5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9578",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 50.414377,
-    "longitude": -104.619984
+    "longitude": -104.619984,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4780,12 +5121,13 @@
     "province": "ON",
     "address": "95 Baseline Rd W",
     "postal_code": "L1C5G3",
-    "phone": "905 697-4786",
+    "phone": "905-697-4786",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8052",
     "hours": "CLOSED",
     "latitude": 43.900008,
-    "longitude": -78.677706
+    "longitude": -78.677706,
+    "opening_hours": "CLOSED"
   },
   {
     "business": "No Frills",
@@ -4794,12 +5136,13 @@
     "province": "MB",
     "address": "1375 McPhillips St",
     "postal_code": "R2V3V1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9599",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 49.940525,
-    "longitude": -97.157053
+    "longitude": -97.157053,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4808,12 +5151,13 @@
     "province": "BC",
     "address": "1701 Douglas St",
     "postal_code": "V8W0C1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9779",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 48.429855,
-    "longitude": -123.363777
+    "longitude": -123.363777,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4822,12 +5166,13 @@
     "province": "ON",
     "address": "30 Iber Rd",
     "postal_code": "K2S2R1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9799",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 45.281055,
-    "longitude": -75.910072
+    "longitude": -75.910072,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4836,12 +5181,13 @@
     "province": "ON",
     "address": "2187 Bloor St W",
     "postal_code": "M6S1N2",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9797",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.651201,
-    "longitude": -79.47487
+    "longitude": -79.47487,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4850,12 +5196,13 @@
     "province": "ON",
     "address": "581 Lake St",
     "postal_code": "L2N4J1",
-    "phone": "905 937-4290",
+    "phone": "905-937-4290",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8192",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.198694,
-    "longitude": -79.252955
+    "longitude": -79.252955,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4864,12 +5211,13 @@
     "province": "NL",
     "address": "451 Smallwood Blvd",
     "postal_code": "A0G1T0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9781",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 48.800076,
-    "longitude": -54.205288
+    "longitude": -54.205288,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4878,12 +5226,13 @@
     "province": "ON",
     "address": "17499 Highway 2 Building B",
     "postal_code": "K8V0N9",
-    "phone": "613 965-4048",
+    "phone": "613-965-4048",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9810",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 44.093497,
-    "longitude": -77.599959
+    "longitude": -77.599959,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4892,12 +5241,13 @@
     "province": "ON",
     "address": "681 Silver Star Blvd",
     "postal_code": "M1V5N1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9689",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.82384,
-    "longitude": -79.298842
+    "longitude": -79.298842,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4906,12 +5256,13 @@
     "province": "ON",
     "address": "2280 Dundas St W",
     "postal_code": "M6R1X3",
-    "phone": "416 201-7494",
+    "phone": "416-201-7494",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9820",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 43.655138,
-    "longitude": -79.452126
+    "longitude": -79.452126,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -4920,12 +5271,13 @@
     "province": "ON",
     "address": "13071 Yonge St",
     "postal_code": "L4E1A5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9785",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.947017,
-    "longitude": -79.454804
+    "longitude": -79.454804,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4934,12 +5286,13 @@
     "province": "ON",
     "address": "1591 Wilson Ave",
     "postal_code": "M3L1A5",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/8639",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.71972,
-    "longitude": -79.50981
+    "longitude": -79.50981,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4948,12 +5301,13 @@
     "province": "ON",
     "address": "210 Currie Rd",
     "postal_code": "N0L1J0",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9822",
     "hours": "07:00 AM - 09:00 PM",
     "latitude": 42.664343,
-    "longitude": -81.503906
+    "longitude": -81.503906,
+    "opening_hours": "07:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4962,12 +5316,13 @@
     "province": "AB",
     "address": "10126 150th St NW",
     "postal_code": "T5P1P1",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9474",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 53.542146,
-    "longitude": -113.580671
+    "longitude": -113.580671,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4976,12 +5331,13 @@
     "province": "PE",
     "address": "454 Granville St",
     "postal_code": "C1N4K7",
-    "phone": "866 987-6453",
+    "phone": "866-987-6453",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9537",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 46.411122,
-    "longitude": -63.783771
+    "longitude": -63.783771,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -4990,12 +5346,13 @@
     "province": "AB",
     "address": "550 64th Ave NE",
     "postal_code": "T2K6A9",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9561",
     "hours": "07:00 AM - 10:00 PM",
     "latitude": 51.111316,
-    "longitude": -114.055416
+    "longitude": -114.055416,
+    "opening_hours": "07:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -5004,12 +5361,13 @@
     "province": "AB",
     "address": "2920 26 Ave S",
     "postal_code": "T1K7K8",
-    "phone": "403 388-2224",
+    "phone": "403-388-2224",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9581",
     "hours": "08:00 AM - 10:00 PM",
     "latitude": 49.666992,
-    "longitude": -112.799873
+    "longitude": -112.799873,
+    "opening_hours": "08:00 AM - 10:00 PM"
   },
   {
     "business": "No Frills",
@@ -5018,12 +5376,13 @@
     "province": "SK",
     "address": "1251 Main St N",
     "postal_code": "S6H6M3",
-    "phone": "844 295-8219",
+    "phone": "844-295-8219",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9694",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.40444,
-    "longitude": -105.534072
+    "longitude": -105.534072,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -5032,12 +5391,13 @@
     "province": "AB",
     "address": "1103 18 St SE",
     "postal_code": "T1V2A9",
-    "phone": "403 652-8656",
+    "phone": "403-652-8656",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9786",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 50.572752,
-    "longitude": -113.84217
+    "longitude": -113.84217,
+    "opening_hours": "08:00 AM - 09:00 PM"
   },
   {
     "business": "No Frills",
@@ -5046,11 +5406,12 @@
     "province": "ON",
     "address": "618 Huron St",
     "postal_code": "N5A6S6",
-    "phone": "519 393-8300",
+    "phone": "519-393-8300",
     "website": "https://www.nofrills.ca",
     "source_url": "https://www.nofrills.ca/store-locator/details/9823",
     "hours": "08:00 AM - 09:00 PM",
     "latitude": 43.381722,
-    "longitude": -81.004071
+    "longitude": -81.004071,
+    "opening_hours": "08:00 AM - 09:00 PM"
   }
 ]

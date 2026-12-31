@@ -7,8 +7,8 @@
     "address": "4825 Avenue Bouvet",
     "postal_code": "G9H1X5",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.2717959,
     "longitude": -72.5066405,
     "opening_hours": ""
@@ -21,8 +21,8 @@
     "address": "300 Rue Valmont",
     "postal_code": "J5Y3X6",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.7674554,
     "longitude": -73.4459311,
     "opening_hours": ""
@@ -35,8 +35,8 @@
     "address": "3207 Chemin Sainte-Foy",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.7727101,
     "longitude": -71.3157681,
     "opening_hours": ""
@@ -54,7 +54,7 @@
     "hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.6137172,
     "longitude": -73.7305815,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -64,12 +64,12 @@
     "address": "371 Rue Brassard",
     "postal_code": "",
     "phone": "450-833-5202",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-We 09:00-17:30; Th-Fr 09:00-20:00; Sa 09:00-16:30",
     "latitude": 46.6750324,
     "longitude": -73.9169773,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 09:00-17:30; Th-Fr 09:00-20:00; Sa 09:00-16:30"
   },
   {
     "business": "Familiprix",
@@ -79,8 +79,8 @@
     "address": "731 Rue Galt Ouest",
     "postal_code": "J1H1Z1",
     "phone": "819-822-2442",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.3945883,
     "longitude": -71.8965593,
     "opening_hours": ""
@@ -112,7 +112,7 @@
     "hours": "Su 10:00-17:00; Mo-We 09:00-20:00; Th-Fr 09:00-21:00; Sa 09:00-17:00",
     "latitude": 46.8906118,
     "longitude": -71.1923466,
-    "opening_hours": ""
+    "opening_hours": "Su 10:00-17:00; Mo-We 09:00-20:00; Th-Fr 09:00-21:00; Sa 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -127,7 +127,7 @@
     "hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su off",
     "latitude": 45.5247243,
     "longitude": -73.5756545,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su off"
   },
   {
     "business": "Familiprix",
@@ -137,8 +137,8 @@
     "address": "2424 Boulevard Lapinière",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.4710125,
     "longitude": -73.4660493,
     "opening_hours": ""
@@ -151,8 +151,8 @@
     "address": "3747 Chemin d'Oka",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5138595,
     "longitude": -73.9766018,
     "opening_hours": ""
@@ -165,8 +165,8 @@
     "address": "380 Boulevard Arthur-Sauvé",
     "postal_code": "J7R2J4",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5625221,
     "longitude": -73.903694,
     "opening_hours": ""
@@ -184,7 +184,7 @@
     "hours": "Mo-Fr 09:00-21:00, Sa-Su 09:00-17:00",
     "latitude": 45.4370711,
     "longitude": -73.4726899,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-21:00, Sa-Su 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -194,8 +194,8 @@
     "address": "165 Boulevard Sainte-Madeleine",
     "postal_code": "G8T3L7",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.3653186,
     "longitude": -72.5107823,
     "opening_hours": ""
@@ -208,12 +208,12 @@
     "address": "5647 Avenue du Parc",
     "postal_code": "H2V4H2",
     "phone": "514-276-9353",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Th 09:00-20:00; Fr 09:00-19:00; Sa closed; Su 10:00-19:00",
     "latitude": 45.5231358,
     "longitude": -73.603922,
-    "opening_hours": ""
+    "opening_hours": "Mo-Th 09:00-20:00; Fr 09:00-19:00; Sa closed; Su 10:00-19:00"
   },
   {
     "business": "Familiprix",
@@ -223,8 +223,8 @@
     "address": "225 Boulevard Saint-Joseph",
     "postal_code": "J8Y3X5",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.435196,
     "longitude": -75.733324,
     "opening_hours": ""
@@ -256,7 +256,7 @@
     "hours": "Mo-Fr 08:00-20:00, Sa-Su 09:00-17:00",
     "latitude": 45.427785,
     "longitude": -73.6295545,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-20:00, Sa-Su 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -271,7 +271,7 @@
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4787229,
     "longitude": -73.5591198,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -281,12 +281,12 @@
     "address": "1811 Chemin Sainte-Angélique",
     "postal_code": "J7T2X9",
     "phone": "450-455-4331",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-17:00",
     "latitude": 45.4006471,
     "longitude": -74.1363147,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -296,8 +296,8 @@
     "address": "156 Rue Queen",
     "postal_code": "J1M1J9",
     "phone": "819-565-5868",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.3684141,
     "longitude": -71.8564671,
     "opening_hours": ""
@@ -310,12 +310,12 @@
     "address": "135A Route 148",
     "postal_code": "J0X2Y0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-16:00",
     "latitude": 45.5977233,
     "longitude": -76.4873967,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-16:00"
   },
   {
     "business": "Familiprix",
@@ -325,12 +325,12 @@
     "address": "3883 Rue Ontario Est",
     "postal_code": "H1W1S7",
     "phone": "514-522-1147",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:30-19:00; Sa 10:00-16:00",
     "latitude": 45.5482066,
     "longitude": -73.5429714,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 10:00-16:00"
   },
   {
     "business": "Familiprix",
@@ -340,8 +340,8 @@
     "address": "451 Avenue Godefroy",
     "postal_code": "G9H1S3",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.2988077,
     "longitude": -72.5408292,
     "opening_hours": ""
@@ -373,7 +373,7 @@
     "hours": "Mo-Tu 08:30-20:00; We-Fr 08:30-21:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4469436,
     "longitude": -73.2875401,
-    "opening_hours": ""
+    "opening_hours": "Mo-Tu 08:30-20:00; We-Fr 08:30-21:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -383,12 +383,12 @@
     "address": "3815 Rue Masson",
     "postal_code": "H1X1S9",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00",
     "latitude": 45.5562447,
     "longitude": -73.5705062,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -398,8 +398,8 @@
     "address": "832 Rue Principale",
     "postal_code": "J0C1S0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.7583152,
     "longitude": -72.5000688,
     "opening_hours": ""
@@ -412,8 +412,8 @@
     "address": "2725 Route du Président-Kennedy",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.7040673,
     "longitude": -71.0739182,
     "opening_hours": ""
@@ -431,7 +431,7 @@
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-16:00",
     "latitude": 47.027819,
     "longitude": -70.9150279,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-16:00"
   },
   {
     "business": "Familiprix",
@@ -441,8 +441,8 @@
     "address": "110 Boulevard Louis-Fréchette",
     "postal_code": "J3T1C3",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.2272227,
     "longitude": -72.6186623,
     "opening_hours": ""
@@ -455,8 +455,8 @@
     "address": "2950 Boulevard Laframboise",
     "postal_code": "J2S4Z2",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.6344741,
     "longitude": -72.9632679,
     "opening_hours": ""
@@ -469,12 +469,12 @@
     "address": "2261 Rue King Ouest",
     "postal_code": "J1J2G2",
     "phone": "819-569-6304",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Sa,Su 09:00-17:00; Mo-Fr 08:30-20:00",
     "latitude": 45.4002586,
     "longitude": -71.9284666,
-    "opening_hours": ""
+    "opening_hours": "Sa,Su 09:00-17:00; Mo-Fr 08:30-20:00"
   },
   {
     "business": "Familiprix",
@@ -489,7 +489,7 @@
     "hours": "Su 10:00-13:00; Mo-Tu, Fr 09:00-19:00; We-Th 09:00-21:00; Sa 09:00-16:00",
     "latitude": 46.1092882,
     "longitude": -72.3752855,
-    "opening_hours": ""
+    "opening_hours": "Su 10:00-13:00; Mo-Tu, Fr 09:00-19:00; We-Th 09:00-21:00; Sa 09:00-16:00"
   },
   {
     "business": "Familiprix",
@@ -499,8 +499,8 @@
     "address": "316 Rue Principale",
     "postal_code": "J0E1X0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.0528188,
     "longitude": -72.3916454,
     "opening_hours": ""
@@ -513,8 +513,8 @@
     "address": "1143 Rang Saint-François",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.6904119,
     "longitude": -73.782316,
     "opening_hours": ""
@@ -527,12 +527,12 @@
     "address": "105 Boulevard Don-Quichotte",
     "postal_code": "J7V6H6",
     "phone": "514-453-7676",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Su 08:00-15:00",
     "latitude": 45.3879411,
     "longitude": -73.9602265,
-    "opening_hours": ""
+    "opening_hours": "Mo-Su 08:00-15:00"
   },
   {
     "business": "Familiprix",
@@ -542,8 +542,8 @@
     "address": "600 Rue Audet,",
     "postal_code": "G7J2W3",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 48.4213176,
     "longitude": -71.0722805,
     "opening_hours": ""
@@ -556,8 +556,8 @@
     "address": "1599 Rue du Sud",
     "postal_code": "J2K2Z4",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.1910981,
     "longitude": -72.7535481,
     "opening_hours": ""
@@ -570,8 +570,8 @@
     "address": "400 Rue Rose-Ellis",
     "postal_code": "J2C0A9",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.9019793,
     "longitude": -72.514002,
     "opening_hours": ""
@@ -584,8 +584,8 @@
     "address": "4520 Avenue de la Renaissance",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.6003062,
     "longitude": -73.8014762,
     "opening_hours": ""
@@ -598,12 +598,12 @@
     "address": "4790 Rue d'Angora",
     "postal_code": "J6X0J6",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 08:30-20:30; Sa-Su 08:30-16:30",
     "latitude": 45.7142199,
     "longitude": -73.6534521,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:30-20:30; Sa-Su 08:30-16:30"
   },
   {
     "business": "Familiprix",
@@ -618,7 +618,7 @@
     "hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-17:00",
     "latitude": 46.8094945,
     "longitude": -71.2445145,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -628,8 +628,8 @@
     "address": "2905 Boulevard de la Gare",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.3901439,
     "longitude": -74.0540152,
     "opening_hours": ""
@@ -642,8 +642,8 @@
     "address": "7 Avenue Vincent-D'Indy",
     "postal_code": "H2V4N7",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5111828,
     "longitude": -73.6147586,
     "opening_hours": ""
@@ -661,7 +661,7 @@
     "hours": "Mo-Fr 09:00-19:00, Sa 10:00-17:00",
     "latitude": 45.4913611,
     "longitude": -73.6312963,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-19:00, Sa 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -671,12 +671,12 @@
     "address": "776 Boulevard du Saint-Maurice",
     "postal_code": "G9A3P6",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-15:00",
     "latitude": 46.3528842,
     "longitude": -72.5467729,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-15:00"
   },
   {
     "business": "Familiprix",
@@ -686,8 +686,8 @@
     "address": "4900 Boulevard des Forges",
     "postal_code": "G8Y1X1",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.3614097,
     "longitude": -72.5917706,
     "opening_hours": ""
@@ -700,8 +700,8 @@
     "address": "2312 Avenue Saint-Marc",
     "postal_code": "G9N2J7",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.555309,
     "longitude": -72.7396118,
     "opening_hours": ""
@@ -719,7 +719,7 @@
     "hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00",
     "latitude": 45.5462028,
     "longitude": -73.5520637,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -729,8 +729,8 @@
     "address": "900 7e Avenue",
     "postal_code": "G9T2B8",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.6128114,
     "longitude": -72.6976953,
     "opening_hours": ""
@@ -743,8 +743,8 @@
     "address": "450 Avenue de Saint-Georges",
     "postal_code": "G9T7E8",
     "phone": "819-533-3939",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.6227813,
     "longitude": -72.6543445,
     "opening_hours": ""
@@ -757,8 +757,8 @@
     "address": "4 Boulevard Perron",
     "postal_code": "G0J1V0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 47.975885,
     "longitude": -66.9402696,
     "opening_hours": ""
@@ -771,8 +771,8 @@
     "address": "190 Rue Saint-Honoré",
     "postal_code": "G0X2P0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.4427501,
     "longitude": -72.7706948,
     "opening_hours": ""
@@ -785,12 +785,12 @@
     "address": "2851 Rue Laflèche",
     "postal_code": "J0K3G0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-We,Fr 09:00-18:00; Th 09:00-21:00; Sa 09:00-17:00",
     "latitude": 46.4187437,
     "longitude": -73.0133528,
-    "opening_hours": ""
+    "opening_hours": "Mo-We,Fr 09:00-18:00; Th 09:00-21:00; Sa 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -800,8 +800,8 @@
     "address": "7895 Avenue Papineau",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5520157,
     "longitude": -73.615959,
     "opening_hours": ""
@@ -819,7 +819,7 @@
     "hours": "Mo-Fr 08:30-21:00; Sa-Su 09:00-18:00",
     "latitude": 45.2658004,
     "longitude": -72.1448833,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa-Su 09:00-18:00"
   },
   {
     "business": "Familiprix",
@@ -829,8 +829,8 @@
     "address": "Rue Airlie",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.4229581,
     "longitude": -73.6423021,
     "opening_hours": ""
@@ -843,12 +843,12 @@
     "address": "18 Rue du Marché",
     "postal_code": "J0H1E0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
     "latitude": 45.57247,
     "longitude": -72.5229607,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00"
   },
   {
     "business": "Familiprix",
@@ -858,8 +858,8 @@
     "address": "5325 Avenue Crowley",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.4719923,
     "longitude": -73.6047534,
     "opening_hours": ""
@@ -872,8 +872,8 @@
     "address": "467 Rue de Springfield",
     "postal_code": "J4V2H2",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.4884291,
     "longitude": -73.4807602,
     "opening_hours": ""
@@ -886,12 +886,12 @@
     "address": "6562 Boulevard Monk",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-17:00",
     "latitude": 45.4532867,
     "longitude": -73.5939023,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -915,8 +915,8 @@
     "address": "419 Boulevard Rosemont",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5314101,
     "longitude": -73.5983691,
     "opening_hours": ""
@@ -929,8 +929,8 @@
     "address": "2377 Rue Principale Ouest",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.2815156,
     "longitude": -72.1853128,
     "opening_hours": ""
@@ -943,8 +943,8 @@
     "address": "2231 Rue Roussel",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 48.4371431,
     "longitude": -71.0668299,
     "opening_hours": ""
@@ -957,8 +957,8 @@
     "address": "241 Chemin Sainte-Foy",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.8046444,
     "longitude": -71.2306316,
     "opening_hours": ""
@@ -985,8 +985,8 @@
     "address": "4995 Rue De Salaberry",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5326993,
     "longitude": -73.7068776,
     "opening_hours": ""
@@ -999,8 +999,8 @@
     "address": "2100 Rue Sauvé Ouest",
     "postal_code": "H4N0E1",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5336431,
     "longitude": -73.6657262,
     "opening_hours": ""
@@ -1027,12 +1027,12 @@
     "address": "2549B Rue de l'Immaculée-Conception",
     "postal_code": "J0G1P0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:30-18:00; Sa 10:00-16:00",
     "latitude": 45.888055,
     "longitude": -73.1509237,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa 10:00-16:00"
   },
   {
     "business": "Familiprix",
@@ -1042,8 +1042,8 @@
     "address": "1925 Boulevard Keller",
     "postal_code": "H4K2V6",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5246172,
     "longitude": -73.7129173,
     "opening_hours": ""
@@ -1056,8 +1056,8 @@
     "address": "95 Boulevard Henri-Bourassa Ouest",
     "postal_code": "H3L1M8",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5490097,
     "longitude": -73.6720477,
     "opening_hours": ""
@@ -1070,8 +1070,8 @@
     "address": "650 Rue Serge-Pépin",
     "postal_code": "J3G0C3",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5926171,
     "longitude": -73.2084784,
     "opening_hours": ""
@@ -1084,8 +1084,8 @@
     "address": "1451 Boulevard Crémazie Est",
     "postal_code": "",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.5532845,
     "longitude": -73.6259201,
     "opening_hours": ""
@@ -1098,8 +1098,8 @@
     "address": "860 Rue King Est",
     "postal_code": "J1G1C9",
     "phone": "819-820-1234",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.4076025,
     "longitude": -71.8702787,
     "opening_hours": ""
@@ -1112,8 +1112,8 @@
     "address": "429 Boulevard Chabot",
     "postal_code": "G0A4L0",
     "phone": "418-277-2500",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.755635,
     "longitude": -72.2708818,
     "opening_hours": ""
@@ -1131,7 +1131,7 @@
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00",
     "latitude": 45.5963084,
     "longitude": -73.6092478,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00"
   },
   {
     "business": "Familiprix",
@@ -1155,8 +1155,8 @@
     "address": "75 Boulevard Charest Est",
     "postal_code": "G1K3G4",
     "phone": "418-529-5335",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.8114041,
     "longitude": -71.2295728,
     "opening_hours": ""
@@ -1169,8 +1169,8 @@
     "address": "4145 Boulevard de Shawinigan-Sud",
     "postal_code": "G9P4G3",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.5046806,
     "longitude": -72.729211,
     "opening_hours": ""
@@ -1188,7 +1188,7 @@
     "hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-17:00",
     "latitude": 45.7570674,
     "longitude": -73.4791596,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-17:00"
   },
   {
     "business": "Familiprix",
@@ -1198,12 +1198,12 @@
     "address": "181 Rue Principale",
     "postal_code": "G0X2L0",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00",
     "latitude": 46.5037057,
     "longitude": -72.8279284,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00"
   },
   {
     "business": "Familiprix",
@@ -1213,8 +1213,8 @@
     "address": "136 Rue Notre-Dame Sud",
     "postal_code": "G6E4A4",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.4365844,
     "longitude": -71.0205243,
     "opening_hours": ""
@@ -1227,12 +1227,12 @@
     "address": "2747 Boulevard Thibeau",
     "postal_code": "G8T1G1",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "hours": "Mo-Fr 09:00-20:00",
     "latitude": 46.4186332,
     "longitude": -72.5867109,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-20:00"
   },
   {
     "business": "Familiprix",
@@ -1242,8 +1242,8 @@
     "address": "28 Rue Saint Jean Baptiste",
     "postal_code": "G0J1J0",
     "phone": "418-756-5033",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 48.3552838,
     "longitude": -67.2252359,
     "opening_hours": ""
@@ -1256,8 +1256,8 @@
     "address": "452 Rue Principale",
     "postal_code": "G8J1S4",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 48.5879235,
     "longitude": -72.329038,
     "opening_hours": ""
@@ -1270,8 +1270,8 @@
     "address": "177 Boulevard Desjardins",
     "postal_code": "J9E2C9",
     "phone": "",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 46.3851061,
     "longitude": -75.9820068,
     "opening_hours": ""
@@ -1284,8 +1284,8 @@
     "address": "77 8e Rue",
     "postal_code": "J0K1B0",
     "phone": "450-754-2822",
-    "website": "https://https://familiprix.com",
-    "source_url": "https://https://familiprix.com",
+    "website": "https://familiprix.com",
+    "source_url": "https://familiprix.com",
     "latitude": 45.9647088,
     "longitude": -73.4724686,
     "opening_hours": ""

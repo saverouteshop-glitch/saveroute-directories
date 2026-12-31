@@ -10,7 +10,8 @@
     "website": "https://www.tanguay.ca",
     "source_url": "https://www.tanguay.ca",
     "latitude": 45.4418183,
-    "longitude": -73.6173205
+    "longitude": -73.6173205,
+    "opening_hours": ""
   },
   {
     "business": "Ameublements Tanguay",
@@ -23,7 +24,8 @@
     "website": "https://www.tanguay.ca",
     "source_url": "https://www.tanguay.ca",
     "latitude": 45.4325914,
-    "longitude": -73.4792281
+    "longitude": -73.4792281,
+    "opening_hours": ""
   },
   {
     "business": "Ameublements Tanguay",
@@ -36,7 +38,8 @@
     "website": "https://www.tanguay.ca",
     "source_url": "https://www.tanguay.ca",
     "latitude": 46.3197791,
-    "longitude": -72.5858061
+    "longitude": -72.5858061,
+    "opening_hours": ""
   },
   {
     "business": "Ameublements Tanguay",
@@ -49,6 +52,7 @@
     "website": "https://www.tanguay.ca",
     "source_url": "https://www.tanguay.ca",
     "latitude": 45.5934957,
-    "longitude": -73.5717002
+    "longitude": -73.5717002,
+    "opening_hours": ""
   }
 ]

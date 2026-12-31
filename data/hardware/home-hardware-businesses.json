@@ -40,7 +40,7 @@
     "hours": "Mo-Sa 09:00-18:00; Su 10:00-16:00",
     "latitude": 43.6414418,
     "longitude": -79.4330876,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 09:00-18:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -63,7 +63,7 @@
     "province": "QC",
     "address": "805 Boulevard Saint-Jude",
     "postal_code": "G8B5W1",
-    "phone": "",
+    "phone": "418-662-3403",
     "website": "https://www.homehardware.ca",
     "source_url": "https://www.homehardware.ca",
     "latitude": 48.5409368,
@@ -83,7 +83,7 @@
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:30-16:00",
     "latitude": 46.3275276,
     "longitude": -79.4658629,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:30-16:00"
   },
   {
     "business": "Home Hardware",
@@ -98,7 +98,7 @@
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 11:00-16:00",
     "latitude": 43.5156885,
     "longitude": -79.6243945,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 11:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -127,7 +127,7 @@
     "hours": "Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00",
     "latitude": 43.6579066,
     "longitude": -79.40137,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00"
   },
   {
     "business": "Home Hardware",
@@ -156,7 +156,7 @@
     "hours": "Mo-Fr 07:00-18:00; Sa 07:30-17:00; Su 10:00-16:00",
     "latitude": 43.995533,
     "longitude": -77.1771755,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:30-17:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -185,7 +185,7 @@
     "hours": "Mo-We 08:30-18:00; Th-Fr 08:30-20:00; Sa 08:00-17:00; Su 10:00-17:00",
     "latitude": 45.5189426,
     "longitude": -73.5833482,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 08:30-18:00; Th-Fr 08:30-20:00; Sa 08:00-17:00; Su 10:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -200,7 +200,7 @@
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00",
     "latitude": 49.038147,
     "longitude": -119.493518,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -215,7 +215,7 @@
     "hours": "Mo-Sa 09:00-18:00; Su 10:00-18:00",
     "latitude": 49.2800904,
     "longitude": -123.130492,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 09:00-18:00; Su 10:00-18:00"
   },
   {
     "business": "Home Hardware",
@@ -230,7 +230,7 @@
     "hours": "Mo-Sa 08:30-17:30",
     "latitude": 45.9162798,
     "longitude": -82.4642283,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:30-17:30"
   },
   {
     "business": "Home Hardware",
@@ -245,7 +245,7 @@
     "hours": "Mo-Sa 08:30-17:00; Su 10:00-16:00",
     "latitude": 49.4915296,
     "longitude": -117.2955818,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:30-17:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -288,7 +288,7 @@
     "hours": "Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00",
     "latitude": 44.3165295,
     "longitude": -79.5425119,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -303,7 +303,7 @@
     "hours": "Mo-Sa 08:30-18:00",
     "latitude": 51.1780018,
     "longitude": -115.5725524,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:30-18:00"
   },
   {
     "business": "Home Hardware",
@@ -318,7 +318,7 @@
     "hours": "Mo-Fr 07:00-17:30; Sa 08:00-17:30; Su 10:00-16:00",
     "latitude": 50.9997744,
     "longitude": -118.1972915,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:00-17:30; Sa 08:00-17:30; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -333,7 +333,7 @@
     "hours": "Mo-Sa 10:00-18:00",
     "latitude": 43.6658332,
     "longitude": -79.4084292,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-18:00"
   },
   {
     "business": "Home Hardware",
@@ -348,7 +348,7 @@
     "hours": "Mo-Fr 09:00-17:30; Sa,Su 09:00-17:00",
     "latitude": 45.398653,
     "longitude": -74.1319218,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa,Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -419,7 +419,7 @@
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su off",
     "latitude": 50.1093398,
     "longitude": -120.7904722,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su off"
   },
   {
     "business": "Home Hardware",
@@ -462,7 +462,7 @@
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-16:00",
     "latitude": 46.5492913,
     "longitude": -80.8753262,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -477,7 +477,7 @@
     "hours": "Mo-Fr 08:00-17:00",
     "latitude": 46.2112788,
     "longitude": -59.9558791,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -492,7 +492,7 @@
     "hours": "08:00-21:00",
     "latitude": 43.1514246,
     "longitude": -79.2148456,
-    "opening_hours": ""
+    "opening_hours": "08:00-21:00"
   },
   {
     "business": "Home Hardware",
@@ -521,7 +521,7 @@
     "hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00",
     "latitude": 52.3278162,
     "longitude": -112.705979,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -536,7 +536,7 @@
     "hours": "Mo-We 08:30-18:00, Th-Fr 08:30-21:00, Sa 09:00-17:00",
     "latitude": 48.3903811,
     "longitude": -77.2429489,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 08:30-18:00, Th-Fr 08:30-21:00, Sa 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -551,7 +551,7 @@
     "hours": "Mo-Fr 08:00-15:00; Sa 09:00-15:00",
     "latitude": 48.8070167,
     "longitude": -123.2934931,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-15:00; Sa 09:00-15:00"
   },
   {
     "business": "Home Hardware",
@@ -566,7 +566,7 @@
     "hours": "Sa-Su 08:00-17:00; Mo-We 08:00-18:00; Th-Fr 08:00-21:00",
     "latitude": 45.3965722,
     "longitude": -75.8346872,
-    "opening_hours": ""
+    "opening_hours": "Sa-Su 08:00-17:00; Mo-We 08:00-18:00; Th-Fr 08:00-21:00"
   },
   {
     "business": "Home Hardware",
@@ -595,7 +595,7 @@
     "hours": "Mo-Fr 09:00-17:00; Sa 09:00-16:00",
     "latitude": 50.0356879,
     "longitude": -110.6769902,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -610,7 +610,7 @@
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 10:00-16:00",
     "latitude": 46.055493,
     "longitude": -71.9769381,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -625,7 +625,7 @@
     "hours": "Mo-We 08:00-17:00; Th-Fr 08:00-18:00; Sa 08:00-17:00",
     "latitude": 46.2739394,
     "longitude": -72.5075917,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 08:00-17:00; Th-Fr 08:00-18:00; Sa 08:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -696,7 +696,7 @@
     "hours": "Mo-Sa 08:00-17:00",
     "latitude": 44.3210863,
     "longitude": -79.8858958,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -725,7 +725,7 @@
     "hours": "Mo-Sa 10:00-16:00",
     "latitude": 46.1311817,
     "longitude": -64.7714262,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -740,7 +740,7 @@
     "hours": "Mo-Sa 08:00-18:00",
     "latitude": 50.0489668,
     "longitude": -119.4022516,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:00-18:00"
   },
   {
     "business": "Home Hardware",
@@ -783,7 +783,7 @@
     "hours": "Mo-Sa 08:00-19:00; Su 09:00-17:00",
     "latitude": 49.103662,
     "longitude": -122.7329002,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:00-19:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -798,7 +798,7 @@
     "hours": "Mo-Fr 08:00-18:00; Sa 09:00-17:00; Su 11:00-16:00; PH off",
     "latitude": 43.3955392,
     "longitude": -80.3581251,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-17:00; Su 11:00-16:00; PH off"
   },
   {
     "business": "Home Hardware",
@@ -813,7 +813,7 @@
     "hours": "Mo-Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 49.9089372,
     "longitude": -109.4787303,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 09:00-18:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -828,7 +828,7 @@
     "hours": "Su 10:00-17:00; Mo-Fr 08:00-19:00; Sa 09:00-17:00",
     "latitude": 43.5575647,
     "longitude": -80.2296294,
-    "opening_hours": ""
+    "opening_hours": "Su 10:00-17:00; Mo-Fr 08:00-19:00; Sa 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -899,7 +899,7 @@
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 09:00-17:00",
     "latitude": 45.4674761,
     "longitude": -75.4898192,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -914,7 +914,7 @@
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-15:00",
     "latitude": 43.8733839,
     "longitude": -80.3118516,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-15:00"
   },
   {
     "business": "Home Hardware",
@@ -971,7 +971,7 @@
     "hours": "closed",
     "latitude": 49.2162344,
     "longitude": -122.6035707,
-    "opening_hours": ""
+    "opening_hours": "closed"
   },
   {
     "business": "Home Hardware",
@@ -1028,7 +1028,7 @@
     "hours": "Mo-Fr 08:30-20:00; Sa 09:00-17:30; Su 10:00-16:00",
     "latitude": 43.9429729,
     "longitude": -79.4589133,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-17:30; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1113,7 +1113,7 @@
     "hours": "Mo-Fr 08:00-18:00; Sa 08:30-17:00; Su 10:00-16:00",
     "latitude": 45.2573706,
     "longitude": -75.3711864,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:30-17:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1128,7 +1128,7 @@
     "hours": "Mo-We 08:00-18:00; Th,Fr 08:00-21:00; Sa,Su 09:00-17:00",
     "latitude": 45.4982824,
     "longitude": -73.6257905,
-    "opening_hours": ""
+    "opening_hours": "Mo-We 08:00-18:00; Th,Fr 08:00-21:00; Sa,Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1297,7 +1297,7 @@
     "hours": "Mo-Fr 08:00-20:00; Sa,Su 08:00-18:00",
     "latitude": 51.0350607,
     "longitude": -113.3882294,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su 08:00-18:00"
   },
   {
     "business": "Home Hardware",
@@ -1326,7 +1326,7 @@
     "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00",
     "latitude": 55.0997332,
     "longitude": -105.3019517,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1355,7 +1355,7 @@
     "hours": "Mo-Fr 07:00-18:00; Sa 08:00-17:00; Su 08:00-16:00",
     "latitude": 44.134163,
     "longitude": -79.3204045,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-17:00; Su 08:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1384,7 +1384,7 @@
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su 09:00-16:00",
     "latitude": 44.4732238,
     "longitude": -80.0774548,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su 09:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1399,7 +1399,7 @@
     "hours": "07:30-21:00",
     "latitude": 43.0976314,
     "longitude": -79.5375034,
-    "opening_hours": ""
+    "opening_hours": "07:30-21:00"
   },
   {
     "business": "Home Hardware",
@@ -1428,7 +1428,7 @@
     "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-17:00",
     "latitude": 45.5707333,
     "longitude": -62.667501,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1527,7 +1527,7 @@
     "hours": "Mo-Fr 08:00-17:30; Sa 08:00-16:30",
     "latitude": 47.984911,
     "longitude": -84.7796426,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-16:30"
   },
   {
     "business": "Home Hardware",
@@ -1612,7 +1612,7 @@
     "hours": "Mo-Fr 07:00-19:00; Sa 08:00-17:00",
     "latitude": 53.5395746,
     "longitude": -113.9002562,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1669,7 +1669,7 @@
     "hours": "Mo-Fr 08:00-18:00; Sa 08:00-18:00; Su off",
     "latitude": 53.2626652,
     "longitude": -110.0069284,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-18:00; Su off"
   },
   {
     "business": "Home Hardware",
@@ -1712,7 +1712,7 @@
     "hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00; PH off",
     "latitude": 43.008319,
     "longitude": -79.286293,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-18:00; Su 09:00-17:00; PH off"
   },
   {
     "business": "Home Hardware",
@@ -1741,7 +1741,7 @@
     "hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su off",
     "latitude": 43.1542778,
     "longitude": -79.2890738,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 08:00-17:00; Su off"
   },
   {
     "business": "Home Hardware",
@@ -1756,7 +1756,7 @@
     "hours": "Mo-Fr 07:30-17:00; Sa 08:30-17:00; Su 09:00-16:30",
     "latitude": 49.1744677,
     "longitude": -123.8481082,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:30-17:00; Su 09:00-16:30"
   },
   {
     "business": "Home Hardware",
@@ -1771,7 +1771,7 @@
     "hours": "Mo-Fr 07:30-17:00",
     "latitude": 45.6031893,
     "longitude": -79.3903108,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:30-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1786,7 +1786,7 @@
     "hours": "Mo-Fr 08:00-17:00; Sa 08:30-17:00",
     "latitude": 51.0891939,
     "longitude": -121.590623,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:30-17:00"
   },
   {
     "business": "Home Hardware",
@@ -1871,7 +1871,7 @@
     "hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00",
     "latitude": 48.1081066,
     "longitude": -77.8134904,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1886,7 +1886,7 @@
     "hours": "Mo-Fr 08:00-18:00, Sa 09:00-16:00",
     "latitude": 52.3724768,
     "longitude": -114.9216744,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:00-18:00, Sa 09:00-16:00"
   },
   {
     "business": "Home Hardware",
@@ -1957,7 +1957,7 @@
     "hours": "Mo-Fr 07:30-19:00; Sa 09:00-18:00; Su 09:00-17:00",
     "latitude": 52.3394587,
     "longitude": -106.5768576,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 09:00-18:00; Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -2014,7 +2014,7 @@
     "hours": "Mo-Fr 08:30-17:30, Sa 08:30-15:00",
     "latitude": 46.2542532,
     "longitude": -83.5574477,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:30-17:30, Sa 08:30-15:00"
   },
   {
     "business": "Home Hardware",
@@ -2071,7 +2071,7 @@
     "hours": "Mo-Fr 08:30-17:30; Sa-Su 09:00-17:00",
     "latitude": 50.5653702,
     "longitude": -111.89908,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa-Su 09:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -2086,7 +2086,7 @@
     "hours": "Mo-Fr 07:00-18:00, Sa 08:00-17:00, Su 10:00-17:00",
     "latitude": 55.1797236,
     "longitude": -118.7931213,
-    "opening_hours": ""
+    "opening_hours": "Mo-Fr 07:00-18:00, Sa 08:00-17:00, Su 10:00-17:00"
   },
   {
     "business": "Home Hardware",
@@ -2129,7 +2129,7 @@
     "hours": "Mo-Sa 08:00-18:00; Su 10:00-16:00",
     "latitude": 52.6393548,
     "longitude": -114.2350644,
-    "opening_hours": ""
+    "opening_hours": "Mo-Sa 08:00-18:00; Su 10:00-16:00"
   },
   {
     "business": "Home Hardware",

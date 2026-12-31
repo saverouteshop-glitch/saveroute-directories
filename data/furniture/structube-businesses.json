@@ -6,10 +6,11 @@
     "province": "ON",
     "address": "111 Avenue Road",
     "postal_code": "M5R3J8",
-    "phone": "416 927-8252",
+    "phone": "416-927-8252",
     "source_url": "https://www.structube.com/",
     "latitude": 43.6732425,
-    "longitude": -79.3957197
+    "longitude": -79.3957197,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -18,10 +19,11 @@
     "province": "BC",
     "address": "19888 Langley Bypass",
     "postal_code": "V3A4Y1",
-    "phone": "",
+    "phone": "604-514-8612",
     "source_url": "https://www.structube.com/en_ca/our-stores/Langley-Langley",
     "latitude": 49.1125759,
-    "longitude": -122.6715975
+    "longitude": -122.6715975,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -30,10 +32,11 @@
     "province": "QC",
     "address": "3080 Boulevard de la Gare",
     "postal_code": "J7V0H1",
-    "phone": "450 424-8309",
+    "phone": "450-424-8309",
     "source_url": "https://www.structube.com",
     "latitude": 45.3980349,
-    "longitude": -74.0552434
+    "longitude": -74.0552434,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -42,10 +45,11 @@
     "province": "NS",
     "address": "101 Gale Terrace",
     "postal_code": "B3B0C4;B3B0E6",
-    "phone": "902 468-1439",
+    "phone": "902-468-1439",
     "source_url": "https://www.openstreetmap.org/node/4730044997",
     "latitude": 44.6978184,
-    "longitude": -63.5638476
+    "longitude": -63.5638476,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -57,7 +61,8 @@
     "phone": "",
     "source_url": "https://www.structube.com/en/our-stores/montreal-rene-levesque-est",
     "latitude": 45.5126532,
-    "longitude": -73.5585842
+    "longitude": -73.5585842,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -66,10 +71,11 @@
     "province": "ON",
     "address": "507 College Street",
     "postal_code": "M6G1A8",
-    "phone": "416 929-2423",
+    "phone": "416-929-2423",
     "source_url": "https://www.openstreetmap.org/node/5721497021",
     "latitude": 43.6557698,
-    "longitude": -79.4103791
+    "longitude": -79.4103791,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -81,7 +87,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/6368138104",
     "latitude": 44.2431961,
-    "longitude": -76.5634558
+    "longitude": -76.5634558,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -93,7 +100,8 @@
     "phone": "",
     "source_url": "https://www.structube.com/fr_ca/nos-magasins/brossard-quartier-dix30",
     "latitude": 45.4430628,
-    "longitude": -73.4337963
+    "longitude": -73.4337963,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -102,10 +110,11 @@
     "province": "BC",
     "address": "6200 McKay Avenue",
     "postal_code": "V5H4L7",
-    "phone": "778 379-9037",
+    "phone": "778-379-9037",
     "source_url": "https://www.structube.com/en/our-stores/vancouver-station-square",
     "latitude": 49.2269594,
-    "longitude": -123.004261
+    "longitude": -123.004261,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -114,10 +123,11 @@
     "province": "AB",
     "address": "901 64 Avenue NE",
     "postal_code": "T2E7P4",
-    "phone": "825 222-8320",
+    "phone": "825-222-8320",
     "source_url": "https://www.structube.com/",
     "latitude": 51.1093181,
-    "longitude": -114.0403924
+    "longitude": -114.0403924,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -129,7 +139,8 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/node/11247876555",
     "latitude": 45.72696,
-    "longitude": -73.6125664
+    "longitude": -73.6125664,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -138,10 +149,11 @@
     "province": "BC",
     "address": "2271 Harvey Avenue",
     "postal_code": "V1Y6H2",
-    "phone": "236 420-0555",
+    "phone": "236-420-0555",
     "source_url": "https://www.structube.com/en_ca/our-stores/kelowna-orchard-park-shopping-centre",
     "latitude": 49.8781605,
-    "longitude": -119.4387495
+    "longitude": -119.4387495,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -150,10 +162,11 @@
     "province": "QC",
     "address": "1111 Avenue de Germain-des-Prés",
     "postal_code": "",
-    "phone": "418 659-4689",
+    "phone": "418-659-4689",
     "source_url": "https://www.structube.com/fr_ca/nos-magasins/quebec-ste-foy",
     "latitude": 46.770374,
-    "longitude": -71.2882565
+    "longitude": -71.2882565,
+    "opening_hours": ""
   },
   {
     "business": "Structube",
@@ -165,6 +178,7 @@
     "phone": "",
     "source_url": "https://www.openstreetmap.org/way/1230113212",
     "latitude": 45.5000936,
-    "longitude": -73.3792054
+    "longitude": -73.3792054,
+    "opening_hours": ""
   }
 ]

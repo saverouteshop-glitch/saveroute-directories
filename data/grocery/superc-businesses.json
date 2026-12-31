@@ -6,11 +6,12 @@
     "province": "QC",
     "address": "750 Avenue Du Phare Ouest",
     "postal_code": "G4W3W8",
-    "phone": "418 562-4434",
+    "phone": "418-562-4434",
     "website": "https://metro.ca/",
     "source_url": "https://metro.ca/",
     "latitude": 48.8521515,
-    "longitude": -67.5372693
+    "longitude": -67.5372693,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -23,7 +24,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 46.8480223,
-    "longitude": -71.2347035
+    "longitude": -71.2347035,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -32,11 +34,12 @@
     "province": "QC",
     "address": "601 Boulevard Jutras Est",
     "postal_code": "G6P7H4",
-    "phone": "819 752-6659",
+    "phone": "819-752-6659",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "latitude": 46.0584471,
-    "longitude": -71.9381523
+    "longitude": -71.9381523,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -45,11 +48,12 @@
     "province": "QC",
     "address": "3050 Boulevard de Portland",
     "postal_code": "J1L1K1",
-    "phone": "819 564-0707",
+    "phone": "819-564-0707",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "latitude": 45.4020782,
-    "longitude": -71.9486961
+    "longitude": -71.9486961,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -58,12 +62,13 @@
     "province": "QC",
     "address": "147 Avenue Atwater",
     "postal_code": "H3J2J4",
-    "phone": "514 939-3542",
+    "phone": "514-939-3542",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "hours": "Mo-Su 08:00-23:00",
     "latitude": 45.480337,
-    "longitude": -73.5759951
+    "longitude": -73.5759951,
+    "opening_hours": "Mo-Su 08:00-23:00"
   },
   {
     "business": "Super C",
@@ -76,7 +81,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.4585201,
-    "longitude": -73.8656051
+    "longitude": -73.8656051,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -85,12 +91,13 @@
     "province": "QC",
     "address": "44 Boulevard de la Cité-des-Jeunes",
     "postal_code": "J7V9L5",
-    "phone": "450 455-6222",
+    "phone": "450-455-6222",
     "website": "https://www.superc.ca/trouver-une-epicerie/551",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/551",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4079914,
-    "longitude": -74.0369816
+    "longitude": -74.0369816,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -103,7 +110,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.5065226,
-    "longitude": -73.8226909
+    "longitude": -73.8226909,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -116,7 +124,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.6021944,
-    "longitude": -73.6492297
+    "longitude": -73.6492297,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -125,12 +134,13 @@
     "province": "QC",
     "address": "981 Avenue Nordique",
     "postal_code": "G1C7S8",
-    "phone": "418 667-3336",
+    "phone": "418-667-3336",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "hours": "08:00-22:00",
     "latitude": 46.890949,
-    "longitude": -71.1892192
+    "longitude": -71.1892192,
+    "opening_hours": "08:00-22:00"
   },
   {
     "business": "Super C",
@@ -143,7 +153,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.8923399,
-    "longitude": -72.5167848
+    "longitude": -72.5167848,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -156,7 +167,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.7037671,
-    "longitude": -74.0970217
+    "longitude": -74.0970217,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -169,7 +181,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.5719669,
-    "longitude": -73.6046177
+    "longitude": -73.6046177,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -182,7 +195,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 46.3704992,
-    "longitude": -72.5221607
+    "longitude": -72.5221607,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -191,12 +205,13 @@
     "province": "QC",
     "address": "6900 Rue Saint-Jacques",
     "postal_code": "H4B1V8",
-    "phone": "514 484-3136",
+    "phone": "514-484-3136",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4568659,
-    "longitude": -73.6286963
+    "longitude": -73.6286963,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -210,7 +225,8 @@
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.5314529,
-    "longitude": -73.7895528
+    "longitude": -73.7895528,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -219,12 +235,13 @@
     "province": "QC",
     "address": "107 Boulevard Cardinal-Léger",
     "postal_code": "J7V3Y3",
-    "phone": "514 453-5875",
+    "phone": "514-453-5875",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.3828232,
-    "longitude": -73.9939521
+    "longitude": -73.9939521,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -233,11 +250,12 @@
     "province": "QC",
     "address": "8585 Boulevard Lacroix",
     "postal_code": "G5Y5L6",
-    "phone": "418 221-6150",
+    "phone": "418-221-6150",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "latitude": 46.1329594,
-    "longitude": -70.6981938
+    "longitude": -70.6981938,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -246,11 +264,12 @@
     "province": "QC",
     "address": "3283 Boulevard Royal",
     "postal_code": "G9N8K7",
-    "phone": "819 539-7498",
+    "phone": "819-539-7498",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 46.5634099,
-    "longitude": -72.7383787
+    "longitude": -72.7383787,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -259,11 +278,12 @@
     "province": "QC",
     "address": "2315 Boulevard Louis-Fréchette",
     "postal_code": "J3T1M9",
-    "phone": "819 293-6700",
+    "phone": "819-293-6700",
     "website": "https://www.superc.ca/index.fr.html",
     "source_url": "https://www.superc.ca/index.fr.html",
     "latitude": 46.2423636,
-    "longitude": -72.5969502
+    "longitude": -72.5969502,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -276,7 +296,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 45.4969428,
-    "longitude": -73.4104642
+    "longitude": -73.4104642,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -285,12 +306,13 @@
     "province": "QC",
     "address": "101 Boulevard Sainte-Anne",
     "postal_code": "G0A3C0",
-    "phone": "418 827-3474",
+    "phone": "418-827-3474",
     "website": "https://www.superc.ca/trouver-une-epicerie/4341",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/4341",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 47.0268458,
-    "longitude": -70.9156101
+    "longitude": -70.9156101,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -304,7 +326,8 @@
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-23:00",
     "latitude": 45.5206303,
-    "longitude": -73.5634705
+    "longitude": -73.5634705,
+    "opening_hours": "Mo-Su 08:00-23:00"
   },
   {
     "business": "Super C",
@@ -317,7 +340,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 46.7292838,
-    "longitude": -71.2064814
+    "longitude": -71.2064814,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -326,11 +350,12 @@
     "province": "QC",
     "address": "8330 Boulevard Taschereau",
     "postal_code": "J4X1C2",
-    "phone": "450 671-0881",
+    "phone": "450-671-0881",
     "website": "https://www.superc.ca/trouver-une-epicerie/272",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/272",
     "latitude": 45.4468494,
-    "longitude": -73.4724448
+    "longitude": -73.4724448,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -339,12 +364,13 @@
     "province": "QC",
     "address": "1840 Rue Belvédère Sud",
     "postal_code": "J1H5S1",
-    "phone": "819 572-2750",
+    "phone": "819-572-2750",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.3776465,
-    "longitude": -71.89272
+    "longitude": -71.89272,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -353,12 +379,13 @@
     "province": "QC",
     "address": "1760 Boulevard Benoît-Gaboury",
     "postal_code": "G5H3J2",
-    "phone": "418 775-8848",
+    "phone": "418-775-8848",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 48.5800063,
-    "longitude": -68.188258
+    "longitude": -68.188258,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -372,7 +399,8 @@
     "source_url": "https://www.superc.ca",
     "hours": "08:00-23:00",
     "latitude": 45.5248745,
-    "longitude": -73.5499947
+    "longitude": -73.5499947,
+    "opening_hours": "08:00-23:00"
   },
   {
     "business": "Super C",
@@ -381,11 +409,12 @@
     "province": "QC",
     "address": "501 Avenue Bethany",
     "postal_code": "J8H4A6",
-    "phone": "450 562-7919",
+    "phone": "450-562-7919",
     "website": "https://www.superc.ca/trouver-une-epicerie/4865",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/4865",
     "latitude": 45.6394689,
-    "longitude": -74.3260443
+    "longitude": -74.3260443,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -394,12 +423,13 @@
     "province": "QC",
     "address": "3291 Chemin Sainte-Foy",
     "postal_code": "G1X3V2",
-    "phone": "418 656-6116",
+    "phone": "418-656-6116",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 46.7702263,
-    "longitude": -71.3182194
+    "longitude": -71.3182194,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -413,7 +443,8 @@
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4340277,
-    "longitude": -75.773217
+    "longitude": -75.773217,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -422,12 +453,13 @@
     "province": "QC",
     "address": "575 Chemin de Touraine",
     "postal_code": "J4B5E4",
-    "phone": "450 655-8111",
+    "phone": "450-655-8111",
     "website": "https://www.superc.ca/",
     "source_url": "https://www.superc.ca/",
     "hours": "08:00-22:00",
     "latitude": 45.5748885,
-    "longitude": -73.4089528
+    "longitude": -73.4089528,
+    "opening_hours": "08:00-22:00"
   },
   {
     "business": "Super C",
@@ -436,12 +468,13 @@
     "province": "QC",
     "address": "750 Boulevard du Saint-Maurice",
     "postal_code": "G9A3P6",
-    "phone": "819 371-1120",
+    "phone": "819-371-1120",
     "website": "https://www.superc.ca/index.fr.html",
     "source_url": "https://www.superc.ca/index.fr.html",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 46.3533607,
-    "longitude": -72.5466451
+    "longitude": -72.5466451,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -450,11 +483,12 @@
     "province": "QC",
     "address": "395 Montée Industrielle-et-Commerciale",
     "postal_code": "G5M1Y1",
-    "phone": "418 723-9862",
+    "phone": "418-723-9862",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 48.4550854,
-    "longitude": -68.4982782
+    "longitude": -68.4982782,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -463,12 +497,13 @@
     "province": "QC",
     "address": "1480 Avenue Jules-Verne",
     "postal_code": "G2G2R5",
-    "phone": "418 864-7171",
+    "phone": "418-864-7171",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 46.7814556,
-    "longitude": -71.3473108
+    "longitude": -71.3473108,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -477,12 +512,13 @@
     "province": "QC",
     "address": "725 Boulevard de la Carrière",
     "postal_code": "J8Y6T9",
-    "phone": "819 595-1344",
+    "phone": "819-595-1344",
     "website": "https://www.superc.ca/trouver-une-epicerie/267",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/267",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4508994,
-    "longitude": -75.7301518
+    "longitude": -75.7301518,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -491,12 +527,13 @@
     "province": "QC",
     "address": "499 Boulevard Gréber",
     "postal_code": "J8T0B3",
-    "phone": "819 561-6627",
+    "phone": "819-561-6627",
     "website": "https://www.superc.ca/trouver-une-epicerie/6157",
     "source_url": "https://www.superc.ca/trouver-une-epicerie/6157",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4890096,
-    "longitude": -75.7014011
+    "longitude": -75.7014011,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -505,12 +542,13 @@
     "province": "QC",
     "address": "2505 Rue Saint-Louis",
     "postal_code": "J8V1A4",
-    "phone": "819 561-3772",
+    "phone": "819-561-3772",
     "website": "https://www.superc.ca/en/find-a-grocery/6144",
     "source_url": "https://www.superc.ca/en/find-a-grocery/6144",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.4933235,
-    "longitude": -75.7555018
+    "longitude": -75.7555018,
+    "opening_hours": "Mo-Su 08:00-22:00"
   },
   {
     "business": "Super C",
@@ -523,7 +561,8 @@
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "latitude": 48.405201,
-    "longitude": -71.0619629
+    "longitude": -71.0619629,
+    "opening_hours": ""
   },
   {
     "business": "Super C",
@@ -532,11 +571,12 @@
     "province": "QC",
     "address": "5300 Rue Saint-Hubert",
     "postal_code": "H2J2Y5",
-    "phone": "514 272-1832",
+    "phone": "514-272-1832",
     "website": "https://www.superc.ca",
     "source_url": "https://www.superc.ca",
     "hours": "Mo-Su 08:00-22:00",
     "latitude": 45.5299356,
-    "longitude": -73.5907446
+    "longitude": -73.5907446,
+    "opening_hours": "Mo-Su 08:00-22:00"
   }
 ]
