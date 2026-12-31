@@ -50,6 +50,92 @@ def normalize_province(raw: str) -> str:
     return mapping.get(val, val)
 
 
+def format_opening_hours(parsed_store: dict) -> str:
+    hours = parsed_store.get("openingHours")
+    if isinstance(hours, list):
+        return "; ".join(str(h).strip() for h in hours if str(h).strip())
+    if isinstance(hours, str) and hours.strip():
+        return hours.strip()
+
+    specs = parsed_store.get("openingHoursSpecification")
+    if isinstance(specs, list):
+        parts = []
+        for item in specs:
+            if not isinstance(item, dict):
+                continue
+            days = item.get("dayOfWeek")
+            opens = (item.get("opens") or "").strip()
+            closes = (item.get("closes") or "").strip()
+            if not opens or not closes:
+                continue
+            if isinstance(days, list):
+                day_str = ",".join(str(d).split("/")[-1][:3] for d in days)
+            elif isinstance(days, str):
+                day_str = days.split("/")[-1][:3]
+            else:
+                day_str = ""
+            parts.append(f"{day_str} {opens}-{closes}".strip())
+        return "; ".join(parts)
+
+    return ""
+
+
+def parse_store_jsonld(html_text: str) -> dict | None:
+    ld_blocks = re.findall(
+        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+        html_text,
+        flags=re.S | re.I,
+    )
+    for raw_ld in ld_blocks:
+        try:
+            obj = json.loads(raw_ld.strip())
+        except Exception:
+            continue
+        items = obj if isinstance(obj, list) else [obj]
+        for item in items:
+            if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
+                return item
+    return None
+
+
+def enrich_store_details(session: requests.Session, record: dict) -> dict:
+    url = record.get("website", "").strip()
+    if not url:
+        return record
+
+    try:
+        resp = session.get(url, timeout=15)
+        if resp.status_code != 200:
+            return record
+    except Exception:
+        return record
+
+    parsed = parse_store_jsonld(resp.text)
+    if parsed:
+        phone = (parsed.get("telephone") or "").strip()
+        if phone:
+            record["phone"] = phone
+        hours = format_opening_hours(parsed)
+        if hours:
+            record["opening_hours"] = hours
+
+    return record
+
+
+def enrich_all_records(records: list) -> list:
+    for rec in records:
+        rec.setdefault("opening_hours", "")
+
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            futures = [pool.submit(enrich_store_details, session, rec) for rec in records]
+            for fut in as_completed(futures):
+                fut.result()
+
+    return records
+
+
 def fetch_from_alltheplaces_stats(brand: dict) -> list:
     resp = requests.get(ATP_LATEST_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
@@ -119,6 +205,7 @@ def fetch_from_alltheplaces_stats(brand: dict) -> list:
                     "province": prov,
                     "postal_code": (props.get("addr:postcode") or "").strip(),
                     "phone": (props.get("phone") or "").strip(),
+                    "opening_hours": (props.get("opening_hours") or "").strip(),
                     "website": (props.get("website") or "").strip(),
                     "lat": round(float(coords[1]), 6),
                     "lng": round(float(coords[0]), 6),
@@ -138,26 +225,7 @@ def fetch_single_store_page(session: requests.Session, brand: dict, store_num: s
     except Exception:
         return None
 
-    ld_blocks = re.findall(
-        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
-        page.text,
-        flags=re.S | re.I,
-    )
-
-    parsed_store = None
-    for raw_ld in ld_blocks:
-        try:
-            obj = json.loads(raw_ld.strip())
-        except Exception:
-            continue
-        items = obj if isinstance(obj, list) else [obj]
-        for item in items:
-            if isinstance(item, dict) and item.get("@type") in ("GroceryStore", "Store", "LocalBusiness"):
-                parsed_store = item
-                break
-        if parsed_store:
-            break
-
+    parsed_store = parse_store_jsonld(page.text)
     if not parsed_store:
         return None
 
@@ -183,6 +251,7 @@ def fetch_single_store_page(session: requests.Session, brand: dict, store_num: s
         "province": prov,
         "postal_code": (addr.get("postalCode") or "").strip(),
         "phone": (parsed_store.get("telephone") or "").strip(),
+        "opening_hours": format_opening_hours(parsed_store),
         "website": url,
         "lat": round(float(lat), 6),
         "lng": round(float(lng), 6),
@@ -217,24 +286,5 @@ def main() -> None:
         print(f"Fetching {brand['brand_name']} from AllThePlaces stats...")
         records = fetch_from_alltheplaces_stats(brand)
 
-        if not records:
-            print(f"Scanning official {brand['brand_name']} store pages...")
-            records = fetch_from_official_store_pages(brand)
-
-        if not records:
-            raise RuntimeError(f"0 records fetched for {brand['brand_name']}; aborting.")
-
-        records.sort(key=lambda r: (r["province"], r["city"], r["address"]))
-        filename = f"{brand['slug']}-businesses.json"
-
-        for out_dir in OUTPUT_DIRS:
-            out_path = os.path.join(out_dir, filename)
-            with open(out_path, "w", encoding="utf-8") as f:
-                json.dump(records, f, indent=2, ensure_ascii=False)
-            print(f"Wrote {len(records)} records to {out_path}")
-
-        time.sleep(1)
-
-
-if __name__ == "__main__":
-    main()
+        if records:
+            print(f"Enriching phone and hours from official store pages for {len(records)} {brand['brand_name']} stores...")
